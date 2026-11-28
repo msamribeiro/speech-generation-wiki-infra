@@ -573,9 +573,29 @@ is empty. Before the quarter is handed to integration (user, 2026-11-22):
    (fetch, parse, ingest Tier 1 pages and Tier 2 stubs).
 2. Record the run in `docs/records/` and the quarter's session doc, and log a `discover` line in
    `raw/pipeline_log.md`.
-3. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
+3. **Venue check** for the closing quarter (user, 2026-11-28). Pages ingested before the
+   pre-flight proceedings check existed (added 2026-10-26), or accepted after ingest, still carry
+   their arXiv date; integration freezes dates, so ingestion resolves them first. Candidates are
+   every page whose canonical `published_date` falls in the quarter and whose ID is absent from all
+   top-level claim YAMLs, found two ways, then unioned:
+   - `scripts/audit_peer_reviewed_versions.py --wiki-dir W --output <scratch>.json`, filtered to
+     entries with `frozen: false` and `current.published_date` in the quarter;
+   - a direct scan of those pages' `arxiv_comment` for a venue name or acceptance wording, plus
+     any proceedings record marked `is_duplicate` that points at one of them. The audit misses
+     some (5 of 21 in the Q2 2026 integration handoff, e.g. "ACL 2026 Findings" with no verb, and
+     ICML duplicates with no arXiv comment).
+
+   Resolve each candidate with the section 2 rules (verify identity and the authoritative date;
+   "submitted to", "-style", "extends X, accepted to Y" and templates are not acceptances), apply
+   the date rule, update page frontmatter and the `papers/index.md` row, and log `review |
+   re-dated` or the venue addition. Record unverifiable ones as pending in the session doc.
+   Report how many pages leave the quarter. The quarter is not handed to integration until every
+   candidate is resolved.
+4. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
 
 Catch-up: the 2025Q3–2026Q2 refresh ran on 2026-11-22; 2026Q3 is next, at the end of the Q3 sweep.
+The step 3 venue check has not yet run for 2026Q2; it runs first, against the Q2 2026 integration
+handoff (21 records) and the 33 unfrozen Q2 audit candidates, before Q2 integration resumes.
 
 ---
 
