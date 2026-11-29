@@ -65,7 +65,7 @@ simultaneous S2ST (IEEE copyright notice only, plain preprint). All plain prepri
 duplicates. After that, pre-flight from `2609.04250` Motion-Omni (2026-09-25), then `2609.22697`
 COT-TTS (under review at TASLP), `2609.30773`, `2609.30975`, `2609.30983` (user triage accept: the
 page must say the detector-adaptation half is out of scope). When pre-flighting, also scan page 1
-for workshop running headers (DCASE 2026 on `2609.25379` was missed by the notice regex).
+for workshop running headers (DCASE 2026 on `2609.25379` was missed by the notice regex). Site bumped to content `91eae63` at session close (site `b4557a1`).
 
 **2026-11-29 (later): citation-discovery catch-up complete, 40 of 40** (CD-7 to CD-9, 9 pages;
 queue resolved). Next session: the Q3 sweep from `Q3-b36` (item 1 below); the CD items under item 0
