@@ -1,7 +1,8 @@
 {
   "id": "2604.19055",
   "source_ids": {
-    "arxiv": "2604.19055"
+    "arxiv": "2604.19055",
+    "doi": "10.1145/3805622.3810570"
   },
   "title": "ATRIE: Adaptive Tuning for Robust Inference and Emotion in Persona-Driven Speech Synthesis",
   "authors": [
@@ -16,16 +17,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ICMR",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 4,
-  "published_date": "2026-04-23",
+  "month": 6,
+  "published_date": "2026-06-15",
   "preprint_date": "2026-04-21",
   "arxiv_version": 2,
   "version_date": "2026-04-23",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-06-15",
   "ingested_date": "2026-10-18",
   "url": "https://arxiv.org/abs/2604.19055",
   "pdf_url": "https://arxiv.org/pdf/2604.19055.pdf",
@@ -54,5 +55,6 @@
       "model": "claude-opus-5-5",
       "commit": "0816d49"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://doi.org/10.1145/3805622.3810570"
 }

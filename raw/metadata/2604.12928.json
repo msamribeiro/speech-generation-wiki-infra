@@ -14,16 +14,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ICML",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 5,
-  "published_date": "2026-05-12",
+  "month": 7,
+  "published_date": "2026-07-06",
   "preprint_date": "2026-04-14",
   "arxiv_version": 3,
   "version_date": "2026-05-12",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-07-06",
   "ingested_date": "2026-10-24",
   "url": "https://arxiv.org/abs/2604.12928",
   "pdf_url": "https://arxiv.org/pdf/2604.12928.pdf",
@@ -52,5 +52,6 @@
       "model": "claude-opus-5-5",
       "commit": "9a3901f"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://openreview.net/forum?id=4aI2vOyyHH"
 }

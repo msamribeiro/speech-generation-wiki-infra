@@ -15,16 +15,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "CVPR",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 4,
-  "published_date": "2026-04-17",
+  "month": 6,
+  "published_date": "2026-06-03",
   "preprint_date": "2026-04-17",
   "arxiv_version": 1,
   "version_date": "2026-04-17",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-06-03",
   "ingested_date": "2026-10-18",
   "url": "https://arxiv.org/abs/2604.15923",
   "pdf_url": "https://arxiv.org/pdf/2604.15923.pdf",
@@ -53,5 +53,6 @@
       "model": "claude-sonnet-5-5",
       "commit": "0816d49"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Hierarchical_Codec_Diffusion_for_Video-to-Speech_Generation_CVPR_2026_paper.html"
 }

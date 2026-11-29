@@ -1,7 +1,8 @@
 {
   "id": "2605.26812",
   "source_ids": {
-    "arxiv": "2605.26812"
+    "arxiv": "2605.26812",
+    "doi": "10.1109/taslpro.2026.3695317"
   },
   "title": "CFMDCTCodec: A Low-Bitrate Neural Speech Codec with Noise-Prior-aware Conditional Flow Matching for MDCT-Spectral Enhancement",
   "authors": [
@@ -13,11 +14,11 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "IEEE TASLP",
+  "venue_type": "journal",
   "year": 2026,
   "month": 5,
-  "published_date": "2026-05-26",
+  "published_date": "2026-05-19",
   "preprint_date": "2026-05-26",
   "arxiv_version": 1,
   "version_date": "2026-05-26",
@@ -51,5 +52,7 @@
       "model": "claude-opus-5-5",
       "commit": "9a3901f"
     }
-  ]
+  ],
+  "journal_date": "2026-05-19",
+  "url_peer_reviewed": "https://doi.org/10.1109/taslpro.2026.3695317"
 }

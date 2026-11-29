@@ -1,3 +1,12 @@
+## 2026-11-29
+
+- review | Q2 2026 quarter-close venue check (ingest protocol section 10 step 3; handoff from Q2 integration) | 31 unfrozen Q2 pages with a venue signal after excluding 40 already resolved | 27 migrated with `migrate_peer_reviewed_versions.py`, 1 recorded by hand, 7 not accepted | overrides and verification in `docs/records/2026-11-29-q2-venue-check.yaml`; Anthology cache, Crossref, ISCA and CVF indices; 2 TASLP Xplore dates confirmed by the user (2605.25669 2026-05-27, 2605.26812 2026-05-19)
+- review | re-dated, Q2 -> Q3 | 13 papers | ACL 2026-07-02: 2507.09318, 2601.03632, 2601.04029, 2603.14432, 2603.14889; ICML 2026-07-06: 2603.17837, 2604.12928, 2605.27383, 2605.27772, 2606.01479, 2606.09962; ICPR (LNCS online): 2604.09111 2026-07-25, 2604.10413 2026-08-03
+- review | venue added, stays Q2 | 14 papers | ICASSP 2026-05-03: 2602.04160, 2604.06327, 2605.12310, 2605.17085, 2605.25506; CVPR 2026-06-03: 2603.14267, 2604.15923; ICMR 2026-06-15: 2604.19055; Speech Prosody 2026-05-26: 2604.07467; DialRes (LREC) 2026-05-01: 2604.11803; IEEE TASLP: 2605.25669, 2605.26812, 2606.17126; IEEE TBME: 2606.01905 (last two keep their earlier user-confirmed dates)
+- review | venue added without re-dating (user exception) | 2603.24116 | IEEE Access 2025 (DOI 10.1109/access.2025.3637322); the date rule would move it to 2025Q4, already integrated; user 2026-11-29 keeps it in Q2, so `peer_reviewed_venue` and link only, no `journal_date`
+- review | not accepted, stays arXiv Q2 | 7 papers | 2605.16026 (ACL acceptance belongs to S2ST-Omni), 2606.24714 and 2606.26618 (template only), 2607.01238 (not in the Interspeech 2026 index), 2604.12383, 2604.22225, 2605.30792 (submitted)
+- review | date checked, no change | 2605.27383, 2607.01238 | arXiv IDs later than their v1 dates; the arXiv API confirms the recorded dates
+
 ## 2026-11-28
 
 - review | 2408.17175 (X-Codec, AAAI 2025) | 1 paper | switched to the AAAI proceedings PDF (`use_peer_reviewed.py`; the user saved the OJS PDF from a browser past the bot check as `raw/papers/2408.17175.peer-reviewed.pdf`, page 1 AAAI-25 line verified; interim `peer_reviewed_venue` fields cleared) | date unchanged 2025-02-25; re-parsed, preprint parse kept in `preprint/`

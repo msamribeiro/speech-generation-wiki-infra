@@ -1,7 +1,8 @@
 {
   "id": "2507.09318",
   "source_ids": {
-    "arxiv": "2507.09318"
+    "arxiv": "2507.09318",
+    "doi": "10.18653/v1/2026.findings-acl.1928"
   },
   "title": "ZipVoice-Dialog: Non-Autoregressive Spoken Dialogue Generation with Flow Matching",
   "authors": [
@@ -33,16 +34,16 @@
     "Daniel Povey"
   ],
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ACL",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 4,
-  "published_date": "2026-04-14",
+  "month": 7,
+  "published_date": "2026-07-02",
   "preprint_date": "2025-07-12",
   "arxiv_version": 2,
   "version_date": "2026-04-14",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-07-02",
   "ingested_date": "2026-05-30",
   "url": "https://arxiv.org/abs/2507.09318",
   "pdf_url": "https://arxiv.org/pdf/2507.09318.pdf",
@@ -70,5 +71,6 @@
       "model": "claude-sonnet-4-6",
       "commit": "24ea64d"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-acl.1928"
 }

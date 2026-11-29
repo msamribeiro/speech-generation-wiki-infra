@@ -1,0 +1,52 @@
+schema_version: 1
+scope: Q2 2026 quarter-close venue check (ingest protocol section 10 step 3), unfrozen ingested pages with an authoritative peer-reviewed version, run before Q2 integration freezes its manifest
+verification_rule: exact normalized title plus first three authors against the proceedings or publisher record; dates from the official conference date or the publisher record
+entries:
+  # ACL 2026 (San Diego, July 2026; acl.py date table 2026-07-02): Q2 -> Q3
+  - {id: "2507.09318", venue: ACL, venue_type: conference, conference_date: "2026-07-02", doi: "10.18653/v1/2026.findings-acl.1928", url: "https://aclanthology.org/2026.findings-acl.1928", verified_by: ACL Anthology record 2026.findings-acl.1928 (cached 2026.findings XML)}
+  - {id: "2601.03632", venue: ACL, venue_type: conference, conference_date: "2026-07-02", doi: "10.18653/v1/2026.findings-acl.451", url: "https://aclanthology.org/2026.findings-acl.451", verified_by: ACL Anthology record 2026.findings-acl.451}
+  - {id: "2601.04029", venue: ACL, venue_type: conference, conference_date: "2026-07-02", doi: "10.18653/v1/2026.acl-long.944", url: "https://aclanthology.org/2026.acl-long.944", verified_by: ACL Anthology record 2026.acl-long.944}
+  - {id: "2603.14432", venue: ACL, venue_type: conference, conference_date: "2026-07-02", doi: "10.18653/v1/2026.findings-acl.1369", url: "https://aclanthology.org/2026.findings-acl.1369", verified_by: ACL Anthology record 2026.findings-acl.1369}
+  - {id: "2603.14889", venue: ACL, venue_type: conference, conference_date: "2026-07-02", doi: "10.18653/v1/2026.acl-long.185", url: "https://aclanthology.org/2026.acl-long.185", verified_by: ACL Anthology record 2026.acl-long.185}
+  # ICML 2026 (proceedings date 2026-07-06): Q2 -> Q3; OpenReview records already in the corpus as rejected duplicates
+  - {id: "2603.17837", venue: ICML, venue_type: conference, conference_date: "2026-07-06", url: "https://openreview.net/forum?id=jzUCodmd4C", verified_by: duplicate record icml-2026-jzUCodmd4C (title and authors match) plus arXiv acceptance comment}
+  - {id: "2604.12928", venue: ICML, venue_type: conference, conference_date: "2026-07-06", url: "https://openreview.net/forum?id=4aI2vOyyHH", verified_by: duplicate record icml-2026-4aI2vOyyHH plus arXiv acceptance comment}
+  - {id: "2605.27383", venue: ICML, venue_type: conference, conference_date: "2026-07-06", url: "https://openreview.net/forum?id=a57NvkgjT2", verified_by: duplicate record icml-2026-a57NvkgjT2 (exact title, first three authors match; no arXiv comment)}
+  - {id: "2605.27772", venue: ICML, venue_type: conference, conference_date: "2026-07-06", url: "https://openreview.net/forum?id=v7rYbRR9Zw", verified_by: duplicate record icml-2026-v7rYbRR9Zw plus arXiv acceptance comment}
+  - {id: "2606.01479", venue: ICML, venue_type: conference, conference_date: "2026-07-06", url: "https://openreview.net/forum?id=Hbt2ryJgz2", verified_by: duplicate record icml-2026-Hbt2ryJgz2 plus arXiv acceptance comment}
+  - {id: "2606.09962", venue: ICML, venue_type: conference, conference_date: "2026-07-06", url: "https://openreview.net/forum?id=0uS3P0Dlh9", verified_by: duplicate record icml-2026-0uS3P0Dlh9 (exact title, first three authors match; no arXiv comment)}
+  # ICPR 2026 (Springer LNCS; Crossref published-online of the volume, SPECOM precedent): Q2 -> Q3
+  - {id: "2604.09111", venue: ICPR, venue_type: conference, conference_date: "2026-07-25", doi: "10.1007/978-3-032-31441-3_16", url: "https://doi.org/10.1007/978-3-032-31441-3_16", verified_by: Crossref Springer LNCS chapter, published-online 2026-07-25}
+  - {id: "2604.10413", venue: ICPR, venue_type: conference, conference_date: "2026-08-03", doi: "10.1007/978-3-032-31404-8_46", url: "https://doi.org/10.1007/978-3-032-31404-8_46", verified_by: Crossref Springer LNCS chapter, published-online 2026-08-03}
+  # Stay in Q2
+  - {id: "2602.04160", venue: ICASSP, venue_type: conference, conference_date: "2026-05-03", doi: "10.1109/icassp55912.2026.11462483", url: "https://ieeexplore.ieee.org/document/11462483/", verified_by: Crossref IEEE publisher deposit}
+  - {id: "2604.06327", venue: ICASSP, venue_type: conference, conference_date: "2026-05-03", doi: "10.1109/icassp55912.2026.11464676", url: "https://ieeexplore.ieee.org/document/11464676/", verified_by: Crossref IEEE publisher deposit}
+  - {id: "2605.12310", venue: ICASSP, venue_type: conference, conference_date: "2026-05-03", doi: "10.1109/icassp55912.2026.11463133", url: "https://ieeexplore.ieee.org/document/11463133/", verified_by: Crossref IEEE publisher deposit}
+  - {id: "2605.17085", venue: ICASSP, venue_type: conference, conference_date: "2026-05-03", doi: "10.1109/icassp55912.2026.11460662", url: "https://ieeexplore.ieee.org/document/11460662/", verified_by: Crossref IEEE publisher deposit}
+  - {id: "2605.25506", venue: ICASSP, venue_type: conference, conference_date: "2026-05-03", doi: "10.1109/icassp55912.2026.11461371", url: "https://ieeexplore.ieee.org/document/11461371/", verified_by: Crossref IEEE publisher deposit}
+  - {id: "2603.14267", venue: CVPR, venue_type: conference, conference_date: "2026-06-03", doi: "10.1109/cvprf71909.2026.00561", url: "https://doi.org/10.1109/cvprf71909.2026.00561", verified_by: Crossref IEEE CVPR Findings deposit, event start 2026-06-03}
+  - {id: "2604.15923", venue: CVPR, venue_type: conference, conference_date: "2026-06-03", url: "https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Hierarchical_Codec_Diffusion_for_Video-to-Speech_Generation_CVPR_2026_paper.html", verified_by: CVF open-access CVPR 2026 listing (exact title, all authors, pp. 36433-36443); date from the CVPR 2026 event start}
+  - {id: "2604.19055", venue: ICMR, venue_type: conference, conference_date: "2026-06-15", doi: "10.1145/3805622.3810570", url: "https://doi.org/10.1145/3805622.3810570", verified_by: Crossref ACM ICMR 2026 proceedings, published-online 2026-06-15}
+  - {id: "2604.07467", venue: Speech Prosody, venue_type: conference, conference_date: "2026-05-26", doi: "10.21437/speechprosody.2026-8", url: "https://www.isca-archive.org/speechprosody_2026/osakuade26_speechprosody.html", verified_by: ISCA Archive Speech Prosody 2026 index and Crossref deposit}
+  - {id: "2604.11803", venue: DialRes, venue_type: workshop, conference_date: "2026-05-01", doi: "10.63317/2xvbjjktadtu", url: "https://aclanthology.org/2026.dialres-1.2", verified_by: ACL Anthology record 2026.dialres-1.2 (DialRes workshop at LREC 2026, Palma, May 2026; corpus LREC 2026 date convention)}
+  - {id: "2605.25669", venue: IEEE TASLP, venue_type: journal, journal_date: "2026-05-27", doi: "10.1109/taslpro.2026.3698011", url: "https://doi.org/10.1109/taslpro.2026.3698011", verified_by: Crossref IEEE deposit (year only); Xplore Date of Publication 2026-05-27 confirmed by the user 2026-11-29}
+  - {id: "2605.26812", venue: IEEE TASLP, venue_type: journal, journal_date: "2026-05-19", doi: "10.1109/taslpro.2026.3695317", url: "https://doi.org/10.1109/taslpro.2026.3695317", verified_by: Crossref IEEE deposit (year only); Xplore Date of Publication 2026-05-19 confirmed by the user 2026-11-29}
+  - {id: "2606.01905", venue: IEEE TBME, venue_type: journal, journal_date: "2026-05-19", doi: "10.1109/tbme.2026.3694703", url: "https://doi.org/10.1109/tbme.2026.3694703", verified_by: Crossref IEEE deposit; Xplore Early Access date confirmed by the user at Q2 pre-flight (date already recorded)}
+  - {id: "2606.17126", venue: IEEE TASLP, venue_type: journal, journal_date: "2026-06-19", doi: "10.1109/taslpro.2026.3705561", url: "https://doi.org/10.1109/taslpro.2026.3705561", verified_by: Crossref IEEE deposit; Xplore Date of Publication confirmed by the user at Q2 pre-flight (date already recorded)}
+deferred:
+  - id: "2603.24116"
+    reason: published in IEEE Access 2025 (DOI 10.1109/access.2025.3637322, Crossref created 2025-11-26), which the date rule would move to 2025Q4, an already integrated quarter; user decision 2026-11-29 keeps it in Q2, so the venue and link are recorded by hand without journal_date
+  - id: "2605.16026"
+    reason: not accepted; the ACL 2026 Findings acceptance in the comment belongs to the earlier S2ST-Omni (2026.findings-acl.1004), this paper is submitted to TASLP
+  - id: "2606.24714"
+    reason: not accepted; "ICASSP-style preprint" names the template, and it was posted after ICASSP 2026 took place
+  - id: "2606.26618"
+    reason: not accepted; "IEEE conference format (IEEEtran)" names the template
+  - id: "2607.01238"
+    reason: not accepted; comment says only "Interspeech", and neither the title nor the first two authors appear in the Interspeech 2026 ISCA index
+  - id: "2604.12383"
+    reason: not accepted; submitted to Interspeech 2026
+  - id: "2604.22225"
+    reason: not accepted; submitted to Interspeech 2026
+  - id: "2605.30792"
+    reason: not accepted; submitted to EMNLP 2026

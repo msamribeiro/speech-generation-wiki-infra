@@ -1,7 +1,8 @@
 {
   "id": "2605.17085",
   "source_ids": {
-    "arxiv": "2605.17085"
+    "arxiv": "2605.17085",
+    "doi": "10.1109/icassp55912.2026.11460662"
   },
   "title": "Taming Audio VAEs via Target-KL Regularization",
   "authors": [
@@ -10,16 +11,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ICASSP",
+  "venue_type": "conference",
   "year": 2026,
   "month": 5,
-  "published_date": "2026-05-16",
+  "published_date": "2026-05-03",
   "preprint_date": "2026-05-16",
   "arxiv_version": 1,
   "version_date": "2026-05-16",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-05-03",
   "ingested_date": "2026-10-24",
   "url": "https://arxiv.org/abs/2605.17085",
   "pdf_url": "https://arxiv.org/pdf/2605.17085.pdf",
@@ -49,5 +50,6 @@
       "model": "claude-opus-5-5",
       "commit": "9a3901f"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://ieeexplore.ieee.org/document/11460662/"
 }

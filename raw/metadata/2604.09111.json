@@ -1,7 +1,8 @@
 {
   "id": "2604.09111",
   "source_ids": {
-    "arxiv": "2604.09111"
+    "arxiv": "2604.09111",
+    "doi": "10.1007/978-3-032-31441-3_16"
   },
   "title": "PS-TTS: Phonetic Synchronization in Text-to-Speech for Achieving Natural Automated Dubbing",
   "authors": [
@@ -15,16 +16,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ICPR",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 5,
-  "published_date": "2026-05-02",
+  "month": 7,
+  "published_date": "2026-07-25",
   "preprint_date": "2026-04-10",
   "arxiv_version": 4,
   "version_date": "2026-05-02",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-07-25",
   "ingested_date": "2026-10-22",
   "url": "https://arxiv.org/abs/2604.09111",
   "pdf_url": "https://arxiv.org/pdf/2604.09111.pdf",
@@ -53,5 +54,6 @@
       "model": "claude-opus-5-5",
       "commit": "0af2ec2"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://doi.org/10.1007/978-3-032-31441-3_16"
 }

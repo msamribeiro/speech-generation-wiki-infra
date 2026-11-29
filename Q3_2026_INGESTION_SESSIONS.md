@@ -55,6 +55,11 @@ replaced the fetch-time version date.
 
 ## Next Session — Resume Here
 
+**2026-11-29: Q2 quarter-close venue check done, no new pages.** 13 Q2 pages were re-dated into Q3
+(5 ACL, 6 ICML, 2 ICPR; already ingested, so not part of the Q3 sweep queue), 14 gained venues within
+Q2, 7 were recorded as not accepted; Q2 integration can regenerate its manifest. Everything below
+from 2026-11-28 still holds.
+
 **2026-11-28: citation-discovery sources completed, no pages.** All 40 records now have a
 parsed source: VCTK and LJSpeech as Tier 2 stubs from their dataset pages, PESQ and STOI from public
 PDFs, X-Codec switched to its AAAI proceedings PDF. Citation discovery: 31 of 40 ingested, 9 left,
@@ -1323,6 +1328,36 @@ an optional per-attempt artifact name in `deploy.yml` was offered, not applied.
 | CD-9 | 2 | VCTK `cstr-vctk-2019`, LJSpeech `keithito-ljspeech-2017` (dataset-page sources) |
 
 ---
+
+### Session 2026-11-29: Q2 2026 quarter-close venue check (no new pages)
+
+First run of the new quarter-close venue check (`docs/ingest-protocol.md` §10 step 3, added
+2026-11-28 after the Q2 integration stream's local handoff note listed 21 Q2 records with
+provisional preprint dates). Candidates: the audit script's unfrozen Q2 entries unioned with an
+`arxiv_comment` scan and proceedings duplicates: 71 flagged, 40 already resolved by earlier
+migrations, 31 settled. Overrides and per-record evidence:
+`docs/records/2026-11-29-q2-venue-check.yaml`; applied with `migrate_peer_reviewed_versions.py`
+(log lines moved into the 2026-11-29 sections).
+
+- **Q2 to Q3 (13):** 5 ACL (Anthology cache, exact title and first three authors), 6 ICML (the
+  OpenReview duplicates already in the corpus), 2 ICPR (Springer LNCS published-online dates).
+- **Venue added, stays Q2 (14):** 5 ICASSP, 2 CVPR (Crossref; CVF open access), ICMR, Speech
+  Prosody, DialRes (LREC workshop), 3 IEEE TASLP, IEEE TBME. The user confirmed the Xplore dates for
+  `2605.25669` (2026-05-27) and `2605.26812` (2026-05-19).
+- **User exception:** `2603.24116` appeared in IEEE Access in 2025, which the date rule would move
+  to 2025Q4 (already integrated). The user kept it in Q2: venue and link recorded, no
+  `journal_date`. The metadata health check warns `peer_reviewed_date_present` on it; expected.
+  Once Q2 integration freezes it, `journal_date` can be added.
+- **Not accepted (7):** `2605.16026` (the ACL acceptance is S2ST-Omni's), `2606.24714`,
+  `2606.26618` (template wording), `2607.01238` (not in the Interspeech 2026 index), `2604.12383`,
+  `2604.22225`, `2605.30792` (submitted). Recorded as `deferred` in the overrides file so they are not
+  re-raised.
+- The integration handoff named 14 Q3 moves; 13 confirmed (`2605.16026` was a false positive) and
+  `2606.24714` stays a preprint. The check also found 12 records the handoff missed (CVPR, ICMR,
+  DialRes, journals, `2603.24116`).
+
+Counts: Q2 162 ingested (was 175), Q3 204 ingested (was 191). Health: metadata and ingest modules
+pass with 0 errors. For Q2 integration: regenerate the manifest; the venue check is resolved.
 
 ## Manual Verification Queue
 

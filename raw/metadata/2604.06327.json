@@ -1,7 +1,8 @@
 {
   "id": "2604.06327",
   "source_ids": {
-    "arxiv": "2604.06327"
+    "arxiv": "2604.06327",
+    "doi": "10.1109/icassp55912.2026.11464676"
   },
   "title": "A Novel Automatic Framework for Speaker Drift Detection in Synthesized Speech",
   "authors": [
@@ -16,16 +17,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ICASSP",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 4,
-  "published_date": "2026-04-07",
+  "month": 5,
+  "published_date": "2026-05-03",
   "preprint_date": "2026-04-07",
   "arxiv_version": 1,
   "version_date": "2026-04-07",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-05-03",
   "ingested_date": "2026-10-17",
   "url": "https://arxiv.org/abs/2604.06327",
   "pdf_url": "https://arxiv.org/pdf/2604.06327.pdf",
@@ -55,5 +56,6 @@
       "model": "claude-opus-5-5",
       "commit": "35aac07"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://ieeexplore.ieee.org/document/11464676/"
 }

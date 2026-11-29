@@ -1,7 +1,8 @@
 {
   "id": "2601.03632",
   "source_ids": {
-    "arxiv": "2601.03632"
+    "arxiv": "2601.03632",
+    "doi": "10.18653/v1/2026.findings-acl.451"
   },
   "title": "ReStyle-TTS: Relative and Continuous Style Control for Zero-Shot Speech Synthesis",
   "authors": [
@@ -14,16 +15,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ACL",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 4,
-  "published_date": "2026-04-19",
+  "month": 7,
+  "published_date": "2026-07-02",
   "preprint_date": "2026-01-07",
   "arxiv_version": 2,
   "version_date": "2026-04-19",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-07-02",
   "ingested_date": "2026-08-03",
   "url": "https://arxiv.org/abs/2601.03632",
   "pdf_url": "https://arxiv.org/pdf/2601.03632.pdf",
@@ -52,5 +53,6 @@
       "model": "claude-sonnet-5",
       "commit": "ae5381c"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-acl.451"
 }

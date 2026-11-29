@@ -1,7 +1,8 @@
 {
   "id": "2605.25669",
   "source_ids": {
-    "arxiv": "2605.25669"
+    "arxiv": "2605.25669",
+    "doi": "10.1109/taslpro.2026.3698011"
   },
   "title": "Ultra-Low-Bitrate Mel-Spectrogram-based Neural Speech Coding with Flow-Matching-based Refinement and Vocoding-driven Reconstruction",
   "authors": [
@@ -13,11 +14,11 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "IEEE TASLP",
+  "venue_type": "journal",
   "year": 2026,
   "month": 5,
-  "published_date": "2026-05-25",
+  "published_date": "2026-05-27",
   "preprint_date": "2026-05-25",
   "arxiv_version": 1,
   "version_date": "2026-05-25",
@@ -51,5 +52,7 @@
       "model": "claude-opus-5-5",
       "commit": "9a3901f"
     }
-  ]
+  ],
+  "journal_date": "2026-05-27",
+  "url_peer_reviewed": "https://doi.org/10.1109/taslpro.2026.3698011"
 }

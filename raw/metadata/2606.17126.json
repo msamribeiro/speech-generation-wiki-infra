@@ -1,7 +1,8 @@
 {
   "id": "2606.17126",
   "source_ids": {
-    "arxiv": "2606.17126"
+    "arxiv": "2606.17126",
+    "doi": "10.1109/taslpro.2026.3705561"
   },
   "title": "Vibrato Expression Control for Singing Voice Conversion with Improving Independent Control",
   "authors": [
@@ -11,8 +12,8 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "IEEE TASLP",
+  "venue_type": "journal",
   "year": 2026,
   "month": 6,
   "published_date": "2026-06-19",
@@ -51,5 +52,6 @@
       "model": "claude-opus-5-5",
       "commit": "4de0600"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://doi.org/10.1109/taslpro.2026.3705561"
 }

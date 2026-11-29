@@ -1,7 +1,8 @@
 {
   "id": "2603.14432",
   "source_ids": {
-    "arxiv": "2603.14432"
+    "arxiv": "2603.14432",
+    "doi": "10.18653/v1/2026.findings-acl.1369"
   },
   "title": "Affectron: Emotional Speech Synthesis with Affective and Contextually Aligned Nonverbal Vocalizations",
   "authors": [
@@ -12,16 +13,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ACL",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 4,
-  "published_date": "2026-04-21",
+  "month": 7,
+  "published_date": "2026-07-02",
   "preprint_date": "2026-03-15",
   "arxiv_version": 2,
   "version_date": "2026-04-21",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-07-02",
   "ingested_date": "2026-08-19",
   "url": "https://arxiv.org/abs/2603.14432",
   "pdf_url": "https://arxiv.org/pdf/2603.14432.pdf",
@@ -50,5 +51,6 @@
       "model": "claude-sonnet-5",
       "commit": "c14883f"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-acl.1369"
 }

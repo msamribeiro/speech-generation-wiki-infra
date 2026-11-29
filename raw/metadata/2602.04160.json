@@ -1,7 +1,8 @@
 {
   "id": "2602.04160",
   "source_ids": {
-    "arxiv": "2602.04160"
+    "arxiv": "2602.04160",
+    "doi": "10.1109/icassp55912.2026.11462483"
   },
   "title": "PFluxTTS: Hybrid Flow-Matching TTS with Robust Cross-Lingual Voice Cloning and Inference-Time Model Fusion",
   "authors": [
@@ -15,16 +16,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ICASSP",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 4,
-  "published_date": "2026-04-01",
+  "month": 5,
+  "published_date": "2026-05-03",
   "preprint_date": "2026-02-04",
   "arxiv_version": 2,
   "version_date": "2026-04-01",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-05-03",
   "ingested_date": "2026-08-13",
   "url": "https://arxiv.org/abs/2602.04160",
   "pdf_url": "https://arxiv.org/pdf/2602.04160.pdf",
@@ -53,5 +54,6 @@
       "model": "claude-sonnet-5",
       "commit": "fd03e29"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://ieeexplore.ieee.org/document/11462483/"
 }

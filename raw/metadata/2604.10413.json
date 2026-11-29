@@ -1,7 +1,8 @@
 {
   "id": "2604.10413",
   "source_ids": {
-    "arxiv": "2604.10413"
+    "arxiv": "2604.10413",
+    "doi": "10.1007/978-3-032-31404-8_46"
   },
   "title": "Sign-to-Speech Prosody Transfer via Sign Reconstruction-based GAN",
   "authors": [
@@ -12,16 +13,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ICPR",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 4,
-  "published_date": "2026-04-12",
+  "month": 8,
+  "published_date": "2026-08-03",
   "preprint_date": "2026-04-12",
   "arxiv_version": 1,
   "version_date": "2026-04-12",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-08-03",
   "ingested_date": "2026-10-17",
   "url": "https://arxiv.org/abs/2604.10413",
   "pdf_url": "https://arxiv.org/pdf/2604.10413.pdf",
@@ -50,5 +51,6 @@
       "model": "claude-opus-5-5",
       "commit": "35aac07"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://doi.org/10.1007/978-3-032-31404-8_46"
 }

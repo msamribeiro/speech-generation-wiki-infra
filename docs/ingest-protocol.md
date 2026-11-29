@@ -594,8 +594,10 @@ is empty. Before the quarter is handed to integration (user, 2026-11-22):
 4. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
 
 Catch-up: the 2025Q3–2026Q2 refresh ran on 2026-11-22; 2026Q3 is next, at the end of the Q3 sweep.
-The step 3 venue check has not yet run for 2026Q2; it runs first, against the Q2 2026 integration
-handoff (21 records) and the 33 unfrozen Q2 audit candidates, before Q2 integration resumes.
+The step 3 venue check ran for 2026Q2 on 2026-11-29 (`docs/records/2026-11-29-q2-venue-check.yaml`):
+71 flagged, 40 already resolved, 13 moved to Q3, 14 venues added, 7 not accepted, 1 user exception
+(`2603.24116`, IEEE Access 2025 kept in Q2; venue recorded without `journal_date`). Record
+non-acceptances as `deferred` in the overrides file so they are not re-raised.
 
 ---
 

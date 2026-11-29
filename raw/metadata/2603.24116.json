@@ -1,7 +1,8 @@
 {
   "id": "2603.24116",
   "source_ids": {
-    "arxiv": "2603.24116"
+    "arxiv": "2603.24116",
+    "doi": "10.1109/access.2025.3637322"
   },
   "title": "How Open is Open TTS? A Practical Evaluation of Open Source TTS Tools",
   "authors": [
@@ -51,5 +52,8 @@
       "model": "claude-sonnet-5",
       "commit": "d3fabcd"
     }
-  ]
+  ],
+  "peer_reviewed_venue": "IEEE Access",
+  "peer_reviewed_venue_type": "journal",
+  "url_peer_reviewed": "https://doi.org/10.1109/access.2025.3637322"
 }

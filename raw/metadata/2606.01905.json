@@ -1,7 +1,8 @@
 {
   "id": "2606.01905",
   "source_ids": {
-    "arxiv": "2606.01905"
+    "arxiv": "2606.01905",
+    "doi": "10.1109/tbme.2026.3694703"
   },
   "title": "Advancing Electrolaryngeal Speech Enhancement Through Speech-Text Representation Learning",
   "authors": [
@@ -16,8 +17,8 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "IEEE TBME",
+  "venue_type": "journal",
   "year": 2026,
   "month": 5,
   "published_date": "2026-05-19",
@@ -55,5 +56,6 @@
       "model": "claude-opus-5-5",
       "commit": "1ec963a"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://doi.org/10.1109/tbme.2026.3694703"
 }
