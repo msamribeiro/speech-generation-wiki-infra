@@ -57,7 +57,7 @@ replaced the fetch-time version date.
 
 **2026-11-29 (later): citation-discovery catch-up complete, 40 of 40** (CD-7 to CD-9, 9 pages;
 queue resolved). Next session: the Q3 sweep from `Q3-b36` (item 1 below); the CD items under item 0
-are done. Site not bumped (user, 2026-11-29); content main is ahead of the site.
+are done. Site bumped to content `4a9bb79` at session close (site `d9a2b1b`).
 
 **2026-11-29: Q2 quarter-close venue check done, no new pages.** 13 Q2 pages were re-dated into Q3
 (5 ACL, 6 ICML, 2 ICPR; already ingested, so not part of the Q3 sweep queue), 14 gained venues within
