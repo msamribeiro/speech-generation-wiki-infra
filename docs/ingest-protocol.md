@@ -75,7 +75,9 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
     (the paper may leave the quarter) and log `review | re-dated` (COLM 2026 `2609.18677`, start
     2026-10-06, Q3 -> Q4; user, 2026-11-26). Refill the batch from the reserves.
   - A venue copyright line on page 1 with no acceptance statement is the submission template, not
-    an acceptance (AAAI 2027 template on `2609.14817`, 2026-11-26).
+    an acceptance (AAAI 2027 template on `2609.14817`, 2026-11-26). The same holds for a workshop
+    running header (DCASE 2026 on `2609.25379`, 2026-11-29); scan the page-1 header lines too, not
+    only notice keywords, since a keyword regex missed it.
 - **Ingest the peer-reviewed version when it is known** (`schemas/metadata.md`, "Source Version at
   Ingest"; user decision 2026-11-11). Decided per paper at ingest time, not in a separate batch:
   for an arXiv-canonical candidate with a verified proceedings or journal version, run
@@ -125,6 +127,13 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
     `docs/records/` (dry run, then `--apply`); mark the later record `is_duplicate` by hand. The
     script appends its log lines to the end of `wiki/log.md` and `raw/pipeline_log.md`: move them
     into the dated section (DisCo-Speech `2512.13251`, 2026-11-12).
+  - **Merging two existing pages of one paper** when both IDs already occur in claim YAMLs (user,
+    2026-11-29, speech-LM survey): keep the first-ingested page; delete the other page and its
+    `papers/index.md` row, update the `index.md` counts, and keep its record `status: ingested` with
+    `is_duplicate`, `canonical_id` and `wiki_page_id` pointing to the kept page (the claim YAMLs and
+    frozen snapshots still cite it); add `url_preprint` or `url_peer_reviewed` to the kept page, repoint
+    `related_papers` on other pages, log `misc`, and add a `BACKLOG.md` item for integration to fold
+    the evidence under one ID. Never edit claim YAMLs or snapshots from the ingest side.
   - **Legacy dedup pointers** are not defects: a proceedings record with `status: ingested` and
     `wiki_page_id` set points to the arXiv page, and that arXiv record carries `is_duplicate` and
     `canonical_id` back to it (MaskGCT, MoonCast, LLaMA-Omni, VITA-1.5 and others). Cite and link
@@ -286,6 +295,8 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
 - When Docling garbles a table (split or lost row labels, merged rows, swapped table numbers), read
   the PDF text with `pypdfium2` from `.venv` (`raw/papers/{id}.pdf`) and resolve it; never leave a
   "check against the PDF" note on the page.
+- Take every fact on the page from the paper itself, never from a model card or project page
+  (Irodori-TTS architecture taken from its model card, `2609.17234`, 2026-11-29).
 - Never link a corpus page on a guess that a product or API is that model (CN-NewsTTS: the
   `mimo-v2.5-tts` API is not evidence of MiMo-Audio `2512.23808`).
 - Agent runtimes vary widely: most take 2-7 minutes, some 45 minutes to 3 hours (2026-10-31).

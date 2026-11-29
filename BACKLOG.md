@@ -25,6 +25,17 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
 - [ ] **Q2 2026 integration** — Reuse the existing integration worktrees, complete canonical-date preflight,
   and freeze the membership manifest before Phase 1.
   See [the Q2 integration session record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
+- [ ] **Merge the duplicate speech-LM survey evidence (integration)** — "Recent Advances in Speech
+  Language Models: A Survey" (Cui et al.) had two pages; on 2026-11-29 (user) the arXiv page
+  `2410.03751` was removed and the ACL page `2025.acl-long.682` kept as canonical. `2410.03751`
+  is now a dedup pointer (`wiki_page_id`/`canonical_id` -> `2025.acl-long.682`, status kept
+  `ingested`). Both IDs still carry evidence: `2410.03751` in autoregressive-codec-tts,
+  evaluation-metrics, neural-codec, self-supervised-speech, spoken-language-model and
+  speech-to-speech; `2025.acl-long.682` in autoregressive-codec-tts, evaluation-metrics,
+  neural-codec, rlhf-speech, self-supervised-speech and spoken-language-model. Fold the
+  `2410.03751` entries into `2025.acl-long.682` (dedupe overlapping claims; note the canonical
+  date is 2025-07-27, Q3 2025), leave the immutable snapshots as they are, and decide whether the
+  registry needs a note. Ingest side is done; this item is integration-owned.
 
 Execute the redesigned three-stage pipeline in the wiki content repo. Integration agent spec and schema are complete (2026-06-24); design doc at `docs/design/integration-agent.md`. `_claims/` directory exists; `concepts/_evidence/` removed. YAML validation is covered by the Pipeline Health Suite integrate module (`scripts/checks/integrate.py`, built 2026-07-15).
 

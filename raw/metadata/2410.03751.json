@@ -31,12 +31,12 @@
   "arxiv_comment": "The reduced version of this paper has been accepted at ACL 2025",
   "task": [],
   "relevance_score": null,
-  "relevance_note": "Citation-discovered: cited 33\u00d7 by in-corpus papers (Q3\u202f2025\u2013Q2\u202f2026 quarterly analysis). Accepted without filter scoring.",
+  "relevance_note": "Citation-discovered: cited 33× by in-corpus papers (Q3 2025–Q2 2026 quarterly analysis). Accepted without filter scoring. Duplicate of the ACL 2025 version 2025.acl-long.682 (same paper and authors); page merged into it on 2026-11-29 (user), status kept ingested because the ID is cited in claim YAMLs and frozen snapshots.",
   "status": "ingested",
   "fetched_date": "2026-06-08",
   "needs_manual_pdf": false,
-  "is_duplicate": false,
-  "canonical_id": null,
+  "is_duplicate": true,
+  "canonical_id": "2025.acl-long.682",
   "generation_history": [
     {
       "date": "2026-06-14",
@@ -56,5 +56,6 @@
   },
   "sr_match": true,
   "corpus_role": "survey",
-  "ingest_tier": 1
+  "ingest_tier": 1,
+  "wiki_page_id": "2025.acl-long.682"
 }

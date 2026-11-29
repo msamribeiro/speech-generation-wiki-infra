@@ -23,7 +23,7 @@
   "version_date": "2026-09-22",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-11-29",
   "url": "https://arxiv.org/abs/2609.04455",
   "pdf_url": "https://arxiv.org/pdf/2609.04455.pdf",
   "pdf_path": "raw/papers/2609.04455.pdf",
@@ -35,9 +35,21 @@
   ],
   "relevance_score": 0.62,
   "relevance_note": "Single-stage brain-to-speech synthesis mapping neural recordings into a TTS latent space; it generates speech, but the input is neural signals, and earlier brain-to-speech decisions split (EEG VC ingested, a brain-to-speech prosody paper rejected).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-07",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-11-29",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "8c664d2"
+    }
+  ]
 }

@@ -24,7 +24,7 @@
   "version_date": "2026-07-06",
   "version_estimated": false,
   "conference_date": "2026-09-19",
-  "ingested_date": null,
+  "ingested_date": "2026-11-29",
   "url": "https://arxiv.org/abs/2607.05250",
   "pdf_url": "https://arxiv.org/pdf/2607.05250.pdf",
   "pdf_path": "raw/papers/2607.05250.pdf",
@@ -36,10 +36,22 @@
   ],
   "relevance_score": 0.8,
   "relevance_note": "Extends TiCodec's time-invariant factorized representation for streaming neural speech codecs used in codec-based speech generation systems, core codec infrastructure.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-08-23",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
-  "url_peer_reviewed": "https://doi.org/10.1007/978-3-032-37870-5_24"
+  "url_peer_reviewed": "https://doi.org/10.1007/978-3-032-37870-5_24",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-11-29",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "8c664d2"
+    }
+  ]
 }

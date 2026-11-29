@@ -32,7 +32,8 @@ has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canon
    on 2026-11-11 to 2026-11-14, batches A-F on 2026-11-15, batches G-I on 2026-11-21: 15 more
    pages and 5 pre-flight scope rejections; batches J-M on 2026-11-22: 20 more pages; batches Q3-A to Q3-D on 2026-11-25: 20 more
    pages; batches Q3-b32 to Q3-b35 on 2026-11-26: 20 more pages, COLM 2026 `2609.18677` re-dated to
-   Q4; 194 Q3 records remain, next at 2026-09-18; batch labels are now `Q3-b{n}`). StellarTTS `2607.19859` was ingested on 2026-11-15 as a Q4 2025 page (ASRU
+   Q4; batches Q3-b36 to Q3-b39 on 2026-11-29: 20 more pages; 174 Q3 records remain, next `Q3-b40`
+   (pre-flighted, from `2609.27230`); batch labels are `Q3-b{n}`). StellarTTS `2607.19859` was ingested on 2026-11-15 as a Q4 2025 page (ASRU
    2025) and waits for the catch-up Q4 integration in `BACKLOG.md`; three ACM MM 2026 papers moved
    to Q4 2026 and `2607.12725` was rejected (no speech). Procedure: `docs/ingest-protocol.md`.
 5. Ingest the 2025Q3–2026Q2 citation-discovery papers, one stream per session alternating with
@@ -59,11 +60,11 @@ the active Q3 operating record is `Q3_2026_INGESTION_SESSIONS.md` (bootstrapped 
 
 | Measure | Current value | Notes |
 |---|---:|---|
-| Metadata records | 2,064 | 1,268 ingested, 217 accepted (all 40 citation-discovery records onboarded 2026-11-22 now ingested: 25 on 2026-11-24, 6 on 2026-11-27, 9 on 2026-11-29), 0 review, 579 rejected (incl. five pre-flight scope rejections on 2026-11-21 (`2608.14029`, `2608.15369`, `2608.19141`, `2608.19959`, `2608.26005`), the DAFx no-speech codec `2607.12725` rejected at pre-flight on 2026-11-15, 109 Interspeech 2026 ISCA duplicates, 13 arXiv preprints of ISCA records, the ACL DisCo_Speech duplicate of `2512.13251`, the environmental-sound codec `2607.01865` rejected at ingest on 2026-11-13, and the ICML duplicate `icml-2026-icMRkTnuU7` of MOSS-Audio-Tokenizer on 2026-11-14) |
-| Published paper pages | 1,260 | Unique content pages; canonical-ID pointers explain the difference from metadata marked ingested |
+| Metadata records | 2,064 | 1,288 ingested, 197 accepted (all 40 citation-discovery records onboarded 2026-11-22 now ingested: 25 on 2026-11-24, 6 on 2026-11-27, 9 on 2026-11-29; 20 Q3 sweep pages on 2026-11-29), 0 review, 579 rejected (incl. five pre-flight scope rejections on 2026-11-21 (`2608.14029`, `2608.15369`, `2608.19141`, `2608.19959`, `2608.26005`), the DAFx no-speech codec `2607.12725` rejected at pre-flight on 2026-11-15, 109 Interspeech 2026 ISCA duplicates, 13 arXiv preprints of ISCA records, the ACL DisCo_Speech duplicate of `2512.13251`, the environmental-sound codec `2607.01865` rejected at ingest on 2026-11-13, and the ICML duplicate `icml-2026-icMRkTnuU7` of MOSS-Audio-Tokenizer on 2026-11-14) |
+| Published paper pages | 1,279 | Unique content pages; canonical-ID pointers explain the difference from metadata marked ingested (2026-11-29: the duplicate survey page `2410.03751` merged into `2025.acl-long.682`, now a pointer; claim-YAML follow-up in `BACKLOG.md`) |
 | Active accepted + ingested corpus | 1,485 | Basis of `scripts/corpus_summary.py` |
 | Parsed active papers | 1,485 | Every accepted and ingested record (PESQ and STOI parsed from public PDFs and VCTK and LJSpeech from dataset-page source text on 2026-11-28; the 19 Q4 2026 records were downloaded and parsed on 2026-11-13; 65 Interspeech and 1 DAFx record re-parsed from proceedings PDFs on 2026-11-14; Emo-LiPO `2606.13006` re-parsed from the IJCAI proceedings PDF on 2026-11-15) |
-| Accepted and parsed, ready to ingest | 217 | 194 Q3 2026 and 23 Q4 2026 (incl. COLM `2609.18677`, re-dated 2026-11-26); the 2025Q3–2026Q2 citation-discovery papers are all ingested (2026-11-29); interleaved with the Q3 sweep by session (user 2026-11-22); (19 parsed 2026-11-13 plus three ACM MM 2026 re-dates) |
+| Accepted and parsed, ready to ingest | 197 | 174 Q3 2026 and 23 Q4 2026 (incl. COLM `2609.18677`, re-dated 2026-11-26); the 2025Q3–2026Q2 citation-discovery papers are all ingested (2026-11-29); interleaved with the Q3 sweep by session (user 2026-11-22); (19 parsed 2026-11-13 plus three ACM MM 2026 re-dates) |
 | Concept claim YAMLs | 23 | All canonical concepts represented |
 | Concept paper entries | 3,345 | 453 Q1 memberships across 22 concepts |
 | Claim clusters | 464 | 354 strongly supported, 96 emerging, and 14 contested |
@@ -101,7 +102,7 @@ non-authoritative.
 | Q4 2025 | Complete: 173 eligible pages, 2 intentional Tier-2 exclusions; late StellarTTS `2607.19859` (ASRU) ingested 2026-11-15, awaiting catch-up integration | Complete: all affected concepts plus corrective late evidence, 2,892 entries | Complete: 3,946 decisions finalized; bounded corrective evidence refresh passes | Complete: 23/23 concept pairs, field overview, immutable snapshot, and Q4 report |
 | Q1 2026 | Complete: 116 ingested, including one intentional unassigned paper | Complete: 453 memberships across 22 concepts | Finalized: 919 accepted, 4,395 rejected, 0 pending | Published: concept pairs, overview, snapshot, and report |
 | Q2 2026 | Complete: 162 ingested records, including one dedup pointer; 0 accepted (13 moved to Q3 by the 2026-11-29 venue check) | Session bootstrapped; manifest to regenerate after the venue check (provisional 623 memberships predate it) | Not started | Not started |
-| Q3 2026 to date | 204 ingested (13 re-dated from Q2 by the 2026-11-29 venue check, 34 re-dated Interspeech 2026 pages, 53 from sweep batches 1-14, 29 Q3 pages from batches A-F on 2026-11-15, 15 from batches G-I on 2026-11-21, 20 from batches J-M on 2026-11-22, 20 from batches Q3-A to Q3-D on 2026-11-25, and 20 from batches Q3-b32 to Q3-b35 on 2026-11-26); 194 accepted (all parsed) | Not started | Not started | Not started |
+| Q3 2026 to date | 224 ingested (13 re-dated from Q2 by the 2026-11-29 venue check, 34 re-dated Interspeech 2026 pages, 53 from sweep batches 1-14, 29 Q3 pages from batches A-F on 2026-11-15, 15 from batches G-I on 2026-11-21, 20 from batches J-M on 2026-11-22, 20 from batches Q3-A to Q3-D on 2026-11-25, 20 from batches Q3-b32 to Q3-b35 on 2026-11-26, and 20 from batches Q3-b36 to Q3-b39 on 2026-11-29); 174 accepted (all parsed) | Not started | Not started | Not started |
 
 Quarter counts above are by canonical `published_date` as of 2026-11-26 (the 25 citation-discovery pages of 2026-11-24 date from 2014 to 2023 and are not counted in these quarter rows). Per-quarter ingest
 status in `BACKLOG.md` (2026-09-27) predates the paper-date rule and is superseded by these counts.
