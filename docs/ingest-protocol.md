@@ -193,6 +193,9 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
     `pdf_source: dataset-page`, `url` the dataset landing page (VCTK via the DataShare REST API
     item record and README; LJSpeech from keithito.com). A title-keyword SR flag is not a tier
     decision (VCTK had been Tier 1 for "Voice Cloning" in its title).
+    On the page: no metrics, claims or Key Results; card header `Dataset · {year} · Dataset Release`
+    (frontmatter keeps `venue: other`), one `[→ Paper]` link to the dataset page; organization is the
+    publisher or host named in the source, else "Independent Researcher" (VCTK, LJ Speech, 2026-11-29).
   Log the re-dating as `review | re-dated` lines in `raw/pipeline_log.md`; dates can move a paper
   between batches, so re-sort the list after the venue pass.
 - Number the list. Show it to the user and wait for confirmation.

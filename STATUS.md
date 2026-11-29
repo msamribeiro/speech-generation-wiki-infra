@@ -45,6 +45,9 @@ has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canon
    31 of 40 ingested. 2026-11-28: the last 4 records got sources (VCTK and LJSpeech as Tier 2 stubs
    from their dataset pages, PESQ and STOI from public PDFs) and X-Codec was switched to its AAAI
    proceedings PDF; 9 parsed records remain (2 Tier 1, 7 Tier 2), none waiting on the user.
+   **2026-11-29: complete, 40 of 40 ingested** (UTMOSv2 and X-Codec Tier 1; CAM++, Stable Audio
+   Open, Qwen3-ASR, PESQ, STOI, VCTK and LJSpeech Tier 2 stubs). Next citation-discovery refresh:
+   2026Q3, at the end of the Q3 sweep.
 
 The completed Q2 ingest record is archived at `docs/records/2026-11-01-q2-2026-ingestion-sessions.md`;
 the active Q3 operating record is `Q3_2026_INGESTION_SESSIONS.md` (bootstrapped 2026-11-01). The completed Q4 integration record is archived at
@@ -56,11 +59,11 @@ the active Q3 operating record is `Q3_2026_INGESTION_SESSIONS.md` (bootstrapped 
 
 | Measure | Current value | Notes |
 |---|---:|---|
-| Metadata records | 2,064 | 1,259 ingested, 226 accepted (incl. 15 of the 40 citation-discovery records onboarded 2026-11-22; 25 ingested 2026-11-24, 6 more 2026-11-27), 0 review, 579 rejected (incl. five pre-flight scope rejections on 2026-11-21 (`2608.14029`, `2608.15369`, `2608.19141`, `2608.19959`, `2608.26005`), the DAFx no-speech codec `2607.12725` rejected at pre-flight on 2026-11-15, 109 Interspeech 2026 ISCA duplicates, 13 arXiv preprints of ISCA records, the ACL DisCo_Speech duplicate of `2512.13251`, the environmental-sound codec `2607.01865` rejected at ingest on 2026-11-13, and the ICML duplicate `icml-2026-icMRkTnuU7` of MOSS-Audio-Tokenizer on 2026-11-14) |
-| Published paper pages | 1,251 | Unique content pages; canonical-ID pointers explain the difference from metadata marked ingested |
+| Metadata records | 2,064 | 1,268 ingested, 217 accepted (all 40 citation-discovery records onboarded 2026-11-22 now ingested: 25 on 2026-11-24, 6 on 2026-11-27, 9 on 2026-11-29), 0 review, 579 rejected (incl. five pre-flight scope rejections on 2026-11-21 (`2608.14029`, `2608.15369`, `2608.19141`, `2608.19959`, `2608.26005`), the DAFx no-speech codec `2607.12725` rejected at pre-flight on 2026-11-15, 109 Interspeech 2026 ISCA duplicates, 13 arXiv preprints of ISCA records, the ACL DisCo_Speech duplicate of `2512.13251`, the environmental-sound codec `2607.01865` rejected at ingest on 2026-11-13, and the ICML duplicate `icml-2026-icMRkTnuU7` of MOSS-Audio-Tokenizer on 2026-11-14) |
+| Published paper pages | 1,260 | Unique content pages; canonical-ID pointers explain the difference from metadata marked ingested |
 | Active accepted + ingested corpus | 1,485 | Basis of `scripts/corpus_summary.py` |
 | Parsed active papers | 1,485 | Every accepted and ingested record (PESQ and STOI parsed from public PDFs and VCTK and LJSpeech from dataset-page source text on 2026-11-28; the 19 Q4 2026 records were downloaded and parsed on 2026-11-13; 65 Interspeech and 1 DAFx record re-parsed from proceedings PDFs on 2026-11-14; Emo-LiPO `2606.13006` re-parsed from the IJCAI proceedings PDF on 2026-11-15) |
-| Accepted and parsed, ready to ingest | 226 | 194 Q3 2026, 23 Q4 2026 (incl. COLM `2609.18677`, re-dated 2026-11-26), and 9 parsed citation-discovery papers from the 2025Q3–2026Q2 refresh (2 Tier 1, 7 Tier 2; 25 ingested 2026-11-24, 6 on 2026-11-27); interleaved with the Q3 sweep by session (user 2026-11-22); (19 parsed 2026-11-13 plus three ACM MM 2026 re-dates) |
+| Accepted and parsed, ready to ingest | 217 | 194 Q3 2026 and 23 Q4 2026 (incl. COLM `2609.18677`, re-dated 2026-11-26); the 2025Q3–2026Q2 citation-discovery papers are all ingested (2026-11-29); interleaved with the Q3 sweep by session (user 2026-11-22); (19 parsed 2026-11-13 plus three ACM MM 2026 re-dates) |
 | Concept claim YAMLs | 23 | All canonical concepts represented |
 | Concept paper entries | 3,345 | 453 Q1 memberships across 22 concepts |
 | Claim clusters | 464 | 354 strongly supported, 96 emerging, and 14 contested |

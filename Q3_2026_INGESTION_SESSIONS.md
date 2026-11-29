@@ -55,6 +55,10 @@ replaced the fetch-time version date.
 
 ## Next Session — Resume Here
 
+**2026-11-29 (later): citation-discovery catch-up complete, 40 of 40** (CD-7 to CD-9, 9 pages;
+queue resolved). Next session: the Q3 sweep from `Q3-b36` (item 1 below); the CD items under item 0
+are done. Site not bumped (user, 2026-11-29); content main is ahead of the site.
+
 **2026-11-29: Q2 quarter-close venue check done, no new pages.** 13 Q2 pages were re-dated into Q3
 (5 ACL, 6 ICML, 2 ICPR; already ingested, so not part of the Q3 sweep queue), 14 gained venues within
 Q2, 7 were recorded as not accepted; Q2 integration can regenerate its manifest. Everything below
@@ -1359,6 +1363,32 @@ migrations, 31 settled. Overrides and per-record evidence:
 Counts: Q2 162 ingested (was 175), Q3 204 ingested (was 191). Health: metadata and ingest modules
 pass with 0 errors. For Q2 integration: regenerate the manifest; the venue check is resolved.
 
+### Session 2026-11-29: citation discovery CD-7 to CD-9, catch-up complete (9 pages)
+
+Citation-discovery catch-up finished: **40 of 40** records from the 2025Q3–2026Q2 refresh ingested.
+Limits checked first with `scripts/check_limits.py` (5-hour 11%, weekly 1%).
+
+- **CD-7 (Tier 1, one at a time, cleanup, QC and PDF spot-check after each):** UTMOSv2
+  `2409.09305` (preprint card, SLT 2024 link and note; tags `evaluation-metrics`,
+  `self-supervised-speech`; all Key Results numbers checked against Tables 2, 3 and 4a-4d) and
+  X-Codec `2408.17175` (AAAI 2025 proceedings parse, no italic note; tags `neural-codec`,
+  `autoregressive-codec-tts`, `zero-shot-tts`, `self-supervised-speech`; Table 1 and 2 checked).
+  Agent runtimes 38 and 12 minutes.
+- **CD-8 (Tier 2, 5 in parallel, page only):** CAM++ `2303.00332`, Stable Audio Open `2407.14358`,
+  Qwen3-ASR `2601.21337`, PESQ `icassp-2001-pesq` and STOI `icassp-2010-stoi` (card
+  `[→ Author copy]`). PESQ and STOI get `evaluation-metrics` (validated against listening tests);
+  the others no concept slug. The PESQ agent's corpus-wide grep was blocked by its permission
+  check, so it links only the codec-metrics study.
+- **CD-9 (Tier 2, 2 in parallel):** VCTK `cstr-vctk-2019` (University of Edinburgh) and LJ Speech
+  `keithito-ljspeech-2017` (Independent Researcher: no institution on the page), from their dataset
+  pages; no metrics or claims. Card header `Dataset · {year} · Dataset Release` (no precedent for
+  `venue: other`); frontmatter keeps `venue: other`.
+- **Queue (user):** UTMOSv2 kept high, type changed to [engineering-integration,
+  evaluation-contribution]; X-Codec kept high, type unchanged.
+
+Counts: 1,260 pages; 1,268 ingested, 217 accepted (194 Q3, 23 Q4). Health: metadata and ingest
+modules pass with 0 errors, warnings unchanged (13 and 1,167).
+
 ## Manual Verification Queue
 
 Papers where the ingest agent emitted `review_flags` in its INGEST_RESULT signal. Review these
@@ -1461,6 +1491,8 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2306.06546` | `field_significance` high vs foundational | DAC: a refined RVQ-GAN recipe (multi-band STFT discriminator, projected codebooks, quantizer dropout) on the SoundStream/EnCodec family; foundational would rest on later uptake as a tokenizer and baseline. Recommendation: keep high (Grad-TTS position). **Resolved 2026-11-27 (user): keep high.** No change. |
 | `2309.03199` | `field_significance` high vs foundational | Matcha-TTS: OT-CFM with a new U-Net decoder on the Grad-TTS encoder, single-speaker LJ Speech evidence; later used as a backbone. Recommendation: keep high (Voicebox is the foundational flow-matching TTS page). **Resolved 2026-11-27 (user): keep high.** No change. |
 | `2405.00233` | `self-supervised-speech` for a general-audio SSL encoder | SemantiCodec's semantic tokens come from a frozen AudioMAE (self-supervised on AudioSet, not a speech model); the rule says "a self-supervised speech model". ALMTokenizer carries the slug via wav2vec 2.0, not via BEATs alone. Recommendation: remove. **Resolved 2026-11-27 (user): removed** (slug and concept bullet); health check passes. |
+| `2409.09305` | `field_significance` high vs moderate (resolved 2026-11-29: user kept high, type changed to [engineering-integration, evaluation-contribution]) | UTMOSv2: VoiceMOS Challenge 2024 Track 1 system (first on 7 of 16 metrics, second on 9), spectrogram (image-classifier backbone) plus wav2vec 2.0 fusion with ablations (Tables 2-4), open source. Agent chose high with type [architectural-novelty, evaluation-contribution]; on the paper alone it is a challenge-system description, and the case for high rests on later uptake the page cannot cite. Also check the type: architectural-novelty vs engineering-integration. |
+| `2408.17175` | `field_significance` high vs moderate (resolved 2026-11-29: user kept high, type architectural-novelty unchanged) | X-Codec (AAAI 2025): semantic SSL features injected before RVQ plus a semantic reconstruction loss, so semantics reach every RVQ layer; zero-shot VALL-E WER 7.70 to 4.07 against a matched acoustic codec (Table 1), plus music/sound and ARCH results. Agent chose high [architectural-novelty]; the boundary is whether this is a step beyond SpeechTokenizer's first-layer semantic distillation or a refinement. Automatic metrics only, no listening test. |
 
 ---
 
