@@ -64,7 +64,7 @@ records are mostly ISCA-switched Interspeech papers (use the same source-version
 duplicate pairs met while linking (all already in the deferred `BACKLOG.md` duplicates item, link
 the canonical one only): SALM-Duplex (`interspeech-2025-0874` / `2505.15670`), DualCodec
 (`interspeech-2025-0468` / `2505.13000`), LLaMA-Omni 2 (`2025.acl-long.912` canonical /
-`2505.02625`).
+`2505.02625`). Site bumped to content `1dedbda` at session close (site `036e72a`).
 
 **2026-11-29 (evening): Q3 sweep batches Q3-b36 to Q3-b39 done, 20 pages (#106-#125); pre-flight
 of Q3-b40 to Q3-b45 (#126-#155, 30 papers) done the same night and ingested 2026-11-30 (above).**
