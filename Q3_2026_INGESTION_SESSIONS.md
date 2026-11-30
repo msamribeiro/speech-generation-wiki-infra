@@ -55,17 +55,21 @@ replaced the fetch-time version date.
 
 ## Next Session — Resume Here
 
-**2026-11-29 (evening): Q3 sweep batches Q3-b36 to Q3-b39 done, 20 pages (#106-#125).** Q3 2026:
-224 ingested, 174 accepted (all parsed). Corpus 1,279 pages (the duplicate survey page
-`2410.03751` was merged into `2025.acl-long.682`). Queue empty. **Next: batch `Q3-b40`, already
-pre-flighted (2026-11-29):** #126 `2609.27230` one-step VC (kNN transport in WavLM space), #127
-`2609.28906` ReaFlow-TTS, #128 `2609.28974` TTS post-training quantization ("submitted to ICASSP
-2027"), #129 `2609.29123` accent analogy guidance ("submitted to ICASSP 2027"), #130 `2609.30416`
-simultaneous S2ST (IEEE copyright notice only, plain preprint). All plain preprint cards, no
-duplicates. After that, pre-flight from `2609.04250` Motion-Omni (2026-09-25), then `2609.22697`
-COT-TTS (under review at TASLP), `2609.30773`, `2609.30975`, `2609.30983` (user triage accept: the
-page must say the detector-adaptation half is out of scope). When pre-flighting, also scan page 1
-for workshop running headers (DCASE 2026 on `2609.25379` was missed by the notice regex). Site bumped to content `91eae63` at session close (site `b4557a1`).
+**2026-11-30: Q3 sweep batches Q3-b40 to Q3-b45 done, 30 pages (#126-#155).** Q3 2026: 254
+ingested, 144 accepted (all parsed). Corpus 1,309 pages. Queue resolved (12 items, 8 changes).
+The first 18 Interspeech 2026 pages from the ISCA proceedings versions are in (#138-#155); the
+source-version block for them is in `docs/ingest-protocol.md` section 4. **Next: pre-flight from
+`2606.15266`** (lexical stress in EN-ZH S2ST, Interspeech 2026, 2026-09-27); the remaining 2026-09-27
+records are mostly ISCA-switched Interspeech papers (use the same source-version block). Known
+duplicate pairs met while linking (all already in the deferred `BACKLOG.md` duplicates item, link
+the canonical one only): SALM-Duplex (`interspeech-2025-0874` / `2505.15670`), DualCodec
+(`interspeech-2025-0468` / `2505.13000`), LLaMA-Omni 2 (`2025.acl-long.912` canonical /
+`2505.02625`).
+
+**2026-11-29 (evening): Q3 sweep batches Q3-b36 to Q3-b39 done, 20 pages (#106-#125); pre-flight
+of Q3-b40 to Q3-b45 (#126-#155, 30 papers) done the same night and ingested 2026-11-30 (above).**
+When pre-flighting, also scan page 1 for workshop running headers (DCASE 2026 on `2609.25379` was
+missed by the notice regex). Site bumped to content `91eae63` at session close (site `b4557a1`).
 
 **2026-11-29 (later): citation-discovery catch-up complete, 40 of 40** (CD-7 to CD-9, 9 pages;
 queue resolved). Next session: the Q3 sweep from `Q3-b36` (item 1 below); the CD items under item 0
@@ -113,8 +117,8 @@ rejections at pre-flight are refilled from the next candidates so each batch sta
    agent's permission check can deny reading other pages (SyncLLM). Standing block:
    `cd_prompt_base.md` pattern (protocol section 4 block, callout limit, quoted type table, tagging
    rules, citation-discovery context with the infra commit).
-1. **Continue the sweep** with `Q3-b40` (#126-#130, pre-flighted, see the top of this section),
-   then by canonical date from 2026-09-25. Pre-flight each new batch (duplicates against the whole
+1. **Continue the sweep**: pre-flight the next batches from `2606.15266` (2026-09-27, Interspeech;
+   ISCA source-version block), then by canonical date. Pre-flight each new batch (duplicates against the whole
    corpus, scope, venue claims, page-1 notices and running headers with `pypdfium2`).
 2. **Peer-reviewed versions** (rule: `docs/schemas/metadata.md`, "Source Version at Ingest"):
    - The 65 arXiv-canonical Interspeech 2026 records are switched to ISCA and re-parsed: when the
@@ -1450,6 +1454,60 @@ Counts: 1,279 pages; Q3 2026 224 ingested, 174 accepted; Q4 2026 23 accepted. He
 0 errors (1,157 warnings, down 10 with the removed page), metadata 0 errors (13), integrate
 0 errors.
 
+### Session 2026-11-30: pre-flight of 25 more and Q3 sweep batches Q3-b40 to Q3-b45 (30 pages)
+
+Pre-flight (2026-11-29 late, user: 25 more in five batches of 5, added to the pre-flighted Q3-b40):
+#131-#155, 2026-09-25 to 2026-09-27. No duplicates (title plus author-overlap screen against the
+whole corpus; P2PSynCodec vs PACodec `2609.03363` and the X-Pred MeanFlow paper `2609.12728` vs
+FlashTTS checked by abstract: different papers), no re-dating, no scope rejections (`2609.30983` and
+`2606.09717` are user triage accepts). #138-#155 are the first ISCA-switched Interspeech 2026
+pages: a shared source-version block was added to every prompt (ISCA parse primary, `preprint/`
+context only, number check against `{id}.peer-reviewed.pdf`, card `Interspeech · 2026 · Conference`,
+`url` ISCA and `url_preprint` arXiv, skip the ISCA logo Docling saves as figure-1). The ISCA logo was
+figure-1 in every Interspeech parse. Standing block rebuilt as `q3_base_1130.md` (infra 991292c).
+Limits checked after each paper; the 5-hour window reset once at 1% (during Q3-b41) and the user
+waited out the 94% mark before Q3-b45 (reset 20:30). Batch IDs match the list (30 launches). Agent
+runtimes mostly 2-7 min; outliers 14 (#126), 41 (#127), 70 (#132), 70 (#139), 99 (#140) and 15.5
+(#145) min.
+
+| # | ID | Result | QC catches and fixes |
+|---|---|---|---|
+| 126 | `2609.27230` kNN-FM-VC (Stony Brook / Rochester) | low (`architectural-novelty`); `voice-conversion`, `flow-matching`, `self-supervised-speech` | **Fixed:** FreeVC target FAD 2.58 -> 2.80 (agent used FADs). Weak-conversion warning (source SIM above target SIM). |
+| 127 | `2609.28906` ReaFlow-TTS (Lanzhou University) | moderate (`architectural-novelty`); `flow-matching`, `emotion-synthesis`, `subjective-evaluation`; architecture adds `VAE` | No `zero-shot-tts`: reference fully masked, no SIM reported. Metadata lists 3 of 6 authors (left unchanged). |
+| 128 | `2609.28974` PTQ of TTS across architectures (UX Factory) | moderate (`empirical-benchmark`); `subjective-evaluation`; no architecture | Footnote-3 informal listening test (12 raters, 96 clips) dropped by Docling, found in the PDF. Queue: kept (user). |
+| 129 | `2609.29123` accent analogy guidance (ESTsoft) | moderate (`architectural-novelty`, `evaluation-contribution`); `zero-shot-tts`, `diffusion-tts`, `flow-matching`, `subjective-evaluation` | Architecture = guided model families (precedent `2609.01016`). No `multilingual-tts` (training-free sampler). |
+| 130 | `2609.30416` FAST-CAP simultaneous S2ST (JHU / NVIDIA) | moderate (`architectural-novelty`, `evaluation-contribution`); `speech-to-speech`, `spoken-language-model`, `autoregressive-codec-tts` | "State of the art" holds only for the larger FAST-CAP-L row; two text/table mismatches stated. Queue: `streaming-tts` removed (user). |
+| 131 | `2609.04250` Motion-Omni (PKU / LIGHTSPEED / CUHK-SZ) | moderate (`architectural-novelty`, `dataset-contribution`, `evaluation-contribution`); `spoken-language-model`, `speech-to-speech` | No `subjective-evaluation` (raters judged motion only); GLM-4-Voice units are semantic, not codec tokens. |
+| 132 | `2609.22697` COT-TTS (HKUST / NJU / China Mobile / PKU) | moderate (`architectural-novelty`, `dataset-contribution`, `evaluation-contribution`); `emotion-synthesis`, `autoregressive-codec-tts`, `spoken-language-model`, `multilingual-tts`, `subjective-evaluation` | Rater count not reported. No `zero-shot-tts` (no SIM). |
+| 133 | `2609.30773` randomized guidance for KAME (Sakana AI / UTokyo) | low (`engineering-integration`); `speech-to-speech`, `spoken-language-model` | All scores from LLM judges, stated. Clean. |
+| 134 | `2609.30975` content-representations study (IRCAM / CNRS / Sorbonne) | moderate (`empirical-benchmark`); `self-supervised-speech`, `disentanglement` | Queue: task `[]` -> `[TTS, VC]` (user, precedent `2601.19786`); adds an expected `related_concepts_complete` warning. |
+| 135 | `2609.30983` TTS detection evidence (Ewha / KAIST) | low (`empirical-benchmark`); `flow-matching` | User triage accept: detector half marked out of scope in three places. Queue: `zero-shot-tts` removed (user). |
+| 136 | `2609.31588` RePlay (BUT / Disney Research) | low (`engineering-integration`); `spoken-language-model`, `speech-to-speech` | Plays pre-recorded lines, no speech generation (stated). Queue: type -> engineering-integration and figure removed (user). |
+| 137 | `2609.32843` WhisperVC-AV (DKU / JHU / WHU / CUHK-SZ) | low (`architectural-novelty`); `voice-conversion`, `self-supervised-speech` | Visual branch helps CER only. Clean. |
+| 138 | `2606.05739` SFM speaker similarity vs humans (Keio / UTokyo) | moderate (`empirical-benchmark`); `evaluation-metrics`, `self-supervised-speech` | First ISCA-version page; layout verified. Queue: `evaluation-metrics` kept (user). |
+| 139 | `2606.05876` P2PSynCodec (USTC / iFLYTEK / Tsinghua) | moderate (`architectural-novelty`); `neural-codec`, `subjective-evaluation` | Warning: the 75% bitrate claim rests on non-significant ABX tests. WavTokenizer overclaim not repeated. |
+| 140 | `2606.05892` VoCodec (USTC / Tsinghua) | moderate (`architectural-novelty`); `neural-codec`, `subjective-evaluation` | **Fixed:** two "best unvoiced LSD" statements (StreamCodec 0.620 is lower). Abstract "outperforms" not repeated (BigCodec ahead on three metrics). |
+| 141 | `2606.06740` multilingual unit vocoders (NIT Trichy / IIT Madras) | low (`empirical-benchmark`); `gan-vocoder`, `self-supervised-speech`, `multilingual-tts`; task `[TTS]` (codec dropped) | **Fixed:** phoneme-purity superlative narrowed (Hindi lower at 500/1k clusters); the agent reported it but did not edit. |
+| 142 | `2606.06743` HybridCodec (IIT Madras) | low (`architectural-novelty`); `neural-codec`, `disentanglement` | RVQ-1 advantage holds only in-domain at 60k. Queue: `self-supervised-speech` removed (training-only teacher, user). |
+| 143 | `2606.07015` UniSinger (NWPU / Kuaishou / BIT / CASIA) | moderate (`architectural-novelty`); `singing`, `voice-conversion`, `flow-matching`, `self-supervised-speech`, `subjective-evaluation` | Table 2 vs Table 3 mismatch for the BGM variant verified and stated. |
+| 144 | `2606.08843` palindromic zero-shot VC (Independent / OriginAI) | moderate (`architectural-novelty`); `voice-conversion`, `self-supervised-speech`, `gan-vocoder`, `subjective-evaluation` | Table 1 rebuilt (model column lost; Vevo collapses at 60 s). Twelve-sample listening test (warning). |
+| 145 | `2606.09050` MeanVC 2 (NWPU / UNSW / WeNet) | moderate (`architectural-novelty`); `voice-conversion`, `flow-matching`, `zero-shot-tts`, `streaming-tts`, `subjective-evaluation` | "211 to 110 ms" compares against the 160 ms setting, stated. Queue: TTS slugs kept on the MeanVC precedent (user). |
+| 146 | `2606.09141` FlashTTS (NWPU / Huawei) | moderate (`architectural-novelty`); `streaming-tts`, `zero-shot-tts`, `flow-matching`, `multilingual-tts`, `subjective-evaluation` | Latency-quality trade-off cell by cell; unexplained Table 1 vs Table 2 WER gap stated. |
+| 147 | `2606.09717` sarcasm perception study (Groningen) | low (`empirical-benchmark`); `prosody-control`, `subjective-evaluation`, `spoken-language-model` | User triage accept. Queue: `instruction-conditioned-tts` removed, `prosody-control` kept (user). |
+| 148 | `2606.10317` SSL-GMMVC (UTokyo) | low (`architectural-novelty`, `conceptual-contribution`); `voice-conversion`, `self-supervised-speech`, `subjective-evaluation` | Table 1 rebuilt (FreeVC row). Paper's "exceeded NC at N>=200" corrected per setting. Queue: type kept (user). |
+| 149 | `2606.10591` ContextCodec (Tsinghua) | moderate (`architectural-novelty`); `neural-codec`, `disentanglement`, `subjective-evaluation` | Baselines not retrained or bitrate-matched (warning). |
+| 150 | `2606.11611` SARA (Xiamen University / DiDi) | moderate (`architectural-novelty`); `neural-codec`, `flow-matching`, `zero-shot-tts`, `self-supervised-speech`, `subjective-evaluation` | RTF higher than vanilla F5-TTS at equal NFE, stated. Listener count not reported. |
+| 151 | `2606.11681` UR-BERT (Yonsei) | moderate (`architectural-novelty`); `multilingual-tts`, `self-supervised-speech`, `gan-vocoder`, `subjective-evaluation` | ISCA drops the arXiv appendix: MOS protocol labelled as from the preprint. Table 3 rebuilt. |
+| 152 | `2606.12902` PRISM (Northeastern University) | low (`engineering-integration`); `speech-to-speech`, `emotion-synthesis`, `subjective-evaluation` | Radar chart shows OpenS2S above PRISM on prosodic appropriateness (figure reading). Queue: `prosody-control` removed (user). |
+| 153 | `2606.13121` NaturalFlow (SNU / University of Seoul) | moderate (`architectural-novelty`); `speech-to-speech`, `spoken-language-model`, `rlhf-speech`, `subjective-evaluation` | Human test on the high-silence subset only (stated). Queue: `autoregressive-codec-tts` removed (user). |
+| 154 | `2606.13450` endpoint anticipation (BUT / CMU) | moderate (`architectural-novelty`, `evaluation-contribution`); `speech-to-speech` | PAR not a win at h=1280, stated cell by cell. |
+| 155 | `2606.13507` audio-LLM S2ST data filtering (CUHK-SZ) | low (`engineering-integration`); `speech-to-speech`, `spoken-language-model` | Rows 16-17 label vs §4.2.2 mismatch stated; ISCA PDF omits co-author Nakamura (acknowledged in the paper). |
+
+**Queue (user, one at a time, 12 items):** 8 changes (#130, #134, #135, #136, #142, #147, #152,
+#153: see the queue rows) and 4 kept as written (#128, #138, #145, #148). Counts: 1,309 pages; Q3 2026 254 ingested, 144
+accepted; Q4 2026 23 accepted. Health: ingest 0 errors, 1,158 warnings (+1, the expected `VC`
+without `voice-conversion` on #134).
+
 ## Manual Verification Queue
 
 Papers where the ingest agent emitted `review_flags` in its INGEST_RESULT signal. Review these
@@ -1559,6 +1617,18 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2609.04455` | User-requested review at triage (resolved 2026-11-29: level moderate -> low) | Brain2Speech-Net: single participant, frozen VITS backbone, `architecture: [hybrid]`. |
 | `2410.03751`, `2025.acl-long.682` | Duplicate pages for one survey (resolved 2026-11-29: user kept the ACL page; pages merged, claim YAMLs left to integration via `BACKLOG.md`) | Found while linking from StreamTN. |
 | `2408.17175` | `field_significance` high vs moderate (resolved 2026-11-29: user kept high, type architectural-novelty unchanged) | X-Codec (AAAI 2025): semantic SSL features injected before RVQ plus a semantic reconstruction loss, so semantics reach every RVQ layer; zero-shot VALL-E WER 7.70 to 4.07 against a matched acoustic codec (Table 1), plus music/sound and ARCH results. Agent chose high [architectural-novelty]; the boundary is whether this is a step beyond SpeechTokenizer's first-layer semantic distillation or a refinement. Automatic metrics only, no listening test. |
+| `2609.28974` | `subjective-evaluation` on a footnote listening test (resolved 2026-11-30: user kept) | 12 raters, 96 clips, informal; the page states the limits. |
+| `2609.30416` | `streaming-tts` without speech-side latency (resolved 2026-11-30: user removed) | Latency measured only on translation emissions. |
+| `2609.30975` | `task` empty for a resynthesis-probing study (resolved 2026-11-30: user set `[TTS, VC]`) | Precedent `2601.19786` (`TTS, VC`); page and index row updated. |
+| `2609.30983` | `zero-shot-tts` on incidental cloning (resolved 2026-11-30: user removed) | The paper studies detection evidence, never frames zero-shot cloning. |
+| `2609.31588` | `field_significance.type` architectural-novelty vs engineering-integration (resolved 2026-11-30: user chose engineering-integration) | Figure removed with the type change (SKILL.md: figures only for architectural-novelty). |
+| `2606.05739` | `evaluation-metrics` without a new metric (resolved 2026-11-30: user kept) | Validates embedding speaker similarity against human judgments. |
+| `2606.06743` | `self-supervised-speech` for a training-only SSL teacher (resolved 2026-11-30: user removed) | Protocol: training-only components do not earn their slug. |
+| `2606.09050` | `zero-shot-tts` and `streaming-tts` on a VC system (resolved 2026-11-30: user kept both) | MeanVC `2510.08392` precedent; excluding VC from TTS slugs would be a corpus-wide rule change. |
+| `2606.09717` | `prosody-control` and `instruction-conditioned-tts` on prompting an off-the-shelf TTS (resolved 2026-11-30: user kept `prosody-control` only) | The controlled prosody manipulation is the study's method; instructions are the means. |
+| `2606.10317` | `field_significance.type` architectural-novelty vs engineering-integration (resolved 2026-11-30: user kept architectural-novelty) | GMM mixture of affine transforms in SSL space generalises LinearVC. |
+| `2606.12902` | `prosody-control` on unablated rule-based control (resolved 2026-11-30: user removed) | Only evidence is a system-level rating where OpenS2S scores higher. |
+| `2606.13121` | `autoregressive-codec-tts` when DPO acts on the text stream (resolved 2026-11-30: user removed) | Evidence is about S2ST fluency and preference training. |
 
 ---
 

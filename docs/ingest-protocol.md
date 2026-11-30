@@ -250,7 +250,14 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
   fast-forward the session worktree to `main` first so the preloaded skill is current (2026-11-11).
 - For a record switched to its peer-reviewed version (section 2), spell out the source-version
   block: primary `paper.md`, `preprint/` as context only, `url` and `url_preprint` from metadata,
-  no `url_peer_reviewed` and no italic note.
+  no `url_peer_reviewed` and no italic note. For the ISCA-switched Interspeech 2026 records
+  (first 18 pages 2026-11-30, `2606.05739` onward) also say: verify numbers against
+  `raw/papers/{id}.peer-reviewed.pdf`, not `{id}.pdf` (the preprint); card
+  `Interspeech · 2026 · Conference` with `[→ Paper]` (ISCA) and `[→ Preprint]` (arXiv); Docling
+  saves the ISCA logo as figure-1 in every Interspeech parse, never embed it; never list the
+  rejected `interspeech-2026-NNNN` duplicate in `related_papers`. When the camera-ready drops the
+  arXiv appendix (UR-BERT `2606.11681`), details taken from `preprint/` are labelled on the page as
+  coming from the preprint.
 - Write to the content worktree: set
   `SPEECH_WIKI_CONTENT_DIR=/Users/sribeiro/Documents/Coding/speech-generation-wiki/speech-generation-wiki-content-ingest`
   (the resolver otherwise returns the trunk content checkout). Never write through `wiki/`.
@@ -633,7 +640,7 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Concept-tag scope mistag | Tag because the paper discusses it, not performs it | Step 6 |
 | Unquoted date or numeric-looking ID | Parsed as date object or float | Step 4 prompt, step 6 |
 | False "inconsistency" on page | Agent misreads per-group vs total or different conditions | Step 6 |
-| Agent self-report contradicts file | Narrated decision differs from the written frontmatter; or the summary names an error on the page without fixing it (2026-10-25, UNISON KL ordering; 2026-11-12, VoiceStar MaskGCT bullet) | Whole of step 6; act on every defect the summary mentions |
+| Agent self-report contradicts file | Narrated decision differs from the written frontmatter; or the summary names an error on the page without fixing it (2026-11-30, `2606.06740`: the summary said a phoneme-purity superlative "needs narrowing" but the page was unchanged; 2026-10-25, UNISON KL ordering; 2026-11-12, VoiceStar MaskGCT bullet) | Whole of step 6; act on every defect the summary mentions |
 | Batch undercount or list drift | 3 agents launched for a batch of 4, or wrong `#` range | Section 3 |
 | Cleanup deferred to batch end | Slipped on 2026-10-18; led to unquoted dates and a skipped log | Section 5 |
 | Padding `related_concepts` | Out-of-scope slug added to reach 3 (2026-10-21, before the scope-wins rule) | Step 6 |
@@ -663,7 +670,9 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Logo-only affiliation missed | No text affiliation on page 1, so the agent fell back on release links; the institutions were header logos (2026-11-25, AuK `2609.08936`) | Step 4 prompt (render page 1), step 6 |
 | `qc.py` adoption-language false positive | "dominant" in a non-adoption sense ("dominant directions", "Chinese-dominant", "dominant risk") is flagged (2026-11-25, three pages) | Step 6 (read the line; no fix needed) |
 | Unevaluated component given its concept slug | `neural-codec` tagged for a tokenizer the page itself says has no reconstruction metrics (2026-11-25, StepAudio 3 Gen); `flow-matching` for a training-only regularizer (UniStream, removed at the queue) | Step 6 (evaluated-evidence rule) |
-| Over-broad "best" claims | "Best MCD" true only among a subset of rows; stronger rows elsewhere in the same table (2026-10-23; three more on 2026-10-24, incl. "best" on a tie) | Step 4 prompt: agents list every superlative with its supporting cells; step 6, read the whole table |
+| Over-broad "best" claims | "Best MCD" true only among a subset of rows; stronger rows elsewhere in the same table (2026-10-23; three more on 2026-10-24, incl. "best" on a tie; 2026-11-30, VoCodec `2606.05892` "best unvoiced LSD" for a variant beaten by a baseline) | Step 4 prompt: agents list every superlative with its supporting cells; step 6, read the whole table |
+| Right number, wrong cell | A value quoted from the neighbouring column of the same table (FreeVC FAD to the source given as FAD to the target, kNN-FM-VC `2609.27230`, 2026-11-30); the PDF decimal check passes because the number exists | Step 6 (re-read every comparison against its column, not only the number check) |
+| Figure left after a type change | `field_significance.type` moved off `architectural-novelty` at the queue but the architecture figure stayed (RePlay `2609.31588`, 2026-11-30, removed with the change) | Queue resolution: drop the figure and its asset folder whenever the type loses `architectural-novelty` |
 
 ## Known discrepancies to resolve
 

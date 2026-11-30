@@ -20,7 +20,7 @@
   "version_date": "2026-09-24",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-11-30",
   "url": "https://arxiv.org/abs/2609.29123",
   "pdf_url": "https://arxiv.org/pdf/2609.29123.pdf",
   "pdf_path": "raw/papers/2609.29123.pdf",
@@ -32,9 +32,21 @@
   ],
   "relevance_score": 0.88,
   "relevance_note": "Training-free accent analogy guidance improving speaker similarity in cross-lingual voice cloning.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-07",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-11-30",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "991292c"
+    }
+  ]
 }

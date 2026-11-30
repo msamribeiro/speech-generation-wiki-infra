@@ -29,7 +29,7 @@
   "version_date": "2026-06-08",
   "version_estimated": true,
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-11-30",
   "url": "https://www.isca-archive.org/interspeech_2026/ma26c_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/ma26c_interspeech.pdf",
   "pdf_path": "raw/papers/2606.09050.peer-reviewed.pdf",
@@ -41,12 +41,24 @@
   ],
   "relevance_score": 0.85,
   "relevance_note": "MeanVC 2 proposes a robust low-latency streaming zero-shot voice conversion system improving on chunk-wise autoregressive denoising limitations.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-08-23",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "url_preprint": "https://arxiv.org/abs/2606.09050",
   "pdf_path_preprint": "raw/papers/2606.09050.pdf",
-  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/ma26c_interspeech.html"
+  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/ma26c_interspeech.html",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-11-30",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "991292c"
+    }
+  ]
 }

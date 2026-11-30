@@ -24,7 +24,7 @@
   "version_date": "2026-06-17",
   "version_estimated": true,
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-11-30",
   "url": "https://www.isca-archive.org/interspeech_2026/kishi26_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/kishi26_interspeech.pdf",
   "pdf_path": "raw/papers/2606.05739.peer-reviewed.pdf",
@@ -36,12 +36,24 @@
   ],
   "relevance_score": 0.72,
   "relevance_note": "Compares speech foundation model speaker embeddings against human speaker-similarity perception, directly relevant to the validity of the SPK-SIM metric widely used in TTS/VC evaluation.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-08-23",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "url_preprint": "https://arxiv.org/abs/2606.05739",
   "pdf_path_preprint": "raw/papers/2606.05739.pdf",
-  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/kishi26_interspeech.html"
+  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/kishi26_interspeech.html",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-11-30",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "991292c"
+    }
+  ]
 }
