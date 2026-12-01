@@ -21,7 +21,7 @@
   "version_date": "2026-06-20",
   "version_estimated": true,
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-01",
   "url": "https://www.isca-archive.org/interspeech_2026/koriyama26_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/koriyama26_interspeech.pdf",
   "pdf_path": "raw/papers/2606.22009.peer-reviewed.pdf",
@@ -33,12 +33,24 @@
   ],
   "relevance_score": 0.72,
   "relevance_note": "Benchmarks LLMs against conventional morphological analyzers for Japanese grapheme-to-phoneme conversion, a core TTS front-end/pronunciation-infrastructure contribution.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-08-23",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "url_preprint": "https://arxiv.org/abs/2606.22009",
   "pdf_path_preprint": "raw/papers/2606.22009.pdf",
-  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/koriyama26_interspeech.html"
+  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/koriyama26_interspeech.html",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-01",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "209a501"
+    }
+  ]
 }
