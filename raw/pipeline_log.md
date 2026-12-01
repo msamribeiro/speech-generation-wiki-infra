@@ -1,3 +1,7 @@
+## 2026-12-01
+
+- review | re-dated, Q3 -> Q4 | 2609.33742 (DuraS2ST, EMNLP 2026 main, ACL Anthology 2026.emnlp-main.1525) 2026-09-27 -> 2026-10-24 | 1 paper | switched to the proceedings PDF at Q3 pre-flight (`use_peer_reviewed.py`; re-parse deferred to the Q4 sweep, preprint parse kept as context) | identity verified: title and 10/10 authors via the anthology BibTeX, EMNLP 2026 proceedings line on page 1 (October 24-29, 2026)
+
 ## 2026-11-29
 
 - review | Q2 2026 quarter-close venue check (ingest protocol section 10 step 3; handoff from Q2 integration) | 31 unfrozen Q2 pages with a venue signal after excluding 40 already resolved | 27 migrated with `migrate_peer_reviewed_versions.py`, 1 recorded by hand, 7 not accepted | overrides and verification in `docs/records/2026-11-29-q2-venue-check.yaml`; Anthology cache, Crossref, ISCA and CVF indices; 2 TASLP Xplore dates confirmed by the user (2605.25669 2026-05-27, 2605.26812 2026-05-19)

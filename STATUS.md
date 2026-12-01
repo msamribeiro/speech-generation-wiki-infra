@@ -19,6 +19,8 @@ has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canon
 2. Complete Q2 integration preflight and freeze the Q2 manifest before evidence extraction.
    The ingestion-side venue check it was waiting on is done (2026-11-29, `docs/records/2026-11-29-q2-venue-check.yaml`):
    13 pages moved Q2 to Q3, 14 gained venues within Q2, 7 recorded as not accepted; regenerate the manifest.
+   **Blocker found 2026-12-01:** EMNLP 2026 (October 24–29) is published and moves at least 4 more
+   Q2 pages to Q4; re-date them first (`BACKLOG.md`, EMNLP 2026 item), then freeze the manifest.
    See [the active Q2 integration record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
 3. Continue the corpus-wide peer-reviewed-version batches for historical frozen records, without
    duplicating the released migration path (the two Q2-held ICML/IJCAI records were re-dated and
