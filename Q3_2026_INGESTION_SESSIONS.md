@@ -61,7 +61,8 @@ Corpus 1,334 pages. Queue resolved (12 items, 3 changes). All 25 were ISCA-switc
 2026 records (2026-09-27). **Next: pre-flight from `2606.23285`** (segmentation width and cluster
 size for resynthesis, Interspeech 2026); the remaining 2026-09-27 records are mostly ISCA-switched
 (same source-version block). Standing block rebuilt from the current protocol section 4
-(`q3_base_1130b.md`, infra 209a501).
+(`q3_base_1130b.md`, infra 209a501). Site bumped to content `5b776a9` at session close (site
+`b528ab4`).
 
 **2026-11-30: Q3 sweep batches Q3-b40 to Q3-b45 done, 30 pages (#126-#155),** the first 18
 ISCA-version Interspeech 2026 pages (source-version block in `docs/ingest-protocol.md` section 4).
