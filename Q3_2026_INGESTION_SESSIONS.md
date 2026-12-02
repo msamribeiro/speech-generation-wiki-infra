@@ -62,7 +62,8 @@ codec adaptation), then Q3-b53 to Q3-b55, already pre-flighted on 2026-12-01 (li
 **EMNLP 2026 (October 24-29) is published and was never fetched:** DuraS2ST `2609.33742` was
 switched to `2026.emnlp-main.1525` and moved to Q4; at least 14 ingested Q3 pages and 4 Q2 pages
 move to Q4 once the EMNLP task in `BACKLOG.md` runs (blocker for the Q2 manifest freeze). Standing
-block `q3_base_1202.md` (infra 8dea354; EMNLP removed from the pending-acceptance list).
+block `q3_base_1202.md` (infra 8dea354; EMNLP removed from the pending-acceptance list). Site bumped
+to content `8f9e8db` at session close (site `d2290c6`).
 
 **2026-12-01: Q3 sweep batches Q3-b46 to Q3-b50 done, 25 pages (#156-#180).** Pre-flighted and
 ingested in one session (started 2026-11-30). Q3 2026: 279 ingested, 119 accepted (all parsed).
