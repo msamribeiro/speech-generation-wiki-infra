@@ -64,8 +64,10 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
   (`api.crossref.org/works?query.bibliographic=...`) and match title and authors; the Crossref
   `published-online` date of the volume is the proceedings date (SPECOM `2607.05250`, 2026-11-14).
   Unverifiable acceptance comments stay on the arXiv date (NCMMSC `2607.17615`, user 2026-11-14).
-  - **Pending acceptances** (proceedings not yet published or not verifiable: EMNLP, SLT, ISCSLP,
-    NCMMSC, AACL-IJCNLP 2026) keep the preprint card and end Field Significance with one sentence:
+  - **Pending acceptances** (proceedings not yet published or not verifiable: SLT, ISCSLP,
+    NCMMSC, AACL-IJCNLP 2026; EMNLP 2026 left this list on 2026-12-01, when its proceedings were
+    found on the ACL Anthology a month after the conference, so recheck the venue's event page
+    before treating any acceptance as pending) keep the preprint card and end Field Significance with one sentence:
     "The authors state that the paper is accepted to X; this page summarizes the arXiv preprint."
     (`2608.23791` precedent). A non-archival workshop names itself as such ("accepted to the
     non-archival SALMA Workshop at EMNLP 2026", CVSS-X `2609.13413`, 2026-11-26).
@@ -651,7 +653,7 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Unquoted numeric `related_papers` | `[2010.05646, ...]` parses as floats (2026-10-22) | Step 4 prompt, `qc.py` unquoted check |
 | Dated log section appended at end of `raw/pipeline_log.md` | File is newest-first; 2026-10-23 section landed at the bottom (moved 2026-10-24) | Section 9 |
 | Derived-metric sign reversed | Page defines a gap as "speech minus text" while the table is text minus speech (2026-10-23) | Step 4 prompt, step 6 (check against the table) |
-| Stale "proceedings not yet published" note | Session doc said Interspeech 2026 was not on ISCA a month after it was; 51 Q2 records were in fact Q3 (2026-10-26) | Section 2, proceedings check |
+| Stale "proceedings not yet published" note | Session doc said Interspeech 2026 was not on ISCA a month after it was; 51 Q2 records were in fact Q3 (2026-10-26); EMNLP 2026 (October 24-29) was still on the pending list on 2026-12-01 though on the ACL Anthology, moving DuraS2ST `2609.33742` and at least 18 ingested Q2/Q3 pages to Q4 (`BACKLOG.md`) | Section 2, proceedings check |
 | Standing prompt drops a protocol exception | Hand-written per-paper prompt omitted the `spoken-language-model` benchmark exception, so the agent excluded it (2026-10-26, COMPASS); a rewritten block contradicted the SKILL.md type table and another omitted the scope stop rule, so an environmental-sound-only codec page was written (2026-11-13, `2604.17852`, `2607.01865`) | Step 4: one standing block copied verbatim; step 6 |
 | Page written despite scope stop | Agent ingests a no-generation paper citing a precedent instead of flagging (2026-10-31, `2606.14004`; 2026-11-25, SpeechAnnotator `2609.09947`, which also claimed the metadata accept cited a precedent it does not, and ProPS `2607.05276`) | Step 4 prompt, step 6; queue the scope call, the user decides |
 | "Check the PDF" note on page | Agent leaves a reader-facing note about a garbled parse instead of resolving it (2026-10-31, STEB) | Step 4 prompt, step 6 |
@@ -674,7 +676,7 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Right number, wrong cell | A value quoted from the neighbouring column of the same table (FreeVC FAD to the source given as FAD to the target, kNN-FM-VC `2609.27230`, 2026-11-30; a baseline minimum read from the wrong heatmap cell, 2.24 for 2.11, Lombard TTS `2606.23176`, 2026-12-01, which the agent flagged itself); the PDF decimal check passes because the number exists | Step 6 (re-read every comparison against its column, not only the number check) |
 | Figure left after a type change | `field_significance.type` moved off `architectural-novelty` at the queue but the architecture figure stayed (RePlay `2609.31588`, 2026-11-30, removed with the change) | Queue resolution: drop the figure and its asset folder whenever the type loses `architectural-novelty` |
 | Prompt notes wrong about the paper | Main-session notes misread a table rank (S5-TTS `2606.21882`: "SSIM lowest but one", actually third; 2026-12-01); the agent checked the PDF and corrected it in its report | Step 4 prompt (state ranks only after checking every row), step 6 (read the agent's corrections) |
-| Same-name dataset, different paper | A dataset cited through a different paper from the corpus page of that name (ESD: EmoInstruct-TTS `2606.20650` cites the ICASSP 2021 VC paper, the corpus page `2105.14762` is the Speech Communication paper; 2026-12-01) | Step 6 (match the reference title, not the dataset name) |
+| Same-name dataset, different paper | A dataset cited through a different paper from the corpus page of that name (ESD: EmoInstruct-TTS `2606.20650` cites the ICASSP 2021 VC paper, the corpus page `2105.14762` is the Speech Communication paper; 2026-12-01. 2026-12-02: corpus "MELD" `2605.29859` is a mel-spectrogram speech LM, not the MELD emotion dataset; `icassp-2010-stoi` is not the TASLP 2011 STOI paper most papers cite; `icassp-2001-pesq` is not the ITU-T P.862 standard) | Step 6 (match the reference title, not the dataset name) |
 
 ## Known discrepancies to resolve
 

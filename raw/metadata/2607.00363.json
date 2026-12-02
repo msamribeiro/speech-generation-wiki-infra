@@ -28,7 +28,7 @@
   "version_date": "2026-07-01",
   "version_estimated": false,
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-02",
   "url": "https://www.isca-archive.org/interspeech_2026/yu26b_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/yu26b_interspeech.pdf",
   "pdf_path": "raw/papers/2607.00363.peer-reviewed.pdf",
@@ -40,12 +40,24 @@
   ],
   "relevance_score": 0.82,
   "relevance_note": "Proposes a unified guidance framework (data- and model-side) to improve efficiency and robustness of flow-matching speech synthesis, addressing latency and timbre leakage, a core TTS contribution.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-08-23",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "url_preprint": "https://arxiv.org/abs/2607.00363",
   "pdf_path_preprint": "raw/papers/2607.00363.pdf",
-  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/yu26b_interspeech.html"
+  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/yu26b_interspeech.html",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-02",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "8dea354"
+    }
+  ]
 }

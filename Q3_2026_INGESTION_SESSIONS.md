@@ -55,6 +55,15 @@ replaced the fetch-time version date.
 
 ## Next Session — Resume Here
 
+**2026-12-02: Q3 sweep batch Q3-b51 and #186-#189 of Q3-b52 done, 9 pages (#181-#189).** Stopped
+at 83% weekly usage. Q3 2026: 288 ingested, 109 accepted (all parsed). Q4 2026: 24 accepted.
+Corpus 1,343 pages. Queue resolved (4 items, 2 changes). **Next: #190 `2607.04195`** (noisy-environment
+codec adaptation), then Q3-b53 to Q3-b55, already pre-flighted on 2026-12-01 (list under item 1).
+**EMNLP 2026 (October 24-29) is published and was never fetched:** DuraS2ST `2609.33742` was
+switched to `2026.emnlp-main.1525` and moved to Q4; at least 14 ingested Q3 pages and 4 Q2 pages
+move to Q4 once the EMNLP task in `BACKLOG.md` runs (blocker for the Q2 manifest freeze). Standing
+block `q3_base_1202.md` (infra 8dea354; EMNLP removed from the pending-acceptance list).
+
 **2026-12-01: Q3 sweep batches Q3-b46 to Q3-b50 done, 25 pages (#156-#180).** Pre-flighted and
 ingested in one session (started 2026-11-30). Q3 2026: 279 ingested, 119 accepted (all parsed).
 Corpus 1,334 pages. Queue resolved (12 items, 3 changes). All 25 were ISCA-switched Interspeech
@@ -123,16 +132,29 @@ rejections at pre-flight are refilled from the next candidates so each batch sta
    agent's permission check can deny reading other pages (SyncLLM). Standing block:
    `cd_prompt_base.md` pattern (protocol section 4 block, callout limit, quoted type table, tagging
    rules, citation-discovery context with the infra commit).
-1. **Continue the sweep**: pre-flight the next batches from `2606.23285` (2026-09-27, Interspeech;
-   ISCA source-version block), then by canonical date. Pre-flight each new batch (duplicates against the whole
+1. **Continue the sweep** from #190 `2607.04195` (Q3-b52), then the pre-flighted Q3-b53 to
+   Q3-b55 (2026-12-01; ISCA source-version block unless marked arXiv):
+   - Q3-b53: #191 `2607.04515` Efik TTS, #192 `2607.06986` MMGenre, #193 `2607.14310` Dialogs
+     (VITS2 proof of concept), #194 `2607.16657` HARP (9-page preprint: check for a dropped
+     appendix), #195 `2607.19033` PINT (user: accept at low).
+   - Q3-b54: #196 `2607.20951` Designed Vocalizations, #197 `2607.22304` (triage accept),
+     #198 `2607.22658` StanceBench (user: accept, LALM-judge benchmark on human speech), #199
+     `2607.26350` (triage accept), #200 `2608.00011` DLLM-TTS.
+   - Q3-b55: #201 `2608.00998`, #202 `2608.08362` CtrlSpeech, #203 `2609.33362` Script to Drama
+     (arXiv; `task: [TTS]`, not `SCA`), #204 `2609.33810` (arXiv; SLT 2026 pending-acceptance
+     sentence), #205 `2609.33899` NSV-Shift (arXiv technical report, small pilot).
+   - Reserves (ISCA-only, search arXiv for a twin first): `interspeech-2026-0048`, `-0131`,
+     `-0378`, `-0390`.
+   After these, pre-flight from the next 2026-09-27 records by canonical date. Pre-flight each new batch (duplicates against the whole
    corpus, scope, venue claims, page-1 notices and running headers with `pypdfium2`).
 2. **Peer-reviewed versions** (rule: `docs/schemas/metadata.md`, "Source Version at Ingest"):
    - The 65 arXiv-canonical Interspeech 2026 records are switched to ISCA and re-parsed: when the
      sweep reaches 2026-09-27, tell the agent the ISCA parse is primary and `preprint/` is context
      only, and check figure-1 for the ISCA logo. `2606.11681` UR-BERT's camera-ready drops the arXiv
      appendix: point the agent at `preprint/` for those details.
-   - EMNLP 2026, SLT 2026, APSIPA ASC 2026 and ISCSLP 2026 acceptances: ingest the preprint on its
-     arXiv date (APSIPA/ISCSLP: user 2026-11-22, proceedings not yet indexed).
+   - EMNLP 2026 is published (ACL Anthology, October 24-29, 2026): verify there and apply the date
+     rule, which moves the paper to Q4 (DuraS2ST `2609.33742`, 2026-12-01). SLT 2026, APSIPA ASC 2026
+     and ISCSLP 2026 acceptances: ingest the preprint on its arXiv date (APSIPA/ISCSLP: user 2026-11-22, proceedings not yet indexed).
    - ICML camera-ready on arXiv (PMLR line): present as the ICML version; an IEEE accepted-manuscript
      notice does not count. Journal versions whose PDF is blocked for scripts: preprint plus
      `url_peer_reviewed`, `source_ids.doi` and the italic note.
@@ -1564,6 +1586,35 @@ and #161 level moderate -> low) and 9 kept as written (#157 x2, #160 `gan-vocode
 #166, #174, #175, #179). Counts: 1,334 pages; Q3 2026 279 ingested, 119 accepted; Q4 2026 23
 accepted. Health: ingest 0 errors, 1,158 warnings; metadata 0 errors (13).
 
+### Session 2026-12-01/02: pre-flight of Q3-b51 to Q3-b55, EMNLP 2026 finding, batch Q3-b51 (#181-#185)
+
+Pre-flight of 25 (#181-#205) from `2606.23285`. Scope calls (user, 2026-12-01): ParaPairAudioBench `2606.24648` and StanceBench `2607.22658` accepted (LALM-judge benchmarks built on human speech, evaluation methodology for speech generation); PINT `2607.19033` accepted at low. `2607.22304` and `2607.26350` were already ticked accept in triage. DuraS2ST `2609.33742` verified as EMNLP 2026 main (`2026.emnlp-main.1525`, 10/10 authors), switched to the ACL version and re-dated Q3 -> Q4 (2026-10-24); re-parse deferred to the Q4 sweep. EMNLP 2026 (October 24-29) is published and was never fetched: impact recorded in `BACKLOG.md` (at least 14 Q3 and 4 Q2 pages move to Q4; blocker for the Q2 manifest freeze; about 25-30 in-scope papers missing).
+
+**Batch Q3-b51 (#181-#185):** all five ISCA-switched Interspeech 2026 pages; QC and the PDF decimal check pass on all five; IDs checked against the list.
+
+| # | Paper | Significance and concepts | QC notes |
+|---|---|---|---|
+| 181 | `2606.23285` GSLM segmentation width and cluster size (University of Tokyo / Keio) | moderate (`empirical-benchmark`); `spoken-language-model`, `self-supervised-speech`, `gan-vocoder`, `subjective-evaluation`, `evaluation-metrics` | Follow-up of `interspeech-2025-0310`, linked, not a duplicate. VITS rule applied (u2s models trained). Plot readings and the Mann-Whitney footnote checked. |
+| 182 | `2606.24648` ParaPairAudioBench (Hongik / SNU / NAVER Cloud / KAIST) | moderate (`evaluation-contribution`); `spoken-language-model`, `evaluation-metrics` | Table 3 human row rebuilt (merged into the header by Docling). "32%p" gap labelled as derived. Paper's `[[Tie]]` kept out of the page. Queue: `evaluation-metrics`. |
+| 183 | `2606.25403` CrossAccent-TTS (Sony Research India) | low (`architectural-novelty`); `autoregressive-codec-tts`, `multilingual-tts`, `subjective-evaluation` | Baselines' identical AccLeak/AccSim cells reported as printed. MOS and intensity bar values checked against the figures. Neucodec `2509.09550` linked. No `disentanglement` (GRL not ablated). Queue: `multilingual-tts`. |
+| 184 | `2606.25424` OscillaTTS (Sony Research India) | low (`architectural-novelty`); `diffusion-tts`, `gan-vocoder`, `emotion-synthesis`, `subjective-evaluation` | Table 1 rebuilt (two values per cell). F0-RMSE written as ties (0.35 with Grad-TTS, FastSpeech 2, BigVGAN). BigVGAN input unstated, said so. |
+| 185 | `2606.26534` VoiceTTA (HKUST (Guangzhou) / Tencent) | moderate (`architectural-novelty`); `flow-matching`, `zero-shot-tts`, `rlhf-speech`, `speaker-adaptation`, `subjective-evaluation` | Table 1 scenario labels rebuilt from the PDF. N-MOS not best (CosyVoice), WER not best on two scenarios, both stated. Averaged row is not the unweighted mean; quoted as printed. Agent runtime about 43 min. |
+
+Progress: corpus 1,339 pages; Q3 284 ingested, 113 accepted; Q4 24 accepted.
+
+**Batch Q3-b52, partial (#186-#189; stopped at 83% weekly usage, #190 `2607.04195` next):** all four ISCA-switched Interspeech 2026 pages; QC and the PDF decimal check pass on all four.
+
+| # | Paper | Significance and concepts | QC notes |
+|---|---|---|---|
+| 186 | `2606.31365` Probing-based disentanglement evaluation (Fraunhofer IIS / AudioLabs Erlangen) | low (`evaluation-contribution`); `neural-codec`, `disentanglement` | Evaluates the authors' AT codec `2510.13221`. The page's note that two unquantized AT rows show positive room-parameter gaps against the text's "consistently" was verified in the PDF figure table (row order anchored by the +0.568 speaker gap). |
+| 187 | `2606.31729` Naturalness vs appropriateness (Iconic / TUM / KTH / Imperial) | moderate (`evaluation-contribution`); `subjective-evaluation`, `evaluation-metrics` | 150 raters, Krippendorff's alpha 0.2. Steered away from two same-name pages: corpus "MELD" `2605.29859` is a speech LM, and `icassp-2010-stoi` is not the cited TASLP STOI paper. |
+| 188 | `2607.00363` Unified guidance for flow matching (Zuoyebang) | moderate (`architectural-novelty`); `flow-matching`, `zero-shot-tts`, `voice-conversion`, `disentanglement` (added at the queue) | Table 1 merged rows rebuilt. DG alone has the highest SIM; TTS WER slightly worse than the base; no listening test. Text gives 0.808 for a cell the table prints as 0.850 (verified). Agent runtime about 2.5 h. |
+| 189 | `2607.01965` Phonology-informed evaluation of MMS Assamese TTS (IIT Guwahati) | low (`evaluation-contribution`); `evaluation-metrics` (added at the queue) | The paper's "0.142; 40/199" divides by all 281 tokens (footnote gives 20.1%); the page states both bases. Do not link PESQ/STOI pages (different papers cited). |
+
+Progress: corpus 1,343 pages; Q3 288 ingested, 109 accepted; Q4 24 accepted.
+
+**Queue (user, one at a time, 2026-12-02):** `2606.24648` keep `evaluation-metrics` (a benchmark of automatic judges checked against humans); `2606.25403` keep `multilingual-tts` (cross-lingual framing); `2607.00363` add `disentanglement` (explicit, ablated data-guidance mechanism; the rule's mechanism list is not closed); `2607.01965` add `evaluation-metrics` (overrides the human-judgment validation bar for this page). Both additions re-checked with `qc.py`.
+
 ## Manual Verification Queue
 
 Papers where the ingest agent emitted `review_flags` in its INGEST_RESULT signal. Review these
@@ -1695,6 +1746,10 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2606.21893` | `disentanglement` with reconstruction-only ablation evidence (resolved 2026-12-01: user kept) | Explicit augmentation mechanism and loss. |
 | `2606.21970` | `field_significance` level (resolved 2026-12-01: user kept low) | Free-run lip sync near random; UTMOS drop. |
 | `2606.23176` | `field_significance.type` engineering-integration vs architectural-novelty (resolved 2026-12-01: user kept engineering-integration) | Unchanged Matcha-TTS with dual-injected control embeddings. |
+| `2606.24648` | `evaluation-metrics` on a judge benchmark built on human speech (resolved 2026-12-02: user kept, a benchmark of automatic judges) | No synthetic speech evaluated. |
+| `2606.25403` | `multilingual-tts` with unstated test language (resolved 2026-12-02: user kept, cross-lingual framing) | Trained on five Indic languages plus English. |
+| `2607.00363` | `disentanglement` for an ablated data-augmentation mechanism (resolved 2026-12-02: user added) | Data-guidance against timbre leakage, Table 1. |
+| `2607.01965` | `related_concepts` empty (resolved 2026-12-02: user added `evaluation-metrics`) | Phonological audit calibrated on human productions. |
 
 ---
 
