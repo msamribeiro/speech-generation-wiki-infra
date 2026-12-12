@@ -30,10 +30,10 @@
     "TTS"
   ],
   "relevance_score": 0.85,
-  "relevance_note": "Hebrew G2P with stress and a phonetically accurate Hebrew TTS framework; advances low-resource TTS front-end and synthesis.",
-  "status": "accepted",
+  "relevance_note": "Duplicate: Interspeech 2026 proceedings version of the ingested arXiv paper 2506.12311 (Phonikud), retitled; the existing page stays canonical (2026-12-12).",
+  "status": "rejected",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
-  "is_duplicate": false,
-  "canonical_id": null
+  "is_duplicate": true,
+  "canonical_id": "2506.12311"
 }

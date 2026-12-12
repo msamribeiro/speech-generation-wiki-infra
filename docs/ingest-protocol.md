@@ -260,6 +260,16 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
   rejected `interspeech-2026-NNNN` duplicate in `related_papers`. When the camera-ready drops the
   arXiv appendix (UR-BERT `2606.11681`), details taken from `preprint/` are labelled on the page as
   coming from the preprint.
+- ISCA-only Interspeech 2026 records (`interspeech-2026-NNNN` canonical, 2026-12-07 onward):
+  source `raw/parsed/{id}/paper.md` from `raw/papers/{id}.pdf`; card `Interspeech · 2026 ·
+  Conference` with `[→ Paper]` (ISCA), plus `[→ Preprint]` only when pre-flight found an arXiv twin
+  (recorded as `url_preprint` and `source_ids.arxiv`; give the record `preprint_date` and
+  `version_date` from the arXiv API too, or the metadata health check fails, `-0709`). Pre-flight
+  also title-matches the whole corpus: an ISCA record that is the Interspeech version of an
+  already ingested page is recorded through a `docs/records/` peer-reviewed-version file and
+  `migrate_peer_reviewed_versions.py`, rejected with `canonical_id`, never ingested (Phonikud
+  `interspeech-2026-0604` / `2506.12311`, 2026-12-12). The migration script appends its log lines
+  at the end of `raw/pipeline_log.md`: move them into the dated section at the top.
 - Write to the content worktree: set
   `SPEECH_WIKI_CONTENT_DIR=/Users/sribeiro/Documents/Coding/speech-generation-wiki/speech-generation-wiki-content-ingest`
   (the resolver otherwise returns the trunk content checkout). Never write through `wiki/`.
@@ -553,6 +563,11 @@ and `seven_day` objects (`utilization` 0-1, `resetsAt` epoch seconds, `status` `
 should run it before each paper and stop on exit 2. Utilization only updates between calls, so
 leave headroom for one paper's worth of usage.
 
+Scratchpad wipes (2026-12-07 and 2026-12-12, twice in one session): the session scratchpad can
+be emptied mid-session. Rebuild the standing block, `mk.py` and the per-paper notes from the
+transcript (the tool results and the agent subagent logs hold the full text) before the next
+paper; nothing in the repos is affected.
+
 ## 9. Session close
 
 Wrap-up is a single sequence (the user may call it "wrap it up", "close out", and similar):
@@ -677,6 +692,8 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Figure left after a type change | `field_significance.type` moved off `architectural-novelty` at the queue but the architecture figure stayed (RePlay `2609.31588`, 2026-11-30, removed with the change) | Queue resolution: drop the figure and its asset folder whenever the type loses `architectural-novelty` |
 | Prompt notes wrong about the paper | Main-session notes misread a table rank (S5-TTS `2606.21882`: "SSIM lowest but one", actually third; 2026-12-01); the agent checked the PDF and corrected it in its report | Step 4 prompt (state ranks only after checking every row), step 6 (read the agent's corrections) |
 | Same-name dataset, different paper | A dataset cited through a different paper from the corpus page of that name (ESD: EmoInstruct-TTS `2606.20650` cites the ICASSP 2021 VC paper, the corpus page `2105.14762` is the Speech Communication paper; 2026-12-01. 2026-12-02: corpus "MELD" `2605.29859` is a mel-spectrogram speech LM, not the MELD emotion dataset; `icassp-2010-stoi` is not the TASLP 2011 STOI paper most papers cite; `icassp-2001-pesq` is not the ITU-T P.862 standard) | Step 6 (match the reference title, not the dataset name) |
+| Docling drops a minus sign | A negative credible-interval bound parsed without its sign looked like a "reversed CrI" in the main-session notes (2026-12-12, `interspeech-2026-0747`); the agent checked the PDF | Step 4 prompt (check signs in the PDF before calling an interval inconsistent), step 6 |
+| Paper states a figure inconsistently | One quantity given three ways across sections (speedup 4.7x, 8.7x, 8-fold; text p = 0.960 vs figure 0.937, `interspeech-2026-0887`, 2026-12-12) | Step 6: report the measured cells, state the inconsistency neutrally |
 
 ## Known discrepancies to resolve
 

@@ -55,6 +55,15 @@ replaced the fetch-time version date.
 
 ## Next Session — Resume Here
 
+**2026-12-12: #190 and Q3-b53 to Q3-b58 done, 31 pages (#190-#220),** over 2026-12-07 and 2026-12-12;
+Q3-b56 to Q3-b58 pre-flighted this session. Q3 2026: 319 ingested, 77 accepted (all parsed), 240
+rejected. Q4 2026: 24 accepted. Corpus 1,374 pages. Queue resolved (24 items, 3 page changes, one
+new BACKLOG item). Phonikud `interspeech-2026-0604` recorded as the Interspeech version of
+`2506.12311` (duplicate, rejected). **Next: pre-flight from `interspeech-2026-0894`**, then
+`-0919`, `-0930`, `-0942`, `-0998`, `-1069`, `-1086`, `-1224` (54 accepted records left on
+2026-09-27, then 23 on 2026-09-28 to 09-30). Standing block `q3_base_1207.md` (infra d093adb) plus
+the ISCA-only block (protocol section 4). EMNLP 2026 fetch still pending (`BACKLOG.md`).
+
 **2026-12-02: Q3 sweep batch Q3-b51 and #186-#189 of Q3-b52 done, 9 pages (#181-#189).** Stopped
 at 83% weekly usage. Q3 2026: 288 ingested, 109 accepted (all parsed). Q4 2026: 24 accepted.
 Corpus 1,343 pages. Queue resolved (4 items, 2 changes). **Next: #190 `2607.04195`** (noisy-environment
@@ -133,21 +142,13 @@ rejections at pre-flight are refilled from the next candidates so each batch sta
    agent's permission check can deny reading other pages (SyncLLM). Standing block:
    `cd_prompt_base.md` pattern (protocol section 4 block, callout limit, quoted type table, tagging
    rules, citation-discovery context with the infra commit).
-1. **Continue the sweep** from #190 `2607.04195` (Q3-b52), then the pre-flighted Q3-b53 to
-   Q3-b55 (2026-12-01; ISCA source-version block unless marked arXiv):
-   - Q3-b53: #191 `2607.04515` Efik TTS, #192 `2607.06986` MMGenre, #193 `2607.14310` Dialogs
-     (VITS2 proof of concept), #194 `2607.16657` HARP (9-page preprint: check for a dropped
-     appendix), #195 `2607.19033` PINT (user: accept at low).
-   - Q3-b54: #196 `2607.20951` Designed Vocalizations, #197 `2607.22304` (triage accept),
-     #198 `2607.22658` StanceBench (user: accept, LALM-judge benchmark on human speech), #199
-     `2607.26350` (triage accept), #200 `2608.00011` DLLM-TTS.
-   - Q3-b55: #201 `2608.00998`, #202 `2608.08362` CtrlSpeech, #203 `2609.33362` Script to Drama
-     (arXiv; `task: [TTS]`, not `SCA`), #204 `2609.33810` (arXiv; SLT 2026 pending-acceptance
-     sentence), #205 `2609.33899` NSV-Shift (arXiv technical report, small pilot).
-   - Reserves (ISCA-only, search arXiv for a twin first): `interspeech-2026-0048`, `-0131`,
-     `-0378`, `-0390`.
-   After these, pre-flight from the next 2026-09-27 records by canonical date. Pre-flight each new batch (duplicates against the whole
-   corpus, scope, venue claims, page-1 notices and running headers with `pypdfium2`).
+1. **Continue the sweep** with a pre-flight from `interspeech-2026-0894` (2026-09-27, ISCA-only
+   records; batch Q3-b59, paper #221 onwards). For each ISCA-only record search arXiv for a twin by
+   title (record it as `url_preprint` + `source_ids.arxiv`, card `[→ Preprint]`) and title-match the
+   whole corpus for an earlier arXiv page (Phonikud precedent: a duplicate of an ingested page is
+   recorded via a `docs/records/` peer-reviewed-version file, never re-ingested). Pre-flight each
+   batch (duplicates against the whole corpus, scope, venue claims, page-1 notices and running
+   headers with `pypdfium2`).
 2. **Peer-reviewed versions** (rule: `docs/schemas/metadata.md`, "Source Version at Ingest"):
    - The 65 arXiv-canonical Interspeech 2026 records are switched to ISCA and re-parsed: when the
      sweep reaches 2026-09-27, tell the agent the ISCA parse is primary and `preprint/` is context
@@ -1616,6 +1617,72 @@ Progress: corpus 1,343 pages; Q3 288 ingested, 109 accepted; Q4 24 accepted.
 
 **Queue (user, one at a time, 2026-12-02):** `2606.24648` keep `evaluation-metrics` (a benchmark of automatic judges checked against humans); `2606.25403` keep `multilingual-tts` (cross-lingual framing); `2607.00363` add `disentanglement` (explicit, ablated data-guidance mechanism; the rule's mechanism list is not closed); `2607.01965` add `evaluation-metrics` (overrides the human-judgment validation bar for this page). Both additions re-checked with `qc.py`.
 
+### Session 2026-12-07/12: #190, Q3-b53 to Q3-b55, pre-flight and ingest of Q3-b56 to Q3-b58 (31 pages)
+
+Ingested #190 `2607.04195` and the pre-flighted Q3-b53 to Q3-b55 (#191-#205), then pre-flighted 15
+more (#206-#220) and ingested them. QC and the PDF decimal check pass on all 31; IDs checked against
+the list. Paused once at 91% of the 5-hour window and resumed after the reset (queue taken meanwhile).
+The scratchpad was wiped twice mid-session; the standing block, `mk.py` and notes were rebuilt from
+the transcript (protocol section 8 note).
+
+**Pre-flight (Q3-b56 to Q3-b58):** all ISCA-only Interspeech 2026 records (2026-09-27), arXiv twins
+searched by title. Phonikud: `interspeech-2026-0604` is the Interspeech version of the ingested
+`2506.12311` (Q2 2025, date frozen): user approved recording it as a duplicate
+(`docs/records/2026-12-12-phonikud-peer-reviewed-version.yaml`, `migrate_peer_reviewed_versions.py`),
+the ISCA record rejected with `canonical_id`, the page gained the Interspeech venue, ISCA link and
+italic note. Three ISCA-only records have an arXiv twin, recorded as `url_preprint` and
+`source_ids.arxiv` (user approved): `-0709` (`2611.20822`), `-0803` (`2609.25411`), `-0843`
+(`2609.10025`); their cards carry `[→ Preprint]`. `-0709` also got `preprint_date`/`version_date`
+from the arXiv API (metadata health check).
+
+| # | Paper | Significance and concepts | QC notes |
+|---|---|---|---|
+| 190 | `2607.04195` FocalSE noisy-environment codec adaptation (Wuhan University) | low (architectural-novelty); `neural-codec` | Queue: `disentanglement` left out. |
+| 191 | `2607.04515` Efik TTS (Univ. of Cross River State / Calabar / ML Collective) | low (dataset, benchmark); `gan-vocoder`, `subjective-evaluation`, `fine-tuning` | Agent dropped `fine-tuning`; main session restored it. |
+| 192 | `2607.06986` MMGenre (Renmin / CMU) | moderate (evaluation, dataset); `singing`, `subjective-evaluation`, `evaluation-metrics` | |
+| 193 | `2607.14310` Dialogs Russian conversational corpus (Langswap) | low (dataset); `gan-vocoder`, `subjective-evaluation` | Queue: task `[TTS, SCA]` (SCA restored). |
+| 194 | `2607.16657` HARP (Georgia Tech / CUHK / Tencent Music) | moderate (architectural-novelty); `neural-codec`, `subjective-evaluation` | |
+| 195 | `2607.19033` PINT invariant tokenization (nyra health) | low (architectural-novelty); `self-supervised-speech`, `neural-codec`, `disentanglement` | Queue: authors reduced to Laurin Wagner per the ISCA proceedings (user checked), italic note; metadata left as fetched. |
+| 196 | `2607.20951` Designed Vocalizations (NC AI / Sogang) | low (dataset, evaluation); `voice-conversion`, `subjective-evaluation` | |
+| 197 | `2607.22304` voice-cloning paralinguistics (thymia / Edinburgh / Southampton) | moderate (benchmark); `zero-shot-tts` | task `[TTS, evaluation]`. |
+| 198 | `2607.22658` StanceBench (JHU / Amazon) | low (evaluation); `spoken-language-model`, `evaluation-metrics` | task `[evaluation]`. |
+| 199 | `2607.26350` training-language sensitivity of SSL tokenizers (AIST / CMU) | low (benchmark); `neural-codec`, `self-supervised-speech` | |
+| 200 | `2608.00011` DLLM-TTS (Smallest.ai) | low (architectural-novelty); `diffusion-tts`, `autoregressive-codec-tts`, `zero-shot-tts`, `subjective-evaluation` | Queue: level moderate -> low, Field Significance sentence added. |
+| 201 | `2608.00998` personalized emotional TTS (NAIST) | low (architectural-novelty); `emotion-synthesis`, `diffusion-tts`, `subjective-evaluation`, `self-supervised-speech` | |
+| 202 | `2608.08362` CtrlSpeech (UT Austin / Amazon) | low (architectural-novelty); 6 slugs incl. `flow-matching` | |
+| 203 | `2609.33362` Script to Drama (NWPU) | moderate (architectural-novelty, benchmark); 6 slugs incl. `fine-tuning` | Two paper inconsistencies verified in the PDF (57 vs 58 stories; a human-count row summing to 91). |
+| 204 | `2609.33810` speaking-rate activation steering (AGIGO / ETH / Sapienza / UZH) | moderate (architectural-novelty); `prosody-control`, `autoregressive-codec-tts`, `subjective-evaluation` | Agent caught my note error (VALL-E, not VALL-E 2). |
+| 205 | `2609.33899` NSV-Shift (UC San Diego) | low (evaluation); `spoken-language-model`, `speech-to-speech` | |
+| 206 | `interspeech-2026-0048` CFLOW-VC (Anhui) | low (architectural-novelty); 5 slugs incl. `disentanglement` | |
+| 207 | `interspeech-2026-0131` Yue Opera SVS benchmark (Xiamen / Alibaba) | low (dataset, benchmark); `singing`, `flow-matching`, `subjective-evaluation` | |
+| 208 | `interspeech-2026-0378` Phy-VC (Magdeburg / Birmingham) | moderate (architectural-novelty); `voice-conversion`, `self-supervised-speech`, `subjective-evaluation` | |
+| 209 | `interspeech-2026-0390` TOPI challenge (UTEP / BGU / Northeastern / CUHK-SZ) | moderate (evaluation, benchmark); `speech-to-speech`, `subjective-evaluation`, `evaluation-metrics` | |
+| 210 | `interspeech-2026-0409` face-based zero-shot TTS (Tianjin / Tianjin Univ. of Technology) | low (architectural-novelty); `zero-shot-tts`, `gan-vocoder`, `subjective-evaluation` | |
+| 211 | `interspeech-2026-0446` active sampling for pairwise listening tests (Edinburgh / NRC Canada) | moderate (evaluation); `subjective-evaluation` | |
+| 212 | `interspeech-2026-0449` TDScore (Le Mans) | moderate (evaluation); `evaluation-metrics`, `self-supervised-speech` | |
+| 213 | `interspeech-2026-0616` K-DIALECT (Sungkyunkwan / Jaume I) | low (architectural-novelty); `prosody-control`, `zero-shot-tts`, `subjective-evaluation` | Main session corrected a wrong "largest gains" sentence (G-SHAPE and MOD, not F-SCALAR). |
+| 214 | `interspeech-2026-0709` No-Shot TTS (KTH / UC Berkeley) | moderate (benchmark); `zero-shot-tts`, `subjective-evaluation`, `evaluation-metrics` | `[→ Preprint]` `2611.20822`. |
+| 215 | `interspeech-2026-0747` application context in evaluation (Bielefeld) | moderate (evaluation, benchmark); `subjective-evaluation` | A "reversed CrI" in my notes was a minus sign dropped by Docling (protocol note). |
+| 216 | `interspeech-2026-0796` low-latency VC expressivity (Aalborg / Khora & Heka VR / DTU) | low (architectural-novelty); 5 slugs incl. `streaming-tts` | Streaming VC carries `streaming-tts` (Zero-VC precedent). |
+| 217 | `interspeech-2026-0803` learnable CFG null embeddings (Cantina Labs) | moderate (architectural-novelty); 4 slugs | `[→ Preprint]` `2609.25411`. |
+| 218 | `interspeech-2026-0843` SCNet (Tencent / UESTC) | moderate (architectural-novelty); `gan-vocoder`, `subjective-evaluation` | `[→ Preprint]` `2609.10025`. |
+| 219 | `interspeech-2026-0878` personalized DAC compression (ETRI / UIUC) | low (architectural-novelty); `neural-codec`, `subjective-evaluation` | MUSHRA values are approximate figure readings, checked against the plot. |
+| 220 | `interspeech-2026-0887` Korean G2P precision (Hyundai Motor Group) | low (benchmark); `gan-vocoder` | Speedup stated as 4.7x, 8.7x and 8-fold in the paper (times give about 4.8x); text p = 0.960 vs figure 0.937; both stated. |
+
+Progress: corpus 1,374 pages; Q3 319 ingested, 77 accepted, 240 rejected; Q4 24 accepted.
+
+**Queue (user, one at a time, 2026-12-07 and 2026-12-12; 24 items, 3 page changes):** `2607.14310`
+task `[TTS, SCA]`; `2607.19033` one author per the ISCA proceedings; `2608.00011` level low. Kept as
+written: `2607.04195` no `disentanglement`; `2607.04515` `fine-tuning`; `2607.06986`
+`evaluation-metrics` and moderate; `2607.16657` moderate; `2607.19033` `disentanglement`;
+`2607.22304` task; `2607.22658` task, `evaluation-metrics`, low; `2608.00998` tags as is;
+`2608.08362` tags, low; `2609.33362` `fine-tuning` not `multilingual-tts`, moderate; `2609.33810` no
+`zero-shot-tts`; `-0048` `disentanglement`; `-0390` `evaluation-metrics`, moderate; `-0446`
+moderate; `-0449` `self-supervised-speech`; `-0616` no `disentanglement`; `-0709` both; `-0803`
+moderate; `-0843` moderate; `-0878` no `speaker-adaptation`; `-0887` `empirical-benchmark`. New
+P2 item "Text Front-End Concept" in `BACKLOG.md` (no G2P/front-end slug; `-0887` carries only
+`gan-vocoder`).
+
 ## Manual Verification Queue
 
 Papers where the ingest agent emitted `review_flags` in its INGEST_RESULT signal. Review these
@@ -1751,6 +1818,7 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2606.25403` | `multilingual-tts` with unstated test language (resolved 2026-12-02: user kept, cross-lingual framing) | Trained on five Indic languages plus English. |
 | `2607.00363` | `disentanglement` for an ablated data-augmentation mechanism (resolved 2026-12-02: user added) | Data-guidance against timbre leakage, Table 1. |
 | `2607.01965` | `related_concepts` empty (resolved 2026-12-02: user added `evaluation-metrics`) | Phonological audit calibrated on human productions. |
+| `2607.04195` .. `interspeech-2026-0887` | 24 flags, session 2026-12-07/12 | All resolved 2026-12-07 and 2026-12-12 (user, one at a time); see that session log entry. 3 page changes (`2607.14310` task, `2607.19033` author, `2608.00011` level) plus the text front-end BACKLOG item. |
 
 ---
 

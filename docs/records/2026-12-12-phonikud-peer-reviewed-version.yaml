@@ -1,0 +1,6 @@
+schema_version: 1
+scope: Phonikud, ingested arXiv page (in top-level claim YAMLs, so its date is frozen) with a later, retitled Interspeech 2026 version found at Q3 sweep pre-flight
+verification_rule: identical 4-author list (Kolani, Melichov, Calev, Alper); arXiv v4 of 2506.12311 carries the Interspeech title; same G2P system, ILSpeech corpus and benchmark
+entries:
+  - {id: "2506.12311", venue: Interspeech, venue_type: conference, conference_date: "2026-09-27", url: "https://www.isca-archive.org/interspeech_2026/kolani26_interspeech.html", verified_by: 'ISCA record interspeech-2026-0604 "Phonikud: Overcoming Phonetic Underspecification for Hebrew Text-To-Speech" (user-confirmed 2026-12-12)'}
+deferred: []

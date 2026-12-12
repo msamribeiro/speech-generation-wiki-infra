@@ -194,3 +194,15 @@ vocabulary design decision (docs/schemas/vocabulary.md) before any filter/ingest
       currently carry only `evaluation-metrics` or speech-LM slugs
 - [ ] Re-review papers previously rejected/flagged under the FAMA/MLC-SLM pattern once the vocabulary exists, to see
       which would now qualify on their own merits (not retroactively, just going forward)
+
+## Text Front-End Concept [P2 · deferred]
+
+The vocabulary has no concept for the TTS text front end (grapheme-to-phoneme conversion, text normalization,
+homograph and polyphone disambiguation). Pages whose subject is the front end carry only incidental slugs: the Korean
+G2P engine `interspeech-2026-0887` (user, 2026-12-12) is tagged only `gan-vocoder`, from its VITS testbed. About 81
+paper pages mention G2P or grapheme-to-phoneme, mostly in passing; the number genuinely about the front end is unknown.
+
+- [ ] Count the pages whose main contribution is a front-end component (G2P, normalization, polyphone/homograph
+      disambiguation, pronunciation lexicons), starting with `interspeech-2026-0887`
+- [ ] If there are enough, add a slug (e.g. `text-frontend`) to docs/schemas/vocabulary.md with a scope note, seed a
+      concept stub, and tag those pages via review

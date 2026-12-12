@@ -1,3 +1,8 @@
+## 2026-12-12
+
+- review | 2506.12311 Phonikud | peer-reviewed version linked: Interspeech 2026 (interspeech-2026-0604 marked duplicate, rejected); date frozen (claim YAMLs) | overrides docs/records/2026-12-12-phonikud-peer-reviewed-version.yaml
+- review | interspeech-2026-0709, -0803, -0843 | url_preprint set to arXiv twins 2611.20822, 2609.25411, 2609.10025 (Q3 pre-flight)
+
 ## 2026-12-01
 
 - review | re-dated, Q3 -> Q4 | 2609.33742 (DuraS2ST, EMNLP 2026 main, ACL Anthology 2026.emnlp-main.1525) 2026-09-27 -> 2026-10-24 | 1 paper | switched to the proceedings PDF at Q3 pre-flight (`use_peer_reviewed.py`; re-parse deferred to the Q4 sweep, preprint parse kept as context) | identity verified: title and 10/10 authors via the anthology BibTeX, EMNLP 2026 proceedings line on page 1 (October 24-29, 2026)

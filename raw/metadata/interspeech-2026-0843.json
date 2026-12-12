@@ -19,7 +19,7 @@
   "published_date": "2026-09-27",
   "preprint_date": "2026-09-09",
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-12",
   "url": "https://www.isca-archive.org/interspeech_2026/xu26e_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/xu26e_interspeech.pdf",
   "pdf_path": "raw/papers/interspeech-2026-0843.pdf",
@@ -30,12 +30,25 @@
   ],
   "relevance_score": 0.85,
   "relevance_note": "SCNet, a GAN vocoder with subband condition network and magnitude-aware phase loss; vocoder method for speech synthesis.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "arxiv_version": 1,
   "version_date": "2026-09-09",
-  "version_estimated": false
+  "version_estimated": false,
+  "url_preprint": "https://arxiv.org/abs/2609.10025",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-12",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "d093adb"
+    }
+  ]
 }

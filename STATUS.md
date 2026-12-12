@@ -1,6 +1,6 @@
 # Project Status
 
-Last updated: 2026-12-02
+Last updated: 2026-12-12
 
 The Q3 and Q4 2025 content cycles are complete through quarterly reporting. Q1 2026 integration
 is closed, and its snapshot and report are published. Q2 2026 ingestion is complete
@@ -37,8 +37,10 @@ has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canon
    Q4; batches Q3-b36 to Q3-b39 on 2026-11-29: 20 more pages; batches Q3-b40 to Q3-b45 on 2026-11-30:
    30 more pages, incl. the first 18 ISCA-version Interspeech 2026 pages; batches Q3-b46 to Q3-b50 on
    2026-11-30/12-01: 25 more ISCA-version pages; batch Q3-b51 and #186-#189 of Q3-b52 on 2026-12-02:
-   9 more pages; DuraS2ST `2609.33742` re-dated to Q4 (EMNLP 2026); 109 Q3 records remain, next
-   paper #190 `2607.04195`, Q3-b53 to Q3-b55 already pre-flighted; batch labels are `Q3-b{n}`). StellarTTS `2607.19859` was ingested on 2026-11-15 as a Q4 2025 page (ASRU
+   9 more pages; DuraS2ST `2609.33742` re-dated to Q4 (EMNLP 2026); #190 and batches Q3-b53 to
+   Q3-b58 on 2026-12-07/12: 31 more pages, Phonikud `interspeech-2026-0604` recorded as the
+   Interspeech version of `2506.12311`; 77 Q3 records remain, next pre-flight from
+   `interspeech-2026-0894` (paper #221, batch Q3-b59); batch labels are `Q3-b{n}`). StellarTTS `2607.19859` was ingested on 2026-11-15 as a Q4 2025 page (ASRU
    2025) and waits for the catch-up Q4 integration in `BACKLOG.md`; three ACM MM 2026 papers moved
    to Q4 2026 and `2607.12725` was rejected (no speech). Procedure: `docs/ingest-protocol.md`.
 5. Ingest the 2025Q3–2026Q2 citation-discovery papers, one stream per session alternating with

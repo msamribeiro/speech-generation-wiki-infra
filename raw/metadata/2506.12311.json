@@ -1,7 +1,9 @@
 {
   "id": "2506.12311",
   "source_ids": {
-    "arxiv": "2506.12311"
+    "arxiv": "2506.12311",
+    "isca": "kolani26_interspeech",
+    "doi": "10.21437/Interspeech.2026-604"
   },
   "title": "Phonikud: Hebrew Grapheme-to-Phoneme Conversion for Real-Time Text-to-Speech",
   "authors": [
@@ -42,5 +44,9 @@
       "model": "claude-sonnet-5",
       "commit": "386bc97"
     }
-  ]
+  ],
+  "conference_date": "2026-09-27",
+  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/kolani26_interspeech.html",
+  "peer_reviewed_venue": "Interspeech",
+  "peer_reviewed_venue_type": "conference"
 }
