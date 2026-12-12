@@ -62,7 +62,8 @@ new BACKLOG item). Phonikud `interspeech-2026-0604` recorded as the Interspeech 
 `2506.12311` (duplicate, rejected). **Next: pre-flight from `interspeech-2026-0894`**, then
 `-0919`, `-0930`, `-0942`, `-0998`, `-1069`, `-1086`, `-1224` (54 accepted records left on
 2026-09-27, then 23 on 2026-09-28 to 09-30). Standing block `q3_base_1207.md` (infra d093adb) plus
-the ISCA-only block (protocol section 4). EMNLP 2026 fetch still pending (`BACKLOG.md`).
+the ISCA-only block (protocol section 4). EMNLP 2026 fetch still pending (`BACKLOG.md`). Site
+bumped to content `c5a7160` at session close (site `79299b3`).
 
 **2026-12-02: Q3 sweep batch Q3-b51 and #186-#189 of Q3-b52 done, 9 pages (#181-#189).** Stopped
 at 83% weekly usage. Q3 2026: 288 ingested, 109 accepted (all parsed). Q4 2026: 24 accepted.
