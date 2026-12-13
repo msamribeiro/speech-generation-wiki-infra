@@ -65,7 +65,8 @@ its concept membership is a BACKLOG item for integration. **Next: pre-flight fro
 (19 ISCA-only records left on 2026-09-27, then 23 arXiv records on 2026-09-28 to 09-30). At IN-F5
 `interspeech-2026-3366`, check whether arXiv 2505.20693 "Phir Hera Fairy" (same authors, retitled, not
 in the corpus) is its preprint. Standing block `q3_base_1212.md` (infra 38f08da) plus the ISCA-only
-block. EMNLP 2026 fetch still pending (`BACKLOG.md`).
+block. EMNLP 2026 fetch still pending (`BACKLOG.md`). Site bumped to content `25b7711` at session
+close (site `d6e4033`).
 
 **2026-12-12: #190 and Q3-b53 to Q3-b58 done, 31 pages (#190-#220),** over 2026-12-07 and 2026-12-12;
 Q3-b56 to Q3-b58 pre-flighted this session. Q3 2026: 319 ingested, 77 accepted (all parsed), 240
