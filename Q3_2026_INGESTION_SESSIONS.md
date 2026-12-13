@@ -55,6 +55,18 @@ replaced the fetch-time version date.
 
 ## Next Session — Resume Here
 
+**2026-12-13: Q3-b59 to Q3-b65 done, 35 pages (#221-#255),** over 2026-12-12 and 2026-12-13, all
+pre-flighted this session (25 + 10). Q3 2026: 354 ingested, 42 accepted (all parsed), 240 rejected.
+Q4 2026: 24 accepted. Corpus 1,409 pages. Queue resolved (17 items, 11 changes); new user principle:
+an empty `related_concepts` signals a tag-inventory gap, so tag the closest concept (protocol section 6;
+P2 "Tag Schema Audit" in `BACKLOG.md`). MaskGCT `2409.00750` architecture corrected to `diffusion`;
+its concept membership is a BACKLOG item for integration. **Next: pre-flight from
+`interspeech-2026-2447`** (DiaMoE-TTS), then `-2481`, `-2584`, `-2658`, `-2730`, `-2749`, `-2764`, `-2784`
+(19 ISCA-only records left on 2026-09-27, then 23 arXiv records on 2026-09-28 to 09-30). At IN-F5
+`interspeech-2026-3366`, check whether arXiv 2505.20693 "Phir Hera Fairy" (same authors, retitled, not
+in the corpus) is its preprint. Standing block `q3_base_1212.md` (infra 38f08da) plus the ISCA-only
+block. EMNLP 2026 fetch still pending (`BACKLOG.md`).
+
 **2026-12-12: #190 and Q3-b53 to Q3-b58 done, 31 pages (#190-#220),** over 2026-12-07 and 2026-12-12;
 Q3-b56 to Q3-b58 pre-flighted this session. Q3 2026: 319 ingested, 77 accepted (all parsed), 240
 rejected. Q4 2026: 24 accepted. Corpus 1,374 pages. Queue resolved (24 items, 3 page changes, one
@@ -1684,6 +1696,63 @@ moderate; `-0843` moderate; `-0878` no `speaker-adaptation`; `-0887` `empirical-
 P2 item "Text Front-End Concept" in `BACKLOG.md` (no G2P/front-end slug; `-0887` carries only
 `gan-vocoder`).
 
+### Session 2026-12-12 (second part): pre-flight of Q3-b59 to Q3-b63, ingest of Q3-b59 to Q3-b63, pre-flight and ingest of Q3-b64/b65 (35 pages)
+
+Pre-flighted 25 ISCA-only Interspeech 2026 records (#221-#245, user-confirmed list): corpus title
+and author screen (no later-version duplicates), arXiv twin search by exact title, then by title
+words and first-author surname for the 15 without a hit. 10 twins found and recorded as
+`url_preprint` (+ `source_ids.arxiv`, `preprint_date`, `version_date` for the 5 new ones):
+`-0894` `2611.40840`, `-0942` `2407.04291` (v1 2024-07-05, v4 2026-08-28), `-1086` `2509.13049`,
+`-1338` `2610.15453`, `-1613` `2610.12958`; and `-0919`, `-0930`, `-1227`, `-1407`, `-1596` linked to
+their already rejected arXiv duplicates. Scope: `-0894` listener study of TTS output (precedent),
+`-1479` accepted in triage (2026-11-01). Standing block `q3_base_1212.md` (infra 38f08da). Usage
+checked between papers (user): 52% -> 82% of the 5-hour window over the pre-flight and Q3-b59, 88% after #226.
+
+| # | Paper | Significance and concepts | QC notes |
+|---|---|---|---|
+| 221 | `interspeech-2026-0894` listenability across text registers (QUT / Univ. Grenoble Alpes) | low (benchmark); `subjective-evaluation` | Docling table numbers shifted by one; WStE missing from the §3.3 list in the PDF itself. Queue: two limitations are the agent's own reading (stimulus length, recall ceiling). |
+| 222 | `interspeech-2026-0919` direction-following TTS (NTT) | moderate (architectural-novelty); `instruction-conditioned-tts`, `flow-matching`, `transformer-enc-dec-tts`, `subjective-evaluation` | Claims per speaker group (Full ties Recorded on seen, trails on unseen). |
+| 223 | `interspeech-2026-0930` Poly-InstructTTS (ZuoYeBang) | moderate (architectural-novelty, evaluation); 6 slugs incl. `flow-matching`, `speaker-adaptation` | Not best overall: top on base RP and I-MOS only. Paper's baseline citation numbers mismatch (PromptTTS [14] is PromptTTS 2), noted on the page. |
+| 224 | `interspeech-2026-0942` sub-center speaker embeddings (JHU / UT Dallas / CMU) | moderate (architectural-novelty); `voice-conversion`, `gan-vocoder`, `subjective-evaluation` | Page task `[VC]` (metadata `[TTS]` left as fetched). Text's "second-best on VoxCeleb1-E" is third in Table 1, both stated. ABX values checked against Figure 2. |
+| 225 | `interspeech-2026-0998` PolyBench (Samsung) | moderate (evaluation, benchmark); `evaluation-metrics` | Table 2 rebuilt from the PDF (Docling merged two columns). Paper's 23.3% DictWords gap matches no best-worst LLM-TTS pair (22.53 from cells), stated neutrally. |
+| 226 | `interspeech-2026-1069` ElasticDLM (Tsinghua SIGS / Ant Group) | moderate (architectural-novelty); `diffusion-tts`, `zero-shot-tts`, `multilingual-tts`, `subjective-evaluation` | Authors' "best N-MOS on both sets" holds for English only (zh 4.20 < MaskGCT-GT 4.23), stated per set. Agent notes the MaskGCT page `2409.00750` carries `autoregressive-LM` for a masked generative model (not changed). |
+| 227 | `interspeech-2026-1086` Spiking Vocos (Xi'an Jiaotong / IOA CAS) | moderate (architectural-novelty); `gan-vocoder`, `subjective-evaluation` | Energy is a theoretical 45 nm estimate (warning callout). Metadata author "Xingyu Yang" vs PDF/arXiv "Xinyu Yang": page uses the PDF, metadata left as fetched. |
+| 228 | `interspeech-2026-1224` PIRA tonal codec adapter (National Tsing Hua) | moderate (architectural-novelty); `neural-codec` | Tables 1-2 rebuilt from the PDF; F0 side information has no bitrate-matched baseline (warning callout). |
+| 229 | `interspeech-2026-1227` instruction-supervision drift (BUPT / Li Auto) | moderate (engineering-integration); `instruction-conditioned-tts`, `fine-tuning`, `prosody-control`, `subjective-evaluation` | Agent wrongly called `fine-tuning` an invalid slug and dropped it; main session restored it (protocol note). Paper's "monotonic" drift-accuracy link is not monotonic in its own numbers, stated neutrally. |
+| 230 | `interspeech-2026-1242` TC-DBI (Tsinghua SIGS / Ant Group) | moderate (architectural-novelty); `flow-matching`, `zero-shot-tts`, `multilingual-tts`, `subjective-evaluation` | Review flag: level low vs moderate. WER gains 0.06 / 0.12 points; zh N-MOS within CI. |
+| 231 | `interspeech-2026-1338` BridgeCodec (Tsinghua SIGS / Huawei) | low (architectural-novelty); `neural-codec`, `subjective-evaluation` | "Universal interoperability" untested: one self-trained AudioCraft pair with the same latent size and frame rate (warning callout). WER above both endpoints. |
+| 232 | `interspeech-2026-1407` VAD-conditioned dubbing TTS (AppTek) | moderate (architectural-novelty); `flow-matching`, `prosody-control`, `subjective-evaluation` | English output only: no `multilingual-tts`; no SIM: no `zero-shot-tts`. Table 2 caption (40 ratings) vs Figure 5 caption (3,840 ratings) both stated. WER 8.5 -> 13.9 given without "slight". |
+| 233 | `interspeech-2026-1443` te reo Māori TTS process (Te Hiku Media) | low (conceptual); none | Zero-metric paper: user decided to ingest at low (2026-12-13). Review flag: empty `related_concepts`. |
+| 234 | `interspeech-2026-1479` racial identity in TTS voices (UC San Diego / UC Berkeley) | low (benchmark); `subjective-evaluation` | Accepted in triage (2026-11-01). Classifier chance level not reported, stated. |
+| 235 | `interspeech-2026-1513` OTAFlow (Zhejiang) | moderate (architectural-novelty); `instruction-conditioned-tts`, `flow-matching`, `emotion-synthesis`, `subjective-evaluation` | Best on style metrics only; in-domain model vs general pretrained baselines; listener count not reported. |
+| 236 | `interspeech-2026-1521` emotional-TTS listener-rating dataset (NICT / A*STAR / Nagoya) | moderate (dataset, evaluation); `subjective-evaluation`, `emotion-synthesis` | Review flag: `evaluation-metrics` left out (existing predictors tested zero-shot). Dataset announced without a link (warning callout). |
+| 237 | `interspeech-2026-1531` SaVE-Beam (HIT / Tsinghua / Zhejiang) | moderate (architectural-novelty); `autoregressive-codec-tts`, `zero-shot-tts`, `multilingual-tts`, `subjective-evaluation` | Authors' 3.9x-5.1x speedup vs cells 3.9x-5.2x, both stated; "w/o HRC" ablation row has no values. |
+| 238 | `interspeech-2026-1579` vowel-space metrics (Auckland) | low (evaluation); `evaluation-metrics`, `subjective-evaluation` | Main session corrected a wrong "lowest MAS after step 0" sentence (step 1,000 is lower) flagged by the agent itself. Correlations over 8 checkpoints per accent. |
+| 239 | `interspeech-2026-1596` MeanVoiceFlow2 (NTT) | moderate (architectural-novelty); `voice-conversion`, `flow-matching`, `subjective-evaluation` | Table 4 rebuilt from the PDF. Review flag: `disentanglement` left out. Agent ran about 66 minutes. |
+| 240 | `interspeech-2026-1613` Emo-BPO (William & Mary / Emory / George Mason) | low (architectural-novelty); `emotion-synthesis`, `diffusion-tts`, `subjective-evaluation` | CosyVoice 2 has the lower WER (3.77 vs 3.84), stated. AB-test values checked against Figure 2. Review flag: `rlhf-speech` left out (no reward model). |
+| 241 | `interspeech-2026-1777` Spashta Audio-Bench (IIT Jodhpur / EkStep) | low (benchmark); none | Tables rebuilt from the PDF; predicted MOS only, no listeners (warning callout). Two text-vs-table gaps stated as cell facts (Telugu 41.09 vs "no Dravidian language below 45%"; Kokoro FAD 21.19 cited as a positive example). Review flag: empty `related_concepts`. |
+| 242 | `interspeech-2026-1798` EO-LoRA + Flow-DGPO (SJTU / Ping An) | moderate (architectural-novelty); 6 slugs incl. `fine-tuning`, `rlhf-speech` | EmoCtrl-TTS rows copied from its paper (~87k h vs 50 h, warning callout); Flow-DGPO MOS gains within CIs. |
+| 243 | `interspeech-2026-1881` ChatScorer + Rank3DPO (Tianjin / Banma) | moderate (architectural-novelty, evaluation); `rlhf-speech`, `autoregressive-codec-tts`, `evaluation-metrics`, `subjective-evaluation` | BadRate partly circular (ChatScorer is also the reward; warning callout). Table 1 vs 2 cell mismatches (DPO CER 1.21 vs 1.28; GRPO BadRate 10.47 vs 10.83) stated. Agent's `autoregressive-codec-tts` doubt resolved by the main session (CosyVoice 2's page carries it). |
+| 244 | `interspeech-2026-1882` nasal electrolarynx ELVC (Academia Sinica / NTU / NCU / NCKU Hospital) | low (benchmark, engineering); `voice-conversion`, `self-supervised-speech`, `subjective-evaluation` | Tables rebuilt; Figure 4 A/B values checked against the image. Uncited related page `2606.01905` linked as such. |
+| 245 | `interspeech-2026-1942` one-shot personalized ELVC (Academia Sinica / NCKU Hospital) | low (benchmark, engineering); `voice-conversion`, `fine-tuning`, `subjective-evaluation` | Feature cascade helps Seed-VC only (stated). Same-group page `-1882` linked as uncited companion. |
+| 246 | `interspeech-2026-2018` CraftTTS (BUPT / Hello Group) | moderate (architectural-novelty); 6 slugs incl. `prosody-control`, `rlhf-speech` | CER rises 6.36 -> 7.01% (paper says "slightly lower"), stated correctly; STMOS best is +SFT. Agent: level could be low (only baseline is its backbone). Agent ran ~80 min. |
+| 247 | `interspeech-2026-2050` Indic speaker adaptation (IIT Mandi / Madras / Kharagpur) | low (engineering-integration); `speaker-adaptation`, `multilingual-tts`, `transformer-enc-dec-tts`, `subjective-evaluation` | Kharagpur added to the org (page 1). IN-F5 `-3366` kept as ID only (accepted, no page). Several text-vs-table gaps stated (Marathi SECS, 53x vs 12-36x, 21.8% vs ~21.5%). |
+| 248 | `interspeech-2026-2055` SALT Korean allophone tokens (CBS / Sogang) | low (engineering-integration); `fine-tuning`, `subjective-evaluation` | SALT-N CER (3.30) below the recordings' (3.88), stated. Review flag: type fit for a text-front-end representation (no front-end slug, BACKLOG P2). |
+| 249 | `interspeech-2026-2090` MinFlow-SVC (Xinjiang) | moderate (architectural-novelty); 6 slugs incl. `singing`, `disentanglement` | Test set is OpenSinger zero-shot, SMOS 4-point (agent corrected my notes). Main session corrected a CI sentence (SMOS intervals do overlap). |
+| 250 | `interspeech-2026-2150` one-to-many EL2NL VC (RIKEN / Osaka / ATR / NII) | low (engineering-integration); `voice-conversion`, `gan-vocoder`, `subjective-evaluation` | Not the same group as `-1882`/`-1942` (my pre-flight note was wrong); linked as uncited related work. Same 100 EL utterances used for fine-tuning and test, no held-out split stated. |
+| 251 | `interspeech-2026-2165` AudioNoisePrints (NRC Canada / UBC) | moderate (engineering-integration, benchmark); `flow-matching`, `diffusion-tts` | Echo defeats it (0.50 vs AudioSeal 1.0); no quality metric reported; Figure 2/3 readings checked against the images. Review flag: level low vs moderate. |
+| 252 | `interspeech-2026-2284` emphasis control for F5-TTS (Tsinghua SIGS / StepFun) | moderate (architectural-novelty); `prosody-control`, `rlhf-speech`, `fine-tuning`, `flow-matching`, `subjective-evaluation` | WPT prominence is the DPO ranking signal, the GRPO reward and the headline metric (warning callout). Subjective test vs CosyVoice only. |
+| 253 | `interspeech-2026-2304` Tangkhul and Maring TTS (NIT Manipur) | low (dataset, benchmark); `transformer-enc-dec-tts`, `gan-vocoder`, `subjective-evaluation` | One female speaker per language; rater count and dataset release not stated (warning callout); StyleMelGAN description attributed to the paper. |
+| 254 | `interspeech-2026-2384` ARTIST Indic-to-English S2ST (IIIT-Delhi) | moderate (architectural-novelty); `speech-to-speech` | Task [TTS] per the direct-S2ST precedent (metadata [SCA]; corpus split between TTS and SCA for S2ST). No speech-quality evaluation and scoring method unspecified (warning callout). Hindi hours 314 vs 355.69, Gujarati COMET exception stated. |
+| 255 | `interspeech-2026-2412` dual-model preference optimization + CFG (Ping An / SJTU) | moderate (architectural-novelty); `rlhf-speech`, `flow-matching`, `zero-shot-tts`, `multilingual-tts`, `subjective-evaluation` | Dual-model effect confounded with the improved CFG (warning callout); Table 2 WER 2.86 vs Table 1 2.87 stated. |
+
+**Pre-flight Q3-b64/b65 (#246-#255, user-confirmed 2026-12-13):** no corpus duplicates (title look-alikes `2609.27599` EmphTTS and `2504.02407` F5R-TTS are different papers); one arXiv twin, `-2165` -> its rejected duplicate `2608.22186` (url_preprint set); all in scope (`-2165` watermarking, `-2384` S2ST). Note for later: IN-F5 `interspeech-2026-3366` is likely the retitled Interspeech version of arXiv 2505.20693 "Phir Hera Fairy" (same authors; not in the corpus): verify at its pre-flight.
+
+Progress: corpus 1,409 pages; Q3 354 ingested, 42 accepted, 240 rejected. #253-#255 after the third reset (10% -> 25%); all 35 pre-flighted papers ingested.
+
+**Queue (user, one at a time, 2026-12-13; 17 items: 8 flags + 9 softer calls, 11 changes):** `-1443` +`fine-tuning` (user principle: an empty concept list signals a gap in the tag inventory, so tag the closest concept rather than leave it empty); `-1521` +`evaluation-metrics`; `-1613` +`rlhf-speech`; `-1777` +`multilingual-tts` (benchmark of others' TTS across languages, rule bent for the empty-list principle); `-0919` -`transformer-enc-dec-tts` and `-0930` -`flow-matching` (frozen backbone reused from another paper earns no concept tag); `-2018` level moderate -> low; `-0894` speculative ceiling-effect limitation removed (length one kept); `-0998` release note added (Code ✓ kept); MaskGCT `2409.00750` architecture -> `diffusion` (page + index; concept membership to integration, BACKLOG); `-1086` metadata author "Xinyu Yang" per the paper (pipeline log). Kept as written: `-1242` moderate, `-1596` no `disentanglement`, `-2055` engineering-integration, `-2165` moderate, `-0942` `gan-vocoder` and task VC, `-2150` `gan-vocoder` (authors' own VITS-type model). Usage 88% of the 5-hour
+window after #226; #227-#239 continued on 2026-12-13 after the reset (5% -> 87%, #240 run one at a time with a limit check, user); #241-#245 after the second reset (9% -> 33%). All 25 pre-flighted papers ingested. Ingest and metadata health checks pass (`--wiki-dir` the content worktree). Seven `review_flags` (#230, #233, #236, #239, #240, #241; #243 resolved by the main session; queue).
+
 ## Manual Verification Queue
 
 Papers where the ingest agent emitted `review_flags` in its INGEST_RESULT signal. Review these
@@ -1820,6 +1889,15 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2607.00363` | `disentanglement` for an ablated data-augmentation mechanism (resolved 2026-12-02: user added) | Data-guidance against timbre leakage, Table 1. |
 | `2607.01965` | `related_concepts` empty (resolved 2026-12-02: user added `evaluation-metrics`) | Phonological audit calibrated on human productions. |
 | `2607.04195` .. `interspeech-2026-0887` | 24 flags, session 2026-12-07/12 | All resolved 2026-12-07 and 2026-12-12 (user, one at a time); see that session log entry. 3 page changes (`2607.14310` task, `2607.19033` author, `2608.00011` level) plus the text front-end BACKLOG item. |
+| `interspeech-2026-1242` | `field_significance` low vs moderate | TC-DBI: small WER gains on one reproduced backbone; transferability of the training-free confidence signal not shown. Agent chose moderate. |
+| `interspeech-2026-1443` | `related_concepts` empty | Zero-metric process paper (user: ingest at low); no slug earned (precedent `2026.iwslt-1.12`). |
+| `interspeech-2026-1521` | `evaluation-metrics` omitted | Existing predictors (UTMOS, emotion2vec, Gemini judge) tested zero-shot against the new ratings; no new metric. |
+| `interspeech-2026-1596` | `disentanglement` omitted | CondAug is an ablated mechanism framed as improving disentanglement, but the evidence is only small CER/SECS changes. |
+| `interspeech-2026-1613` | `rlhf-speech` omitted | Framed as preference optimization against Emo-DPO/EMORL/EASPO, but trained only with conditional denoising losses on reordered same-text pairs. |
+| `interspeech-2026-1777` | `related_concepts` empty | Benchmark of public checkpoints with predicted MOS only; no slug earned (precedent `2026.iwslt-1.12`). |
+| `interspeech-2026-2055` | `field_significance` type | Rule-based input representation on an unchanged backbone fits neither architectural-novelty nor engineering-integration cleanly; no text-front-end slug. |
+| `interspeech-2026-2165` | `field_significance` low vs moderate | First noise-correlation watermark for TTS, but evidence is two small tables plus plot readings and no quality metric. |
+| `interspeech-2026-1242` .. `interspeech-2026-2165` | 8 flags, session 2026-12-12/13 | All resolved 2026-12-13 (user, one at a time) with 9 softer calls; see that session log entry. 11 changes. |
 
 ---
 

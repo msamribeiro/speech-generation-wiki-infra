@@ -438,6 +438,18 @@ intentional. Checks the health check does not (fully) cover:
   dialogue system that the paper never touches does not earn its slug (user, 2026-10-25,
   Sympatheia `2606.00851`: GLM-4-Voice's flow-matching decoder, no `flow-matching`); it can stay
   in `architecture`.
+  A frozen backbone reused unchanged from another published system, under a contribution that
+  sits elsewhere (a style refiner, an input pathway), does not earn its slug either, even when it
+  produces every output (user, 2026-12-13: direction-following TTS `interspeech-2026-0919` without
+  `transformer-enc-dec-tts`; Poly-InstructTTS `interspeech-2026-0930` without `flow-matching`, CosyVoice 3
+  FM reused); a component the authors trained themselves keeps it (`interspeech-2026-2150`, own
+  VITS-type QuickVC, `gan-vocoder`).
+- Empty `related_concepts` (user, 2026-12-13): an empty list signals a gap in the tag inventory, not
+  a page without a concept. Tag the closest existing slug instead, and say in the Wiki Connections
+  bullet what the page contributes to it (`interspeech-2026-1443` +`fine-tuning`, zero-metric process
+  paper; `interspeech-2026-1777` +`multilingual-tts`, benchmark of public checkpoints across languages).
+  Gaps are collected in the P2 "Tag Schema Audit" item in `BACKLOG.md`. `fine-tuning` is a valid slug
+  (vocabulary "Training Paradigm", concept page exists); agents have called it invalid (2026-12-13).
 - VITS is tagged `architecture: [VAE, GAN]` with `gan-vocoder` in `related_concepts` when the
   paper trains or fine-tunes it (user, 2026-10-22; older VITS pages are not backfilled).
   Normalizing-flow acoustic models such as Glow-TTS have no architecture term; leave them untagged.
@@ -694,6 +706,9 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Same-name dataset, different paper | A dataset cited through a different paper from the corpus page of that name (ESD: EmoInstruct-TTS `2606.20650` cites the ICASSP 2021 VC paper, the corpus page `2105.14762` is the Speech Communication paper; 2026-12-01. 2026-12-02: corpus "MELD" `2605.29859` is a mel-spectrogram speech LM, not the MELD emotion dataset; `icassp-2010-stoi` is not the TASLP 2011 STOI paper most papers cite; `icassp-2001-pesq` is not the ITU-T P.862 standard) | Step 6 (match the reference title, not the dataset name) |
 | Docling drops a minus sign | A negative credible-interval bound parsed without its sign looked like a "reversed CrI" in the main-session notes (2026-12-12, `interspeech-2026-0747`); the agent checked the PDF | Step 4 prompt (check signs in the PDF before calling an interval inconsistent), step 6 |
 | Paper states a figure inconsistently | One quantity given three ways across sections (speedup 4.7x, 8.7x, 8-fold; text p = 0.960 vs figure 0.937, `interspeech-2026-0887`, 2026-12-12) | Step 6: report the measured cells, state the inconsistency neutrally |
+| Agent misstates an interval overlap or ranking on its own page | "only just fail to overlap" for SMOS intervals that do overlap (MinFlow-SVC `interspeech-2026-2090`); "lowest MAS after step 0" where step 1,000 is lower (`interspeech-2026-1579`; the agent caught it in its report); 2026-12-13 | Step 6: recompute every interval and ranking sentence from the cells, even when the superlative list looks consistent |
+| Pre-flight note wrong about the group or test set | "same group" for an unrelated lab (`interspeech-2026-2150` RIKEN vs the Taiwanese ELVC papers); M4Singer named as the test set when evaluation is OpenSinger zero-shot (`interspeech-2026-2090`); 2026-12-13 | Check affiliations and §Experiments before writing group or test-set claims into notes; agents verify against the PDF |
+| Long agent runs eat the usage window | single agents ran 60-80 minutes (`interspeech-2026-1596`, `-2018`) and took 15-16 points of the 5-hour window each, against about 4-5 for a normal paper (2026-12-13) | Check `check_limits.py` after every paper (user); leave headroom for one long run |
 
 ## Known discrepancies to resolve
 

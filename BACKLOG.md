@@ -33,6 +33,16 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
 - [ ] **Q2 2026 integration** — Reuse the existing integration worktrees, complete canonical-date preflight,
   and freeze the membership manifest before Phase 1.
   See [the Q2 integration session record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
+- [ ] **Review MaskGCT's concept membership (integration; found 2026-12-13)** — MaskGCT
+  `2409.00750` is fully non-autoregressive (masked generative transformers), but its page carried
+  `architecture: [autoregressive-LM]` and still lists `autoregressive-codec-tts` in
+  `related_concepts`; its evidence sits in `_claims/autoregressive-codec-tts.yaml` (also
+  emotion-synthesis and multilingual-tts). On 2026-12-13 (user) the page architecture and its
+  `papers/index.md` row were corrected to `diffusion` (as for ElasticDLM `interspeech-2026-1069`
+  and LLaDA-TTS `2603.26364`); the concept tags and claim YAMLs were left alone. At the next
+  integration pass, decide whether MaskGCT's claims belong under autoregressive-codec-tts (they may
+  serve there only as a non-autoregressive contrast) or under diffusion-tts, then align the page's
+  `related_concepts`.
 - [ ] **Merge the duplicate speech-LM survey evidence (integration)** — "Recent Advances in Speech
   Language Models: A Survey" (Cui et al.) had two pages; on 2026-11-29 (user) the arXiv page
   `2410.03751` was removed and the ACL page `2025.acl-long.682` kept as canonical. `2410.03751`
@@ -194,6 +204,30 @@ vocabulary design decision (docs/schemas/vocabulary.md) before any filter/ingest
       currently carry only `evaluation-metrics` or speech-LM slugs
 - [ ] Re-review papers previously rejected/flagged under the FAMA/MLC-SLM pattern once the vocabulary exists, to see
       which would now qualify on their own merits (not retroactively, just going forward)
+
+## Tag Schema Audit [P2 · deferred]
+
+User, 2026-12-13: a page that earns no concept tag signals a gap in the tag inventory, not a page without a
+concept, so ingest now adds the closest existing slug rather than leaving `related_concepts` empty (applied in the
+2026-12-13 queue: `interspeech-2026-1443` +`fine-tuning`, `interspeech-2026-1777` +`multilingual-tts`). That is a
+stopgap; audit the schema to see where it should grow. 33 paper pages had `related_concepts: []` on 2026-12-13.
+
+- [ ] List the pages with empty `related_concepts`, plus pages whose only slug is a near-miss (the stopgap above,
+      `subjective-evaluation`-only pages, and `2026.iwslt-1.12`-style evaluation pages), and group them by topic
+- [ ] Candidate gaps seen during the Q3 2026 sweep (2026-12-12/13): text front end (see the section below);
+      watermarking and provenance (`interspeech-2026-2165`); benchmarks of others' systems with no system of their
+      own (`interspeech-2026-0998`, `-1777`); pathological and assistive speech such as electrolaryngeal VC
+      (`interspeech-2026-1882`, `-1942`, `-2150`); efficient or low-power synthesis (spiking `interspeech-2026-1086`);
+      speaker representations for generation (`interspeech-2026-0942`); synthetic-data and data-curation recipes
+      (`interspeech-2026-1227`, `-1443`, `-2050`); dubbing and timing control (`interspeech-2026-1407`); listener
+      perception of synthetic voices (`interspeech-2026-0894`, `-1479`)
+- [ ] Task tags for speech-to-speech translation are inconsistent: of 33 S2ST pages about 15 use `[TTS]`
+      and 10 `[SCA]` (direct non-LLM models mostly `[TTS]`, e.g. `interspeech-2026-2384`, `2601.16023`; LLM-based
+      mostly `[SCA]`). Decide a rule or a dedicated task value
+- [ ] For each group decide: new slug with a scope note in docs/schemas/vocabulary.md and a concept stub, widen an
+      existing scope note, or leave untagged by design; also check whether `task` values need the same review
+      (see the spoken-dialog scope section above)
+- [ ] Re-tag affected pages through review, and replace the stopgap tags where a better slug now exists
 
 ## Text Front-End Concept [P2 · deferred]
 

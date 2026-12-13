@@ -1,6 +1,12 @@
+## 2026-12-13
+
+- review | interspeech-2026-1086 | metadata author corrected "Xingyu Yang" -> "Xinyu Yang" to match the paper PDF and arXiv 2509.13049 (ISCA fetch typo; user, 2026-12-13)
+- review | interspeech-2026-2165 | url_preprint set to its already recorded rejected arXiv duplicate 2608.22186 (Q3 pre-flight of #246-#255; no other arXiv twins found by exact-title and title-words + first-author searches)
+
 ## 2026-12-12
 
 - review | 2506.12311 Phonikud | peer-reviewed version linked: Interspeech 2026 (interspeech-2026-0604 marked duplicate, rejected); date frozen (claim YAMLs) | overrides docs/records/2026-12-12-phonikud-peer-reviewed-version.yaml
+- review | interspeech-2026-0894, -0942, -1086, -1338, -1613 | arXiv twins found at Q3 pre-flight (2611.40840, 2407.04291, 2509.13049, 2610.15453, 2610.12958; title and authors verified, none in the corpus): url_preprint, source_ids.arxiv, preprint_date and version_date set from the arXiv API | -0919, -0930, -1227, -1407, -1596: url_preprint set to their already recorded rejected arXiv duplicates (2609.02623, 2608.20387, 2609.08204, 2609.26486, 2609.40087)
 - review | interspeech-2026-0709, -0803, -0843 | url_preprint set to arXiv twins 2611.20822, 2609.25411, 2609.10025 (Q3 pre-flight)
 
 ## 2026-12-01

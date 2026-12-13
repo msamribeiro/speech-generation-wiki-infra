@@ -21,7 +21,7 @@
   "published_date": "2026-09-27",
   "preprint_date": "2026-09-30",
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-13",
   "url": "https://www.isca-archive.org/interspeech_2026/kaneko26_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/kaneko26_interspeech.pdf",
   "pdf_path": "raw/papers/interspeech-2026-1596.pdf",
@@ -32,12 +32,25 @@
   ],
   "relevance_score": 0.9,
   "relevance_note": "MeanVoiceFlow2, one-step mean-flow zero-shot VC with a jointly optimized content encoder; core VC method.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "arxiv_version": 1,
   "version_date": "2026-09-30",
-  "version_estimated": false
+  "version_estimated": false,
+  "url_preprint": "https://arxiv.org/abs/2609.40087",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-13",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "38f08da"
+    }
+  ]
 }
