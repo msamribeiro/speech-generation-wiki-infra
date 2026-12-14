@@ -63,7 +63,8 @@ items, no page changes). **Next: Q3 quarter close (protocol section 10):** citat
 for 2026Q3, the venue check over Q3 pages absent from claim YAMLs, then STATUS.md marks Q3 ingest
 complete. Pending acceptance to watch: Silence-the-Mimic `2610.00662` (IEEE SLT 2026, 13-16 December
 2026; proceedings not yet published). EMNLP 2026 fetch still pending (`BACKLOG.md`). Standing block
-`q3_base_1214.md` (infra ee8f286).
+`q3_base_1214.md` (infra ee8f286). Site bumped to content `30cab8a` at session close (site
+`621d693`).
 
 **2026-12-13: Q3-b59 to Q3-b65 done, 35 pages (#221-#255),** over 2026-12-12 and 2026-12-13, all
 pre-flighted this session (25 + 10). Q3 2026: 354 ingested, 42 accepted (all parsed), 240 rejected.
