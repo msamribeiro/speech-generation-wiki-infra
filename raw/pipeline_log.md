@@ -1,5 +1,13 @@
+## 2026-12-14
+
+- review | interspeech-2026-2944 NaVo | task [VC, TTS] -> [TTS] at ingest: the attacked cloning systems (SV2TTS, CosyVoice, Tortoise, ElevenLabs) are TTS/cloning systems, no dedicated VC system or VC metric (VC tagging rule)
+- review | interspeech-2026-2941 ZipCodec | task [codec] -> [codec, TTS] at ingest: the Table 3 NAR zero-shot TTS model is the authors' own, trained on each codec's tokens
+- review | interspeech-2026-2784 HybridCodec | task [codec, SCA] -> [codec, TTS] at ingest: TTS is evaluated as system output (Table 2); HybridLM is a 12-layer GPT-style model trained from scratch, not an adapted LLM, and ASR is its only speech-input task
+- review | 2509.22727 DiaMoE-TTS | peer-reviewed version linked: Interspeech 2026 (interspeech-2026-2447 marked duplicate, rejected; retitled, adds GRPO results the page does not summarize); date frozen (claim YAMLs) | overrides docs/records/2026-12-14-diamoe-tts-peer-reviewed-version.yaml (user, 2026-12-14)
+
 ## 2026-12-13
 
+- review | interspeech-2026-2764, -2784, -2805, -3366 | arXiv twins found at Q3 pre-flight of #256-#280 (2606.20518, 2606.27627, 2606.20532, 2505.20693; title and authors verified, none in the corpus; -3366 IN-F5 is the retitled "Phir Hera Fairy" preprint, same four authors and the same study): url_preprint, source_ids.arxiv, preprint_date and version_date set from the arXiv API | -2481, -2584, -2960: url_preprint set to their already recorded rejected arXiv duplicates (2609.10022, 2609.33204, 2609.14956)
 - review | interspeech-2026-1086 | metadata author corrected "Xingyu Yang" -> "Xinyu Yang" to match the paper PDF and arXiv 2509.13049 (ISCA fetch typo; user, 2026-12-13)
 - review | interspeech-2026-2165 | url_preprint set to its already recorded rejected arXiv duplicate 2608.22186 (Q3 pre-flight of #246-#255; no other arXiv twins found by exact-title and title-words + first-author searches)
 

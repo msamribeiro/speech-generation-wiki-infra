@@ -1,0 +1,6 @@
+schema_version: 1
+scope: DiaMoE-TTS, ingested arXiv page (in top-level claim YAMLs, so its date is frozen) with a later, retitled Interspeech 2026 version found at Q3 sweep pre-flight
+verification_rule: same first and last authors and core author list (Ziqi Chen, Gongyu Chen, Yihua Wang, Zihao Chen, Wei-Qiang Zhang; the arXiv version adds Chaofan Ding); same IPA-based dialect TTS on F5-TTS with a dialect-aware MoE and parameter-efficient adaptation; the Interspeech version adds GRPO reinforcement learning results, which the page does not summarize
+entries:
+  - {id: "2509.22727", venue: Interspeech, venue_type: conference, conference_date: "2026-09-27", url: "https://www.isca-archive.org/interspeech_2026/chen26z_interspeech.html", verified_by: 'ISCA record interspeech-2026-2447 "DiaMoE-TTS: A Unified IPA-Based Dialect TTS Framework with Parameter-Efficient Adaptation and Reward-Driven Optimization" (user-confirmed 2026-12-14)'}
+deferred: []

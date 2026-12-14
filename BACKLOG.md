@@ -220,7 +220,10 @@ stopgap; audit the schema to see where it should grow. 33 paper pages had `relat
       (`interspeech-2026-1882`, `-1942`, `-2150`); efficient or low-power synthesis (spiking `interspeech-2026-1086`);
       speaker representations for generation (`interspeech-2026-0942`); synthetic-data and data-curation recipes
       (`interspeech-2026-1227`, `-1443`, `-2050`); dubbing and timing control (`interspeech-2026-1407`); listener
-      perception of synthetic voices (`interspeech-2026-0894`, `-1479`)
+      perception of synthetic voices (`interspeech-2026-0894`, `-1479`); evaluation-only analyses of others' TTS output
+      kept on `evaluation-metrics` as the closest slug although nothing is validated against listeners
+      (`interspeech-2026-2730`, `2609.36974`; user 2026-12-14); off-the-shelf TTS used as a data-generation tool
+      (`2607.10790`)
 - [ ] Task tags for speech-to-speech translation are inconsistent: of 33 S2ST pages about 15 use `[TTS]`
       and 10 `[SCA]` (direct non-LLM models mostly `[TTS]`, e.g. `interspeech-2026-2384`, `2601.16023`; LLM-based
       mostly `[SCA]`). Decide a rule or a dedicated task value

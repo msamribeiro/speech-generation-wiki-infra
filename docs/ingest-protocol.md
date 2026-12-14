@@ -294,7 +294,10 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
   2026-11-21, `2608.15910`: University of Edinburgh from the funding note). Before falling back,
   render page 1 (`pypdfium2`, `page.render(scale=1.5)`) and check the header for institution logos:
   logo-only affiliations are invisible to text extraction (user, 2026-11-25, AuK `2609.08936`:
-  Shanghai Jiao Tong University, Tencent HY and Shanghai Innovation Institute logos).
+  Shanghai Jiao Tong University, Tencent HY and Shanghai Innovation Institute logos). Author
+  biographies at the end of a journal-template paper are also an accepted source when page 1 holds
+  only template text, such as the IEEE "produced by the IEEE Publication Technology Group" footnote
+  (user, 2026-12-14, `2609.34524`: Kyungpook National University from both biographies).
 - Later corpus papers that build on the paper (Wiki Connections, mostly citation discovery): the
   main session greps `papers/*.md` in the content worktree for the ID and the system name, reads
   the matching lines, and pastes the relevant quoted lines into the prompt. The agent's permission
@@ -706,9 +709,11 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Same-name dataset, different paper | A dataset cited through a different paper from the corpus page of that name (ESD: EmoInstruct-TTS `2606.20650` cites the ICASSP 2021 VC paper, the corpus page `2105.14762` is the Speech Communication paper; 2026-12-01. 2026-12-02: corpus "MELD" `2605.29859` is a mel-spectrogram speech LM, not the MELD emotion dataset; `icassp-2010-stoi` is not the TASLP 2011 STOI paper most papers cite; `icassp-2001-pesq` is not the ITU-T P.862 standard) | Step 6 (match the reference title, not the dataset name) |
 | Docling drops a minus sign | A negative credible-interval bound parsed without its sign looked like a "reversed CrI" in the main-session notes (2026-12-12, `interspeech-2026-0747`); the agent checked the PDF | Step 4 prompt (check signs in the PDF before calling an interval inconsistent), step 6 |
 | Paper states a figure inconsistently | One quantity given three ways across sections (speedup 4.7x, 8.7x, 8-fold; text p = 0.960 vs figure 0.937, `interspeech-2026-0887`, 2026-12-12) | Step 6: report the measured cells, state the inconsistency neutrally |
-| Agent misstates an interval overlap or ranking on its own page | "only just fail to overlap" for SMOS intervals that do overlap (MinFlow-SVC `interspeech-2026-2090`); "lowest MAS after step 0" where step 1,000 is lower (`interspeech-2026-1579`; the agent caught it in its report); 2026-12-13 | Step 6: recompute every interval and ranking sentence from the cells, even when the superlative list looks consistent |
+| Agent misstates an interval overlap or ranking on its own page | "only just fail to overlap" for SMOS intervals that do overlap (MinFlow-SVC `interspeech-2026-2090`); "lowest MAS after step 0" where step 1,000 is lower (`interspeech-2026-1579`; the agent caught it in its report); 2026-12-13; recurred 2026-12-14: "CIs overlap every baseline" where IMOS against FireRedTTS3 does not (`2609.36287`), "clearly stronger" for overlapping intervals (`2609.32777`), "well within" for a narrow overlap (`interspeech-2026-3079`) | Step 6: recompute every interval and ranking sentence from the cells, even when the superlative list looks consistent |
 | Pre-flight note wrong about the group or test set | "same group" for an unrelated lab (`interspeech-2026-2150` RIKEN vs the Taiwanese ELVC papers); M4Singer named as the test set when evaluation is OpenSinger zero-shot (`interspeech-2026-2090`); 2026-12-13 | Check affiliations and §Experiments before writing group or test-set claims into notes; agents verify against the PDF |
 | Long agent runs eat the usage window | single agents ran 60-80 minutes (`interspeech-2026-1596`, `-2018`) and took 15-16 points of the 5-hour window each, against about 4-5 for a normal paper (2026-12-13) | Check `check_limits.py` after every paper (user); leave headroom for one long run |
+| Agent reads values off a plot with no printed numbers | a "median around 80" from a box plot (IN-F5 `interspeech-2026-3366`, 2026-12-14), against the rule that figure values are quoted only when printed | Step 6: check every number numchk cannot find in the PDF text; remove plot readings or replace them with the paper's own wording |
+| Pre-flight notes name invalid vocabulary | main-session notes suggested `field_significance.type` values that do not exist (empirical-study, resource, system-demo; 2026-12-14), caught before launch | Section 4: take type suggestions only from the SKILL.md table quoted in the standing block |
 
 ## Known discrepancies to resolve
 

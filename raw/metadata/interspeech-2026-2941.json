@@ -25,20 +25,33 @@
   "published_date": "2026-09-27",
   "preprint_date": null,
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-14",
   "url": "https://www.isca-archive.org/interspeech_2026/ye26d_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/ye26d_interspeech.pdf",
   "pdf_path": "raw/papers/interspeech-2026-2941.pdf",
   "pdf_source": "isca",
   "abstract": "Speech tokenizers serve as the critical interface for integrating continuous audio into large language models. However, most existing speech tokenizers require massive pretrained models or complex multi-stage training pipelines. To address this, we propose ZipCodec, a single-stage-trained, pretrained-model-free tokenizer that bypasses the need for heavy encoder architectures. By offloading acoustic reconstruction to a powerful Zipformer-based flow-matching decoder, ZipCodec enables an ultra-lightweight encoder of just 4.4M parameters. Furthermore, we introduce an Encoder Consistency Regularization (ECR) loss to enhance the encoder's semantic capacity in a purely self-supervised manner, without relying on external teachers or labels. Experimental results demonstrate that ZipCodec achieves competitive acoustic and semantic performance, outperforming models with encoders more than 20 times larger and delivering improved zero-shot TTS generation.",
   "task": [
-    "codec"
+    "codec",
+    "TTS"
   ],
   "relevance_score": 0.88,
   "relevance_note": "ZipCodec, single-stage pretrained-model-free flow-matching speech tokenizer; neural codec design.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-14",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ee8f286"
+    }
+  ]
 }

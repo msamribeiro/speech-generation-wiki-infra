@@ -55,6 +55,16 @@ replaced the fetch-time version date.
 
 ## Next Session — Resume Here
 
+**2026-12-14: Q3 ingestion complete. Q3-b66 to Q3-b73 done, 41 pages (#256-#296),** all pre-flighted
+this session (25 + 5 + 11). Q3 2026: 395 ingested, 0 accepted, 241 rejected. Q4 2026: 24 accepted.
+Corpus 1,450 pages. DiaMoE-TTS `interspeech-2026-2447` recorded as the Interspeech version of ingested
+`2509.22727` (duplicate, rejected; page gained the ISCA link and italic note; user). Queue resolved (8
+items, no page changes). **Next: Q3 quarter close (protocol section 10):** citation-discovery refresh
+for 2026Q3, the venue check over Q3 pages absent from claim YAMLs, then STATUS.md marks Q3 ingest
+complete. Pending acceptance to watch: Silence-the-Mimic `2610.00662` (IEEE SLT 2026, 13-16 December
+2026; proceedings not yet published). EMNLP 2026 fetch still pending (`BACKLOG.md`). Standing block
+`q3_base_1214.md` (infra ee8f286).
+
 **2026-12-13: Q3-b59 to Q3-b65 done, 35 pages (#221-#255),** over 2026-12-12 and 2026-12-13, all
 pre-flighted this session (25 + 10). Q3 2026: 354 ingested, 42 accepted (all parsed), 240 rejected.
 Q4 2026: 24 accepted. Corpus 1,409 pages. Queue resolved (17 items, 11 changes); new user principle:
@@ -1754,6 +1764,78 @@ Progress: corpus 1,409 pages; Q3 354 ingested, 42 accepted, 240 rejected. #253-#
 **Queue (user, one at a time, 2026-12-13; 17 items: 8 flags + 9 softer calls, 11 changes):** `-1443` +`fine-tuning` (user principle: an empty concept list signals a gap in the tag inventory, so tag the closest concept rather than leave it empty); `-1521` +`evaluation-metrics`; `-1613` +`rlhf-speech`; `-1777` +`multilingual-tts` (benchmark of others' TTS across languages, rule bent for the empty-list principle); `-0919` -`transformer-enc-dec-tts` and `-0930` -`flow-matching` (frozen backbone reused from another paper earns no concept tag); `-2018` level moderate -> low; `-0894` speculative ceiling-effect limitation removed (length one kept); `-0998` release note added (Code ✓ kept); MaskGCT `2409.00750` architecture -> `diffusion` (page + index; concept membership to integration, BACKLOG); `-1086` metadata author "Xinyu Yang" per the paper (pipeline log). Kept as written: `-1242` moderate, `-1596` no `disentanglement`, `-2055` engineering-integration, `-2165` moderate, `-0942` `gan-vocoder` and task VC, `-2150` `gan-vocoder` (authors' own VITS-type model). Usage 88% of the 5-hour
 window after #226; #227-#239 continued on 2026-12-13 after the reset (5% -> 87%, #240 run one at a time with a limit check, user); #241-#245 after the second reset (9% -> 33%). All 25 pre-flighted papers ingested. Ingest and metadata health checks pass (`--wiki-dir` the content worktree). Seven `review_flags` (#230, #233, #236, #239, #240, #241; #243 resolved by the main session; queue).
 
+### Session 2026-12-14: pre-flight and ingest of Q3-b66 to Q3-b73 (41 pages), Q3 ingestion complete
+
+**Pre-flight (#256-#280, then Q3-b71 #281-#285, then Q3-b72/b73 #286-#296):** corpus title and author
+screen, arXiv twin search (exact title, then title words + first-author surname). DiaMoE-TTS
+`interspeech-2026-2447` is the retitled Interspeech version of ingested `2509.22727` (in 4 claim YAMLs,
+frozen; adds GRPO results): user decision, recorded with `migrate_peer_reviewed_versions.py`
+(`docs/records/2026-12-14-diamoe-tts-peer-reviewed-version.yaml`), ISCA record rejected with
+`canonical_id`, page gained the ISCA link and italic note; the script's appended log lines were moved by
+hand. Twins recorded as `url_preprint`: `-2764` `2606.20518`, `-2784` `2606.27627`, `-2805` `2606.20532`,
+`-3366` `2505.20693` (IN-F5 = "Phir Hera Fairy", same four authors; dates set), and `-2481`, `-2584`,
+`-2960` linked to their rejected arXiv duplicates. `2609.34052` is a follow-up to `2603.18359`, not a
+duplicate. `2610.00662` "Accepted at IEEE SLT 2026": SLT runs 13-16 December 2026, proceedings not out,
+so pending (preprint card + closing sentence). `2610.00735` TASLP running header is the template. My
+first notes suggested invalid significance types (empirical-study, resource, system-demo); fixed before
+any launch. Standing block `q3_base_1214.md` (infra ee8f286). Usage checked after every paper (user);
+stopped at 92% after #279, continued after the reset.
+
+| # | Paper | Significance and concepts | QC notes |
+|---|---|---|---|
+| 256 | `interspeech-2026-2481` Greek Parler-TTS with deterministic prompts (Athena RC / Bern / NTUA) | low (engineering-integration); 5 slugs incl. `fine-tuning`, `instruction-conditioned-tts` | Agent corrected my note: VITS was dropped before evaluation (not a compared system); audiobook data not redistributable, so not a dataset contribution. |
+| 257 | `interspeech-2026-2584` MultiSpeechQA (Stanford / Cohere Labs) | moderate (dataset, evaluation); `spoken-language-model`, `fine-tuning`, `subjective-evaluation`, `evaluation-metrics` | 18 win rates read from figure labels, all checked against the images; warning callout gained the authors' explanation of the low kappa (main session). |
+| 258 | `interspeech-2026-2658` Amharic and Afan Oromo SpeechT5 TTS (EAII / Addis Ababa) | low (dataset); `transformer-enc-dec-tts`, `fine-tuning`, `subjective-evaluation` | Two per-language models: no `multilingual-tts`; corpus release only promised. |
+| 259 | `interspeech-2026-2730` prosodic and segmental divergence of neural TTS (Tübingen / Tongji) | low (benchmark, evaluation); `evaluation-metrics` | Table 4 rebuilt from the PDF. Queue: only slug is `evaluation-metrics` (kept). |
+| 260 | `interspeech-2026-2749` accent-emotion entanglement (Edinburgh) | moderate (evaluation); `evaluation-metrics`, `subjective-evaluation`, `zero-shot-tts`, `emotion-synthesis` | CosyVoice 2 is the unstable system, MaskGCT stable; Table 1 reproduced from ref [6], stated. |
+| 261 | `interspeech-2026-2764` FlowEdit (UMD / TU Darmstadt / Smallest AI) | moderate (architectural-novelty, evaluation); `flow-matching`, `subjective-evaluation` | SonoEdit `2601.17086` shares three authors (checked), discussed but not run as a baseline. |
+| 262 | `interspeech-2026-2784` HybridCodec (Mila / Concordia / Sapienza / Inria) | moderate (architectural-novelty); `neural-codec`, `autoregressive-codec-tts`, `self-supervised-speech` | Task [codec, SCA] -> [codec, TTS] (metadata + pipeline log). Text's 12.5 Hz SpkSim 97.1 is the code-usage cell; table value 96.2 used (checked). |
+| 263 | `interspeech-2026-2805` cross-attention attribution for style-captioned TTS (Smallest.ai) | low (benchmark); `instruction-conditioned-tts`, `flow-matching` | Two paper inconsistencies verified in the PDF (entropy minimum layer 17 vs 18; 'loud' vs 'nasal' strongest energy correlation). |
+| 264 | `interspeech-2026-2941` ZipCodec (Xiaomi) | moderate (architectural-novelty); `neural-codec`, `flow-matching`, `zero-shot-tts` | Task [codec] -> [codec, TTS] (metadata + pipeline log). DualCodec linked as `interspeech-2025-0468` (known pair). Agent ran ~45 min. |
+| 265 | `interspeech-2026-2942` unified prosody restoration (Sony Group Corporation) | low (architectural-novelty); `prosody-control`, `diffusion-tts`, `subjective-evaluation` | Restores pitch/energy, not duration (agent corrected my note); org set to the corpus spelling 'Sony Group Corporation' (main session). |
+| 266 | `interspeech-2026-2944` NaVo anti-cloning audio (Soongsil) | low (architectural-novelty); `zero-shot-tts`, `fine-tuning` | Task [VC, TTS] -> [TTS] (no VC system attacked; metadata + pipeline log). Abstract's 76% DSR is no single table cell, stated. |
+| 267 | `interspeech-2026-2960` CAL-MOS (AKCIT / UFG) | low (benchmark); `evaluation-metrics`, `self-supervised-speech`, `fine-tuning` | Adapter variant beats full fine-tuning for 3 of 5 backbones (more than the abstract's 'narrows the gap'); tables rebuilt from the PDF. |
+| 268 | `interspeech-2026-3075` robot-voice prosody perception (SFU / UMass Amherst) | low (benchmark); `subjective-evaluation` | Accepted in triage (2026-11-01). 160 Prolific listeners; Matcha-TTS only supplies stimuli. |
+| 269 | `interspeech-2026-3079` word-level emotion residual vectors (Hanyang) | low (architectural-novelty); 5 slugs incl. `emotion-synthesis`, `prosody-control` | Main session softened a CI sentence (UTMOS vs FS2+emo intervals overlap only narrowly). Agent ran ~29 min. |
+| 270 | `interspeech-2026-3088` ETC-TTS (Hanyang) | low (architectural-novelty); 5 slugs incl. `emotion-synthesis`, `flow-matching` | Flow matching works in style space; ± values are SDs. Agent ran ~40 min. |
+| 271 | `interspeech-2026-3366` IN-F5 (AI4Bharat IIT Madras / Saryps Labs) | moderate (benchmark); 5 slugs incl. `multilingual-tts`, `zero-shot-tts` | Retitled 'Phir Hera Fairy' preprint linked. Main session removed a value read off a plot (Tulu median). |
+| 272 | `interspeech-2026-kato26_interspeech` Coco-VC demo (SoftBank / Tokyo / Keio) | low (engineering-integration); `voice-conversion`, `streaming-tts`, `self-supervised-speech` | `streaming-tts` added by the main session (80 ms CPU latency; RT-VC precedent). |
+| 273 | `interspeech-2026-pine26_interspeech` SGILE / EveryVoice demo (NRC Canada / Edinburgh) | low (engineering-integration); `subjective-evaluation` | Zero-metric demo, framing-plus-infrastructure precedent; companion `interspeech-2026-0446` linked. |
+| 274 | `2607.10790` TTS data augmentation for L2 speaking assessment (Cambridge) | low (engineering-integration, benchmark); `zero-shot-tts`, `self-supervised-speech` | OmniVoice off the shelf. Queue: both slugs from frozen components (kept). |
+| 275 | `2609.34052` SAE steering of codec speaker traits (USC) | low (benchmark); `neural-codec` | Follow-up to `2603.18359` (not a duplicate), linked. |
+| 276 | `2609.34461` CharDuplex (NTU / AI Singapore / UC Berkeley) | moderate (architectural-novelty); `spoken-language-model`, `speech-to-speech`, `rlhf-speech`, `fine-tuning` | LLM-judge scores only (warning). Text says Grok exceeded on four dimensions; Table 1 KC 0.792 > 0.781, stated as cells. |
+| 277 | `2609.34524` codec decoder energy on laptop and phone (Kyungpook) | low (benchmark); `neural-codec` | Org from author biographies (page-1 footnote is IEEE template text). Queue: kept (protocol rule extended). |
+| 278 | `2609.34648` SEmoEdit (HKUST-GZ) | moderate (architectural-novelty, evaluation); `emotion-synthesis`, `flow-matching`, `subjective-evaluation` | Three frozen backbones incl. IndexTTS2 (my notes said two); headline numbers at τ = 0. dots.tts.edit `2608.02673` kept as ID only (accepted, no page). Agent ran ~22 min. |
+| 279 | `2609.36287` InstCharVoice (SCUT / Huya / PolyU) | moderate (architectural-novelty); 4 slugs incl. `instruction-conditioned-tts`, `prosody-control` | Main session corrected 'CIs overlap every baseline' (IMOS vs FireRedTTS3 does not overlap). Agent ran ~32 min. |
+| 280 | `2609.36324` LFMD flow-map distillation (MBZUAI) | moderate (architectural-novelty); `flow-matching`, `zero-shot-tts` | Gain over reproduced IMF not uniform, cells stated; no figure assets in the parse. |
+| 281 | `2609.36951` dynamic-rate codec boundaries (CUHK-SZ / Amphion / ZJU) | low (benchmark); `neural-codec`, `self-supervised-speech` | FlexiCodec linked as `2510.00981` (the ICLR record is a dedup pointer, by design). |
+| 282 | `2609.36974` Repetition, Not Length (BitmanagerAI / lab260 / MTUCI) | moderate (benchmark, evaluation); `evaluation-metrics` | Queue: only slug is `evaluation-metrics` (kept, with #259). |
+| 283 | `2609.37007` RVQ-position speculative decoding for Qwen3-TTS (Argmax) | moderate (architectural-novelty); `autoregressive-codec-tts`, `streaming-tts` | Speculative WER lower than AR in all six languages, unexplained by the authors (stated). Agent ran ~45 min. |
+| 284 | `2609.37028` RAWD-TTS (lab260 / BitmanagerAI / MTUCI) | moderate (architectural-novelty); `rlhf-speech`, `diffusion-tts`, `zero-shot-tts` | Post-trains OmniVoice; 'MOS' is DistilMOS (predicted); reward-hacking check on the page. |
+| 285 | `2609.37818` LoopSLM (Tsinghua / CUHK-SZ / Tencent Hunyuan) | moderate (architectural-novelty); `spoken-language-model`, `fine-tuning` | Text output only (no `speech-to-speech`); response scores from LLM judges. |
+| 286 | `2609.38157` EmoRES-TTS (Meta / NTU) | moderate (architectural-novelty); `emotion-synthesis`, `subjective-evaluation` | Training-free; beats CoCoEmo in all four backbone x dataset blocks. |
+| 287 | `2609.38440` MGSA zero-shot image-to-speech (JAIST) | low (architectural-novelty); `diffusion-tts`, `zero-shot-tts` | No human listening test. Agent ran ~17 min. |
+| 288 | `2609.38658` Tacit-TTS (Dolby) | moderate (architectural-novelty); 4 slugs incl. `diffusion-tts`, `multilingual-tts` | Masked generative T2S tagged diffusion per the MaskGCT decision (2026-12-13). Agent ran ~15 min. |
+| 289 | `2610.08834` JoyAI-Voice 2.0 (JD.com) | moderate (architectural-novelty, evaluation); 4 slugs incl. `flow-matching`, `instruction-conditioned-tts` | Text-vs-Table 4 gap on hardest dimension stated. Queue: type (kept). |
+| 290 | `2609.32777` DEFINE accent control (Ca' Foscari / SUTD) | low (architectural-novelty); 4 slugs incl. `zero-shot-tts`, `self-supervised-speech` | Main session replaced 'clearly stronger' with the overlapping CIs. Queue: `zero-shot-tts` (kept). Agent ran ~38 min. |
+| 291 | `2609.34431` frequency-selective boosting for CFM TTS (IIT Bombay) | low (architectural-novelty); `flow-matching`, `subjective-evaluation` | 16-rater pilot on Matcha-TTS; Table 1 vs Table 2 WER levels unexplained, stated. |
+| 292 | `2609.39088` SCIC clause-level prosody instructions (Taobao & Tmall Group of Alibaba) | moderate (architectural-novelty); `prosody-control`, `autoregressive-codec-tts`, `rlhf-speech`, `subjective-evaluation` | No `instruction-conditioned-tts` (categorical inline tags; WordVoice precedent). Same team as `2609.20124`, linked as uncited neighbour. |
+| 293 | `2609.40198` SpeechConversationBench (SCBX) | low (evaluation, benchmark); `spoken-language-model`, `speech-to-speech` | Authors' own LEGO tops SHARDED by 0.9 points, stated neutrally. |
+| 294 | `2610.00658` Balalaika-Longform (BitmanagerAI / lab260 / MTUCI) | low (dataset); `fine-tuning`, `autoregressive-codec-tts`, `flow-matching` | Agent removed its own 'largest reduction' (a tie at -52.7 pp). |
+| 295 | `2610.00662` Silence-the-Mimic (University of Chicago) | low (architectural-novelty); `voice-conversion`, `zero-shot-tts` | Pending SLT 2026 acceptance: preprint card + closing sentence. Task [VC, TTS] kept (three dedicated VC systems attacked). |
+| 296 | `2610.00735` articulatory source-filter TTS (IISc / CMU) | moderate (architectural-novelty); 4 slugs incl. `prosody-control`, `disentanglement` | TASLP header is the template. Tables III and VI rebuilt from the PDF; text's 'exceeds HierSpeech++ across all scales' holds for F0 log-MSE only, stated. Queue: `disentanglement` (kept). |
+
+Progress: corpus 1,450 pages; Q3 395 ingested, 0 accepted, 241 rejected. Long agent runs (15-45 min):
+#264, #266, #269, #270, #278, #279, #283, #287, #288, #290, #296. Metadata task changes (pipeline log):
+`-2784` and `-2941` -> [codec, TTS], `-2944` -> [TTS].
+
+**Queue (user, one at a time, 2026-12-14; 8 items, no page changes):** `-2730` and `2609.36974` keep
+`evaluation-metrics` as the closest slug (evaluation-only analysis papers recorded as a gap in the
+BACKLOG Tag Schema Audit); `2607.10790` keep both slugs; `2609.34524` keep Kyungpook National University
+(author biographies accepted as an affiliation source when page 1 has only template text; protocol
+section 4); `2610.08834` keep architectural-novelty; `2609.32777` keep `zero-shot-tts`; `2610.00735`
+keep `disentanglement`. Ingest health check passes (`--wiki-dir` the content worktree).
+
 ## Manual Verification Queue
 
 Papers where the ingest agent emitted `review_flags` in its INGEST_RESULT signal. Review these
@@ -1899,6 +1981,13 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `interspeech-2026-2055` | `field_significance` type | Rule-based input representation on an unchanged backbone fits neither architectural-novelty nor engineering-integration cleanly; no text-front-end slug. |
 | `interspeech-2026-2165` | `field_significance` low vs moderate | First noise-correlation watermark for TTS, but evidence is two small tables plus plot readings and no quality metric. |
 | `interspeech-2026-1242` .. `interspeech-2026-2165` | 8 flags, session 2026-12-12/13 | All resolved 2026-12-13 (user, one at a time) with 9 softer calls; see that session log entry. 11 changes. |
+
+| `interspeech-2026-2730`, `2609.36974` | `related_concepts` only `evaluation-metrics` | Evaluation-only analyses without listener validation (resolved 2026-12-14: user kept as closest slug; gap noted for the Tag Schema Audit). |
+| `2607.10790` | Both slugs from frozen components | OmniVoice cloning and frozen HuBERT grader (resolved 2026-12-14: user kept both). |
+| `2609.34524` | Organization from author biographies | Page-1 footnote is IEEE template text (resolved 2026-12-14: user kept Kyungpook National University). |
+| `2610.08834` | `field_significance` type | Architectural-novelty vs engineering-integration (resolved 2026-12-14: user kept). |
+| `2609.32777` | `zero-shot-tts` with unconfirmed unseen speakers | Studio prompt timbres also used as VC targets in training pairs (resolved 2026-12-14: user kept). |
+| `2610.00735` | `disentanglement` without ablation of the separation | Explicit source/filter factorization measured in Tables VI-VII (resolved 2026-12-14: user kept). |
 
 ---
 
