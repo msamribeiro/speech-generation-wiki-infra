@@ -24,7 +24,7 @@
   "version_date": "2026-09-21",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-11-29",
   "url": "https://arxiv.org/abs/2609.24812",
   "pdf_url": "https://arxiv.org/pdf/2609.24812.pdf",
   "pdf_path": "raw/papers/2609.24812.pdf",
@@ -37,9 +37,21 @@
   ],
   "relevance_score": 0.72,
   "relevance_note": "Multi-speaker voice-agent interaction benchmark with tool calls and rubrics; matches the AURA/VoiceAgentBench agentic-benchmark accept precedent although speech output is not evaluated.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-07",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-11-29",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "8c664d2"
+    }
+  ]
 }

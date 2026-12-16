@@ -2,7 +2,8 @@
   "id": "interspeech-2026-2805",
   "source_ids": {
     "isca": "mathur26_interspeech",
-    "doi": "10.21437/Interspeech.2026-2805"
+    "doi": "10.21437/Interspeech.2026-2805",
+    "arxiv": "2606.20532"
   },
   "title": "How Do Instructions Shape Speech? Cross-Attention Attribution for Style-Captioned Text-to-Speech",
   "authors": [
@@ -21,9 +22,9 @@
   "year": 2026,
   "month": 9,
   "published_date": "2026-09-27",
-  "preprint_date": null,
+  "preprint_date": "2026-06-18",
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-14",
   "url": "https://www.isca-archive.org/interspeech_2026/mathur26_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/mathur26_interspeech.pdf",
   "pdf_path": "raw/papers/interspeech-2026-2805.pdf",
@@ -34,9 +35,23 @@
   ],
   "relevance_score": 0.82,
   "relevance_note": "Cross-attention attribution of instruction words in style-captioned diffusion TTS; TTS interpretability analysis.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "url_preprint": "https://arxiv.org/abs/2606.20532",
+  "version_date": "2026-06-18",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-14",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ee8f286"
+    }
+  ]
 }

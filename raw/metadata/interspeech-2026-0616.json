@@ -19,7 +19,7 @@
   "published_date": "2026-09-27",
   "preprint_date": null,
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-12",
   "url": "https://www.isca-archive.org/interspeech_2026/yang26d_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/yang26d_interspeech.pdf",
   "pdf_path": "raw/papers/interspeech-2026-0616.pdf",
@@ -30,9 +30,21 @@
   ],
   "relevance_score": 0.87,
   "relevance_note": "Korean dialect-aware face-based speech synthesis; new TTS method for dialectal and face-conditioned synthesis.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-12",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "d093adb"
+    }
+  ]
 }

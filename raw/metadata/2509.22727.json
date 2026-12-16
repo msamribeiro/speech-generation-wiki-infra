@@ -1,7 +1,9 @@
 {
   "id": "2509.22727",
   "source_ids": {
-    "arxiv": "2509.22727"
+    "arxiv": "2509.22727",
+    "isca": "chen26z_interspeech",
+    "doi": "10.21437/Interspeech.2026-2447"
   },
   "title": "DiaMoE-TTS: A Unified IPA-Based Dialect TTS Framework with Mixture-of-Experts and Parameter-Efficient Zero-Shot Adaptation",
   "authors": [
@@ -44,5 +46,9 @@
       "model": "claude-sonnet-5",
       "commit": "779058a"
     }
-  ]
+  ],
+  "conference_date": "2026-09-27",
+  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/chen26z_interspeech.html",
+  "peer_reviewed_venue": "Interspeech",
+  "peer_reviewed_venue_type": "conference"
 }

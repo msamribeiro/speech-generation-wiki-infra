@@ -31,10 +31,10 @@
     "TTS"
   ],
   "relevance_score": 0.88,
-  "relevance_note": "DiaMoE-TTS, unified IPA-based DiT dialect TTS with parameter-efficient adaptation and reward optimization; core TTS model.",
-  "status": "accepted",
+  "relevance_note": "DiaMoE-TTS, unified IPA-based DiT dialect TTS with parameter-efficient adaptation and reward optimization; core TTS model. Duplicate: Interspeech 2026 version of ingested arXiv 2509.22727 (retitled; canonical stays the ingested page, user 2026-12-14).",
+  "status": "rejected",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
-  "is_duplicate": false,
-  "canonical_id": null
+  "is_duplicate": true,
+  "canonical_id": "2509.22727"
 }

@@ -64,8 +64,10 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
   (`api.crossref.org/works?query.bibliographic=...`) and match title and authors; the Crossref
   `published-online` date of the volume is the proceedings date (SPECOM `2607.05250`, 2026-11-14).
   Unverifiable acceptance comments stay on the arXiv date (NCMMSC `2607.17615`, user 2026-11-14).
-  - **Pending acceptances** (proceedings not yet published or not verifiable: EMNLP, SLT, ISCSLP,
-    NCMMSC, AACL-IJCNLP 2026) keep the preprint card and end Field Significance with one sentence:
+  - **Pending acceptances** (proceedings not yet published or not verifiable: SLT, ISCSLP,
+    NCMMSC, AACL-IJCNLP 2026; EMNLP 2026 left this list on 2026-12-01, when its proceedings were
+    found on the ACL Anthology a month after the conference, so recheck the venue's event page
+    before treating any acceptance as pending) keep the preprint card and end Field Significance with one sentence:
     "The authors state that the paper is accepted to X; this page summarizes the arXiv preprint."
     (`2608.23791` precedent). A non-archival workshop names itself as such ("accepted to the
     non-archival SALMA Workshop at EMNLP 2026", CVSS-X `2609.13413`, 2026-11-26).
@@ -75,7 +77,9 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
     (the paper may leave the quarter) and log `review | re-dated` (COLM 2026 `2609.18677`, start
     2026-10-06, Q3 -> Q4; user, 2026-11-26). Refill the batch from the reserves.
   - A venue copyright line on page 1 with no acceptance statement is the submission template, not
-    an acceptance (AAAI 2027 template on `2609.14817`, 2026-11-26).
+    an acceptance (AAAI 2027 template on `2609.14817`, 2026-11-26). The same holds for a workshop
+    running header (DCASE 2026 on `2609.25379`, 2026-11-29); scan the page-1 header lines too, not
+    only notice keywords, since a keyword regex missed it.
 - **Ingest the peer-reviewed version when it is known** (`schemas/metadata.md`, "Source Version at
   Ingest"; user decision 2026-11-11). Decided per paper at ingest time, not in a separate batch:
   for an arXiv-canonical candidate with a verified proceedings or journal version, run
@@ -125,6 +129,13 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
     `docs/records/` (dry run, then `--apply`); mark the later record `is_duplicate` by hand. The
     script appends its log lines to the end of `wiki/log.md` and `raw/pipeline_log.md`: move them
     into the dated section (DisCo-Speech `2512.13251`, 2026-11-12).
+  - **Merging two existing pages of one paper** when both IDs already occur in claim YAMLs (user,
+    2026-11-29, speech-LM survey): keep the first-ingested page; delete the other page and its
+    `papers/index.md` row, update the `index.md` counts, and keep its record `status: ingested` with
+    `is_duplicate`, `canonical_id` and `wiki_page_id` pointing to the kept page (the claim YAMLs and
+    frozen snapshots still cite it); add `url_preprint` or `url_peer_reviewed` to the kept page, repoint
+    `related_papers` on other pages, log `misc`, and add a `BACKLOG.md` item for integration to fold
+    the evidence under one ID. Never edit claim YAMLs or snapshots from the ingest side.
   - **Legacy dedup pointers** are not defects: a proceedings record with `status: ingested` and
     `wiki_page_id` set points to the arXiv page, and that arXiv record carries `is_duplicate` and
     `canonical_id` back to it (MaskGCT, MoonCast, LLaMA-Omni, VITA-1.5 and others). Cite and link
@@ -193,6 +204,9 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
     `pdf_source: dataset-page`, `url` the dataset landing page (VCTK via the DataShare REST API
     item record and README; LJSpeech from keithito.com). A title-keyword SR flag is not a tier
     decision (VCTK had been Tier 1 for "Voice Cloning" in its title).
+    On the page: no metrics, claims or Key Results; card header `Dataset · {year} · Dataset Release`
+    (frontmatter keeps `venue: other`), one `[→ Paper]` link to the dataset page; organization is the
+    publisher or host named in the source, else "Independent Researcher" (VCTK, LJ Speech, 2026-11-29).
   Log the re-dating as `review | re-dated` lines in `raw/pipeline_log.md`; dates can move a paper
   between batches, so re-sort the list after the venue pass.
 - Number the list. Show it to the user and wait for confirmation.
@@ -238,7 +252,24 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
   fast-forward the session worktree to `main` first so the preloaded skill is current (2026-11-11).
 - For a record switched to its peer-reviewed version (section 2), spell out the source-version
   block: primary `paper.md`, `preprint/` as context only, `url` and `url_preprint` from metadata,
-  no `url_peer_reviewed` and no italic note.
+  no `url_peer_reviewed` and no italic note. For the ISCA-switched Interspeech 2026 records
+  (first 18 pages 2026-11-30, `2606.05739` onward) also say: verify numbers against
+  `raw/papers/{id}.peer-reviewed.pdf`, not `{id}.pdf` (the preprint); card
+  `Interspeech · 2026 · Conference` with `[→ Paper]` (ISCA) and `[→ Preprint]` (arXiv); Docling
+  saves the ISCA logo as figure-1 in every Interspeech parse, never embed it; never list the
+  rejected `interspeech-2026-NNNN` duplicate in `related_papers`. When the camera-ready drops the
+  arXiv appendix (UR-BERT `2606.11681`), details taken from `preprint/` are labelled on the page as
+  coming from the preprint.
+- ISCA-only Interspeech 2026 records (`interspeech-2026-NNNN` canonical, 2026-12-07 onward):
+  source `raw/parsed/{id}/paper.md` from `raw/papers/{id}.pdf`; card `Interspeech · 2026 ·
+  Conference` with `[→ Paper]` (ISCA), plus `[→ Preprint]` only when pre-flight found an arXiv twin
+  (recorded as `url_preprint` and `source_ids.arxiv`; give the record `preprint_date` and
+  `version_date` from the arXiv API too, or the metadata health check fails, `-0709`). Pre-flight
+  also title-matches the whole corpus: an ISCA record that is the Interspeech version of an
+  already ingested page is recorded through a `docs/records/` peer-reviewed-version file and
+  `migrate_peer_reviewed_versions.py`, rejected with `canonical_id`, never ingested (Phonikud
+  `interspeech-2026-0604` / `2506.12311`, 2026-12-12). The migration script appends its log lines
+  at the end of `raw/pipeline_log.md`: move them into the dated section at the top.
 - Write to the content worktree: set
   `SPEECH_WIKI_CONTENT_DIR=/Users/sribeiro/Documents/Coding/speech-generation-wiki/speech-generation-wiki-content-ingest`
   (the resolver otherwise returns the trunk content checkout). Never write through `wiki/`.
@@ -263,7 +294,10 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
   2026-11-21, `2608.15910`: University of Edinburgh from the funding note). Before falling back,
   render page 1 (`pypdfium2`, `page.render(scale=1.5)`) and check the header for institution logos:
   logo-only affiliations are invisible to text extraction (user, 2026-11-25, AuK `2609.08936`:
-  Shanghai Jiao Tong University, Tencent HY and Shanghai Innovation Institute logos).
+  Shanghai Jiao Tong University, Tencent HY and Shanghai Innovation Institute logos). Author
+  biographies at the end of a journal-template paper are also an accepted source when page 1 holds
+  only template text, such as the IEEE "produced by the IEEE Publication Technology Group" footnote
+  (user, 2026-12-14, `2609.34524`: Kyungpook National University from both biographies).
 - Later corpus papers that build on the paper (Wiki Connections, mostly citation discovery): the
   main session greps `papers/*.md` in the content worktree for the ID and the system name, reads
   the matching lines, and pastes the relevant quoted lines into the prompt. The agent's permission
@@ -283,6 +317,8 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
 - When Docling garbles a table (split or lost row labels, merged rows, swapped table numbers), read
   the PDF text with `pypdfium2` from `.venv` (`raw/papers/{id}.pdf`) and resolve it; never leave a
   "check against the PDF" note on the page.
+- Take every fact on the page from the paper itself, never from a model card or project page
+  (Irodori-TTS architecture taken from its model card, `2609.17234`, 2026-11-29).
 - Never link a corpus page on a guess that a product or API is that model (CN-NewsTTS: the
   `mimo-v2.5-tts` API is not evidence of MiMo-Audio `2512.23808`).
 - Agent runtimes vary widely: most take 2-7 minutes, some 45 minutes to 3 hours (2026-10-31).
@@ -405,6 +441,18 @@ intentional. Checks the health check does not (fully) cover:
   dialogue system that the paper never touches does not earn its slug (user, 2026-10-25,
   Sympatheia `2606.00851`: GLM-4-Voice's flow-matching decoder, no `flow-matching`); it can stay
   in `architecture`.
+  A frozen backbone reused unchanged from another published system, under a contribution that
+  sits elsewhere (a style refiner, an input pathway), does not earn its slug either, even when it
+  produces every output (user, 2026-12-13: direction-following TTS `interspeech-2026-0919` without
+  `transformer-enc-dec-tts`; Poly-InstructTTS `interspeech-2026-0930` without `flow-matching`, CosyVoice 3
+  FM reused); a component the authors trained themselves keeps it (`interspeech-2026-2150`, own
+  VITS-type QuickVC, `gan-vocoder`).
+- Empty `related_concepts` (user, 2026-12-13): an empty list signals a gap in the tag inventory, not
+  a page without a concept. Tag the closest existing slug instead, and say in the Wiki Connections
+  bullet what the page contributes to it (`interspeech-2026-1443` +`fine-tuning`, zero-metric process
+  paper; `interspeech-2026-1777` +`multilingual-tts`, benchmark of public checkpoints across languages).
+  Gaps are collected in the P2 "Tag Schema Audit" item in `BACKLOG.md`. `fine-tuning` is a valid slug
+  (vocabulary "Training Paradigm", concept page exists); agents have called it invalid (2026-12-13).
 - VITS is tagged `architecture: [VAE, GAN]` with `gan-vocoder` in `related_concepts` when the
   paper trains or fine-tunes it (user, 2026-10-22; older VITS pages are not backfilled).
   Normalizing-flow acoustic models such as Glow-TTS have no architecture term; leave them untagged.
@@ -530,6 +578,11 @@ and `seven_day` objects (`utilization` 0-1, `resetsAt` epoch seconds, `status` `
 should run it before each paper and stop on exit 2. Utilization only updates between calls, so
 leave headroom for one paper's worth of usage.
 
+Scratchpad wipes (2026-12-07 and 2026-12-12, twice in one session): the session scratchpad can
+be emptied mid-session. Rebuild the standing block, `mk.py` and the per-paper notes from the
+transcript (the tool results and the agent subagent logs hold the full text) before the next
+paper; nothing in the repos is affected.
+
 ## 9. Session close
 
 Wrap-up is a single sequence (the user may call it "wrap it up", "close out", and similar):
@@ -619,7 +672,7 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Concept-tag scope mistag | Tag because the paper discusses it, not performs it | Step 6 |
 | Unquoted date or numeric-looking ID | Parsed as date object or float | Step 4 prompt, step 6 |
 | False "inconsistency" on page | Agent misreads per-group vs total or different conditions | Step 6 |
-| Agent self-report contradicts file | Narrated decision differs from the written frontmatter; or the summary names an error on the page without fixing it (2026-10-25, UNISON KL ordering; 2026-11-12, VoiceStar MaskGCT bullet) | Whole of step 6; act on every defect the summary mentions |
+| Agent self-report contradicts file | Narrated decision differs from the written frontmatter; or the summary names an error on the page without fixing it (2026-11-30, `2606.06740`: the summary said a phoneme-purity superlative "needs narrowing" but the page was unchanged; 2026-10-25, UNISON KL ordering; 2026-11-12, VoiceStar MaskGCT bullet) | Whole of step 6; act on every defect the summary mentions |
 | Batch undercount or list drift | 3 agents launched for a batch of 4, or wrong `#` range | Section 3 |
 | Cleanup deferred to batch end | Slipped on 2026-10-18; led to unquoted dates and a skipped log | Section 5 |
 | Padding `related_concepts` | Out-of-scope slug added to reach 3 (2026-10-21, before the scope-wins rule) | Step 6 |
@@ -630,13 +683,13 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Unquoted numeric `related_papers` | `[2010.05646, ...]` parses as floats (2026-10-22) | Step 4 prompt, `qc.py` unquoted check |
 | Dated log section appended at end of `raw/pipeline_log.md` | File is newest-first; 2026-10-23 section landed at the bottom (moved 2026-10-24) | Section 9 |
 | Derived-metric sign reversed | Page defines a gap as "speech minus text" while the table is text minus speech (2026-10-23) | Step 4 prompt, step 6 (check against the table) |
-| Stale "proceedings not yet published" note | Session doc said Interspeech 2026 was not on ISCA a month after it was; 51 Q2 records were in fact Q3 (2026-10-26) | Section 2, proceedings check |
+| Stale "proceedings not yet published" note | Session doc said Interspeech 2026 was not on ISCA a month after it was; 51 Q2 records were in fact Q3 (2026-10-26); EMNLP 2026 (October 24-29) was still on the pending list on 2026-12-01 though on the ACL Anthology, moving DuraS2ST `2609.33742` and at least 18 ingested Q2/Q3 pages to Q4 (`BACKLOG.md`) | Section 2, proceedings check |
 | Standing prompt drops a protocol exception | Hand-written per-paper prompt omitted the `spoken-language-model` benchmark exception, so the agent excluded it (2026-10-26, COMPASS); a rewritten block contradicted the SKILL.md type table and another omitted the scope stop rule, so an environmental-sound-only codec page was written (2026-11-13, `2604.17852`, `2607.01865`) | Step 4: one standing block copied verbatim; step 6 |
 | Page written despite scope stop | Agent ingests a no-generation paper citing a precedent instead of flagging (2026-10-31, `2606.14004`; 2026-11-25, SpeechAnnotator `2609.09947`, which also claimed the metadata accept cited a precedent it does not, and ProPS `2607.05276`) | Step 4 prompt, step 6; queue the scope call, the user decides |
 | "Check the PDF" note on page | Agent leaves a reader-facing note about a garbled parse instead of resolving it (2026-10-31, STEB) | Step 4 prompt, step 6 |
 | Speculative product-to-model link | A commercial API linked to a research page of the same brand (2026-10-31, MiMo; 2026-11-15, "FishAudio S2" table label linked to the Fish Audio S2 report while the reference is a 2024 commercial system) | Step 4 prompt, step 6 |
 | Page-1 notice missing from the parse | Pre-flight grepped `paper.md` and missed a PMLR camera-ready footnote that Docling dropped (2026-11-15, `2606.12940`) | Section 2 (read page 1 of the PDF) |
-| Health check on the stale submodule | `health_check.py` without `--wiki-dir` checks `wiki/` and silently skips the new pages (2026-11-15) | Step 6 (always pass `--wiki-dir`) |
+| Health check on the stale submodule | `health_check.py` without `--wiki-dir` checks `wiki/` and silently skips the new pages (2026-11-15); `SPEECH_WIKI_CONTENT_DIR` does not change that default (2026-12-01: 1,251 pages checked instead of 1,334) | Step 6 (always pass `--wiki-dir`) |
 | Non-slug field trimmed with a capped slug | Agent drops `conditioning: multilingual` together with the `multilingual-tts` slug at the 6-slot cap (2026-11-21, CuteTTS) | Step 4 prompt (non-slug fields are never trimmed), step 6 |
 | Evidence concept dropped at the cap | Agent drops `subjective-evaluation` to fit 6 slugs although nothing inherited is tagged (2026-11-15, Luna-TTS; user kept the agent's choice) | Step 6 |
 | Quoted list fields | Agent writes `task: ["TTS"]` and quoted `architecture`/`type` lists; health check and `qc.py` silent (2026-11-11, `2606.07240`) | Step 4 prompt, step 6 (read the frontmatter) |
@@ -649,7 +702,18 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Logo-only affiliation missed | No text affiliation on page 1, so the agent fell back on release links; the institutions were header logos (2026-11-25, AuK `2609.08936`) | Step 4 prompt (render page 1), step 6 |
 | `qc.py` adoption-language false positive | "dominant" in a non-adoption sense ("dominant directions", "Chinese-dominant", "dominant risk") is flagged (2026-11-25, three pages) | Step 6 (read the line; no fix needed) |
 | Unevaluated component given its concept slug | `neural-codec` tagged for a tokenizer the page itself says has no reconstruction metrics (2026-11-25, StepAudio 3 Gen); `flow-matching` for a training-only regularizer (UniStream, removed at the queue) | Step 6 (evaluated-evidence rule) |
-| Over-broad "best" claims | "Best MCD" true only among a subset of rows; stronger rows elsewhere in the same table (2026-10-23; three more on 2026-10-24, incl. "best" on a tie) | Step 4 prompt: agents list every superlative with its supporting cells; step 6, read the whole table |
+| Over-broad "best" claims | "Best MCD" true only among a subset of rows; stronger rows elsewhere in the same table (2026-10-23; three more on 2026-10-24, incl. "best" on a tie; 2026-11-30, VoCodec `2606.05892` "best unvoiced LSD" for a variant beaten by a baseline) | Step 4 prompt: agents list every superlative with its supporting cells; step 6, read the whole table |
+| Right number, wrong cell | A value quoted from the neighbouring column of the same table (FreeVC FAD to the source given as FAD to the target, kNN-FM-VC `2609.27230`, 2026-11-30; a baseline minimum read from the wrong heatmap cell, 2.24 for 2.11, Lombard TTS `2606.23176`, 2026-12-01, which the agent flagged itself); the PDF decimal check passes because the number exists | Step 6 (re-read every comparison against its column, not only the number check) |
+| Figure left after a type change | `field_significance.type` moved off `architectural-novelty` at the queue but the architecture figure stayed (RePlay `2609.31588`, 2026-11-30, removed with the change) | Queue resolution: drop the figure and its asset folder whenever the type loses `architectural-novelty` |
+| Prompt notes wrong about the paper | Main-session notes misread a table rank (S5-TTS `2606.21882`: "SSIM lowest but one", actually third; 2026-12-01); the agent checked the PDF and corrected it in its report | Step 4 prompt (state ranks only after checking every row), step 6 (read the agent's corrections) |
+| Same-name dataset, different paper | A dataset cited through a different paper from the corpus page of that name (ESD: EmoInstruct-TTS `2606.20650` cites the ICASSP 2021 VC paper, the corpus page `2105.14762` is the Speech Communication paper; 2026-12-01. 2026-12-02: corpus "MELD" `2605.29859` is a mel-spectrogram speech LM, not the MELD emotion dataset; `icassp-2010-stoi` is not the TASLP 2011 STOI paper most papers cite; `icassp-2001-pesq` is not the ITU-T P.862 standard) | Step 6 (match the reference title, not the dataset name) |
+| Docling drops a minus sign | A negative credible-interval bound parsed without its sign looked like a "reversed CrI" in the main-session notes (2026-12-12, `interspeech-2026-0747`); the agent checked the PDF | Step 4 prompt (check signs in the PDF before calling an interval inconsistent), step 6 |
+| Paper states a figure inconsistently | One quantity given three ways across sections (speedup 4.7x, 8.7x, 8-fold; text p = 0.960 vs figure 0.937, `interspeech-2026-0887`, 2026-12-12) | Step 6: report the measured cells, state the inconsistency neutrally |
+| Agent misstates an interval overlap or ranking on its own page | "only just fail to overlap" for SMOS intervals that do overlap (MinFlow-SVC `interspeech-2026-2090`); "lowest MAS after step 0" where step 1,000 is lower (`interspeech-2026-1579`; the agent caught it in its report); 2026-12-13; recurred 2026-12-14: "CIs overlap every baseline" where IMOS against FireRedTTS3 does not (`2609.36287`), "clearly stronger" for overlapping intervals (`2609.32777`), "well within" for a narrow overlap (`interspeech-2026-3079`) | Step 6: recompute every interval and ranking sentence from the cells, even when the superlative list looks consistent |
+| Pre-flight note wrong about the group or test set | "same group" for an unrelated lab (`interspeech-2026-2150` RIKEN vs the Taiwanese ELVC papers); M4Singer named as the test set when evaluation is OpenSinger zero-shot (`interspeech-2026-2090`); 2026-12-13 | Check affiliations and §Experiments before writing group or test-set claims into notes; agents verify against the PDF |
+| Long agent runs eat the usage window | single agents ran 60-80 minutes (`interspeech-2026-1596`, `-2018`) and took 15-16 points of the 5-hour window each, against about 4-5 for a normal paper (2026-12-13) | Check `check_limits.py` after every paper (user); leave headroom for one long run |
+| Agent reads values off a plot with no printed numbers | a "median around 80" from a box plot (IN-F5 `interspeech-2026-3366`, 2026-12-14), against the rule that figure values are quoted only when printed | Step 6: check every number numchk cannot find in the PDF text; remove plot readings or replace them with the paper's own wording |
+| Pre-flight notes name invalid vocabulary | main-session notes suggested `field_significance.type` values that do not exist (empirical-study, resource, system-demo; 2026-12-14), caught before launch | Section 4: take type suggestions only from the SKILL.md table quoted in the standing block |
 
 ## Known discrepancies to resolve
 

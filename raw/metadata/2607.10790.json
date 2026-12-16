@@ -23,7 +23,7 @@
   "version_date": "2026-09-28",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-14",
   "url": "https://arxiv.org/abs/2607.10790",
   "pdf_url": "https://arxiv.org/pdf/2607.10790.pdf",
   "pdf_path": "raw/papers/2607.10790.pdf",
@@ -35,9 +35,21 @@
   ],
   "relevance_score": 0.45,
   "relevance_note": "Investigates using TTS and voice cloning to convert written L2 English text into synthetic speech for augmenting L2 speaking-proficiency assessment training data; TTS is used as a data-augmentation tool for a downstream assessment task rather than the paper's primary object of study.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-08-23",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-14",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ee8f286"
+    }
+  ]
 }

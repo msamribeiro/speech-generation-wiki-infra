@@ -2,7 +2,8 @@
   "id": "interspeech-2026-2764",
   "source_ids": {
     "isca": "singh26c_interspeech",
-    "doi": "10.21437/Interspeech.2026-2764"
+    "doi": "10.21437/Interspeech.2026-2764",
+    "arxiv": "2606.20518"
   },
   "title": "FlowEdit: Associative Memory for Lifelong Pronunciation Adaptation in Flow-Matching TTS",
   "authors": [
@@ -17,9 +18,9 @@
   "year": 2026,
   "month": 9,
   "published_date": "2026-09-27",
-  "preprint_date": null,
+  "preprint_date": "2026-06-18",
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-14",
   "url": "https://www.isca-archive.org/interspeech_2026/singh26c_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/singh26c_interspeech.pdf",
   "pdf_path": "raw/papers/interspeech-2026-2764.pdf",
@@ -30,9 +31,23 @@
   ],
   "relevance_score": 0.87,
   "relevance_note": "FlowEdit, lifelong pronunciation adaptation for frozen flow-matching TTS via latent conditioning edits; TTS method.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "url_preprint": "https://arxiv.org/abs/2606.20518",
+  "version_date": "2026-06-18",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-14",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ee8f286"
+    }
+  ]
 }

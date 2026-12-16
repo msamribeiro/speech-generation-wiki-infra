@@ -2,7 +2,8 @@
   "id": "interspeech-2026-2784",
   "source_ids": {
     "isca": "ploujnikov26_interspeech",
-    "doi": "10.21437/Interspeech.2026-2784"
+    "doi": "10.21437/Interspeech.2026-2784",
+    "arxiv": "2606.27627"
   },
   "title": "HybridCodec: Modeling Discrete and Continuous Representations For Efficient Speech Language Models",
   "authors": [
@@ -18,9 +19,9 @@
   "year": 2026,
   "month": 9,
   "published_date": "2026-09-27",
-  "preprint_date": null,
+  "preprint_date": "2026-06-26",
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-14",
   "url": "https://www.isca-archive.org/interspeech_2026/ploujnikov26_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/ploujnikov26_interspeech.pdf",
   "pdf_path": "raw/papers/interspeech-2026-2784.pdf",
@@ -28,13 +29,27 @@
   "abstract": "Discrete audio representations have become increasingly popular for building multimodal text-audio systems and integrating audio capabilities into Large Language Models (LLMs). However, numerous studies report performance degradation on various downstream tasks due to information loss during discretization. To address this, we propose a novel approach combining temporally compressed discrete tokens with dimensionality-reduced continuous residuals. Our framework consists of a hybridized discrete-continuous focal modulation codec and a hybrid Transformer. This architecture performs autoregressive inference in the discrete domain, coupled with non-autoregressive prediction and continuous residual upsampling. Experimental results show that our approach significantly improves the retention of speaker characteristics compared to discrete-only methods, while simultaneously reducing the number of required autoregressive steps.",
   "task": [
     "codec",
-    "SCA"
+    "TTS"
   ],
   "relevance_score": 0.85,
   "relevance_note": "HybridCodec combining discrete tokens with continuous residuals for speech language models; codec design for SLMs.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "url_preprint": "https://arxiv.org/abs/2606.27627",
+  "version_date": "2026-06-26",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-14",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ee8f286"
+    }
+  ]
 }

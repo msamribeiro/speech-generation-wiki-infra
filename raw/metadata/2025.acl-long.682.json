@@ -2,7 +2,7 @@
   "id": "2025.acl-long.682",
   "source_ids": {
     "acl": "2025.acl-long.682",
-    "arxiv": null,
+    "arxiv": "2410.03751",
     "doi": "10.18653/v1/2025.acl-long.682",
     "url_acl": "https://aclanthology.org/2025.acl-long.682"
   },
@@ -58,5 +58,6 @@
       "model": "claude-sonnet-4-6",
       "commit": "456739f"
     }
-  ]
+  ],
+  "url_preprint": "https://arxiv.org/abs/2410.03751"
 }

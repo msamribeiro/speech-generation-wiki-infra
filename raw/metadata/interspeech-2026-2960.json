@@ -25,7 +25,7 @@
   "published_date": "2026-09-27",
   "preprint_date": "2026-09-14",
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-14",
   "url": "https://www.isca-archive.org/interspeech_2026/ferreira26_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/ferreira26_interspeech.pdf",
   "pdf_path": "raw/papers/interspeech-2026-2960.pdf",
@@ -36,12 +36,25 @@
   ],
   "relevance_score": 0.76,
   "relevance_note": "CAL-MOS, multi-layer adapter MOS prediction benchmarked across ten speech foundation models; speech quality assessment, consistent with accepted MOS-predictor precedents.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-01",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "arxiv_version": 1,
   "version_date": "2026-09-14",
-  "version_estimated": false
+  "version_estimated": false,
+  "url_preprint": "https://arxiv.org/abs/2609.14956",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-14",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ee8f286"
+    }
+  ]
 }

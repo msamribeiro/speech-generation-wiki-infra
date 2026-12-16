@@ -1,3 +1,26 @@
+## 2026-12-14
+
+- review | interspeech-2026-2944 NaVo | task [VC, TTS] -> [TTS] at ingest: the attacked cloning systems (SV2TTS, CosyVoice, Tortoise, ElevenLabs) are TTS/cloning systems, no dedicated VC system or VC metric (VC tagging rule)
+- review | interspeech-2026-2941 ZipCodec | task [codec] -> [codec, TTS] at ingest: the Table 3 NAR zero-shot TTS model is the authors' own, trained on each codec's tokens
+- review | interspeech-2026-2784 HybridCodec | task [codec, SCA] -> [codec, TTS] at ingest: TTS is evaluated as system output (Table 2); HybridLM is a 12-layer GPT-style model trained from scratch, not an adapted LLM, and ASR is its only speech-input task
+- review | 2509.22727 DiaMoE-TTS | peer-reviewed version linked: Interspeech 2026 (interspeech-2026-2447 marked duplicate, rejected; retitled, adds GRPO results the page does not summarize); date frozen (claim YAMLs) | overrides docs/records/2026-12-14-diamoe-tts-peer-reviewed-version.yaml (user, 2026-12-14)
+
+## 2026-12-13
+
+- review | interspeech-2026-2764, -2784, -2805, -3366 | arXiv twins found at Q3 pre-flight of #256-#280 (2606.20518, 2606.27627, 2606.20532, 2505.20693; title and authors verified, none in the corpus; -3366 IN-F5 is the retitled "Phir Hera Fairy" preprint, same four authors and the same study): url_preprint, source_ids.arxiv, preprint_date and version_date set from the arXiv API | -2481, -2584, -2960: url_preprint set to their already recorded rejected arXiv duplicates (2609.10022, 2609.33204, 2609.14956)
+- review | interspeech-2026-1086 | metadata author corrected "Xingyu Yang" -> "Xinyu Yang" to match the paper PDF and arXiv 2509.13049 (ISCA fetch typo; user, 2026-12-13)
+- review | interspeech-2026-2165 | url_preprint set to its already recorded rejected arXiv duplicate 2608.22186 (Q3 pre-flight of #246-#255; no other arXiv twins found by exact-title and title-words + first-author searches)
+
+## 2026-12-12
+
+- review | 2506.12311 Phonikud | peer-reviewed version linked: Interspeech 2026 (interspeech-2026-0604 marked duplicate, rejected); date frozen (claim YAMLs) | overrides docs/records/2026-12-12-phonikud-peer-reviewed-version.yaml
+- review | interspeech-2026-0894, -0942, -1086, -1338, -1613 | arXiv twins found at Q3 pre-flight (2611.40840, 2407.04291, 2509.13049, 2610.15453, 2610.12958; title and authors verified, none in the corpus): url_preprint, source_ids.arxiv, preprint_date and version_date set from the arXiv API | -0919, -0930, -1227, -1407, -1596: url_preprint set to their already recorded rejected arXiv duplicates (2609.02623, 2608.20387, 2609.08204, 2609.26486, 2609.40087)
+- review | interspeech-2026-0709, -0803, -0843 | url_preprint set to arXiv twins 2611.20822, 2609.25411, 2609.10025 (Q3 pre-flight)
+
+## 2026-12-01
+
+- review | re-dated, Q3 -> Q4 | 2609.33742 (DuraS2ST, EMNLP 2026 main, ACL Anthology 2026.emnlp-main.1525) 2026-09-27 -> 2026-10-24 | 1 paper | switched to the proceedings PDF at Q3 pre-flight (`use_peer_reviewed.py`; re-parse deferred to the Q4 sweep, preprint parse kept as context) | identity verified: title and 10/10 authors via the anthology BibTeX, EMNLP 2026 proceedings line on page 1 (October 24-29, 2026)
+
 ## 2026-11-29
 
 - review | Q2 2026 quarter-close venue check (ingest protocol section 10 step 3; handoff from Q2 integration) | 31 unfrozen Q2 pages with a venue signal after excluding 40 already resolved | 27 migrated with `migrate_peer_reviewed_versions.py`, 1 recorded by hand, 7 not accepted | overrides and verification in `docs/records/2026-11-29-q2-venue-check.yaml`; Anthology cache, Crossref, ISCA and CVF indices; 2 TASLP Xplore dates confirmed by the user (2605.25669 2026-05-27, 2605.26812 2026-05-19)

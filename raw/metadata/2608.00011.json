@@ -27,7 +27,7 @@
   "version_date": "2026-06-19",
   "version_estimated": true,
   "conference_date": "2026-09-27",
-  "ingested_date": null,
+  "ingested_date": "2026-12-12",
   "url": "https://www.isca-archive.org/interspeech_2026/madha26_interspeech.html",
   "pdf_url": "https://www.isca-archive.org/interspeech_2026/madha26_interspeech.pdf",
   "pdf_path": "raw/papers/2608.00011.peer-reviewed.pdf",
@@ -39,12 +39,24 @@
   ],
   "relevance_score": 0.85,
   "relevance_note": "DLLM-TTS formulates TTS as conditional block discrete diffusion over neural codec tokens, addressing the AR/NAR speed-accuracy trade-off, a core TTS architectural contribution.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-08-23",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "url_preprint": "https://arxiv.org/abs/2608.00011",
   "pdf_path_preprint": "raw/papers/2608.00011.pdf",
-  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/madha26_interspeech.html"
+  "url_peer_reviewed": "https://www.isca-archive.org/interspeech_2026/madha26_interspeech.html",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-12",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "d093adb"
+    }
+  ]
 }
