@@ -1,7 +1,8 @@
 {
   "id": "2301.13662",
   "source_ids": {
-    "arxiv": "2301.13662"
+    "arxiv": "2301.13662",
+    "doi": "10.1109/taslp.2024.3402088"
   },
   "title": "InstructTTS: Modelling Expressive TTS in Discrete Latent Space with Natural Language Style Prompt",
   "authors": [
@@ -15,15 +16,15 @@
   "organization": null,
   "venue": "arXiv",
   "venue_type": "preprint",
-  "year": 2023,
-  "month": 6,
-  "published_date": "2023-06-25",
+  "year": 2024,
+  "month": 5,
+  "published_date": "2024-05-20",
   "preprint_date": "2023-01-31",
   "arxiv_version": 2,
   "version_date": "2023-06-25",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-16",
   "url": "https://arxiv.org/abs/2301.13662",
   "pdf_url": "https://arxiv.org/pdf/2301.13662.pdf",
   "pdf_path": "raw/papers/2301.13662.pdf",
@@ -33,12 +34,23 @@
   "task": [],
   "relevance_score": null,
   "relevance_note": "Citation-discovered: cited 15× by in-corpus papers (Q3 2026 quarterly analysis). Accepted without filter scoring.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-16",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
-  "generation_history": [],
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-16",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ab832dd"
+    }
+  ],
   "discovery_source": "citation-discovery",
   "corpus_role": "tts-vc",
   "corpus_citation_count": 15,
@@ -46,5 +58,9 @@
     "Q3_2026": 15
   },
   "sr_match": true,
-  "ingest_tier": 1
+  "ingest_tier": 1,
+  "journal_date": "2024-05-20",
+  "url_peer_reviewed": "https://doi.org/10.1109/taslp.2024.3402088",
+  "peer_reviewed_venue": "IEEE TASLP",
+  "peer_reviewed_venue_type": "journal"
 }

@@ -1,7 +1,8 @@
 {
   "id": "2306.07691",
   "source_ids": {
-    "arxiv": "2306.07691"
+    "arxiv": "2306.07691",
+    "doi": "10.52202/075280-0860"
   },
   "title": "StyleTTS 2: Towards Human-Level Text-to-Speech through Style Diffusion and Adversarial Training with Large Speech Language Models",
   "authors": [
@@ -13,32 +14,43 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "NeurIPS",
+  "venue_type": "conference",
   "year": 2023,
-  "month": 11,
-  "published_date": "2023-11-20",
+  "month": 12,
+  "published_date": "2023-12-10",
   "preprint_date": "2023-06-13",
   "arxiv_version": 2,
   "version_date": "2023-11-20",
   "version_estimated": false,
-  "conference_date": null,
-  "ingested_date": null,
-  "url": "https://arxiv.org/abs/2306.07691",
-  "pdf_url": "https://arxiv.org/pdf/2306.07691.pdf",
-  "pdf_path": "raw/papers/2306.07691.pdf",
+  "conference_date": "2023-12-10",
+  "ingested_date": "2026-12-16",
+  "url": "https://papers.nips.cc/paper_files/paper/2023/hash/3eaad2a0b62b5ed7a2e66c2188bb1449-Abstract-Conference.html",
+  "pdf_url": "https://papers.nips.cc/paper_files/paper/2023/file/3eaad2a0b62b5ed7a2e66c2188bb1449-Paper-Conference.pdf",
+  "pdf_path": "raw/papers/2306.07691.peer-reviewed.pdf",
   "pdf_source": "arxiv",
   "abstract": "In this paper, we present StyleTTS 2, a text-to-speech (TTS) model that leverages style diffusion and adversarial training with large speech language models (SLMs) to achieve human-level TTS synthesis. StyleTTS 2 differs from its predecessor by modeling styles as a latent random variable through diffusion models to generate the most suitable style for the text without requiring reference speech, achieving efficient latent diffusion while benefiting from the diverse speech synthesis offered by diffusion models. Furthermore, we employ large pre-trained SLMs, such as WavLM, as discriminators with our novel differentiable duration modeling for end-to-end training, resulting in improved speech naturalness. StyleTTS 2 surpasses human recordings on the single-speaker LJSpeech dataset and matches it on the multispeaker VCTK dataset as judged by native English speakers. Moreover, when trained on the LibriTTS dataset, our model outperforms previous publicly available models for zero-shot speaker adaptation. This work achieves the first human-level TTS on both single and multispeaker datasets, showcasing the potential of style diffusion and adversarial training with large SLMs. The audio demos and source code are available at https://styletts2.github.io/.",
   "arxiv_comment": "NeurIPS 2023",
   "task": [],
   "relevance_score": null,
   "relevance_note": "Citation-discovered: cited 14× by in-corpus papers (Q3 2026 quarterly analysis). Accepted without filter scoring.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-16",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
-  "generation_history": [],
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-16",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ab832dd"
+    }
+  ],
   "discovery_source": "citation-discovery",
   "corpus_role": "tts-vc",
   "corpus_citation_count": 14,
@@ -46,5 +58,8 @@
     "Q3_2026": 14
   },
   "sr_match": true,
-  "ingest_tier": 1
+  "ingest_tier": 1,
+  "url_preprint": "https://arxiv.org/abs/2306.07691",
+  "pdf_path_preprint": "raw/papers/2306.07691.pdf",
+  "url_peer_reviewed": "https://papers.nips.cc/paper_files/paper/2023/hash/3eaad2a0b62b5ed7a2e66c2188bb1449-Abstract-Conference.html"
 }

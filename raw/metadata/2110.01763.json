@@ -1,7 +1,8 @@
 {
   "id": "2110.01763",
   "source_ids": {
-    "arxiv": "2110.01763"
+    "arxiv": "2110.01763",
+    "doi": "10.1109/icassp43922.2022.9746108"
   },
   "title": "DNSMOS P.835: A Non-Intrusive Perceptual Objective Speech Quality Metric to Evaluate Noise Suppressors",
   "authors": [
@@ -14,13 +15,13 @@
   "venue": "arXiv",
   "venue_type": "preprint",
   "year": 2022,
-  "month": 2,
-  "published_date": "2022-02-04",
+  "month": 5,
+  "published_date": "2022-05-23",
   "preprint_date": "2021-10-05",
   "arxiv_version": 4,
   "version_date": "2022-02-04",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2022-05-23",
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2110.01763",
   "pdf_url": "https://arxiv.org/pdf/2110.01763.pdf",
@@ -44,5 +45,8 @@
     "Q3_2026": 18
   },
   "sr_match": false,
-  "ingest_tier": 2
+  "ingest_tier": 2,
+  "url_peer_reviewed": "https://doi.org/10.1109/icassp43922.2022.9746108",
+  "peer_reviewed_venue": "ICASSP",
+  "peer_reviewed_venue_type": "conference"
 }
