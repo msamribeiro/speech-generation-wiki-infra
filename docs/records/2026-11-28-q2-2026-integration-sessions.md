@@ -802,6 +802,7 @@ concept pages read the live claim YAMLs and human-approved registry.
 ### Release boundary
 
 The integration and reconciliation source commits are infrastructure `275c3ba` and content
-`4f262bd`; the published snapshot commit is content `a860f8a`. The final render/report commits are
-recorded when the release-ready changes are committed. The private ingestion handoff note
+`4f262bd`; the published snapshot commit is content `a860f8a`; the final render/report commit is
+content `ad5c6f8`, and completion documentation was first committed as infrastructure `9bf1f33`.
+The private ingestion handoff note
 `Q2_INTEGRATION_INGESTION_HANDOFF.local.md` remains untracked and must not be committed.
