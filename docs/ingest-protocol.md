@@ -14,7 +14,7 @@ This file orchestrates; it does not duplicate the specifications it points to:
 | Controlled vocabulary | [schemas/vocabulary.md](schemas/vocabulary.md) |
 | Generation provenance block | [schemas/generation.md](schemas/generation.md) |
 | Stage overview and templates | [content.md](content.md) |
-| Quarter-specific counts, queue, log | the active session doc (currently `Q3_2026_INGESTION_SESSIONS.md`) |
+| Quarter-specific counts, queue, log | the active session doc (currently `Q4_2026_INGESTION_SESSIONS.md`) |
 
 **Maintenance.** Update this file whenever the procedure changes or a new recurring issue class
 is confirmed (see [Recurring issue classes](#recurring-issue-classes)). It is tracked in git and is
@@ -661,7 +661,24 @@ is empty. Before the quarter is handed to integration (user, 2026-11-22):
    are added by the yearly venue sweep (`BACKLOG.md`) as a link and note, without re-dating frozen
    pages.
 4. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
+5. **Archive the quarter's record and bootstrap the next** (user, 2026-12-16), in one commit:
+   - `git mv` the root session doc (`Q{n}_{year}_INGESTION_SESSIONS.md`) to
+     `docs/records/{date}-q{n}-{year}-ingestion-sessions.md` and give it an archive header
+     (document type, archive date and origin, "Superseded by", and a one-paragraph summary of what the
+     record holds); leave its content otherwise unchanged.
+   - Create the next quarter's root doc from it: a fresh header and Goal, a Scope section (status
+     counts by month by canonical `published_date`, accepted records by source with parse state, and the
+     fetch-coverage gaps for that quarter), a new Resume Here, the Methodology section carried forward
+     verbatim (scope precedent chain and standing notes, with quarter references updated), and an empty
+     Session Log, Manual Verification Queue and the Progress snippet with the new date range. Run the
+     Progress snippet once to check it.
+   - Point `STATUS.md`, `BACKLOG.md` (close the quarter's item, open the next quarter's bootstrap item)
+     and this protocol's "active session doc" row at the new files; `grep` for the old root path to
+     catch every reference. Archived records keep their own "Superseded by" lines.
+   - Commit, merge and sync as at session close (section 9). Infra only: no site bump.
 
+Q3 2026 closed on 2026-12-16 with all five steps (record archived at
+`docs/records/2026-12-16-q3-2026-ingestion-sessions.md`, Q4 bootstrapped).
 Catch-up: the 2025Q3–2026Q2 refresh ran on 2026-11-22; the 2026Q3 refresh ran on 2026-12-16
 (`docs/records/2026-12-16-discovery-quarterly-top100-2026Q3.md`): 7 not in the corpus, all approved
 (5 Tier 1, 2 Tier 2), fetched and parsed. 2026Q4 is next, at the end of the Q4 sweep.

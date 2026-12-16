@@ -1,0 +1,245 @@
+# Q4 2026 Ingest Session
+
+**Date:** 2026-12-16
+**Goal:** Ingest all accepted Q4 2026 (October to December 2026) papers into the wiki.
+
+Bootstrapped from `docs/records/2026-12-16-q3-2026-ingestion-sessions.md`, which holds the full
+session-by-session Q3 2026 log (sweep closed 2026-12-14, quarter close 2026-12-16). This file carries
+forward the scope precedents and gaps without the historical narrative. The procedure (cadence,
+per-paper cleanup and QC, quarter close, commit workflow) is canonical in `docs/ingest-protocol.md`.
+
+---
+
+## Scope
+
+By canonical `published_date` (2026-10-01 to 2026-12-31) as of 2026-12-16:
+
+| Month | Accepted | Ingested | Rejected | Total |
+|-------|----------|----------|----------|-------|
+| October 2026 | 20 | 13 | 1 | 34 |
+| November 2026 | 4 | 1 | 0 | 5 |
+| December 2026 | 0 | 0 | 0 | 0 |
+| **Total** | **24** | **14** | **1** | **39** |
+
+The 14 ingested pages are Q3 arXiv pages moved here by the 2026-12-16 Q3 venue check (13 EMNLP 2026,
+dated 2026-10-24; TokenMapper `2609.12563`, AACL-IJCNLP 2026 Findings, dated 2026-11-06). Most of the 24
+accepted records are arXiv papers whose canonical date is an October or November conference date set at
+pre-flight (COLM `2609.18677` 2026-10-06, ACM MM 2026 and others); DuraS2ST `2609.33742` is switched to
+its EMNLP 2026 ACL Anthology version (`2026.emnlp-main.1525`) and awaits re-parse. 23 of 24 are parsed.
+
+**Fetch coverage gaps (pre-flight):** Q4 is far from fully fetched; the quarter is still running.
+
+- **arXiv:** fetched only through 2026-09-30 (the 2026-11-07 top-up). October to December 2026 need a
+  cs.SD/eess.AS (`scripts/fetch/arxiv.py`) and cs.CL (`scripts/fetch/arxiv_oai.py`) top-up, then filter,
+  review queue, downloads and parse. Expect most of Q4's volume here.
+- **EMNLP 2026** (Budapest, October 24-29): on the ACL Anthology, not fetched (`BACKLOG.md` item: add
+  `("EMNLP", 2026)` to the `acl.py` date table, fetch main/Findings/industry/demos, dedup against the whole
+  corpus with the author screen). About 25-30 in-scope papers not in the corpus.
+- **AACL-IJCNLP 2026** (Hengqin, November 6-10): on the ACL Anthology, not fetched; needs the same
+  date-table entry and dedup.
+- **IEEE SLT 2026** (December 13-16), **ISCSLP, APSIPA ASC, NCMMSC 2026**: no fetcher and proceedings not
+  yet on Crossref as of 2026-12-16. 19 Q3 pages carry acceptances to these venues and stay in Q3
+  (user decision 2026-12-16; see `docs/records/2026-12-16-q3-venue-check.yaml`).
+- **NeurIPS 2026** (December): OpenReview bot gate; use `openreview.py --from-file` on browser-saved
+  pages (never automate around the gate).
+- **ICASSP, ASRU:** no fetcher (`BACKLOG.md`, Infrastructure). ICASSP 2027 is Q2 2027 in any case.
+
+---
+
+## Next Session — Resume Here
+
+**2026-12-16: Q4 record bootstrapped** at the Q3 quarter close. Q4 2026: 24 accepted (23 parsed), 14
+ingested, 1 rejected. Next: check limits, ask which stream. For Q4 ingest, either pre-flight and ingest
+the 24 accepted records, or first close the fetch gaps above (arXiv October onward, EMNLP and AACL 2026)
+so batches run chronologically over a fuller quarter. Re-parse DuraS2ST `2609.33742` before its batch.
+
+---
+
+## Success Criteria
+
+- All accepted Q4 2026 papers have `status: ingested` in `raw/metadata/`
+- Health check passes corpus-wide with zero errors:
+  ```bash
+  .venv/bin/python scripts/health_check.py --module ingest --wiki-dir /Users/sribeiro/Documents/Coding/speech-generation-wiki/speech-generation-wiki-content-ingest
+  ```
+- Quarter close (protocol section 10) done, including archiving this record and bootstrapping Q1 2027's.
+
+---
+
+## Methodology
+
+The procedure (cadence, per-paper cleanup and QC, tagging rules, claims format, interruption
+recovery, commit workflow) is canonical in `docs/ingest-protocol.md` and the ingest `SKILL.md`.
+This section keeps the scope precedents and gaps carried forward from the Q2 and Q3 2026 sweeps,
+plus anything specific to Q4 2026.
+
+### Corpus-scope precedent chain (when a paper's generative-speech connection is unclear)
+
+The test is **subject-matter relevance to TTS/VC/SCA** (including data/tooling/methodology work
+squarely in service of speech generation), not literally "does the paper train a model." Read the
+actual paper before deciding — task tags and relevance scores are not reliable signals on their
+own. See [[feedback_corpus_scope_asr_false_accept]] for the full precedent chain, summarized:
+
+- **Reject** — FAMA, MLC-SLM challenge summary: pure ASR/speech-translation/diarization papers
+  whose only connection to "generative" is surface-level terminology ("speech LLM") in the title.
+- **Accept** — 2506.04077 (TTS-as-data-augmentation): TTS is not the primary contribution, but the
+  paper genuinely and methodologically engages with a TTS system (real claims about its behavior).
+- **Accept (scope exception)** — 2510.03111 (TTS preprocessing pipelines): no TTS model trained or
+  evaluated, but the paper's entire subject matter IS TTS data curation — it's a different axis
+  from FAMA/MLC-SLM entirely, not an exception to that rule.
+- **Accept (precedent reapplied)** — AURA, then VoiceAgentBench (2510.07978): agentic tool-use
+  benchmarks where TTS/VC is incidental to the voice interface and never evaluated as output.
+  Accepted for consistency once the shape was already decided once — when a new paper matches an
+  already-decided precedent this closely, surface the match explicitly rather than re-deciding
+  the underlying scope question fresh each time.
+- **Accept (one-off override, not a precedent)** — 2510.09424 (Spoken Dialog State Tracking):
+  zero TTS/VC/synthesized-speech output, structurally a FAMA/MLC-SLM match, but the user overrode
+  explicitly as a one-off. A second same-shape paper (2511.22503) was evaluated fresh afterward
+  and rejected — do not treat this override as license to wave through future DST papers.
+- **Accept (new precedent shape — analysis-of-existing-speech)** — 2512.16832 (prosody/text
+  information-theoretic analysis): no TTS/VC/SCA system built or evaluated, purely a linguistics
+  analysis paper, but accepted as directly useful background for prosody-control/expressive-TTS
+  research. A genuinely new shape distinct from 2510.03111 (tooling-for-building-speech) — this is
+  analysis-of-existing-speech instead. Extended once more by 2512.21706 (full-duplex
+  conversational-behavior-reasoning), which is closer to this shape than a genuine generation
+  paper despite constructing a real audio training corpus and benchmarking real speech-generation
+  systems. Each of these is judged and accepted fresh as its own case, not auto-approved — see
+  [[future_dst_scope_expansion]] for the standing P2 backlog item to eventually widen the
+  controlled vocabulary so these stop needing one-off calls.
+- **Narrow accept (tri-domain audio, genuine speech-reconstruction evidence)** — DashengTokenizer
+  (2602.23765): a tri-domain (speech/music/sound) audio tokenizer with no TTS/VC generation
+  component, but accepted on `task: [codec]` alone because it reports a genuine SEED-TTS
+  speech-reconstruction benchmark against known in-corpus TTS codecs. Distinct from the plain
+  reject shape of tri-domain papers with zero speech-specific evaluation (SemanticVocoder,
+  TQCodec). See [[feedback_corpus_scope_nonspeech_audio_and_zero_metric]].
+- **Framing-plus-infrastructure accept (zero-metric, not a blanket rule)** — VietNormalizer
+  (2603.04145): explicitly TTS-pipeline-framed but reports zero quantitative results of any kind.
+  Accepted on the strength of genuine open-source infrastructure value, judged case-by-case — this
+  is a materially weaker empirical case than the 2510.03111 precedent it invoked, so do not treat it
+  as license to accept every zero-metric TTS-adjacent tooling paper.
+- **Reject (curiosity papers, user 2026-11-01)** — Interspeech 2026 review: papers worth reading
+  but not about generating or evaluating synthetic speech are out. Rejected: perception or
+  behaviour studies where a TTS or voice-assistant voice is only a stimulus (voice-cloned emotion
+  recognition, phonetic alignment to Siri), speech-LM safety interpretability with no generation
+  (consistent with SPIRIT), dialogue interaction-quality modelling from user-side features (left
+  to [[future_dst_scope_expansion]]), mechanical vocal-tract synthesis with no metrics, codec
+  benchmarks on non-speech health signals, and S2S tutoring demos with TTS as a black box.
+  Accepted: listener studies that evaluate TTS output itself with real raters (racial identity in
+  TTS voices; robot TTS prosody with a fine-tuned Matcha-TTS and 160 raters), and watermarking
+  built into TTS sampling. See [[feedback_corpus_scope_curiosity_papers]].
+- **Review-queue decisions, 2026-11-07** (arXiv top-up; full reasons in `raw/review_queue.md`):
+  - *Prosody analysis with no system:* the curiosity rule wins over the one-off `2512.16832`
+    accept (`2608.30260` syntax-prosody rejected); an analysis framed entirely as design input
+    for a generation task is accepted (`2608.27848`, cross-lingual prosody for expressive S2ST).
+  - *Brain-signal input:* no standing rule, decide each paper by hand (user). Accepted
+    `2609.04455` Brain2Speech-Net (TTS latent-space backbone, the MiSTR shape; `TTS` fallback tag,
+    flag at ingest); rejected `2609.37601` SENSE (non-invasive EEG neuroscience, MindVoice shape).
+  - *Anti-cloning and detection:* imperceptible protection evaluated against VC/TTS models is
+    accepted (Mimic Blocker, NaVo, `2610.00662`); so is work that modifies and evaluates a TTS
+    system to study detection evidence (`2609.30983`). Pure detectors, attribution and forensics
+    stay rejected.
+  - *Full-duplex speech LMs:* memory (`2608.26005`), adversarial robustness with a trained
+    defence (`2609.27378`) and an S2S gender-bias audit of the rendered voice (`2609.09263`)
+    accepted. `2609.15759` (ASR head in a duplex S2S model) was accepted over a recommended reject
+    and is not a precedent: plain ASR-with-speech-LM-framing papers stay rejected (TS-OPD
+    `2609.29464`).
+  - *Turn-taking detection benchmarks* are accepted (`2608.25218` TurnBench), following Easy Turn
+    and DualTurn.
+
+### Interspeech 2026 duplicates and peer-reviewed versions
+
+The ISCA fetch (2026-11-01) marked every proceedings record that duplicates an existing record as
+`is_duplicate` with the existing record canonical, and copied the ISCA key and DOI into the
+canonical record's `source_ids`. So for the 65 accepted re-dated arXiv records that are
+Interspeech papers, ingest the arXiv record (its PDF and parse) as usual. 56 of them have
+`source_ids.isca`; the other 9 matched ISCA entries the keyword filter dropped, so look their key up
+on the ISCA index when the link is needed. The ISCA URL for the peer-reviewed link is
+`https://www.isca-archive.org/interspeech_2026/{source_ids.isca}.html`. The reverse case (from the
+2026-11-07 top-up): 13 ISCA records have an arXiv preprint marked as their duplicate, with the
+ISCA record canonical; ingest those from the ISCA PDF, and the arXiv ID is in `source_ids.arxiv`. Before writing any Q3 page,
+check whether the peer-reviewed-version rule (`BACKLOG.md`) has landed: if it has, the page needs
+the `url_peer_reviewed` link and note from the start.
+
+### arXiv full-version / extended-paper dedup
+
+Some papers get a later arXiv "full version" under a completely different, unrelated-looking ID
+(e.g. `2501.15907` was the full version of the already-ingested `2407.05361` Emilia paper). Check
+`arxiv_comment` for "full version of X" / "extended version" / "journal version" language whenever
+a candidate's arXiv ID prefix doesn't match its `published_date` — this is a stronger and cheaper
+signal than assuming it's just the routine chronological-ordering gotcha below. If found and the
+referenced ID is already ingested, surface it to the user rather than deciding unilaterally; the
+resolution isn't always the same (compare to the plain French/English duplicate case, which was a
+straightforward reject-the-non-canonical-version). See [[feedback_arxiv_full_version_dedup]] for
+the full resolution procedure (keep canonical ID, re-ingest its content from the fuller paper,
+backfill `source_ids`, add an editorial note on the page, log as `misc` not `ingest`).
+
+Also check the INGEST_RESULT signal for `review_flags`; if present, add the paper to the
+**Manual Verification Queue** below and resolve by hand after the batch — don't block the next
+paper on it (see [[project_review_flags]] for the precision-gate rule agents apply before
+flagging). Note: agents sometimes omit the `INGEST_RESULT` signal entirely, especially on a retry
+after an interruption — this is not itself an error, just verify the files directly. Also don't
+trust an agent's closing summary in general — it sometimes narrates a correct decision while the
+actual file contradicts it; always re-read the real file (see [[feedback_agent_selfreport_unreliable]]).
+
+### arXiv ID prefix vs. published date
+
+Some papers carry a misleading arXiv ID prefix (e.g. a `2604.xxxxx` ID for a paper actually
+published in March). Always trust `published_date` in `raw/metadata/{id}.json` for chronological
+ordering and quarter assignment, not the ID prefix. This recurred repeatedly across Q1 2026 (e.g.
+`2604.03279`, `2604.01247`, `2604.08558`, `2604.08562` were all genuinely Q1 papers despite the
+`2604` prefix) — expect the same in Q3 2026, where most Interspeech 2026 papers carry `2601`-`2606` arXiv prefixes but a
+`2026-09-27` `published_date` and sort by date every time, never by ID prefix.
+
+### Known open vocabulary gap
+
+No canonical vocabulary term currently covers non-text-input speech generation (brain-signal
+decoding, lip-to-speech, audio-continuation-only systems). The gap applies only when there is no
+text input: text-driven TTS with visual or other non-text conditioning (e.g. sign-video prosody in
+`2604.10413`, video prosody in `interspeech-2025-1494`, face-based voices) is plain `TTS`, not a
+fallback. A possible `V2S`-style task term is a deferred `BACKLOG.md` item (2026-10-17). Several Q3/Q4/Q1 2026 papers were tagged
+`TTS` as the closest fit pending a user decision on whether to add a dedicated term (e.g.
+`2602.11477`, lip-to-speech, applied the standing fallback explicitly in Q1 2026). If this recurs in
+Q4 2026, tag `TTS` as the same fallback and flag it in the Manual Verification Queue rather than
+inventing a new term unilaterally.
+
+---
+
+## Session Log
+
+(No sessions yet.)
+
+---
+
+## Manual Verification Queue
+
+Papers where the ingest agent emitted `review_flags` in its INGEST_RESULT signal. Review these
+after the session batch is complete: check the paper page and resolve each flag by hand.
+
+| Paper ID | Flag | Agent note |
+|----------|------|------------|
+
+---
+
+## Progress
+
+Count by canonical `published_date` (the protocol's selection basis), not `year`/`month`:
+
+```bash
+.venv/bin/python3 -c "
+import json, glob
+from collections import Counter
+c = Counter()
+for path in glob.glob('raw/metadata/*.json'):
+    m = json.load(open(path))
+    if '2026-10-01' <= str(m.get('published_date') or '') <= '2026-12-31':
+        c[m['status']] += 1
+print(f\"Ingested: {c['ingested']} | Remaining: {c['accepted']} | Rejected: {c['rejected']}\")
+"
+```
+
+---
+
+## Commit / Push Workflow
+
+See `docs/ingest-protocol.md` (section 9, Session close) for the commit, push, merge and
+site-bump sequence and the worktree notes.

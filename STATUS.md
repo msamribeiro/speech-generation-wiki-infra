@@ -64,8 +64,9 @@ has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canon
    Open, Qwen3-ASR, PESQ, STOI, VCTK and LJSpeech Tier 2 stubs). Next citation-discovery refresh:
    2026Q3, at the end of the Q3 sweep.
 
-The completed Q2 ingest record is archived at `docs/records/2026-11-01-q2-2026-ingestion-sessions.md`;
-the active Q3 operating record is `Q3_2026_INGESTION_SESSIONS.md` (bootstrapped 2026-11-01). The completed Q4 integration record is archived at
+The completed Q2 and Q3 ingest records are archived at `docs/records/2026-11-01-q2-2026-ingestion-sessions.md`
+and `docs/records/2026-12-16-q3-2026-ingestion-sessions.md`; the active Q4 operating record is
+`Q4_2026_INGESTION_SESSIONS.md` (bootstrapped 2026-12-16). The completed Q4 integration record is archived at
 `docs/records/2026-11-01-q4-2025-integration-and-synthesis-sessions.md`.
 
 ---
@@ -356,7 +357,7 @@ to its IEEE TASLP Date of Publication (2026-06-19, stays Q2) and ingested as a j
 ISCSLP challenge proposal `2606.21933` was rejected. The Q4 2025 stragglers PACC `2605.18001` and
 `2605.25504` are now included in the completed Q4 integration. ICASSP, ASRU, and SLT remain
 fetch-coverage gaps; Interspeech 2026 was fetched from ISCA with dedup on 2026-11-01. The ingest procedure is
-`docs/ingest-protocol.md`; quarter-specific state is in `Q3_2026_INGESTION_SESSIONS.md`.
+`docs/ingest-protocol.md`; quarter-specific state is in `Q4_2026_INGESTION_SESSIONS.md`.
 
 ---
 

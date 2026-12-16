@@ -1,5 +1,19 @@
 # Q3 2026 Ingest Session
 
+Document type: archived operational record
+Archived: 2026-12-16 (moved from infra root `Q3_2026_INGESTION_SESSIONS.md`)
+Superseded by: `Q4_2026_INGESTION_SESSIONS.md` (infra root), which carries forward the scope
+precedents and Q4 next steps without the per-session narrative log.
+
+This file is kept as a historical record only: the full session-by-session log of the Q3 2026
+chronological ingest (sweep closed 2026-12-14, 395 pages; 381 remain in Q3 after the 2026-12-16
+quarter-close venue check moved 14 to Q4), the Manual Verification Queue decisions, the 2026-12-16
+quarter close (venue check and 2026Q3 citation-discovery refresh) and the CD-10/CD-11 discovery
+ingest. For the current procedure see `docs/ingest-protocol.md`; for current state see `STATUS.md`
+and the Q4 session doc.
+
+---
+
 **Date:** 2026-11-01
 **Goal:** Ingest all accepted Q3 2026 (July to September 2026) papers into the wiki.
 
