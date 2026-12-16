@@ -418,6 +418,9 @@ intentional. Checks the health check does not (fully) cover:
   Significance or Wiki Connections.
 - `field_significance.type` is plausible (no `empirical-benchmark` on a system paper, no
   `architectural-novelty` on engineering integration).
+- Inference-time controls shown only as pitch tracks or spectrograms, with no measurement, do not
+  earn `prosody-control` (Glow-TTS temperature and duration scaling, user 2026-12-16; ZONOS2
+  precedent).
 - Single-author or single-language automated benchmarks without human evaluation sit at `low`
   even when their cautions are useful (PSP `2604.25476`; PashtoTTS-Bench `2605.26978` and NLPAICS
   `2026.nlpaics-1.18`, user 2026-10-25). Larger benchmarks with uptake potential stay `moderate`.
@@ -455,7 +458,11 @@ intentional. Checks the health check does not (fully) cover:
   (vocabulary "Training Paradigm", concept page exists); agents have called it invalid (2026-12-13).
 - VITS is tagged `architecture: [VAE, GAN]` with `gan-vocoder` in `related_concepts` when the
   paper trains or fine-tunes it (user, 2026-10-22; older VITS pages are not backfilled).
-  Normalizing-flow acoustic models such as Glow-TTS have no architecture term; leave them untagged.
+  Normalizing-flow acoustic models have no architecture term of their own. A duration-based
+  non-autoregressive model of the FastSpeech family (Transformer encoder plus duration predictor)
+  takes `transformer-enc-dec` and `transformer-enc-dec-tts` whatever its decoder, as Grad-TTS
+  (diffusion) and Matcha-TTS (flow matching) do; Glow-TTS `2005.11129` follows them (user,
+  2026-12-16).
 - `gan-vocoder` (user, 2026-10-24): tag it when the paper trains a standalone GAN vocoder (WaveNeXt 2
   `2605.25506`; FMelCodec `2605.25669` retraining HiFi-GAN; CosyEdit2 `2605.25930` training
   BigVGAN), or when a codec/VAE decoder's adversarial training is part of the paper's own
@@ -497,6 +504,10 @@ intentional. Checks the health check does not (fully) cover:
     dropped; PS-TTS, JaiTTS and the Quechua/Spanish page kept). One LoRA adapter trained on pooled
     languages and evaluated on each qualifies (`2606.26618`); an inference-only method on a
     pretrained bilingual model does not, since it trains nothing across languages (`2606.25672`).
+    Exception (user, 2026-12-16): a paper whose contribution is language coverage itself, one
+    recipe applied to many languages and evaluated across them, earns it even with one monolingual
+    model per language (MMS `2305.13516`: 1,107 languages, separate VITS models, 61-language
+    evaluation).
   - `subjective-evaluation`: real human raters; LLM-judge or automated scoring never qualifies.
     Humans rating actual system output count even when the study exists to validate an automatic
     judge (STEB `2606.25529`); humans checking benchmark labels do not (`2605.27772`; user,
