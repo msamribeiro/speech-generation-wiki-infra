@@ -42,8 +42,10 @@ has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canon
    Interspeech version of `2506.12311`; batches Q3-b59 to Q3-b65 on 2026-12-12/13: 35 more
    ISCA-version pages; batches Q3-b66 to Q3-b73 on 2026-12-14: 41 more pages (#256-#296), DiaMoE-TTS
    `interspeech-2026-2447` recorded as the Interspeech version of `2509.22727`. **Q3 ingestion is
-   complete (2026-12-14): 395 ingested, 0 accepted, queue empty.** Next: the Q3 quarter close
-   (`docs/ingest-protocol.md` section 10: citation-discovery refresh for 2026Q3 and the venue check);
+   complete (2026-12-14): 395 ingested, 0 accepted, queue empty.** Quarter-close venue check done
+   2026-12-16 (`docs/records/2026-12-16-q3-venue-check.yaml`): 14 pages moved to Q4 (13 EMNLP, 1 AACL),
+   2 re-dated within Q3, 19 accepted-unverified kept in Q3 (user decision); Q3 now 381 ingested. Next:
+   the citation-discovery refresh for 2026Q3 (`docs/ingest-protocol.md` section 10 step 1);
    batch labels were `Q3-b{n}`). StellarTTS `2607.19859` was ingested on 2026-11-15 as a Q4 2025 page (ASRU
    2025) and waits for the catch-up Q4 integration in `BACKLOG.md`; three ACM MM 2026 papers moved
    to Q4 2026 and `2607.12725` was rejected (no speech). Procedure: `docs/ingest-protocol.md`.
@@ -113,7 +115,7 @@ non-authoritative.
 | Q4 2025 | Complete: 173 eligible pages, 2 intentional Tier-2 exclusions; late StellarTTS `2607.19859` (ASRU) ingested 2026-11-15, awaiting catch-up integration | Complete: all affected concepts plus corrective late evidence, 2,892 entries | Complete: 3,946 decisions finalized; bounded corrective evidence refresh passes | Complete: 23/23 concept pairs, field overview, immutable snapshot, and Q4 report |
 | Q1 2026 | Complete: 116 ingested, including one intentional unassigned paper | Complete: 453 memberships across 22 concepts | Finalized: 919 accepted, 4,395 rejected, 0 pending | Published: concept pairs, overview, snapshot, and report |
 | Q2 2026 | Complete: 162 ingested records, including one dedup pointer; 0 accepted (13 moved to Q3 by the 2026-11-29 venue check) | Session bootstrapped; manifest to regenerate after the venue check (provisional 623 memberships predate it) | Not started | Not started |
-| Q3 2026 | Ingestion complete 2026-12-14: 395 ingested, 0 accepted, 241 rejected (sweep finished with batches Q3-b53 to Q3-b73 on 2026-12-07 to 12-14); quarter close pending (citation-discovery refresh, venue check) | Not started | Not started | Not started |
+| Q3 2026 | Ingestion complete 2026-12-14; 381 ingested, 0 accepted, 241 rejected after the 2026-12-16 venue check moved 14 pages to Q4 (sweep finished with batches Q3-b53 to Q3-b73 on 2026-12-07 to 12-14); quarter close: venue check done, citation-discovery refresh pending | Not started | Not started | Not started |
 
 Quarter counts above are by canonical `published_date` as of 2026-11-26 (the 25 citation-discovery pages of 2026-11-24 date from 2014 to 2023 and are not counted in these quarter rows). Per-quarter ingest
 status in `BACKLOG.md` (2026-09-27) predates the paper-date rule and is superseded by these counts.

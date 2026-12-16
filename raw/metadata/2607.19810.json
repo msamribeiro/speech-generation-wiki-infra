@@ -1,7 +1,8 @@
 {
   "id": "2607.19810",
   "source_ids": {
-    "arxiv": "2607.19810"
+    "arxiv": "2607.19810",
+    "doi": "10.18653/v1/2026.emnlp-main.1135"
   },
   "title": "SimulS2ST-Omni: Data-Efficient Streaming Speech-to-Speech Translation via Explicit Trajectory Supervision",
   "authors": [
@@ -14,16 +15,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "EMNLP",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 8,
-  "published_date": "2026-08-30",
+  "month": 10,
+  "published_date": "2026-10-24",
   "preprint_date": "2026-07-22",
   "arxiv_version": 2,
   "version_date": "2026-08-30",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2026-10-24",
   "ingested_date": "2026-11-22",
   "url": "https://arxiv.org/abs/2607.19810",
   "pdf_url": "https://arxiv.org/pdf/2607.19810.pdf",
@@ -52,5 +53,6 @@
       "model": "claude-opus-5-5",
       "commit": "293e02e"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.emnlp-main.1135"
 }

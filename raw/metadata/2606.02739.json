@@ -1,7 +1,8 @@
 {
   "id": "2606.02739",
   "source_ids": {
-    "arxiv": "2606.02739"
+    "arxiv": "2606.02739",
+    "doi": "10.18653/v1/2026.findings-emnlp.851"
   },
   "title": "EntangleCodec: A Unified Discrete Audio Tokenizer via Semantic-Acoustic Entanglement",
   "authors": [
@@ -15,16 +16,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "EMNLP",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 9,
-  "published_date": "2026-09-03",
+  "month": 10,
+  "published_date": "2026-10-24",
   "preprint_date": "2026-06-01",
   "arxiv_version": 2,
   "version_date": "2026-09-03",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-10-24",
   "ingested_date": "2026-11-22",
   "url": "https://arxiv.org/abs/2606.02739",
   "pdf_url": "https://arxiv.org/pdf/2606.02739.pdf",
@@ -53,5 +54,6 @@
       "model": "claude-opus-5-5",
       "commit": "293e02e"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-emnlp.851"
 }

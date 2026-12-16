@@ -1,0 +1,68 @@
+schema_version: 1
+scope: Q3 2026 quarter-close venue check (ingest protocol section 10 step 3), unfrozen ingested Q3 pages with an authoritative peer-reviewed version, run before Q3 integration freezes its manifest
+verification_rule: normalized title plus author list against the ACL Anthology 2026.emnlp, 2026.findings and 2026.aacl XML (cached 2026-12-16) or the Crossref publisher deposit; conference dates from the Anthology event pages (EMNLP 2026 October 24-29, Budapest; AACL-IJCNLP 2026 November 6-10, Hengqin) or the Crossref event start
+entries:
+  # EMNLP 2026 (start 2026-10-24): Q3 -> Q4
+  - {id: "2606.10581", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-main.235", url: "https://aclanthology.org/2026.emnlp-main.235", verified_by: "ACL Anthology record 2026.emnlp-main.235"}
+  - {id: "2609.01246", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-main.248", url: "https://aclanthology.org/2026.emnlp-main.248", verified_by: "ACL Anthology record 2026.emnlp-main.248"}
+  - {id: "2608.23791", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-main.736", url: "https://aclanthology.org/2026.emnlp-main.736", verified_by: "ACL Anthology record 2026.emnlp-main.736"}
+  - {id: "2607.19810", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-main.1135", url: "https://aclanthology.org/2026.emnlp-main.1135", verified_by: "ACL Anthology record 2026.emnlp-main.1135"}
+  - {id: "2608.28970", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-main.1229", url: "https://aclanthology.org/2026.emnlp-main.1229", verified_by: "ACL Anthology record 2026.emnlp-main.1229"}
+  - {id: "2605.29948", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-main.1308", url: "https://aclanthology.org/2026.emnlp-main.1308", verified_by: "ACL Anthology record 2026.emnlp-main.1308 (camera-ready title spacing differs; 7/8 authors)"}
+  - {id: "2609.01016", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-main.1325", url: "https://aclanthology.org/2026.emnlp-main.1325", verified_by: "ACL Anthology record 2026.emnlp-main.1325"}
+  - {id: "2609.08390", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-main.1486", url: "https://aclanthology.org/2026.emnlp-main.1486", verified_by: "ACL Anthology record 2026.emnlp-main.1486"}
+  - {id: "2606.31247", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-main.497", url: "https://aclanthology.org/2026.emnlp-main.497", verified_by: "ACL Anthology record 2026.emnlp-main.497 (retitled: FlexiSLM: A Spoken Language Model with Dynamic and Controllable Frame Rate; 9/9 authors)"}
+  - {id: "2609.10765", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.emnlp-industry.137", url: "https://aclanthology.org/2026.emnlp-industry.137", verified_by: "ACL Anthology record 2026.emnlp-industry.137"}
+  - {id: "2609.23729", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.findings-emnlp.236", url: "https://aclanthology.org/2026.findings-emnlp.236", verified_by: "ACL Anthology record 2026.findings-emnlp.236"}
+  - {id: "2606.02739", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.findings-emnlp.851", url: "https://aclanthology.org/2026.findings-emnlp.851", verified_by: "ACL Anthology record 2026.findings-emnlp.851"}
+  - {id: "2608.27848", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.findings-emnlp.1253", url: "https://aclanthology.org/2026.findings-emnlp.1253", verified_by: "ACL Anthology record 2026.findings-emnlp.1253"}
+  # AACL-IJCNLP 2026 Findings (start 2026-11-06): Q3 -> Q4
+  - {id: "2609.12563", venue: AACL, venue_type: conference, conference_date: "2026-11-06", doi: "10.18653/v1/2026.findings-aacl.100", url: "https://aclanthology.org/2026.findings-aacl.100", verified_by: "ACL Anthology record 2026.findings-aacl.100 (exact title, 3/3 authors)"}
+  # Re-dated within Q3
+  - {id: "2608.03021", venue: ICME, venue_type: conference, conference_date: "2026-07-06", doi: "10.1109/icme66108.2026.11791401", url: "https://doi.org/10.1109/icme66108.2026.11791401", verified_by: "Crossref IEEE ICME 2026 deposit (exact title, first six authors), event start 2026-07-06"}
+  - {id: "2607.24323", venue: IWAENC, venue_type: conference, conference_date: "2026-09-07", doi: "10.1109/iwaenc71538.2026.11798040", url: "https://doi.org/10.1109/iwaenc71538.2026.11798040", verified_by: "Crossref IEEE IWAENC 2026 deposit (exact title, 6/6 authors), event start 2026-09-07"}
+deferred:
+  - id: "2608.25218"
+    reason: accepted-unverified, SLT 2026 (December 13-16; proceedings not yet on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.11725"
+    reason: accepted-unverified, SLT 2026 (December 13-16; proceedings not yet on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.12855"
+    reason: accepted-unverified, SLT 2026 (December 13-16; proceedings not yet on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.17509"
+    reason: accepted-unverified, SLT 2026 (December 13-16; proceedings not yet on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.24267"
+    reason: accepted-unverified, SLT 2026 (December 13-16; proceedings not yet on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.27372"
+    reason: accepted-unverified, SLT 2026 (December 13-16; proceedings not yet on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.27378"
+    reason: accepted-unverified, SLT 2026 (December 13-16; proceedings not yet on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.33810"
+    reason: accepted-unverified, SLT 2026 (December 13-16; proceedings not yet on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2610.00662"
+    reason: accepted-unverified, SLT 2026 (December 13-16; proceedings not yet on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.09866"
+    reason: accepted-unverified, NCMMSC 2026 (not on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.09903"
+    reason: accepted-unverified, NCMMSC 2026 (not on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.09947"
+    reason: accepted-unverified, NCMMSC 2026 (not on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.11545"
+    reason: accepted-unverified, NCMMSC 2026 (not on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.03283"
+    reason: accepted-unverified, ISCSLP 2026 (not on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.12728"
+    reason: accepted-unverified, ISCSLP 2026 (not on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.14740"
+    reason: accepted-unverified, ISCSLP 2026 (not on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.03363"
+    reason: accepted-unverified, APSIPA ASC 2026 (not on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.07200"
+    reason: accepted-unverified, APSIPA ASC 2026 (not on Crossref); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.21683"
+    reason: accepted-unverified, ECCV 2026 workshop (11th ABAW; not on Crossref; any ECCV date is also Q3); keeps the arXiv date and stays in Q3 (user decision 2026-12-16, quarter close does not wait for unverifiable acceptances; later venues are added by the yearly venue sweep without re-dating)
+  - id: "2609.13413"
+    reason: non-archival SALMA Workshop at EMNLP 2026 (absent from the 2026.salma volume); stays in Q3
+  - id: "2607.17615"
+    reason: NCMMSC 2025 acceptance unverifiable; keeps the arXiv date (user 2026-11-14)
+  - id: "2608.16053"
+    reason: 'not the EMNLP 2026 paper; 2026.emnlp-main.2618 "DuplexGen: Adaptive Synthesis of Human-AI Turn-Taking Dialogues" (Kim, Kim, Woo, Hirschberg, Kim, Hakkani-Tur) shares only the name with this page (Wang, Li, Li, Shinozaki); the 2026-12-01 BACKLOG retitle match was wrong'

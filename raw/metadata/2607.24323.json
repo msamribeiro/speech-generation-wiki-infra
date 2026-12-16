@@ -1,7 +1,8 @@
 {
   "id": "2607.24323",
   "source_ids": {
-    "arxiv": "2607.24323"
+    "arxiv": "2607.24323",
+    "doi": "10.1109/iwaenc71538.2026.11798040"
   },
   "title": "Revisiting Vocos: That Phasiness Business in Time-Frequency Neural Vocoding",
   "authors": [
@@ -14,16 +15,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "IWAENC",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 7,
-  "published_date": "2026-07-27",
+  "month": 9,
+  "published_date": "2026-09-07",
   "preprint_date": "2026-07-27",
   "arxiv_version": 1,
   "version_date": "2026-07-27",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2026-09-07",
   "ingested_date": "2026-11-15",
   "url": "https://arxiv.org/abs/2607.24323",
   "pdf_url": "https://arxiv.org/pdf/2607.24323.pdf",
@@ -52,5 +53,6 @@
       "model": "claude-opus-5-5",
       "commit": "9ae8f42"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://doi.org/10.1109/iwaenc71538.2026.11798040"
 }

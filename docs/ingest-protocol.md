@@ -643,7 +643,12 @@ is empty. Before the quarter is handed to integration (user, 2026-11-22):
    the date rule, update page frontmatter and the `papers/index.md` row, and log `review |
    re-dated` or the venue addition. Record unverifiable ones as pending in the session doc.
    Report how many pages leave the quarter. The quarter is not handed to integration until every
-   candidate is resolved.
+   candidate is resolved. **Accepted-unverified counts as resolved** (user, 2026-12-16): an acceptance
+   whose proceedings are not yet on Crossref, the ACL Anthology or the venue index keeps the arXiv date
+   and is listed under `deferred` in the venue-check overrides file; the quarter close does not wait
+   for it. The wiki tracks the field as papers appear, so preprint dates are expected; later venues
+   are added by the yearly venue sweep (`BACKLOG.md`) as a link and note, without re-dating frozen
+   pages.
 4. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
 
 Catch-up: the 2025Q3–2026Q2 refresh ran on 2026-11-22; 2026Q3 is next, at the end of the Q3 sweep.
@@ -651,6 +656,13 @@ The step 3 venue check ran for 2026Q2 on 2026-11-29 (`docs/records/2026-11-29-q2
 71 flagged, 40 already resolved, 13 moved to Q3, 14 venues added, 7 not accepted, 1 user exception
 (`2603.24116`, IEEE Access 2025 kept in Q2; venue recorded without `journal_date`). Record
 non-acceptances as `deferred` in the overrides file so they are not re-raised.
+The step 3 venue check ran for 2026Q3 on 2026-12-16 (`docs/records/2026-12-16-q3-venue-check.yaml`):
+177 flagged, about 140 already resolved or not accepted, 16 migrated (14 Q3 -> Q4: 13 EMNLP 2026, 1
+AACL-IJCNLP 2026 Findings; 2 re-dated within Q3: ICME, IWAENC), 19 accepted-unverified kept in Q3 (SLT,
+NCMMSC, ISCSLP, APSIPA 2026, an ECCV workshop). Match the whole quarter against the cached Anthology
+XML by title words plus author surnames, not only pages with an acceptance comment: 5 of the 14 had no
+usable comment. Check authors as well as titles: a shared system name is not a match (DuplexGen
+`2608.16053`, 2026-12-16).
 
 ---
 

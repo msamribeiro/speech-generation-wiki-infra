@@ -55,6 +55,17 @@ replaced the fetch-time version date.
 
 ## Next Session — Resume Here
 
+**2026-12-16: Q3 quarter-close venue check done (protocol section 10 step 3).** 177 flagged pages;
+16 migrated with `migrate_peer_reviewed_versions.py` (`docs/records/2026-12-16-q3-venue-check.yaml`):
+14 Q3 -> Q4 (13 EMNLP 2026 from the Anthology XML, incl. retitled FlexiSLM; TokenMapper AACL-IJCNLP 2026
+Findings) and 2 re-dated within Q3 (MeloCodec ICME 2026-07-06, Revisiting Vocos IWAENC 2026-09-07);
+stale acceptance sentences removed from 11 pages. 19 accepted-unverified (9 SLT, 4 NCMMSC, 3 ISCSLP,
+2 APSIPA 2026, 1 ECCV workshop) keep their arXiv date in Q3: **user decision, the quarter close does
+not wait for unverifiable acceptances**; a yearly venue sweep adds venues later (`BACKLOG.md`).
+DuplexGen `2608.16053` is not the EMNLP paper of that name (BACKLOG corrected). Q3 2026: 381 ingested;
+Q4 2026: 14 ingested, 24 accepted. **Next: citation-discovery refresh for 2026Q3 (section 10 step 1),
+then STATUS marks Q3 ingest complete.**
+
 **2026-12-14: Q3 ingestion complete. Q3-b66 to Q3-b73 done, 41 pages (#256-#296),** all pre-flighted
 this session (25 + 5 + 11). Q3 2026: 395 ingested, 0 accepted, 241 rejected. Q4 2026: 24 accepted.
 Corpus 1,450 pages. DiaMoE-TTS `interspeech-2026-2447` recorded as the Interspeech version of ingested
@@ -363,6 +374,19 @@ inventing a new term unilaterally.
 ---
 
 ## Session Log
+
+### Session 2026-12-16: Q3 quarter-close venue check
+
+Candidates: `audit_peer_reviewed_versions.py` (140 unfrozen Q3), an `arxiv_comment` venue scan (67)
+and ISCA duplicates pointing at arXiv-venue pages (28), unioned to 177; none is in a claim YAML.
+About 140 needed nothing (96 venue-dated, 28 Interspeech arXiv twins already dated 2026-09-27,
+Phonetica and SPECOM dated, about 30 "submitted to" or under review, CVSS-X non-archival, NCMMSC 2025
+user exception). The whole quarter was also matched against the 2026.emnlp, 2026.findings and
+2026.aacl Anthology XML by title words and author surnames, which found 5 EMNLP pages with no
+acceptance comment. Crossref verified ICME and IWAENC; SLT, NCMMSC, ISCSLP and APSIPA 2026 had no
+deposits and the SLT site did not resolve. User decision: keep those 19 as accepted-unverified in Q3
+and do not hold the quarter (the wiki tracks the field as papers appear; venues follow in a yearly
+sweep). Health check ingest PASS (0 errors); 1,450 pages.
 
 ### Session 2026-11-01: bootstrap
 

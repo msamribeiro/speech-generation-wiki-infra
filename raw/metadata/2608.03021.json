@@ -1,7 +1,8 @@
 {
   "id": "2608.03021",
   "source_ids": {
-    "arxiv": "2608.03021"
+    "arxiv": "2608.03021",
+    "doi": "10.1109/icme66108.2026.11791401"
   },
   "title": "MeloCodec: Harnessing Melodic Priors for High-Fidelity Singing Voice Representation",
   "authors": [
@@ -18,16 +19,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ICME",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 8,
-  "published_date": "2026-08-04",
+  "month": 7,
+  "published_date": "2026-07-06",
   "preprint_date": "2026-08-04",
   "arxiv_version": 1,
   "version_date": "2026-08-04",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2026-07-06",
   "ingested_date": "2026-11-15",
   "url": "https://arxiv.org/abs/2608.03021",
   "pdf_url": "https://arxiv.org/pdf/2608.03021.pdf",
@@ -57,5 +58,6 @@
       "model": "claude-opus-5-5",
       "commit": "9ae8f42"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://doi.org/10.1109/icme66108.2026.11791401"
 }

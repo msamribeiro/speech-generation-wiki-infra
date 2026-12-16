@@ -1,3 +1,11 @@
+## 2026-12-16
+
+- review | Q3 2026 quarter-close venue check (ingest protocol section 10 step 3) | 177 flagged Q3 pages (audit plus comment scan plus ISCA duplicates; none in a claim YAML) | 16 migrated with `migrate_peer_reviewed_versions.py`, 22 deferred, the rest already resolved (96 venue-dated, 28 Interspeech arXiv twins dated 2026-09-27, Phonetica and SPECOM dated) or not accepted ("submitted to", under review) | overrides and verification in `docs/records/2026-12-16-q3-venue-check.yaml`; ACL Anthology 2026.emnlp/findings/aacl XML, Crossref
+- review | re-dated, Q3 -> Q4 | 14 papers | EMNLP 2026-10-24: 2605.29948, 2606.02739, 2606.10581, 2606.31247 (retitled), 2607.19810, 2608.23791, 2608.27848, 2608.28970, 2609.01016, 2609.01246, 2609.08390, 2609.10765, 2609.23729; AACL-IJCNLP 2026 Findings 2026-11-06: 2609.12563
+- review | venue added, re-dated within Q3 | 2 papers | ICME 2026-07-06: 2608.03021; IWAENC 2026-09-07: 2607.24323
+- review | accepted-unverified, stays Q3 (user decision 2026-12-16: the quarter close does not wait for unverifiable acceptances) | 19 papers | SLT 2026: 2608.25218, 2609.11725, 2609.12855, 2609.17509, 2609.24267, 2609.27372, 2609.27378, 2609.33810, 2610.00662; NCMMSC 2026: 2609.09866, 2609.09903, 2609.09947, 2609.11545; ISCSLP 2026: 2609.03283, 2609.12728, 2609.14740; APSIPA ASC 2026: 2609.03363, 2609.07200; ECCV 2026 ABAW workshop: 2609.21683
+- review | 2608.16053 DuplexGen | not the EMNLP 2026 paper of the same name (2026.emnlp-main.2618 has different title and authors); stays Q3; corrects the 2026-12-01 BACKLOG retitle match
+
 ## 2026-12-14
 
 - review | interspeech-2026-2944 NaVo | task [VC, TTS] -> [TTS] at ingest: the attacked cloning systems (SV2TTS, CosyVoice, Tortoise, ElevenLabs) are TTS/cloning systems, no dedicated VC system or VC metric (VC tagging rule)

@@ -1,7 +1,8 @@
 {
   "id": "2608.27848",
   "source_ids": {
-    "arxiv": "2608.27848"
+    "arxiv": "2608.27848",
+    "doi": "10.18653/v1/2026.findings-emnlp.1253"
   },
   "title": "Is Prosody Lost in Translation? Fine-Grained Cross-Lingual Prosody Similarity Across Languages",
   "authors": [
@@ -13,16 +14,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "EMNLP",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 8,
-  "published_date": "2026-08-28",
+  "month": 10,
+  "published_date": "2026-10-24",
   "preprint_date": "2026-08-28",
   "arxiv_version": 1,
   "version_date": "2026-08-28",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2026-10-24",
   "ingested_date": "2026-11-22",
   "url": "https://arxiv.org/abs/2608.27848",
   "pdf_url": "https://arxiv.org/pdf/2608.27848.pdf",
@@ -51,5 +52,6 @@
       "model": "claude-opus-5-5",
       "commit": "293e02e"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-emnlp.1253"
 }

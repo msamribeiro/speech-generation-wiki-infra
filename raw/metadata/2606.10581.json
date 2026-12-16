@@ -1,7 +1,8 @@
 {
   "id": "2606.10581",
   "source_ids": {
-    "arxiv": "2606.10581"
+    "arxiv": "2606.10581",
+    "doi": "10.18653/v1/2026.emnlp-main.235"
   },
   "title": "ParaBridge: Bridging Paralinguistic Perception and Dialogue Behavior in Speech Language Models",
   "authors": [
@@ -14,16 +15,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "EMNLP",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 9,
-  "published_date": "2026-09-14",
+  "month": 10,
+  "published_date": "2026-10-24",
   "preprint_date": "2026-06-09",
   "arxiv_version": 3,
   "version_date": "2026-09-14",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-10-24",
   "ingested_date": "2026-11-26",
   "url": "https://arxiv.org/abs/2606.10581",
   "pdf_url": "https://arxiv.org/pdf/2606.10581.pdf",
@@ -52,5 +53,6 @@
       "model": "claude-opus-5-5",
       "commit": "96caf8e"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.emnlp-main.235"
 }
