@@ -20,6 +20,12 @@ All validation and manifest commands must use the explicit Q3 content path. Do n
 the infrastructure repository's `wiki/` submodule. Parallel ingestion may continue only with
 checkpoint merges that preserve the frozen Q3 manifest and shared-file history.
 
+Both integration branches are local-only and must not be pushed to `origin`. When local `main`
+advances, merge the relevant local `main` branch into its integration worktree and revalidate the
+boundary; do not use a remote feature branch as the synchronization mechanism. At release, merge
+the completed integration branches into local content and infrastructure `main` in dependency
+order, validate there, and push only `main`.
+
 ## Quarter-close authority
 
 - Archived ingest record: `docs/records/2026-12-16-q3-2026-ingestion-sessions.md`.
