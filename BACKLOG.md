@@ -37,18 +37,19 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
   5,629 reconciliation candidates, published the immutable Q2 snapshot, refreshed all concept
   pages and the field overview, and generated the Q2 quarterly report. See
   [the Q2 integration session record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
-  *(completed 2026-12-16; release pending branch merge)*
-- [ ] **Review MaskGCT's concept membership (integration; found 2026-12-13)** — MaskGCT
+  *(completed, merged, and deployed 2026-12-16)*
+- [ ] **Review MaskGCT's concept membership (integration; found 2026-12-13; deferred beyond Q2)** — MaskGCT
   `2409.00750` is fully non-autoregressive (masked generative transformers), but its page carried
   `architecture: [autoregressive-LM]` and still lists `autoregressive-codec-tts` in
   `related_concepts`; its evidence sits in `_claims/autoregressive-codec-tts.yaml` (also
   emotion-synthesis and multilingual-tts). On 2026-12-13 (user) the page architecture and its
   `papers/index.md` row were corrected to `diffusion` (as for ElasticDLM `interspeech-2026-1069`
   and LLaDA-TTS `2603.26364`); the concept tags and claim YAMLs were left alone. At the next
-  integration pass, decide whether MaskGCT's claims belong under autoregressive-codec-tts (they may
+  This is not part of the closed Q2 snapshot. At the next corrective or Q3 integration pass,
+  decide whether MaskGCT's claims belong under autoregressive-codec-tts (they may
   serve there only as a non-autoregressive contrast) or under diffusion-tts, then align the page's
   `related_concepts`.
-- [ ] **Merge the duplicate speech-LM survey evidence (integration)** — "Recent Advances in Speech
+- [ ] **Merge the duplicate speech-LM survey evidence (integration; deferred beyond Q2)** — "Recent Advances in Speech
   Language Models: A Survey" (Cui et al.) had two pages; on 2026-11-29 (user) the arXiv page
   `2410.03751` was removed and the ACL page `2025.acl-long.682` kept as canonical. `2410.03751`
   is now a dedup pointer (`wiki_page_id`/`canonical_id` -> `2025.acl-long.682`, status kept
@@ -58,7 +59,8 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
   neural-codec, rlhf-speech, self-supervised-speech and spoken-language-model. Fold the
   `2410.03751` entries into `2025.acl-long.682` (dedupe overlapping claims; note the canonical
   date is 2025-07-27, Q3 2025), leave the immutable snapshots as they are, and decide whether the
-  registry needs a note. Ingest side is done; this item is integration-owned.
+  registry needs a note. Ingest side is done; this item is integration-owned but does not reopen
+  the immutable Q2 snapshot or report. Handle it in the next corrective or Q3 integration pass.
 
 Execute the redesigned three-stage pipeline in the wiki content repo. Integration agent spec and schema are complete (2026-06-24); design doc at `docs/design/integration-agent.md`. `_claims/` directory exists; `concepts/_evidence/` removed. YAML validation is covered by the Pipeline Health Suite integrate module (`scripts/checks/integrate.py`, built 2026-07-15).
 

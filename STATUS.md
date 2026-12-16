@@ -87,7 +87,7 @@ and `docs/records/2026-12-16-q3-2026-ingestion-sessions.md`; the active Q4 opera
 | Current field overview | Complete for Q2 | 23 concepts, 942 unique papers, and 11 approved broader claims |
 | Reconciliation state | 921 direct relationships and 11 broader claims | All 5,629 Q2 candidates decided, 0 pending |
 | Published snapshots | 4 | Retrospective `2025-Q3`, `2025-Q4`, `2026-Q1`, and `2026-Q2` snapshots |
-| Published quarterly reports | 4 | Q2 report generated from the immutable snapshot; release pending merge |
+| Published quarterly reports | 4 | Q2 report generated from the immutable snapshot; merged and deployed 2026-12-16 |
 
 Live health baseline on 2026-11-01:
 
@@ -116,7 +116,7 @@ non-authoritative.
 | Q3 2025 and earlier | Complete | Complete: 23 concepts, 2,226 entries | Complete: human-reviewed | Complete: field overview, snapshot, and Q3 report; 21/23 concept pairs |
 | Q4 2025 | Complete: 173 eligible pages, 2 intentional Tier-2 exclusions; late StellarTTS `2607.19859` (ASRU) ingested 2026-11-15, awaiting catch-up integration | Complete: all affected concepts plus corrective late evidence, 2,892 entries | Complete: 3,946 decisions finalized; bounded corrective evidence refresh passes | Complete: 23/23 concept pairs, field overview, immutable snapshot, and Q4 report |
 | Q1 2026 | Complete: 116 ingested, including one intentional unassigned paper | Complete: 453 memberships across 22 concepts | Finalized: 919 accepted, 4,395 rejected, 0 pending | Published: concept pairs, overview, snapshot, and report |
-| Q2 2026 | Complete: 162 ingested records, including one dedup pointer; 0 accepted (13 moved to Q3 by the 2026-11-29 venue check) | Complete: 573 memberships across 23 concepts | Finalized: 1,266 accepted, 4,363 rejected, 0 pending | Complete: 23 concept pairs, field overview, immutable snapshot, and Q2 report; release pending merge |
+| Q2 2026 | Complete: 162 ingested records, including one dedup pointer; 0 accepted (13 moved to Q3 by the 2026-11-29 venue check) | Complete: 573 memberships across 23 concepts | Finalized: 1,266 accepted, 4,363 rejected, 0 pending | Complete: 23 concept pairs, field overview, immutable snapshot, and Q2 report; merged and deployed 2026-12-16 |
 | Q3 2026 | Ingestion complete 2026-12-14; 381 ingested, 0 accepted, 241 rejected after the 2026-12-16 venue check moved 14 pages to Q4 (sweep finished with batches Q3-b53 to Q3-b73 on 2026-12-07 to 12-14); quarter close complete 2026-12-16 (venue check, citation-discovery refresh: 7 papers onboarded and ingested 2026-12-16) | Not started | Not started | Not started |
 
 Quarter counts above are by canonical `published_date` as of 2026-11-26 (the 25 citation-discovery pages of 2026-11-24 date from 2014 to 2023 and are not counted in these quarter rows). Per-quarter ingest

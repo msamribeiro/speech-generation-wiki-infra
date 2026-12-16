@@ -1,7 +1,7 @@
 # Q2 2026 Integration Session
 
 - **Opened:** 2026-11-28
-- **Status:** Complete through integration, reconciliation, snapshot, rendering, and quarterly reporting; release pending branch merge.
+- **Status:** Closed. Integration, reconciliation, snapshot, rendering, quarterly reporting, merge, and deployment are complete.
 - **Evidence window:** April 1 through June 30, 2026, inclusive, by canonical `published_date`.
 - **Snapshot baseline cutoff:** March 31, 2026.
 
@@ -804,5 +804,10 @@ concept pages read the live claim YAMLs and human-approved registry.
 The integration and reconciliation source commits are infrastructure `275c3ba` and content
 `4f262bd`; the published snapshot commit is content `a860f8a`; the final render/report commit is
 content `ad5c6f8`, and completion documentation was first committed as infrastructure `9bf1f33`.
+The released content main commit is `1ba64547244a388de6de04af95f589db4e5e38b8`; infrastructure
+commit `3f533b24fb4693a79524315f18ffd912618a6efe` points the site at that exact revision. Deployment
+completion was confirmed by the user on 2026-12-16. The MaskGCT membership review and duplicate
+speech-LM survey evidence merge were discovered outside the Q2 closure boundary and are explicitly
+deferred to the next corrective or Q3 integration pass; neither reopens this snapshot or report.
 The private ingestion handoff note
 `Q2_INTEGRATION_INGESTION_HANDOFF.local.md` remains untracked and must not be committed.
