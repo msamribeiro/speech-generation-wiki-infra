@@ -1,9 +1,10 @@
 # Project Status
 
-Last updated: 2026-11-29
+Last updated: 2026-12-16
 
-The Q3 and Q4 2025 content cycles are complete through quarterly reporting. Q1 2026 integration
-is closed, and its snapshot and report are published. Q2 2026 ingestion is complete
+The Q3 and Q4 2025, Q1 2026, and Q2 2026 content cycles are complete through quarterly reporting.
+Q2 integration, reconciliation, snapshotting, rendering, and reporting are release-ready.
+Q2 2026 ingestion is complete
 (162 ingested, 0 accepted, after the 2026-11-29 quarter-close venue check moved 13 pages to Q3; the two ICML/IJCAI holds moved to Q3 and were ingested on 2026-11-15); the active corpus priority is the Q3 2026
 frontier. The peer-reviewed-version rule and its verified Q1 batch are complete;
 Q3 fetch coverage is complete (Interspeech 2026
@@ -16,10 +17,10 @@ has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canon
 ## Current priorities
 
 1. Preserve the published Q4 snapshot and report as immutable historical artifacts.
-2. Complete Q2 integration preflight and freeze the Q2 manifest before evidence extraction.
-   The ingestion-side venue check it was waiting on is done (2026-11-29, `docs/records/2026-11-29-q2-venue-check.yaml`):
-   13 pages moved Q2 to Q3, 14 gained venues within Q2, 7 recorded as not accepted; regenerate the manifest.
-   See [the active Q2 integration record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
+2. Merge and release the completed Q2 integration branches. The cycle processed 573 memberships,
+   finalized 5,629 reconciliation candidates, published the 942-paper snapshot, refreshed all 23
+   concept pairs and the field overview, and generated the Q2 report. See the
+   [Q2 integration record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
 3. Continue the corpus-wide peer-reviewed-version batches for historical frozen records, without
    duplicating the released migration path (the two Q2-held ICML/IJCAI records were re-dated and
    ingested on 2026-11-15). Since
@@ -62,13 +63,13 @@ the active Q3 operating record is `Q3_2026_INGESTION_SESSIONS.md` (bootstrapped 
 | Parsed active papers | 1,485 | Every accepted and ingested record (PESQ and STOI parsed from public PDFs and VCTK and LJSpeech from dataset-page source text on 2026-11-28; the 19 Q4 2026 records were downloaded and parsed on 2026-11-13; 65 Interspeech and 1 DAFx record re-parsed from proceedings PDFs on 2026-11-14; Emo-LiPO `2606.13006` re-parsed from the IJCAI proceedings PDF on 2026-11-15) |
 | Accepted and parsed, ready to ingest | 226 | 194 Q3 2026, 23 Q4 2026 (incl. COLM `2609.18677`, re-dated 2026-11-26), and 9 parsed citation-discovery papers from the 2025Q3–2026Q2 refresh (2 Tier 1, 7 Tier 2; 25 ingested 2026-11-24, 6 on 2026-11-27); interleaved with the Q3 sweep by session (user 2026-11-22); (19 parsed 2026-11-13 plus three ACM MM 2026 re-dates) |
 | Concept claim YAMLs | 23 | All canonical concepts represented |
-| Concept paper entries | 3,345 | 453 Q1 memberships across 22 concepts |
-| Claim clusters | 464 | 354 strongly supported, 96 emerging, and 14 contested |
+| Concept paper entries | 3,918 | 573 Q2 activity memberships across 23 concepts |
+| Claim clusters | 470 | Q2 snapshot total across 23 concepts |
 | Rendered concept pairs | 23/23 current | Every canonical concept has a current Overview and In Depth page |
-| Current field overview | Complete for Q1 | 23 concepts, 783 unique papers, and 11 approved broader claims |
-| Reconciliation state | 658 direct relationships and 11 broader claims | All 5,314 Q1 candidates decided, 0 pending |
-| Published snapshots | 3 | Retrospective `2025-Q3`, `2025-Q4`, and `2026-Q1` snapshots |
-| Published quarterly reports | 3 | [Q1 report](https://wiki.msamribeiro.com/reports/quarterly/2026-q1) live since 2026-11-28 |
+| Current field overview | Complete for Q2 | 23 concepts, 942 unique papers, and 11 approved broader claims |
+| Reconciliation state | 921 direct relationships and 11 broader claims | All 5,629 Q2 candidates decided, 0 pending |
+| Published snapshots | 4 | Retrospective `2025-Q3`, `2025-Q4`, `2026-Q1`, and `2026-Q2` snapshots |
+| Published quarterly reports | 4 | Q2 report generated from the immutable snapshot; release pending merge |
 
 Live health baseline on 2026-11-01:
 
@@ -97,7 +98,7 @@ non-authoritative.
 | Q3 2025 and earlier | Complete | Complete: 23 concepts, 2,226 entries | Complete: human-reviewed | Complete: field overview, snapshot, and Q3 report; 21/23 concept pairs |
 | Q4 2025 | Complete: 173 eligible pages, 2 intentional Tier-2 exclusions; late StellarTTS `2607.19859` (ASRU) ingested 2026-11-15, awaiting catch-up integration | Complete: all affected concepts plus corrective late evidence, 2,892 entries | Complete: 3,946 decisions finalized; bounded corrective evidence refresh passes | Complete: 23/23 concept pairs, field overview, immutable snapshot, and Q4 report |
 | Q1 2026 | Complete: 116 ingested, including one intentional unassigned paper | Complete: 453 memberships across 22 concepts | Finalized: 919 accepted, 4,395 rejected, 0 pending | Published: concept pairs, overview, snapshot, and report |
-| Q2 2026 | Complete: 162 ingested records, including one dedup pointer; 0 accepted (13 moved to Q3 by the 2026-11-29 venue check) | Session bootstrapped; manifest to regenerate after the venue check (provisional 623 memberships predate it) | Not started | Not started |
+| Q2 2026 | Complete: 162 ingested records, including one dedup pointer; 0 accepted (13 moved to Q3 by the 2026-11-29 venue check) | Complete: 573 memberships across 23 concepts | Finalized: 1,266 accepted, 4,363 rejected, 0 pending | Complete: 23 concept pairs, field overview, immutable snapshot, and Q2 report; release pending merge |
 | Q3 2026 to date | 204 ingested (13 re-dated from Q2 by the 2026-11-29 venue check, 34 re-dated Interspeech 2026 pages, 53 from sweep batches 1-14, 29 Q3 pages from batches A-F on 2026-11-15, 15 from batches G-I on 2026-11-21, 20 from batches J-M on 2026-11-22, 20 from batches Q3-A to Q3-D on 2026-11-25, and 20 from batches Q3-b32 to Q3-b35 on 2026-11-26); 194 accepted (all parsed) | Not started | Not started | Not started |
 
 Quarter counts above are by canonical `published_date` as of 2026-11-26 (the 25 citation-discovery pages of 2026-11-24 date from 2014 to 2023 and are not counted in these quarter rows). Per-quarter ingest

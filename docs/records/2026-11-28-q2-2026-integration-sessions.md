@@ -1,7 +1,7 @@
 # Q2 2026 Integration Session
 
 - **Opened:** 2026-11-28
-- **Status:** Integration complete. Cross-concept reconciliation is active; the Q2 run is open and evaluation has completed agent triage.
+- **Status:** Complete through integration, reconciliation, snapshot, rendering, and quarterly reporting; release pending branch merge.
 - **Evidence window:** April 1 through June 30, 2026, inclusive, by canonical `published_date`.
 - **Snapshot baseline cutoff:** March 31, 2026.
 
@@ -770,3 +770,38 @@ boundary relationships, and one fairness/bias evaluation relationship. Proposed 
 closure, and 58 newly emitted scope mismatches. Agent triage is advisory: no Q2 disposition or
 registry change has been written. Human review begins with the 195-candidate existing-authority
 carry-forward bundle.
+
+### Reconciliation closure
+
+Human review finalized all eight themes. The run closed with **1,266 accepted**, **4,363
+rejected**, **0 deferred**, and **0 pending** decisions across all **5,629 candidates**. The
+human-approved registry contains 921 direct relationships and 11 broader claims. Reconciliation
+health passes with zero errors; the two retained warnings are the accepted historical baseline:
+15 `agent_proposed` registry records remain non-authoritative, and one prior high-similarity
+rejection remains intentionally separate.
+
+### Snapshot, render, and report
+
+The immutable retrospective snapshot was published at
+`_claims/_reconciliation/snapshots/2026-Q2.yaml`. It contains 942 included papers, 783 baseline
+papers, 159 Q2 activity papers, 573 activity concept memberships, 470 local claim clusters, and
+11 reviewed broader claims. Its digest is
+`sha256:2997480452954408e67c83329787243c48b9a4caed0dc4d8c9b00dc2cb2c4b11`.
+
+On 2026-12-16, all 23 concept Overview/In Depth pairs were refreshed against the completed Q2
+claim graphs. Nineteen pairs used light mode because their organization remained stable.
+`fine-tuning`, `instruction-conditioned-tts`, `singing`, and `voice-conversion` used full mode
+because Q2 introduced new claim clusters. The field overview and concept index were refreshed,
+and the render health module passed with zero errors and zero warnings.
+
+The snapshot-backed quarterly report was generated at `reports/quarterly/2026-Q2.md` and added to
+the reports index. All 18 cited paper IDs occur in the published snapshot. The report and living
+pages keep their authorities separate: the report reads the immutable Q2 snapshot, while current
+concept pages read the live claim YAMLs and human-approved registry.
+
+### Release boundary
+
+The integration and reconciliation source commits are infrastructure `275c3ba` and content
+`4f262bd`; the published snapshot commit is content `a860f8a`. The final render/report commits are
+recorded when the release-ready changes are committed. The private ingestion handoff note
+`Q2_INTEGRATION_INGESTION_HANDOFF.local.md` remains untracked and must not be committed.

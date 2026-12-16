@@ -22,9 +22,11 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
 
 ## Content Stage Implementation [P0 · in-progress]
 
-- [ ] **Q2 2026 integration** — Reuse the existing integration worktrees, complete canonical-date preflight,
-  and freeze the membership manifest before Phase 1.
-  See [the Q2 integration session record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
+- [x] **Q2 2026 integration** — Completed all 573 memberships across 23 concepts, finalized all
+  5,629 reconciliation candidates, published the immutable Q2 snapshot, refreshed all concept
+  pages and the field overview, and generated the Q2 quarterly report. See
+  [the Q2 integration session record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
+  *(completed 2026-12-16; release pending branch merge)*
 
 Execute the redesigned three-stage pipeline in the wiki content repo. Integration agent spec and schema are complete (2026-06-24); design doc at `docs/design/integration-agent.md`. `_claims/` directory exists; `concepts/_evidence/` removed. YAML validation is covered by the Pipeline Health Suite integrate module (`scripts/checks/integrate.py`, built 2026-07-15).
 
