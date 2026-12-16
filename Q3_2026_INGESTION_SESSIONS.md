@@ -62,7 +62,9 @@ month-only date set to 2024-03-01) to their peer-reviewed PDFs; InstructTTS (TAS
 takes `transformer-enc-dec` / `transformer-enc-dec-tts` and loses `prosody-control` (plot-only controls);
 MMS takes `multilingual-tts` (language-coverage exception); StyleTTS 2 and MMS stay `high`. All three
 recorded in protocol section 6. These pages date 2020-2024 and wait for a catch-up integration with the
-2025Q3-2026Q2 discovery pages (`BACKLOG.md`). **Next: the 24 Q4 2026 papers, or Q3 integration.**
+2025Q3-2026Q2 discovery pages (`BACKLOG.md`). **Next: the 24 Q4 2026 papers, or Q3 integration.** Merged with the
+Q2 integration stream's release on main; site bumped to content `931571d` at session close (site
+`5e42586`), publishing the Q2 synthesis and this session's ingest work together.
 
 **2026-12-16: Q3 quarter-close venue check done (protocol section 10 step 3).** 177 flagged pages;
 16 migrated with `migrate_peer_reviewed_versions.py` (`docs/records/2026-12-16-q3-venue-check.yaml`):
