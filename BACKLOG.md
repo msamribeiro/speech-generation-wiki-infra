@@ -38,14 +38,20 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
   pages and the field overview, and generated the Q2 quarterly report. See
   [the Q2 integration session record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
   *(completed, merged, and deployed 2026-12-16)*
+- [ ] **Q3 2026 integration** — Dedicated infrastructure and content worktrees were created from
+  released `main`; the full health baseline passes. A deterministic preview identifies 381
+  eligible pages, 377 assigned pages, 4 intentionally unassigned pages, and 1,160 memberships
+  across all 23 concepts. Canonical-date preflight, corrective-queue sequencing, concept-order
+  approval, and the tracked manifest freeze remain before Phase 1. See the
+  [Q3 integration session record](docs/records/2026-12-16-q3-2026-integration-sessions.md).
 - [ ] **Review MaskGCT's concept membership (integration; found 2026-12-13; deferred beyond Q2)** — MaskGCT
   `2409.00750` is fully non-autoregressive (masked generative transformers), but its page carried
   `architecture: [autoregressive-LM]` and still lists `autoregressive-codec-tts` in
   `related_concepts`; its evidence sits in `_claims/autoregressive-codec-tts.yaml` (also
   emotion-synthesis and multilingual-tts). On 2026-12-13 (user) the page architecture and its
   `papers/index.md` row were corrected to `diffusion` (as for ElasticDLM `interspeech-2026-1069`
-  and LLaDA-TTS `2603.26364`); the concept tags and claim YAMLs were left alone. At the next
-  This is not part of the closed Q2 snapshot. At the next corrective or Q3 integration pass,
+  and LLaDA-TTS `2603.26364`); the concept tags and claim YAMLs were left alone. This is not part
+  of the closed Q2 snapshot. At the next corrective or Q3 integration pass,
   decide whether MaskGCT's claims belong under autoregressive-codec-tts (they may
   serve there only as a non-autoregressive contrast) or under diffusion-tts, then align the page's
   `related_concepts`.

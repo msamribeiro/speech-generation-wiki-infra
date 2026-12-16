@@ -3,7 +3,8 @@
 Last updated: 2026-12-16
 
 The Q3 and Q4 2025, Q1 2026, and Q2 2026 content cycles are complete through quarterly reporting.
-Q2 integration, reconciliation, snapshotting, rendering, and reporting are release-ready.
+Q2 is released and deployed. Q3 2026 integration is bootstrapped in dedicated worktrees; its
+canonical-date preflight and tracked manifest freeze are pending.
 Q2 2026 ingestion is complete
 (162 ingested, 0 accepted, after the 2026-11-29 quarter-close venue check moved 13 pages to Q3; the two ICML/IJCAI holds moved to Q3 and were ingested on 2026-11-15); the active corpus priority is the Q3 2026
 frontier. The peer-reviewed-version rule and its verified Q1 batch are complete;
@@ -17,10 +18,10 @@ has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canon
 ## Current priorities
 
 1. Preserve the published Q4 snapshot and report as immutable historical artifacts.
-2. Merge and release the completed Q2 integration branches. The cycle processed 573 memberships,
-   finalized 5,629 reconciliation candidates, published the 942-paper snapshot, refreshed all 23
-   concept pairs and the field overview, and generated the Q2 report. See the
-   [Q2 integration record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
+2. Complete Q3 integration preflight and freeze the deterministic manifest. The current preview
+   contains 381 eligible pages and 1,160 memberships across all 23 concepts. Resolve sequencing
+   for the separate historical corrective queue and approve the concept order before Phase 1. See
+   the [Q3 integration record](docs/records/2026-12-16-q3-2026-integration-sessions.md).
 3. Continue the corpus-wide peer-reviewed-version batches for historical frozen records, without
    duplicating the released migration path (the two Q2-held ICML/IJCAI records were re-dated and
    ingested on 2026-11-15). Since
@@ -117,7 +118,7 @@ non-authoritative.
 | Q4 2025 | Complete: 173 eligible pages, 2 intentional Tier-2 exclusions; late StellarTTS `2607.19859` (ASRU) ingested 2026-11-15, awaiting catch-up integration | Complete: all affected concepts plus corrective late evidence, 2,892 entries | Complete: 3,946 decisions finalized; bounded corrective evidence refresh passes | Complete: 23/23 concept pairs, field overview, immutable snapshot, and Q4 report |
 | Q1 2026 | Complete: 116 ingested, including one intentional unassigned paper | Complete: 453 memberships across 22 concepts | Finalized: 919 accepted, 4,395 rejected, 0 pending | Published: concept pairs, overview, snapshot, and report |
 | Q2 2026 | Complete: 162 ingested records, including one dedup pointer; 0 accepted (13 moved to Q3 by the 2026-11-29 venue check) | Complete: 573 memberships across 23 concepts | Finalized: 1,266 accepted, 4,363 rejected, 0 pending | Complete: 23 concept pairs, field overview, immutable snapshot, and Q2 report; merged and deployed 2026-12-16 |
-| Q3 2026 | Ingestion complete 2026-12-14; 381 ingested, 0 accepted, 241 rejected after the 2026-12-16 venue check moved 14 pages to Q4 (sweep finished with batches Q3-b53 to Q3-b73 on 2026-12-07 to 12-14); quarter close complete 2026-12-16 (venue check, citation-discovery refresh: 7 papers onboarded and ingested 2026-12-16) | Not started | Not started | Not started |
+| Q3 2026 | Ingestion complete 2026-12-14; 381 ingested, 0 accepted, 241 rejected after the 2026-12-16 venue check moved 14 pages to Q4; quarter close complete 2026-12-16 | Bootstrapped: clean dedicated worktrees, passing baseline, deterministic preview of 1,160 memberships; preflight and manifest freeze pending | Not started | Not started |
 
 Quarter counts above are by canonical `published_date` as of 2026-11-26 (the 25 citation-discovery pages of 2026-11-24 date from 2014 to 2023 and are not counted in these quarter rows). Per-quarter ingest
 status in `BACKLOG.md` (2026-09-27) predates the paper-date rule and is superseded by these counts.
