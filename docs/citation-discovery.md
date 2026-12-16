@@ -100,6 +100,10 @@ first produced by hand on 2026-06-07 and rebuilt with the script below on 2026-1
 
 The 2026-06-07 run computed per-quarter counts without resolving title-only citations, so papers
 cited mostly by title (WavLM, HuBERT, SoundStream, DAC, VITS) never reached the per-quarter top 100.
+The 2026Q3 refresh (2026-12-16) found only 7, since the November run had added most of the classics:
+Glow-TTS, StyleTTS 2, InstructTTS, kNN-VC and MMS (Tier 1), DNSMOS P.835 and SUPERB (Tier 2).
+`citation_discovery_fetch.py` now reads the quarter columns from the manifest header and takes
+`--tier ID=N` and `--role ID=ROLE`, so tiers and roles no longer need setting by hand.
 The 2026-11-22 refresh found 40 such papers not in the corpus and onboarded all of them
 (`docs/records/2026-11-22-discovery-quarterly-top100-2025Q3-2026Q2.md`).
 

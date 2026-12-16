@@ -1,0 +1,48 @@
+{
+  "id": "2110.01763",
+  "source_ids": {
+    "arxiv": "2110.01763"
+  },
+  "title": "DNSMOS P.835: A Non-Intrusive Perceptual Objective Speech Quality Metric to Evaluate Noise Suppressors",
+  "authors": [
+    "Chandan K A Reddy",
+    "Vishak Gopal",
+    "Ross Cutler"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2022,
+  "month": 2,
+  "published_date": "2022-02-04",
+  "preprint_date": "2021-10-05",
+  "arxiv_version": 4,
+  "version_date": "2022-02-04",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2110.01763",
+  "pdf_url": "https://arxiv.org/pdf/2110.01763.pdf",
+  "pdf_path": "raw/papers/2110.01763.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Human subjective evaluation is the gold standard to evaluate speech quality optimized for human perception. Perceptual objective metrics serve as a proxy for subjective scores. We have recently developed a non-intrusive speech quality metric called Deep Noise Suppression Mean Opinion Score (DNSMOS) using the scores from ITU-T Rec. P.808 subjective evaluation. The P.808 scores reflect the overall quality of the audio clip. ITU-T Rec. P.835 subjective evaluation framework gives the standalone quality scores of speech and background noise in addition to the overall quality. In this work, we train an objective metric based on P.835 human ratings that outputs 3 scores: i) speech quality (SIG), ii) background noise quality (BAK), and iii) the overall quality (OVRL) of the audio. The developed metric is highly correlated with human ratings, with a Pearson's Correlation Coefficient (PCC)=0.94 for SIG and PCC=0.98 for BAK and OVRL. This is the first non-intrusive P.835 predictor we are aware of. DNSMOS P.835 is made publicly available as an Azure service.",
+  "arxiv_comment": "arXiv admin note: substantial text overlap with arXiv:2010.15258",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": "Citation-discovered: cited 18× by in-corpus papers (Q3 2026 quarterly analysis). Accepted without filter scoring.",
+  "status": "accepted",
+  "fetched_date": "2026-12-16",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [],
+  "discovery_source": "citation-discovery",
+  "corpus_role": "evaluation",
+  "corpus_citation_count": 18,
+  "citation_counts_by_quarter": {
+    "Q3_2026": 18
+  },
+  "sr_match": false,
+  "ingest_tier": 2
+}

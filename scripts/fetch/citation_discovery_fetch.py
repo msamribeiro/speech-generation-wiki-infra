@@ -10,7 +10,7 @@ in-corpus papers, not because they passed the filter.
 Three provenance fields are added to each metadata file:
   discovery_source        : "citation-discovery"
   corpus_citation_count   : total in-corpus citation count from the analysis
-  citation_counts_by_quarter : per-quarter breakdown (Q3 2025 – Q2 2026)
+  citation_counts_by_quarter : per-quarter breakdown, quarters read from the manifest header
   sr_match                : whether the paper matched the keyword filter (True/False/null)
 
 Usage:
@@ -18,6 +18,7 @@ Usage:
     python scripts/fetch/citation_discovery_fetch.py --dry-run
     python scripts/fetch/citation_discovery_fetch.py --ids 2410.00037 2212.04356
     python scripts/fetch/citation_discovery_fetch.py --manifest docs/records/2026-06-07-discovery-fetch-manifest.md
+    python scripts/fetch/citation_discovery_fetch.py --manifest M --tier 2110.01763=2 --role 2110.01763=metric
 """
 
 import argparse
@@ -264,16 +265,35 @@ CORPUS_ROLE: dict[str, str] = {
 # Manifest parsing
 # ---------------------------------------------------------------------------
 
+_QUARTER_HEADER = [
+    (re.compile(r"^Q([1-4])'(\d{2})$"), lambda m: f"Q{m.group(1)}_20{m.group(2)}"),
+    (re.compile(r"^(\d{2})Q([1-4])$"), lambda m: f"Q{m.group(2)}_20{m.group(1)}"),
+    (re.compile(r"^(\d{4})Q([1-4])$"), lambda m: f"Q{m.group(2)}_{m.group(1)}"),
+]
+
+
+def _quarter_key(label: str):
+    label = label.strip()
+    for rx, fmt in _QUARTER_HEADER:
+        m = rx.match(label)
+        if m:
+            return fmt(m)
+    return None
+
+
 def parse_manifest(manifest_path: Path) -> dict[str, dict]:
     """
     Parse the markdown manifest table.
 
     Expected columns (pipe-separated):
-        # | arXiv ID | Title | Year | SR | Total | Q3'25 | Q4'25 | Q1'26 | Q2'26
+        # | arXiv ID | Title | Year | SR | Total | <one column per quarter>
 
-    Returns: dict of arxiv_id -> {sr, total, q3_2025, q4_2025, q1_2026, q2_2026}
+    Quarter columns are read from the header row and may be labelled Q3'25, 26Q3 or 2026Q3.
+
+    Returns: dict of arxiv_id -> {sr, total, quarters: {"Q3_2025": n, ...}}
     """
     result = {}
+    quarter_cols: list[tuple[int, str]] = []
     for line in manifest_path.read_text().splitlines():
         if not line.startswith("|"):
             continue
@@ -283,9 +303,12 @@ def parse_manifest(manifest_path: Path) -> dict[str, dict]:
             parts = parts[1:]
         if parts and parts[-1] == "":
             parts = parts[:-1]
-        if len(parts) < 10:
+        if len(parts) < 7:
             continue
-        # Skip header / separator rows
+        if parts[0] == "#":
+            quarter_cols = [(i, k) for i, k in ((i, _quarter_key(c)) for i, c in enumerate(parts)) if k]
+            continue
+        # Skip separator rows
         if not parts[0].isdigit():
             continue
 
@@ -302,10 +325,7 @@ def parse_manifest(manifest_path: Path) -> dict[str, dict]:
         result[arxiv_id] = {
             "sr": sr,
             "total": _int(parts[5]),
-            "q3_2025": _int(parts[6]),
-            "q4_2025": _int(parts[7]),
-            "q1_2026": _int(parts[8]),
-            "q2_2026": _int(parts[9]),
+            "quarters": {k: _int(parts[i]) for i, k in quarter_cols if i < len(parts)},
         }
     return result
 
@@ -340,9 +360,15 @@ def build_metadata(entry, arxiv_id: str, manifest_data: dict) -> dict:
 
     sr_match = {"Y": True, "N": False}.get(sr, None)
 
+    quarters = info.get("quarters", {})
+    if quarters:
+        keys = [k.replace("_", " ") for k in quarters]
+        span = keys[0] if len(keys) == 1 else f"{keys[0]}–{keys[-1]}"
+    else:
+        span = "unknown quarters"
     relevance_note = (
         f"Citation-discovered: cited {total}× by in-corpus papers "
-        f"(Q3 2025–Q2 2026 quarterly analysis). "
+        f"({span} quarterly analysis). "
         f"Accepted without filter scoring."
     )
 
@@ -381,15 +407,11 @@ def build_metadata(entry, arxiv_id: str, manifest_data: dict) -> dict:
         "generation_history": [],
         # Discovery provenance
         "discovery_source": "citation-discovery",
-        "corpus_role": CORPUS_ROLE.get(arxiv_id),
+        "corpus_role": info.get("role") or CORPUS_ROLE.get(arxiv_id),
         "corpus_citation_count": total,
-        "citation_counts_by_quarter": {
-            "Q3_2025": info.get("q3_2025", 0),
-            "Q4_2025": info.get("q4_2025", 0),
-            "Q1_2026": info.get("q1_2026", 0),
-            "Q2_2026": info.get("q2_2026", 0),
-        },
+        "citation_counts_by_quarter": dict(quarters),
         "sr_match": sr_match,
+        **({"ingest_tier": info["tier"]} if info.get("tier") else {}),
     }
 
 
@@ -542,6 +564,20 @@ def main() -> None:
         help="Fetch only these specific IDs (overrides manifest selection, but still reads citation counts from manifest)",
     )
     p.add_argument(
+        "--tier",
+        nargs="+",
+        default=[],
+        metavar="ID=TIER",
+        help="Set ingest_tier per paper (1 or 2), e.g. 2305.18975=1",
+    )
+    p.add_argument(
+        "--role",
+        nargs="+",
+        default=[],
+        metavar="ID=ROLE",
+        help="Set corpus_role per paper (overrides the CORPUS_ROLE table)",
+    )
+    p.add_argument(
         "--dry-run",
         action="store_true",
         help="Fetch from arXiv but do not write any files",
@@ -554,6 +590,12 @@ def main() -> None:
         sys.exit(1)
 
     manifest_data = parse_manifest(manifest_path)
+    for flag, key, cast in (("tier", "tier", int), ("role", "role", str)):
+        for item in getattr(args, flag):
+            arxiv_id, _, value = item.partition("=")
+            if not value:
+                p.error(f"--{flag} expects ID=VALUE, got {item!r}")
+            manifest_data.setdefault(arxiv_id, {"sr": "?", "total": 0, "quarters": {}})[key] = cast(value)
     print(f"Manifest      : {manifest_path}")
     print(f"Entries parsed: {len(manifest_data)}")
     print()
@@ -563,7 +605,7 @@ def main() -> None:
         ids_subset = {
             arxiv_id: manifest_data.get(
                 arxiv_id,
-                {"sr": "?", "total": 0, "q3_2025": 0, "q4_2025": 0, "q1_2026": 0, "q2_2026": 0},
+                {"sr": "?", "total": 0, "quarters": {}},
             )
             for arxiv_id in args.ids
         }

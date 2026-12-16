@@ -1,0 +1,2285 @@
+{
+  "generated": "2026-12-16",
+  "quarters": [
+    "2026Q3"
+  ],
+  "top_n": 100,
+  "citing_papers": {
+    "2026Q3": 381
+  },
+  "candidates": 100,
+  "rows": [
+    {
+      "key": "arxiv:2212.04356",
+      "arxiv_id": "2212.04356",
+      "doi": "10.48550/ARXIV.2212.04356",
+      "title": "Robust speech recognition via large-scale weak supervision",
+      "year": 2022,
+      "speech_relevant": false,
+      "window_total": 118,
+      "index_total": 300,
+      "by_quarter": {
+        "2026Q3": 118
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2212.04356",
+        "page": "2212.04356",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2412.10117",
+      "arxiv_id": "2412.10117",
+      "doi": "10.48550/ARXIV.2412.10117",
+      "title": "Cosyvoice 2: Scalable streaming speech synthesis with large language models",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 115,
+      "index_total": 76,
+      "by_quarter": {
+        "2026Q3": 115
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2412.10117",
+        "page": "2412.10117",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2301.02111",
+      "arxiv_id": "2301.02111",
+      "doi": "10.48550/ARXIV.2301.02111",
+      "title": "Neural codec language models are zero-shot text to speech synthesizers",
+      "year": 2023,
+      "speech_relevant": true,
+      "window_total": 102,
+      "index_total": 139,
+      "by_quarter": {
+        "2026Q3": 102
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2301.02111",
+        "page": "2301.02111",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2204.02152",
+      "arxiv_id": "2204.02152",
+      "doi": "10.21437/Interspeech.2022-439",
+      "title": "Utmos: Utokyo-sarulab system for voicemos challenge 2022",
+      "year": 2022,
+      "speech_relevant": true,
+      "window_total": 97,
+      "index_total": 240,
+      "by_quarter": {
+        "2026Q3": 97
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2204.02152",
+        "page": "2204.02152",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2410.06885",
+      "arxiv_id": "2410.06885",
+      "doi": null,
+      "title": "F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching",
+      "year": 2025,
+      "speech_relevant": true,
+      "window_total": 96,
+      "index_total": 133,
+      "by_quarter": {
+        "2026Q3": 96
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2025.acl-long.313",
+        "page": "2025.acl-long.313",
+        "matched_by": "title",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2406.02430",
+      "arxiv_id": "2406.02430",
+      "doi": "10.48550/ARXIV.2406.02430",
+      "title": "Seedtts: A family of high-quality versatile speech generation models",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 84,
+      "index_total": 60,
+      "by_quarter": {
+        "2026Q3": 84
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2406.02430",
+        "page": "2406.02430",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2505.17589",
+      "arxiv_id": "2505.17589",
+      "doi": "10.48550/ARXIV.2505.17589",
+      "title": "Cosyvoice 3: Towards in-the-wild speech generation via scaling-up and post-training",
+      "year": 2025,
+      "speech_relevant": true,
+      "window_total": 78,
+      "index_total": 83,
+      "by_quarter": {
+        "2026Q3": 78
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2505.17589",
+        "page": "2505.17589",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2410.00037",
+      "arxiv_id": "2410.00037",
+      "doi": "10.48550/ARXIV.2410.00037",
+      "title": "Moshi: a speechtext foundation model for real-time dialogue",
+      "year": 2024,
+      "speech_relevant": false,
+      "window_total": 76,
+      "index_total": 212,
+      "by_quarter": {
+        "2026Q3": 76
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2410.00037",
+        "page": "2410.00037",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2407.05407",
+      "arxiv_id": "2407.05407",
+      "doi": null,
+      "title": "Cosyvoice: A scalable multilingual zero-shot text-to-speech synthesizer based on supervised semantic tokens",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 76,
+      "index_total": 70,
+      "by_quarter": {
+        "2026Q3": 76
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2407.05407",
+        "page": "2407.05407",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2110.13900",
+      "arxiv_id": "2110.13900",
+      "doi": "10.1109/JSTSP.2022.3188113",
+      "title": "WavLM: Largescale self-supervised pre-training for full stack speech processing",
+      "year": 2021,
+      "speech_relevant": false,
+      "window_total": 73,
+      "index_total": 217,
+      "by_quarter": {
+        "2026Q3": 73
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2110.13900",
+        "page": "2110.13900",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:1904.02882",
+      "arxiv_id": "1904.02882",
+      "doi": "10.21437/Interspeech.2019-2441",
+      "title": "Libritts: A corpus derived from librispeech for text-to-speech",
+      "year": 2019,
+      "speech_relevant": true,
+      "window_total": 66,
+      "index_total": 205,
+      "by_quarter": {
+        "2026Q3": 66
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "1904.02882",
+        "page": "1904.02882",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2210.13438",
+      "arxiv_id": "2210.13438",
+      "doi": null,
+      "title": "High fidelity neural audio compression",
+      "year": 2022,
+      "speech_relevant": false,
+      "window_total": 66,
+      "index_total": 211,
+      "by_quarter": {
+        "2026Q3": 66
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2210.13438",
+        "page": "2210.13438",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2403.03100",
+      "arxiv_id": "2403.03100",
+      "doi": null,
+      "title": "NaturalSpeech 3: Zero-Shot Speech Synthesis with Factorized Codec and Diffusion Models",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 51,
+      "index_total": 147,
+      "by_quarter": {
+        "2026Q3": 51
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2403.03100",
+        "page": "2403.03100",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2210.02747",
+      "arxiv_id": "2210.02747",
+      "doi": null,
+      "title": "Flow matching for generative modeling",
+      "year": 2022,
+      "speech_relevant": false,
+      "window_total": 46,
+      "index_total": 113,
+      "by_quarter": {
+        "2026Q3": 46
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2210.02747",
+        "page": "2210.02747",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2010.05646",
+      "arxiv_id": "2010.05646",
+      "doi": "10.5555/3495724.3497152",
+      "title": "HiFi-GAN: Generative Adversarial Networks for Efficient and High Fidelity Speech Synthesis",
+      "year": 2010,
+      "speech_relevant": true,
+      "window_total": 45,
+      "index_total": 179,
+      "by_quarter": {
+        "2026Q3": 45
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2010.05646",
+        "page": "2010.05646",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2107.03312",
+      "arxiv_id": "2107.03312",
+      "doi": "10.1109/TASLP.2021.3129994",
+      "title": "Soundstream: An end-to-end neural audio codec",
+      "year": 2021,
+      "speech_relevant": true,
+      "window_total": 44,
+      "index_total": 156,
+      "by_quarter": {
+        "2026Q3": 44
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2107.03312",
+        "page": "2107.03312",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2306.06546",
+      "arxiv_id": "2306.06546",
+      "doi": null,
+      "title": "High-fidelity audio compression with improved rvqgan",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 43,
+      "index_total": 138,
+      "by_quarter": {
+        "2026Q3": 43
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2306.06546",
+        "page": "2306.06546",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "title:qwen3ttstechnicalreport",
+      "arxiv_id": null,
+      "doi": null,
+      "title": "Qwen3-tts technical report",
+      "year": 2026,
+      "speech_relevant": true,
+      "window_total": 42,
+      "index_total": 2,
+      "by_quarter": {
+        "2026Q3": 42
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2601.15621",
+        "page": "2601.15621",
+        "matched_by": "title",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2006.04558",
+      "arxiv_id": "2006.04558",
+      "doi": null,
+      "title": "Fastspeech 2: Fast and high-quality end-to-end text to speech",
+      "year": 2006,
+      "speech_relevant": true,
+      "window_total": 42,
+      "index_total": 126,
+      "by_quarter": {
+        "2026Q3": 42
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2006.04558",
+        "page": "2006.04558",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "doi:10.1109/ICASSP.2015.7178964",
+      "arxiv_id": null,
+      "doi": "10.1109/ICASSP.2015.7178964",
+      "title": "Librispeech: An ASR corpus based on public domain audio books,",
+      "year": 2015,
+      "speech_relevant": false,
+      "window_total": 41,
+      "index_total": 148,
+      "by_quarter": {
+        "2026Q3": 41
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "icassp-2015-librispeech",
+        "page": "icassp-2015-librispeech",
+        "matched_by": "doi",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2503.20215",
+      "arxiv_id": "2503.20215",
+      "doi": "10.48550/ARXIV.2503.20215",
+      "title": "Qwen2. 5-omni technical report",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 41,
+      "index_total": 120,
+      "by_quarter": {
+        "2026Q3": 41
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2503.20215",
+        "page": "2503.20215",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2409.00750",
+      "arxiv_id": "2409.00750",
+      "doi": null,
+      "title": "Maskgct: Zero-shot text-to-speech with masked generative codec transformer",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 40,
+      "index_total": 114,
+      "by_quarter": {
+        "2026Q3": 40
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2409.00750",
+        "page": "iclr-2025-ExuBFYtCQU",
+        "matched_by": "arxiv",
+        "is_duplicate": true
+      }
+    },
+    {
+      "key": "arxiv:2005.07143",
+      "arxiv_id": "2005.07143",
+      "doi": "10.21437/Interspeech.2020-2650",
+      "title": "Ecapa-tdnn: Emphasized channel attention, propagation and aggregation in tdnn based speaker verification",
+      "year": 2005,
+      "speech_relevant": false,
+      "window_total": 38,
+      "index_total": 91,
+      "by_quarter": {
+        "2026Q3": 38
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2005.07143",
+        "page": "2005.07143",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2106.07447",
+      "arxiv_id": "2106.07447",
+      "doi": "10.1109/TASLP.2021.3122291",
+      "title": "HuBERT: Self-supervised speech representation learning by masked prediction of hidden units",
+      "year": 2021,
+      "speech_relevant": false,
+      "window_total": 38,
+      "index_total": 162,
+      "by_quarter": {
+        "2026Q3": 38
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2106.07447",
+        "page": "2106.07447",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2503.01710",
+      "arxiv_id": "2503.01710",
+      "doi": "10.48550/ARXIV.2503.01710",
+      "title": "Spark-tts: An efficient llm-based text-to-speech model with single-stream decoupled speech tokens",
+      "year": 2025,
+      "speech_relevant": true,
+      "window_total": 37,
+      "index_total": 98,
+      "by_quarter": {
+        "2026Q3": 37
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2503.01710",
+        "page": "2503.01710",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2502.04128",
+      "arxiv_id": "2502.04128",
+      "doi": "10.48550/ARXIV.2502.04128",
+      "title": "Llasa: Scaling train-time and inferencetime compute for llama-based speech synthesis",
+      "year": 2025,
+      "speech_relevant": true,
+      "window_total": 34,
+      "index_total": 75,
+      "by_quarter": {
+        "2026Q3": 34
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2502.04128",
+        "page": "2502.04128",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2504.18425",
+      "arxiv_id": "2504.18425",
+      "doi": "10.48550/arXiv.2504.18425",
+      "title": "Kimiaudio technical report",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 34,
+      "index_total": 93,
+      "by_quarter": {
+        "2026Q3": 34
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2504.18425",
+        "page": "2504.18425",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2207.12598",
+      "arxiv_id": "2207.12598",
+      "doi": null,
+      "title": "Classifier-free diffusion guidance",
+      "year": 2022,
+      "speech_relevant": false,
+      "window_total": 31,
+      "index_total": 56,
+      "by_quarter": {
+        "2026Q3": 31
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2207.12598",
+        "page": "2207.12598",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2406.04904",
+      "arxiv_id": "2406.04904",
+      "doi": "10.48550/arXiv.2406.04904",
+      "title": "Xtts: a massively multilingual zero-shot text-to-speech model",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 31,
+      "index_total": 74,
+      "by_quarter": {
+        "2026Q3": 31
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2406.04904",
+        "page": "2406.04904",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2106.06103",
+      "arxiv_id": "2106.06103",
+      "doi": null,
+      "title": "Conditional variational autoencoder with adversarial learning for end-to-end text-to-speech",
+      "year": 2021,
+      "speech_relevant": true,
+      "window_total": 30,
+      "index_total": 102,
+      "by_quarter": {
+        "2026Q3": 30
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2106.06103",
+        "page": "2106.06103",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2505.09388",
+      "arxiv_id": "2505.09388",
+      "doi": "10.48550/ARXIV.2505.09388",
+      "title": "Qwen3 technical report",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 29,
+      "index_total": 53,
+      "by_quarter": {
+        "2026Q3": 29
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2505.09388",
+        "page": "2505.09388",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2306.15687",
+      "arxiv_id": "2306.15687",
+      "doi": null,
+      "title": "Voicebox: Text-guided multilingual universal speech generation at scale",
+      "year": 2023,
+      "speech_relevant": true,
+      "window_total": 28,
+      "index_total": 101,
+      "by_quarter": {
+        "2026Q3": 28
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2306.15687",
+        "page": "2306.15687",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2309.03199",
+      "arxiv_id": "2309.03199",
+      "doi": "10.1109/ICASSP48485.2024.10448291",
+      "title": "Matcha-tts: A fast TTS architecture with conditional flow matching",
+      "year": 2023,
+      "speech_relevant": true,
+      "window_total": 28,
+      "index_total": 70,
+      "by_quarter": {
+        "2026Q3": 28
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2309.03199",
+        "page": "2309.03199",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2507.06261",
+      "arxiv_id": "2507.06261",
+      "doi": "10.48550/ARXIV.2507.06261",
+      "title": "Gemini 2.5: Pushing the frontier with advanced reasoning, multimodality, long context, and next generation agentic capabilities",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 27,
+      "index_total": 43,
+      "by_quarter": {
+        "2026Q3": 27
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2507.06261",
+        "page": "2507.06261",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2407.05361",
+      "arxiv_id": "2407.05361",
+      "doi": null,
+      "title": "Emilia: An extensive, multilingual, and diverse speech dataset for large-scale speech generation",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 27,
+      "index_total": 88,
+      "by_quarter": {
+        "2026Q3": 27
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2407.05361",
+        "page": "2407.05361",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2306.00814",
+      "arxiv_id": "2306.00814",
+      "doi": null,
+      "title": "Vocos: Closing the gap between time-domain and fourierbased neural vocoders for high-quality audio synthesis",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 27,
+      "index_total": 95,
+      "by_quarter": {
+        "2026Q3": 27
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2306.00814",
+        "page": "2306.00814",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "doi:10.1609/aaai.v40i41.40820",
+      "arxiv_id": null,
+      "doi": "10.1609/aaai.v40i41.40820",
+      "title": "Indextts2: A breakthrough in emotionally expressive and duration-controlled auto-regressive zero-shot text-to-speech",
+      "year": 2026,
+      "speech_relevant": true,
+      "window_total": 26,
+      "index_total": 13,
+      "by_quarter": {
+        "2026Q3": 26
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2506.21619",
+        "page": "2506.21619",
+        "matched_by": "title",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:1712.05884",
+      "arxiv_id": "1712.05884",
+      "doi": "10.1109/ICASSP.2018.8461368",
+      "title": "Natural TTS synthesis by conditioning wavenet on mel spectrogram predictions",
+      "year": 2018,
+      "speech_relevant": true,
+      "window_total": 26,
+      "index_total": 76,
+      "by_quarter": {
+        "2026Q3": 26
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "1712.05884",
+        "page": "1712.05884",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2209.03143",
+      "arxiv_id": "2209.03143",
+      "doi": "10.1109/TASLP.2023.3288409",
+      "title": "Audiolm: a language modeling approach to audio generation",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 25,
+      "index_total": 93,
+      "by_quarter": {
+        "2026Q3": 25
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2209.03143",
+        "page": "2209.03143",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:1912.06670",
+      "arxiv_id": "1912.06670",
+      "doi": null,
+      "title": "Common voice: A massively-multilingual speech corpus",
+      "year": 2019,
+      "speech_relevant": false,
+      "window_total": 25,
+      "index_total": 90,
+      "by_quarter": {
+        "2026Q3": 25
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "1912.06670",
+        "page": "1912.06670",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2006.11477",
+      "arxiv_id": "2006.11477",
+      "doi": null,
+      "title": "wav2vec 2.0: A framework for self-supervised learning of speech representations",
+      "year": 2006,
+      "speech_relevant": false,
+      "window_total": 25,
+      "index_total": 100,
+      "by_quarter": {
+        "2026Q3": 25
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2006.11477",
+        "page": "2006.11477",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:1711.05101",
+      "arxiv_id": "1711.05101",
+      "doi": null,
+      "title": "Decoupled weight decay regularization",
+      "year": 2017,
+      "speech_relevant": false,
+      "window_total": 24,
+      "index_total": 94,
+      "by_quarter": {
+        "2026Q3": 24
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "1711.05101",
+        "page": "1711.05101",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2409.03283",
+      "arxiv_id": "2409.03283",
+      "doi": null,
+      "title": "Fireredtts: A foundation text-to-speech framework for industry-level generative speech applications",
+      "year": null,
+      "speech_relevant": true,
+      "window_total": 23,
+      "index_total": 53,
+      "by_quarter": {
+        "2026Q3": 23
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2409.03283",
+        "page": "2409.03283",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "title:perceptualevaluationofspeechqualitypesqanewmethodforspeechqualityassessmentoftelephonenetworksandcodecs",
+      "arxiv_id": null,
+      "doi": null,
+      "title": "Perceptual evaluation of speech quality (pesq)-a new method for speech quality assessment of telephone networks and codecs",
+      "year": 2001,
+      "speech_relevant": false,
+      "window_total": 23,
+      "index_total": 61,
+      "by_quarter": {
+        "2026Q3": 23
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "icassp-2001-pesq",
+        "page": "icassp-2001-pesq",
+        "matched_by": "title",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2406.18009",
+      "arxiv_id": "2406.18009",
+      "doi": "10.1109/SLT61566.2024.10832320",
+      "title": "E2 tts: Embarrassingly easy fully non-autoregressive zero-shot tts",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 23,
+      "index_total": 79,
+      "by_quarter": {
+        "2026Q3": 23
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2406.18009",
+        "page": "2406.18009",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2407.10759",
+      "arxiv_id": "2407.10759",
+      "doi": "10.48550/arXiv.2407.10759",
+      "title": "Qwen2-audio technical report",
+      "year": 2024,
+      "speech_relevant": false,
+      "window_total": 22,
+      "index_total": 84,
+      "by_quarter": {
+        "2026Q3": 22
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2407.10759",
+        "page": "2407.10759",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2601.21337",
+      "arxiv_id": "2601.21337",
+      "doi": "10.48550/arXiv.2601.21337",
+      "title": "Qwen3-asr technical report",
+      "year": 2026,
+      "speech_relevant": false,
+      "window_total": 22,
+      "index_total": 37,
+      "by_quarter": {
+        "2026Q3": 22
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2601.21337",
+        "page": "2601.21337",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2106.09685",
+      "arxiv_id": "2106.09685",
+      "doi": null,
+      "title": "LoRA: Low-rank adaptation of large language models",
+      "year": 2021,
+      "speech_relevant": false,
+      "window_total": 22,
+      "index_total": 70,
+      "by_quarter": {
+        "2026Q3": 22
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2106.09685",
+        "page": "2106.09685",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2304.09116",
+      "arxiv_id": "2304.09116",
+      "doi": null,
+      "title": "NaturalSpeech 2: Latent Diffusion Models are Natural and Zero-Shot Speech and Singing Synthesizers",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 22,
+      "index_total": 65,
+      "by_quarter": {
+        "2026Q3": 22
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2304.09116",
+        "page": "2304.09116",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2212.09748",
+      "arxiv_id": "2212.09748",
+      "doi": null,
+      "title": "Scalable diffusion models with transformers",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 21,
+      "index_total": 57,
+      "by_quarter": {
+        "2026Q3": 21
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2212.09748",
+        "page": "2212.09748",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "doi:10.21437/Interspeech.2017-1386",
+      "arxiv_id": null,
+      "doi": "10.21437/Interspeech.2017-1386",
+      "title": "Montreal Forced Aligner: Trainable Text-Speech Alignment Using Kaldi",
+      "year": 2017,
+      "speech_relevant": false,
+      "window_total": 21,
+      "index_total": 50,
+      "by_quarter": {
+        "2026Q3": 21
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "interspeech-2017-1386",
+        "page": "interspeech-2017-1386",
+        "matched_by": "doi",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2406.05370",
+      "arxiv_id": "2406.05370",
+      "doi": null,
+      "title": "VALL-E 2: Neural Codec Language Models are Human Parity Zero-Shot Text to Speech Synthesizers",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 21,
+      "index_total": 80,
+      "by_quarter": {
+        "2026Q3": 21
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2406.05370",
+        "page": "2406.05370",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2509.1776",
+      "arxiv_id": "2509.1776",
+      "doi": null,
+      "title": "Qwen3-omni technical report",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 21,
+      "index_total": 2,
+      "by_quarter": {
+        "2026Q3": 21
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2509.17765",
+        "page": "2509.17765",
+        "matched_by": "title",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2312.05187",
+      "arxiv_id": "2312.05187",
+      "doi": "10.48550/ARXIV.2312.05187",
+      "title": "Seamless: Multilingual Expressive and Streaming Speech Translation",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 21,
+      "index_total": 39,
+      "by_quarter": {
+        "2026Q3": 21
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2312.05187",
+        "page": "2312.05187",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2412.02612",
+      "arxiv_id": "2412.02612",
+      "doi": "10.48550/ARXIV.2412.02612",
+      "title": "Glm-4-voice: Towards intelligent and human-like endto-end spoken chatbot",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 21,
+      "index_total": 109,
+      "by_quarter": {
+        "2026Q3": 21
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2412.02612",
+        "page": "2412.02612",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2408.16532",
+      "arxiv_id": "2408.16532",
+      "doi": null,
+      "title": "Wavtokenizer: An efficient acoustic discrete codec tokenizer for audio language modeling",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 21,
+      "index_total": 75,
+      "by_quarter": {
+        "2026Q3": 21
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2408.16532",
+        "page": "2408.16532",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "title:cstrvctkcorpusenglishmultispeakercorpusforcstrvoicecloningtoolkitversion092",
+      "arxiv_id": null,
+      "doi": "10.57702/bw3hjwag",
+      "title": "CSTR VCTK Corpus: English multi-speaker corpus for CSTR voice cloning toolkit (version 0.92)",
+      "year": 2019,
+      "speech_relevant": true,
+      "window_total": 20,
+      "index_total": 185,
+      "by_quarter": {
+        "2026Q3": 20
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "cstr-vctk-2019",
+        "page": "cstr-vctk-2019",
+        "matched_by": "title",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2305.11000",
+      "arxiv_id": "2305.11000",
+      "doi": null,
+      "title": "Speechgpt: Empowering large language models with intrinsic cross-modal conversational abilities",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 20,
+      "index_total": 81,
+      "by_quarter": {
+        "2026Q3": 20
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2305.11000",
+        "page": "2305.11000",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2312.15185",
+      "arxiv_id": "2312.15185",
+      "doi": null,
+      "title": "Emotion2vec: Self-supervised pre-training for speech emotion representation",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 20,
+      "index_total": 81,
+      "by_quarter": {
+        "2026Q3": 20
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2312.15185",
+        "page": "2312.15185",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2409.05377",
+      "arxiv_id": "2409.05377",
+      "doi": null,
+      "title": "Bigcodec: Pushing the limits of low-bitrate neural speech codec",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 19,
+      "index_total": 52,
+      "by_quarter": {
+        "2026Q3": 19
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2409.05377",
+        "page": "2409.05377",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2412.15115",
+      "arxiv_id": "2412.15115",
+      "doi": null,
+      "title": "Qwen2.5 technical report",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 19,
+      "index_total": 62,
+      "by_quarter": {
+        "2026Q3": 19
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2412.15115",
+        "page": "2412.15115",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "title:dnsmosp835anonintrusiveperceptualobjectivespeechqualitymetrictoevaluatenoisesuppressors",
+      "arxiv_id": null,
+      "doi": null,
+      "title": "DNSMOSP.835: A Non-intrusive Perceptual Objective Speech Quality Metric to Evaluate Noise Suppressors",
+      "year": 2022,
+      "speech_relevant": false,
+      "window_total": 18,
+      "index_total": 39,
+      "by_quarter": {
+        "2026Q3": 18
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "not in corpus"
+      }
+    },
+    {
+      "key": "arxiv:2507.16632",
+      "arxiv_id": "2507.16632",
+      "doi": "10.48550/ARXIV.2507.16632",
+      "title": "Step-audio 2 technical report",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 18,
+      "index_total": 34,
+      "by_quarter": {
+        "2026Q3": 18
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2507.16632",
+        "page": "2507.16632",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2112.02418",
+      "arxiv_id": "2112.02418",
+      "doi": null,
+      "title": "Yourtts: Towards zero-shot multi-speaker tts and zero-shot voice conversion for everyone",
+      "year": 2023,
+      "speech_relevant": true,
+      "window_total": 18,
+      "index_total": 62,
+      "by_quarter": {
+        "2026Q3": 18
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2112.02418",
+        "page": "2112.02418",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2508.19205",
+      "arxiv_id": "2508.19205",
+      "doi": null,
+      "title": "VibeVoice technical report",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 18,
+      "index_total": 5,
+      "by_quarter": {
+        "2026Q3": 18
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2508.19205",
+        "page": "2508.19205",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2402.03300",
+      "arxiv_id": "2402.03300",
+      "doi": null,
+      "title": "Deepseekmath: Pushing the limits of mathematical reasoning in open language models",
+      "year": 2024,
+      "speech_relevant": false,
+      "window_total": 18,
+      "index_total": 34,
+      "by_quarter": {
+        "2026Q3": 18
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2402.03300",
+        "page": "2402.03300",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2411.09943",
+      "arxiv_id": "2411.09943",
+      "doi": null,
+      "title": "Zero-shot voice conversion with diffusion transformers",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 18,
+      "index_total": 25,
+      "by_quarter": {
+        "2026Q3": 18
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2411.09943",
+        "page": "2411.09943",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2305.13516",
+      "arxiv_id": "2305.13516",
+      "doi": null,
+      "title": "Scaling Speech Technology to 1,000+ Languages",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 18,
+      "index_total": 34,
+      "by_quarter": {
+        "2026Q3": 18
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "not in corpus"
+      }
+    },
+    {
+      "key": "arxiv:1706.03762",
+      "arxiv_id": "1706.03762",
+      "doi": null,
+      "title": "Attention Is All You Need",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 17,
+      "index_total": 92,
+      "by_quarter": {
+        "2026Q3": 17
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "1706.03762",
+        "page": "1706.03762",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2303.00332",
+      "arxiv_id": "2303.00332",
+      "doi": null,
+      "title": "Cam++: A fast and efficient network for speaker verification using context-aware masking",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 17,
+      "index_total": 41,
+      "by_quarter": {
+        "2026Q3": 17
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2303.00332",
+        "page": "2303.00332",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2506.16381",
+      "arxiv_id": "2506.16381",
+      "doi": "10.48550/ARXIV.2506.16381",
+      "title": "Instructttseval: Benchmarking complex natural-language instruction following in text-tospeech systems",
+      "year": 2025,
+      "speech_relevant": true,
+      "window_total": 17,
+      "index_total": 16,
+      "by_quarter": {
+        "2026Q3": 17
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2506.16381",
+        "page": "2506.16381",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2502.07243",
+      "arxiv_id": "2502.07243",
+      "doi": null,
+      "title": "Vevo: Controllable zero-shot voice imitation with self-supervised disentanglement",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 17,
+      "index_total": 41,
+      "by_quarter": {
+        "2026Q3": 17
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2502.07243",
+        "page": "iclr-2025-anQDiQZhDP",
+        "matched_by": "arxiv",
+        "is_duplicate": true
+      }
+    },
+    {
+      "key": "title:theljspeechdataset",
+      "arxiv_id": null,
+      "doi": null,
+      "title": "The LJ speech dataset",
+      "year": 2017,
+      "speech_relevant": false,
+      "window_total": 17,
+      "index_total": 51,
+      "by_quarter": {
+        "2026Q3": 17
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "keithito-ljspeech-2017",
+        "page": "keithito-ljspeech-2017",
+        "matched_by": "title",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2409.09305",
+      "arxiv_id": "2409.09305",
+      "doi": null,
+      "title": "The t05 system for the voicemos challenge 2024: Transfer learning from deep image classifier to naturalness mos prediction of high-quality synthetic speech",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 16,
+      "index_total": 45,
+      "by_quarter": {
+        "2026Q3": 16
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2409.09305",
+        "page": "2409.09305",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2410.17196",
+      "arxiv_id": "2410.17196",
+      "doi": "10.48550/arXiv.2410.17196",
+      "title": "Voicebench: Benchmarking llm-based voice assistants",
+      "year": 2026,
+      "speech_relevant": true,
+      "window_total": 16,
+      "index_total": 58,
+      "by_quarter": {
+        "2026Q3": 16
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2410.17196",
+        "page": "2410.17196",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2506.13053",
+      "arxiv_id": "2506.13053",
+      "doi": null,
+      "title": "ZipVoice: Fast and high-quality zero-shot text-tospeech with flow matching",
+      "year": 2025,
+      "speech_relevant": false,
+      "window_total": 16,
+      "index_total": 24,
+      "by_quarter": {
+        "2026Q3": 16
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2506.13053",
+        "page": "2506.13053",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "title:glowttsagenerativeflowfortexttospeechviamonotonicalignmentsearch",
+      "arxiv_id": null,
+      "doi": null,
+      "title": "Glow-tts: A generative flow for text-to-speech via monotonic alignment search",
+      "year": 2020,
+      "speech_relevant": true,
+      "window_total": 16,
+      "index_total": 39,
+      "by_quarter": {
+        "2026Q3": 16
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "not in corpus"
+      }
+    },
+    {
+      "key": "arxiv:1703.10135",
+      "arxiv_id": "1703.10135",
+      "doi": null,
+      "title": "Tacotron: Towards endto-end speech synthesis",
+      "year": 2017,
+      "speech_relevant": true,
+      "window_total": 16,
+      "index_total": 51,
+      "by_quarter": {
+        "2026Q3": 16
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "1703.10135",
+        "page": "1703.10135",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2402.01912",
+      "arxiv_id": "2402.01912",
+      "doi": "10.48550/ARXIV.2402.01912",
+      "title": "Natural Language Guidance of HighFidelity Text-to-Speech with Synthetic Annotations",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 15,
+      "index_total": 41,
+      "by_quarter": {
+        "2026Q3": 15
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2402.01912",
+        "page": "2402.01912",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2010.15258",
+      "arxiv_id": "2010.15258",
+      "doi": null,
+      "title": "Dnsmos: A non-intrusive perceptual objective speech quality metric to evaluate noise suppressors",
+      "year": 2021,
+      "speech_relevant": false,
+      "window_total": 15,
+      "index_total": 41,
+      "by_quarter": {
+        "2026Q3": 15
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2010.15258",
+        "page": "2010.15258",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2305.09636",
+      "arxiv_id": "2305.09636",
+      "doi": null,
+      "title": "Soundstorm: Efficient parallel audio generation",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 15,
+      "index_total": 43,
+      "by_quarter": {
+        "2026Q3": 15
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2305.09636",
+        "page": "2305.09636",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2206.04658",
+      "arxiv_id": "2206.04658",
+      "doi": null,
+      "title": "Bigvgan: A universal neural vocoder with large-scale training",
+      "year": 2022,
+      "speech_relevant": true,
+      "window_total": 15,
+      "index_total": 82,
+      "by_quarter": {
+        "2026Q3": 15
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2206.04658",
+        "page": "2206.04658",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2301.13662",
+      "arxiv_id": "2301.13662",
+      "doi": "10.1109/TASLP.2024.3402088",
+      "title": "Instructtts: Modelling expressive tts in discrete latent space with natural language style prompt",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 15,
+      "index_total": 44,
+      "by_quarter": {
+        "2026Q3": 15
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "not in corpus"
+      }
+    },
+    {
+      "key": "arxiv:2408.16725",
+      "arxiv_id": "2408.16725",
+      "doi": "10.48550/ARXIV.2408.16725",
+      "title": "Mini-omni: Language models can hear, talk while thinking in streaming",
+      "year": 2024,
+      "speech_relevant": false,
+      "window_total": 15,
+      "index_total": 72,
+      "by_quarter": {
+        "2026Q3": 15
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2408.16725",
+        "page": "2408.16725",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2104.09494",
+      "arxiv_id": "2104.09494",
+      "doi": "10.21437/Interspeech.2021-299",
+      "title": "Nisqa: A deep cnn-self-attention model for multidimensional speech quality prediction with crowdsourced datasets",
+      "year": 2021,
+      "speech_relevant": false,
+      "window_total": 15,
+      "index_total": 55,
+      "by_quarter": {
+        "2026Q3": 15
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2104.09494",
+        "page": "2104.09494",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:1412.6980",
+      "arxiv_id": "1412.6980",
+      "doi": null,
+      "title": "Adam: A Method for Stochastic Optimization",
+      "year": 2014,
+      "speech_relevant": false,
+      "window_total": 15,
+      "index_total": 59,
+      "by_quarter": {
+        "2026Q3": 15
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "1412.6980",
+        "page": "1412.6980",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "title:styletts2towardshumanleveltexttospeechthroughstylediffusionandadversarialtrainingwithlargespeechlanguagemodels",
+      "arxiv_id": null,
+      "doi": null,
+      "title": "Styletts 2: Towards human-level text-to-speech through style diffusion and adversarial training with large speech language models",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 14,
+      "index_total": 32,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "not in corpus"
+      }
+    },
+    {
+      "key": "arxiv:2411.13577",
+      "arxiv_id": "2411.13577",
+      "doi": null,
+      "title": "WavChat: A survey of spoken dialogue models",
+      "year": 2024,
+      "speech_relevant": true,
+      "window_total": 14,
+      "index_total": 37,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2411.13577",
+        "page": "2411.13577",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2206.08317",
+      "arxiv_id": "2206.08317",
+      "doi": "10.21437/Interspeech.2022-9996",
+      "title": "Paraformer: Fast and accurate parallel transformer for non-autoregressive end-to-end speech recognition",
+      "year": 2022,
+      "speech_relevant": false,
+      "window_total": 14,
+      "index_total": 45,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2206.08317",
+        "page": "2206.08317",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2502.05512",
+      "arxiv_id": "2502.05512",
+      "doi": "10.48550/ARXIV.2502.05512",
+      "title": "Indextts: An industrial-level controllable and efficient zero-shot text-to-speech system",
+      "year": 2025,
+      "speech_relevant": true,
+      "window_total": 14,
+      "index_total": 29,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2502.05512",
+        "page": "2502.05512",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:1905.09263",
+      "arxiv_id": "1905.09263",
+      "doi": null,
+      "title": "Fastspeech: Fast, robust and controllable text to speech",
+      "year": 2019,
+      "speech_relevant": true,
+      "window_total": 14,
+      "index_total": 48,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "1905.09263",
+        "page": "1905.09263",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2303.03926",
+      "arxiv_id": "2303.03926",
+      "doi": null,
+      "title": "Speak foreign languages with your own voice: Cross-lingual neural codec language modeling",
+      "year": 2023,
+      "speech_relevant": false,
+      "window_total": 14,
+      "index_total": 49,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2303.03926",
+        "page": "2303.03926",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "doi:10.1016/j.specom.2021.11.006",
+      "arxiv_id": null,
+      "doi": "10.1016/j.specom.2021.11.006",
+      "title": "Emotional voice conversion: Theory, databases and esd",
+      "year": 2021,
+      "speech_relevant": true,
+      "window_total": 14,
+      "index_total": 42,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2105.14762",
+        "page": "2105.14762",
+        "matched_by": "doi",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2410.21276",
+      "arxiv_id": "2410.21276",
+      "doi": null,
+      "title": "GPT-4o system card",
+      "year": 2024,
+      "speech_relevant": false,
+      "window_total": 14,
+      "index_total": 71,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2410.21276",
+        "page": "2410.21276",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2408.17175",
+      "arxiv_id": "2408.17175",
+      "doi": "10.1609/aaai.v39i24.34761",
+      "title": "Codec does matter: Exploring the semantic shortcoming of codec for audio language model",
+      "year": 2024,
+      "speech_relevant": false,
+      "window_total": 14,
+      "index_total": 46,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2408.17175",
+        "page": "2408.17175",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2407.21783",
+      "arxiv_id": "2407.21783",
+      "doi": "10.48550/ARXIV.2407.21783",
+      "title": "The llama 3 herd of models",
+      "year": 2024,
+      "speech_relevant": false,
+      "window_total": 14,
+      "index_total": 87,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2407.21783",
+        "page": "2407.21783",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2305.18975",
+      "arxiv_id": "2305.18975",
+      "doi": null,
+      "title": "Voice conversion with just nearest neighbors",
+      "year": 2023,
+      "speech_relevant": true,
+      "window_total": 14,
+      "index_total": 25,
+      "by_quarter": {
+        "2026Q3": 14
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "not in corpus"
+      }
+    },
+    {
+      "key": "arxiv:2211.12171",
+      "arxiv_id": "2211.12171",
+      "doi": "10.1109/ICASSP49357.2023.10096285",
+      "title": "Prompttts: Controllable text-to-speech with text descriptions",
+      "year": 2022,
+      "speech_relevant": true,
+      "window_total": 13,
+      "index_total": 42,
+      "by_quarter": {
+        "2026Q3": 13
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2211.12171",
+        "page": "2211.12171",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    },
+    {
+      "key": "arxiv:2105.01051",
+      "arxiv_id": "2105.01051",
+      "doi": null,
+      "title": "Superb: Speech processing universal performance benchmark",
+      "year": 2021,
+      "speech_relevant": false,
+      "window_total": 13,
+      "index_total": 43,
+      "by_quarter": {
+        "2026Q3": 13
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "not in corpus"
+      }
+    },
+    {
+      "key": "arxiv:2105.06337",
+      "arxiv_id": "2105.06337",
+      "doi": null,
+      "title": "Grad-tts: A diffusion probabilistic model for text-to-speech",
+      "year": 2021,
+      "speech_relevant": true,
+      "window_total": 13,
+      "index_total": 46,
+      "by_quarter": {
+        "2026Q3": 13
+      },
+      "in_top_n_of": [
+        "2026Q3"
+      ],
+      "corpus": {
+        "status": "ingested",
+        "record": "2105.06337",
+        "page": "2105.06337",
+        "matched_by": "arxiv",
+        "is_duplicate": false
+      }
+    }
+  ]
+}

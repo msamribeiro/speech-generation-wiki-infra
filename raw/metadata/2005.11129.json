@@ -1,0 +1,49 @@
+{
+  "id": "2005.11129",
+  "source_ids": {
+    "arxiv": "2005.11129"
+  },
+  "title": "Glow-TTS: A Generative Flow for Text-to-Speech via Monotonic Alignment Search",
+  "authors": [
+    "Jaehyeon Kim",
+    "Sungwon Kim",
+    "Jungil Kong",
+    "Sungroh Yoon"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2020,
+  "month": 10,
+  "published_date": "2020-10-23",
+  "preprint_date": "2020-05-22",
+  "arxiv_version": 2,
+  "version_date": "2020-10-23",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2005.11129",
+  "pdf_url": "https://arxiv.org/pdf/2005.11129.pdf",
+  "pdf_path": "raw/papers/2005.11129.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Recently, text-to-speech (TTS) models such as FastSpeech and ParaNet have been proposed to generate mel-spectrograms from text in parallel. Despite the advantage, the parallel TTS models cannot be trained without guidance from autoregressive TTS models as their external aligners. In this work, we propose Glow-TTS, a flow-based generative model for parallel TTS that does not require any external aligner. By combining the properties of flows and dynamic programming, the proposed model searches for the most probable monotonic alignment between text and the latent representation of speech on its own. We demonstrate that enforcing hard monotonic alignments enables robust TTS, which generalizes to long utterances, and employing generative flows enables fast, diverse, and controllable speech synthesis. Glow-TTS obtains an order-of-magnitude speed-up over the autoregressive model, Tacotron 2, at synthesis with comparable speech quality. We further show that our model can be easily extended to a multi-speaker setting.",
+  "arxiv_comment": "Accepted by NeurIPS2020",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": "Citation-discovered: cited 16× by in-corpus papers (Q3 2026 quarterly analysis). Accepted without filter scoring.",
+  "status": "accepted",
+  "fetched_date": "2026-12-16",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [],
+  "discovery_source": "citation-discovery",
+  "corpus_role": "tts-vc",
+  "corpus_citation_count": 16,
+  "citation_counts_by_quarter": {
+    "Q3_2026": 16
+  },
+  "sr_match": true,
+  "ingest_tier": 1
+}

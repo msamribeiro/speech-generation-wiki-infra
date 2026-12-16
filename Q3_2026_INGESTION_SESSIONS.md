@@ -63,8 +63,12 @@ stale acceptance sentences removed from 11 pages. 19 accepted-unverified (9 SLT,
 2 APSIPA 2026, 1 ECCV workshop) keep their arXiv date in Q3: **user decision, the quarter close does
 not wait for unverifiable acceptances**; a yearly venue sweep adds venues later (`BACKLOG.md`).
 DuplexGen `2608.16053` is not the EMNLP paper of that name (BACKLOG corrected). Q3 2026: 381 ingested;
-Q4 2026: 14 ingested, 24 accepted. **Next: citation-discovery refresh for 2026Q3 (section 10 step 1),
-then STATUS marks Q3 ingest complete.**
+Q4 2026: 14 ingested, 24 accepted. **Citation-discovery refresh for 2026Q3 done the same day**
+(`docs/records/2026-12-16-discovery-quarterly-top100-2026Q3.md`): index rebuilt (6 fuzzy candidates, none
+real), 7 not in the corpus, user approved all (Tier 1 Glow-TTS, InstructTTS, MMS, kNN-VC, StyleTTS 2;
+Tier 2 SUPERB, DNSMOS P.835), fetched with the generalized `citation_discovery_fetch.py`, downloaded and
+parsed. **Q3 quarter close complete; Q3 is ready for integration.** Next: ingest the 7 discovery papers
+(pre-flight each for its peer-reviewed version first) or the 24 Q4 2026 papers; user picks the stream.
 
 **2026-12-14: Q3 ingestion complete. Q3-b66 to Q3-b73 done, 41 pages (#256-#296),** all pre-flighted
 this session (25 + 5 + 11). Q3 2026: 395 ingested, 0 accepted, 241 rejected. Q4 2026: 24 accepted.
@@ -387,6 +391,11 @@ acceptance comment. Crossref verified ICME and IWAENC; SLT, NCMMSC, ISCSLP and A
 deposits and the SLT site did not resolve. User decision: keep those 19 as accepted-unverified in Q3
 and do not hold the quarter (the wiki tracks the field as papers appear; venues follow in a yearly
 sweep). Health check ingest PASS (0 errors); 1,450 pages.
+
+Citation-discovery refresh (section 10 step 1): `citation_index.py` rebuilt; `citation_quarterly_top.py
+--quarters 2026Q3` over 381 citing papers gave 7 not in the corpus out of the top 100 (93 already in).
+The user approved all 7 with the suggested tiers; MMS is Tier 1 / `tts-vc` for its 1,100-language TTS.
+`citation_discovery_fetch.py` was generalized (quarters from the manifest header, `--tier`, `--role`).
 
 ### Session 2026-11-01: bootstrap
 

@@ -651,7 +651,9 @@ is empty. Before the quarter is handed to integration (user, 2026-11-22):
    pages.
 4. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
 
-Catch-up: the 2025Q3–2026Q2 refresh ran on 2026-11-22; 2026Q3 is next, at the end of the Q3 sweep.
+Catch-up: the 2025Q3–2026Q2 refresh ran on 2026-11-22; the 2026Q3 refresh ran on 2026-12-16
+(`docs/records/2026-12-16-discovery-quarterly-top100-2026Q3.md`): 7 not in the corpus, all approved
+(5 Tier 1, 2 Tier 2), fetched and parsed. 2026Q4 is next, at the end of the Q4 sweep.
 The step 3 venue check ran for 2026Q2 on 2026-11-29 (`docs/records/2026-11-29-q2-venue-check.yaml`):
 71 flagged, 40 already resolved, 13 moved to Q3, 14 venues added, 7 not accepted, 1 user exception
 (`2603.24116`, IEEE Access 2025 kept in Q2; venue recorded without `journal_date`). Record

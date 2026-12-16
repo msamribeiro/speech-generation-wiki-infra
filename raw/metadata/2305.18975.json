@@ -1,0 +1,48 @@
+{
+  "id": "2305.18975",
+  "source_ids": {
+    "arxiv": "2305.18975"
+  },
+  "title": "Voice Conversion With Just Nearest Neighbors",
+  "authors": [
+    "Matthew Baas",
+    "Benjamin van Niekerk",
+    "Herman Kamper"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2023,
+  "month": 5,
+  "published_date": "2023-05-30",
+  "preprint_date": "2023-05-30",
+  "arxiv_version": 1,
+  "version_date": "2023-05-30",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2305.18975",
+  "pdf_url": "https://arxiv.org/pdf/2305.18975.pdf",
+  "pdf_path": "raw/papers/2305.18975.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Any-to-any voice conversion aims to transform source speech into a target voice with just a few examples of the target speaker as a reference. Recent methods produce convincing conversions, but at the cost of increased complexity -- making results difficult to reproduce and build on. Instead, we keep it simple. We propose k-nearest neighbors voice conversion (kNN-VC): a straightforward yet effective method for any-to-any conversion. First, we extract self-supervised representations of the source and reference speech. To convert to the target speaker, we replace each frame of the source representation with its nearest neighbor in the reference. Finally, a pretrained vocoder synthesizes audio from the converted representation. Objective and subjective evaluations show that kNN-VC improves speaker similarity with similar intelligibility scores to existing methods. Code, samples, trained models: https://bshall.github.io/knn-vc",
+  "arxiv_comment": "5 page, 1 table, 2 figures. Accepted at Interspeech 2023",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": "Citation-discovered: cited 14× by in-corpus papers (Q3 2026 quarterly analysis). Accepted without filter scoring.",
+  "status": "accepted",
+  "fetched_date": "2026-12-16",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [],
+  "discovery_source": "citation-discovery",
+  "corpus_role": "tts-vc",
+  "corpus_citation_count": 14,
+  "citation_counts_by_quarter": {
+    "Q3_2026": 14
+  },
+  "sr_match": true,
+  "ingest_tier": 1
+}

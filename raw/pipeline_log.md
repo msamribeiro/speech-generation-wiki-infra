@@ -1,5 +1,8 @@
 ## 2026-12-16
 
+- discover | 26996 entries (893 merge groups collapsed, 6 fuzzy candidates), 1531 corpus papers
+- discover | 2026Q3 citation-discovery refresh (ingest protocol section 10 step 1) | `citation_quarterly_top.py --quarters 2026Q3 --top-n 100` over 381 citing papers: 93 of the top 100 already in the corpus, 7 not; the 6 fuzzy merge candidates above are different papers (Qwen2/2.5/2.5-VL, Step-Audio 2/R1, SimpleSpeech 1/2, Emilia/extended Emilia), no overrides | 7 onboarded via `citation_discovery_fetch.py --manifest docs/records/2026-12-16-discovery-fetch-manifest.md` (user approved all 2026-12-16): Tier 1 2005.11129 Glow-TTS, 2301.13662 InstructTTS, 2305.13516 MMS, 2305.18975 kNN-VC, 2306.07691 StyleTTS 2; Tier 2 2105.01051 SUPERB, 2110.01763 DNSMOS P.835; status accepted; PDFs downloaded and parsed
+
 - review | Q3 2026 quarter-close venue check (ingest protocol section 10 step 3) | 177 flagged Q3 pages (audit plus comment scan plus ISCA duplicates; none in a claim YAML) | 16 migrated with `migrate_peer_reviewed_versions.py`, 22 deferred, the rest already resolved (96 venue-dated, 28 Interspeech arXiv twins dated 2026-09-27, Phonetica and SPECOM dated) or not accepted ("submitted to", under review) | overrides and verification in `docs/records/2026-12-16-q3-venue-check.yaml`; ACL Anthology 2026.emnlp/findings/aacl XML, Crossref
 - review | re-dated, Q3 -> Q4 | 14 papers | EMNLP 2026-10-24: 2605.29948, 2606.02739, 2606.10581, 2606.31247 (retitled), 2607.19810, 2608.23791, 2608.27848, 2608.28970, 2609.01016, 2609.01246, 2609.08390, 2609.10765, 2609.23729; AACL-IJCNLP 2026 Findings 2026-11-06: 2609.12563
 - review | venue added, re-dated within Q3 | 2 papers | ICME 2026-07-06: 2608.03021; IWAENC 2026-09-07: 2607.24323
