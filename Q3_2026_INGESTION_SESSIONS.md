@@ -55,6 +55,15 @@ replaced the fetch-time version date.
 
 ## Next Session — Resume Here
 
+**2026-12-16 (later): 2026Q3 citation-discovery papers ingested, CD-10 and CD-11, 7 pages (corpus
+1,457).** Pre-flight switched Glow-TTS and StyleTTS 2 (NeurIPS), kNN-VC and SUPERB (ISCA) and MMS (JMLR,
+month-only date set to 2024-03-01) to their peer-reviewed PDFs; InstructTTS (TASLP) and DNSMOS P.835
+(ICASSP 2022) keep arXiv text with venue links and the italic note. Queue resolved by the user: Glow-TTS
+takes `transformer-enc-dec` / `transformer-enc-dec-tts` and loses `prosody-control` (plot-only controls);
+MMS takes `multilingual-tts` (language-coverage exception); StyleTTS 2 and MMS stay `high`. All three
+recorded in protocol section 6. These pages date 2020-2024 and wait for a catch-up integration with the
+2025Q3-2026Q2 discovery pages (`BACKLOG.md`). **Next: the 24 Q4 2026 papers, or Q3 integration.**
+
 **2026-12-16: Q3 quarter-close venue check done (protocol section 10 step 3).** 177 flagged pages;
 16 migrated with `migrate_peer_reviewed_versions.py` (`docs/records/2026-12-16-q3-venue-check.yaml`):
 14 Q3 -> Q4 (13 EMNLP 2026 from the Anthology XML, incl. retitled FlexiSLM; TokenMapper AACL-IJCNLP 2026
@@ -378,6 +387,24 @@ inventing a new term unilaterally.
 ---
 
 ## Session Log
+
+### Session 2026-12-16 (later): CD-10 and CD-11, 2026Q3 citation-discovery papers
+
+| # | ID | Paper | Venue (source) | Tier | Level | Concepts |
+|---|---|---|---|---|---|---|
+| 1 | 2005.11129 | Glow-TTS | NeurIPS 2020 (proceedings PDF) | 1 | foundational | transformer-enc-dec-tts, subjective-evaluation |
+| 2 | 2305.18975 | kNN-VC | Interspeech 2023 (ISCA PDF) | 1 | high | voice-conversion, self-supervised-speech, gan-vocoder, subjective-evaluation |
+| 3 | 2306.07691 | StyleTTS 2 | NeurIPS 2023 (proceedings PDF) | 1 | high | diffusion-tts, gan-vocoder, self-supervised-speech, zero-shot-tts, subjective-evaluation |
+| 4 | 2305.13516 | MMS | JMLR 2024 (JMLR PDF) | 1 | high | multilingual-tts, gan-vocoder, self-supervised-speech, subjective-evaluation |
+| 5 | 2301.13662 | InstructTTS | IEEE TASLP (arXiv text, venue link) | 1 | high | instruction-conditioned-tts, diffusion-tts, emotion-synthesis, disentanglement, neural-codec, subjective-evaluation |
+| 6 | 2105.01051 | SUPERB | Interspeech 2021 (ISCA PDF) | 2 | high | self-supervised-speech |
+| 7 | 2110.01763 | DNSMOS P.835 | ICASSP 2022 (arXiv text, venue link) | 2 | moderate | evaluation-metrics |
+
+Per paper: foreground agent (stubs in parallel, page only), `cleanup.py`, `qc.py`, a number check of every
+decimal against the PDFs (only IDs, DOIs and figures quoted from other corpus pages were missing), and a
+read of the page. Verified on the page as stated in the source: MMS Table 9 vs Table 8 MOS mismatch;
+InstructTTS AXY test described as style relevance (§VI-B, Table III) and as prosody naturalness (§VII-A).
+Queue (user): see Resume Here. Corpus-wide ingest health check PASS (0 errors, 1,158 baseline warnings).
 
 ### Session 2026-12-16: Q3 quarter-close venue check
 
