@@ -26,10 +26,12 @@
   "pdf_source": "arxiv",
   "abstract": "Flow-matching text-to-speech (TTS) models learn how native speakers realize a text, yet this knowledge is used only for synthesis. We show that a frozen TTS model can score non-native (L2) pronunciation without generating audio. For a learner utterance, we compare the model's velocity-prediction error under the target text with its error under a counterfactual text (dropped or swapped) on the same noised input; the difference behaves like a generative goodness-of-pronunciation score. The signal is confined to a narrow band of high-noise timesteps, which a native-speech criterion locates and a closed-form rule transfers across backbones. On speaker-disjoint speechocean762, four frozen TTS models reach $r{=}0.58$--$0.63$ with human scores, within the range of zero-shot ASR and phone-level baselines, and adding them to those baselines in a label-free fusion raises $r$ from $0.698$ to $0.757$. Cached frame scores also flag word-level errors at no extra TTS cost.",
   "arxiv_comment": null,
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.55,
+  "relevance_note": "Uses frozen flow-matching TTS velocity errors to score L2 pronunciation without synthesis; genuinely engages TTS internals but the task is assessment, not generation.",
+  "status": "review",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

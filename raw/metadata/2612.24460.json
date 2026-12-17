@@ -29,10 +29,12 @@
   "pdf_source": "arxiv",
   "abstract": "Speech synthesisers that cover many languages and clone voices have hundreds of millions of parameters and need a graphics card; those of a few million run on a processor but serve one language each. We build one model of 4.6 million parameters that speaks eight languages as text arrives, on one processor core. First, voice and language enter the network as separate lookup tables, so that a voice recorded in one language reads the other seven with no speaker recorded in two. Second, attention and convolutions see only chunks of words and the past, so that streamed and whole-utterance audio match to 59 dB below the signal, at a cost of 0.19 in predicted naturalness and none in word error. Third, losses that match the temporal spread of pitch and spectral envelope to recordings reduce over-smoothing that made low voices robotic and that word error missed. On 123 hours of public recordings the model reaches a mean word error rate of 2.4%, 0.9 points below Piper and 6.7 below MMS-TTS (4.4 without Arabic), at 16-69 times real time on one core and 13-80 ms of computation to first audio. A 5.0-million-parameter variant clones unseen voices with lower word error than XTTS-v2 and OmniVoice but lower speaker similarity; with two speaker networks as judges in training, a cloned voice is as similar to its speaker in other languages as in English. Code and model are released.",
   "arxiv_comment": "45 pages. Code, recipes and models: https://github.com/andrijaster/small_tts",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "4.6M-parameter multilingual streaming TTS running on one CPU core with cross-lingual voices.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

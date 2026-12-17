@@ -31,10 +31,12 @@
   "pdf_source": "arxiv",
   "abstract": "In Text-to-Speech synthesis (TTS), the prediction and control of prosody from text is a difficult challenge. Previous studies have shown that prosodic annotations from an oracle benefit TTS models, improve their prosodic rendering as well as their controllability, and can be predicted solely from text. In this paper, we investigate different strategies of prosodic modulation and control in a FastSpeech2 architecture, using prominence and boundary strength as representation. We compare the performance of several prosody-informed TTS systems, trained with internal continuous predictors and/or data-driven labels, on a French audiobook dataset. Their controllability is tested by providing them with external prosodic guidance. Labelbased systems exhibit the best controllability in our experiments, while prosody-awareness especially improves boundary strength modulation.",
   "arxiv_comment": "Accepted version (post-print). © 2026 IEEE",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.86,
+  "relevance_note": "Prominence and boundary-strength prosody modulation and control in FastSpeech2 TTS (IEEE post-print).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

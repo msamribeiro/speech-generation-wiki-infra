@@ -32,10 +32,12 @@
   "pdf_source": "arxiv",
   "abstract": "Neural vocoders achieve high-quality speech synthesis, yet adding new capabilities without modifying pretrained models remains challenging. Existing speech watermarking approaches mainly rely on waveform-level post-processing or are tailored to specific generative architectures, limiting their ability to exploit internal acoustic representations while preserving the original synthesis capability. We propose EchoSeal, a lightweight message-conditioned generative watermarking framework that equips frozen neural vocoders with intrinsic watermarking capability. EchoSeal introduces a plug-in adaptation interface that encodes binary messages into continuous watermark tokens and injects message-conditioned residuals into intermediate vocoder features through gated cross-attention, while keeping the pretrained backbone unchanged. By adapting internal acoustic representations rather than post-processing generated waveforms, EchoSeal preserves the pretrained generation mapping while enabling robust message recovery across feed-forward GAN and iterative diffusion vocoders. Across GAN and diffusion vocoders, EchoSeal achieves bit accuracies of 100%, 99.95%, and 99.68% on directly generated watermarked speech using BigVGAN, DiffWave, and HiFi-GAN, respectively, while the best-performing implementation retains 97.78% average accuracy under compound attacks. Relative to the corresponding frozen vocoders, PESQ decreases by no more than 0.1010, and the lightest configuration requires only 1.22M trainable parameters.",
   "arxiv_comment": "Accepted to AAAI 2027 (Main Track). 9 pages, 2 figures",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.84,
+  "relevance_note": "Message-conditioned watermarking built into frozen neural vocoders; watermarking built into synthesis precedent; arXiv comment says accepted to AAAI 2027.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

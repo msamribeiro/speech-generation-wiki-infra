@@ -28,10 +28,13 @@
   "pdf_source": "arxiv",
   "abstract": "Evaluating speech-to-speech translation (S$2$ST) systems requires assessing multiple dimensions of translated speech, including semantic adequacy, speaker similarity, and acoustic naturalness. Existing approaches are largely text-based, relying on ASR transcripts and primarily assessing semantic adequacy, while other dimensions require separate metrics. We propose S$2$SCORE, a unified text-free evaluation framework that jointly models these dimensions within a multi-task architecture and produces a human-calibrated overall quality score. S$2$SCORE is trained using supervision derived from established evaluation models, enabling scalable learning without direct human annotations. Evaluated across five language pairs, S$2$SCORE shows strong agreement with human judgments, independent reference metrics, and the training supervision metrics, indicating robust generalization. The reference-free variant, S$2$SCORE-QE, consistently outperforms S$2$SCORE-REF and achieves stronger semantic adequacy prediction than BLASER~$2.0$.",
   "arxiv_comment": "Accepted for presentation at the IEEE Spoken Language Technology (SLT) 2026, Palermo, Italy",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "SCA",
+    "evaluation"
+  ],
+  "relevance_score": 0.82,
+  "relevance_note": "Textless unified quality metric for speech-to-speech translation output (adequacy, speaker similarity, naturalness); S2ST tagged SCA; arXiv comment says accepted at IEEE SLT 2026.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

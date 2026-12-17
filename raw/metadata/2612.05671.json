@@ -34,10 +34,12 @@
   "pdf_source": "arxiv",
   "abstract": "Modern zero-shot text-to-speech (TTS) systems can clone a speaker from a short reference prompt. Yet expressive emotional control still relies on a suitable emotion prompt manually provided by the user, which is labor-intensive for long-form generation where each sentence may require a different emotional delivery. Existing automatic attempts reduce manual prompting by mapping text to symbolic emotion labels; however, this label-based abstraction can collapse subtly different emotional deliveries into the same category. We propose EmoPilot, a family of label-free systems that predict TTS backend emotion embeddings from target text alone or together with a speaker prompt. The predictors learn from paired audio embeddings without explicit emotion-category or Valence-Arousal-Dominance (VAD) annotation targets. The predicted embeddings support audio-prompt retrieval or direct latent conditioning. On MSP-Podcast with IndexTTS2, our best label-free retrieval system achieves 0.81 prompt-level cosine similarity (Prompt-CoS) and 3.42 generation mean opinion score (G-MOS), approaching the 3.67 G-MOS upper bound obtained with the ground-truth emotion prompt. Label-free prediction thus offers scalable emotional expressiveness for long-form TTS.",
   "arxiv_comment": "Accepted at the 2026 IEEE Spoken Language Technology Workshop (SLT)",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "Label-free prediction of emotion embeddings from text for zero-shot expressive TTS; arXiv comment says accepted at IEEE SLT 2026.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

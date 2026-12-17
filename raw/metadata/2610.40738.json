@@ -70,9 +70,9 @@
   "task": [
     "SCA"
   ],
-  "relevance_score": 0.72,
-  "relevance_note": "Open 27B voice-assistant speech LM with reasoning and tool use, deployed for interactive voice interaction; speech-in/text-and-tool-out, accepted under the voice-agent rule (VoiceAgentBench/AURA shape) though no speech output is evaluated.",
-  "status": "accepted",
+  "relevance_score": 0.62,
+  "relevance_note": "Open 27B voice-assistant speech LM with reasoning and tool use, deployed for interactive voice interaction; speech-in/text-and-tool-out, accepted under the voice-agent rule (VoiceAgentBench/AURA shape) though no speech output is evaluated. Moved to review 2026-12-17 for consistency: a voice agent whose output is text and tool calls (no speech output evaluated) is where the voice-agent precedent and the FAMA shape conflict; 2612.01296 and 2612.21664 went to review on the same ground.",
+  "status": "review",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

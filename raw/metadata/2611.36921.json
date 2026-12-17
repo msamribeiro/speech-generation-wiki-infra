@@ -31,10 +31,12 @@
   "pdf_source": "arxiv",
   "abstract": "Residual Vector Quantization (RVQ) is widely used in neural codecs to improve quantization accuracy through multi-stage residual quantization in the latent space. We propose WaveRVQ, which recursively reconstructs waveforms by computing residuals in the waveform domain rather than the latent space. At each iteration, the residual between the input and reconstructed waveforms is processed by the encoder, quantizer, and decoder, and the final waveform is obtained by summing the outputs from all iterations. By recursively reconstructing waveforms and directly optimizing the reconstruction at each iteration, WaveRVQ achieves more accurate reconstruction than conventional RVQ. Experiments show improvements in most evaluation metrics over conventional RVQ. For joint speech coding and enhancement under noisy conditions, WaveRVQ improves the mean opinion score from 3.23 to 3.51 compared with RVQ. Furthermore, it also enhances speech language model (SpeechLM)-based text-to-speech synthesis, reducing the word error rate from 15.1\\% to 10.8\\%.",
   "arxiv_comment": "Accepted at IEEE SLT 2026",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "codec"
+  ],
+  "relevance_score": 0.84,
+  "relevance_note": "Waveform-domain iterative RVQ neural codec with MOS gains on speech coding; arXiv comment says accepted at IEEE SLT 2026.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

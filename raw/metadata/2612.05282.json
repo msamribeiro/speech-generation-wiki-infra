@@ -27,10 +27,12 @@
   "pdf_source": "arxiv",
   "abstract": "Masked discrete diffusion text-to-speech predicts neural codec tokens in parallel, but few-call inference forces irreversible decisions before their context is fully resolved. We develop reveal-time distribution distillation (RTD), which extracts cell-specific targets from a full refinement trajectory for a low-rank few-call adapter. A frozen 32-call teacher and the student share a stage-matched corrupted ground-truth canvas. Each masked cell learns the teacher's soft posterior at its own reveal event. On OmniVoice, RTD reduces LibriSpeech-PC WER from 2.332% to 1.604% at eight calls and from 7.733% to 2.318% at four. It retains 3.360x and 5.819x speedups at eight and four calls with the original sampler. Matched controls support reveal-time posterior supervision and cell-specific reveal times. Paired analysis localizes the correction to difficult decisions, and the English-trained adapters also improve Hindi and Tamil synthesis.",
   "arxiv_comment": "5 pages, 3 figures, 4 tables",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "Reveal-time distribution distillation to accelerate masked discrete diffusion TTS.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

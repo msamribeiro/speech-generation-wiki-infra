@@ -29,10 +29,12 @@
   "pdf_source": "arxiv",
   "abstract": "Most large language model (LLM)-based text-to-speech (TTS) methods offer no explicit function for correcting pronunciation. Consequently, these systems frequently mispronounce many everyday words, such as proper nouns, heteronyms, numerals, and domain-specific terms. While weight-editing or fine-tuning can mitigate this, these solutions risk quality degradation and must operate offline. We propose SpeechSplice, a training-free encoder-output replacement approach for pronunciation control in encoder-decoder LLM-based TTS. SpeechSplice replaces the encoder-output hidden states of a word with those of its intended reading. Cross-architecture and cross-lingual experiments cover ten public TTS systems in 17 model-language conditions. At the hidden state we replace, the intervention moves pronunciation toward the target reading more often when the generator reads the text through cross-attention than when text and speech share one self-attention sequence. In human evaluations, native-language listeners identified speech generated with SpeechSplice as realizing the target reading in 98.6-100.0% of judgments, while a separate study found no significant naturalness difference from unmodified synthesis. By clarifying the conditions under which pronunciation correction succeeds, this study offers an empirical basis for investigating pronunciation control in LLM-based TTS architectures.",
   "arxiv_comment": "Accepted to Findings of EACL 2027",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "Training-free pronunciation control in encoder-decoder LLM TTS via encoder hidden-state replacement across ten TTS systems; arXiv comment says accepted to Findings of EACL 2027.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

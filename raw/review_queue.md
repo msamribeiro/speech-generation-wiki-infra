@@ -1455,3 +1455,113 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
 
 ---
+
+## 2611.24993 | The landscape of AI speech generation and deepfake detection | arXiv | score: 0.62
+
+**Authors:** Simon King
+**Task guess:** [TTS]
+**Reason for review:** General-audience 80-page overview of speech generation and speech deepfake detection. Synthesis is a substantial half of the scope, but detection (rejected as a standalone topic under AffectDF 2608.05507) is the other half, so it depends on whether a half-detection survey belongs in the corpus; if accepted, it takes the survey handling.
+**Abstract excerpt:** Synthetic speech has reached a level of naturalness that can deceive listeners into believing they are hearing natural speech. This opens up the possibility of using synthetic speech deepfakes to mislead both human listeners and automated systems.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2611.29985 | Scoring L2 Pronunciation Without Synthesis: Counterfactual Velocity Contrast in Frozen Flow-Matching TTS | arXiv | score: 0.55
+
+**Authors:** Zehan Liu
+**Task guess:** [TTS]
+**Reason for review:** Scores L2 pronunciation from a frozen flow-matching TTS model's counterfactual velocity errors, with no audio generated. Makes real claims about what TTS models encode (close to the 2506.04077 TTS-engagement shape), but the task is pronunciation assessment, not generation.
+**Abstract excerpt:** Flow-matching text-to-speech (TTS) models learn how native speakers realize a text, yet this knowledge is used only for synthesis. We show that a frozen TTS model can score non-native (L2) pronunciation without generating audio.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2611.30106 | Ultrasound Watermark: Real-time Acoustic Watermarking against Voice Scams on Smartphones | arXiv | score: 0.5
+
+**Authors:** Renzhi Hao, Shirui Cao, Yizhu Wen, et al.
+**Task guess:** [VC]
+**Reason for review:** Smartphone ultrasound watermark binding live-call speech to articulatory motion, evaluated against replay, synthesized-speech and mimicry attacks. Motivated by TTS/VC voice scams, but the watermark sits on genuine speech and works as liveness detection; it is neither built into TTS/VC (EchoSeal shape) nor imperceptible protection evaluated against cloning models (Mimic Blocker/NaVo shape).
+**Abstract excerpt:** Recent advances in text-to-speech (TTS), voice conversion (VC), and AI-driven speech synthesis enable adversaries to convincingly impersonate trusted individuals during phone calls. Existing defenses often rely on offline analysis, degrade under telephony distortions, or remain vulnerable to adaptive attacks.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2611.33786 | Evaluating Cine and Tagged MRI-to-Speech Synthesis with Complementary Metrics and MRI-Free Controls | arXiv | score: 0.5
+
+**Authors:** Karlo Vrancic, Fangxu Xing, Jiachen Zhuo, et al.
+**Task guess:** [TTS, evaluation]
+**Reason for review:** Evaluation framework with MRI-free controls for cine/tagged MRI-to-speech synthesis (synthesis network held fixed). Articulatory-signal-input synthesis has no standing rule; the closest precedent is brain-signal input, decided by hand (Brain2Speech-Net accepted, SENSE rejected). arXiv comment: accepted at SPIE Medical Imaging 2027.
+**Abstract excerpt:** Relating tongue motion measured with dynamic MRI to the speech it produces could inform rehabilitation after glossectomy. Prior studies have translated cine or tagged MRI into log-mel spectrograms and used the two-dimensional Pearson correlation between predicted and recorded spectrograms (Corr2D) to quantify the acoustic information captured by each imaging modality.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2612.01296 | What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation | arXiv | score: 0.48
+
+**Authors:** Qiyang Sun, Hao Yang, Jiabin Xue, et al.
+**Task guess:** [SCA]
+**Reason for review:** Paralinguistic listening-note on-policy distillation for speech LMs, judged on text replies (EchoMind, MMSU). Spoken-dialogue framing points toward the voice-agent precedent, but no speech output is generated or evaluated (FAMA shape); per the standing instruction this conflict goes to review.
+**Abstract excerpt:** A transcript preserves a speaker's words but omits the hesitation, stress or shift in tone that makes a different reply appropriate. In on-policy distillation from text-only language models to speech language models (SLMs), a transcript-only teacher's KL objective penalises conditional mutual information between the student's reply and the audio given the transcript.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2612.11353 | Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect | arXiv | score: 0.55
+
+**Authors:** Ariadna Sanchez, Nicholas Sanders, Jeremy Steffman
+**Task guess:** [TTS]
+**Reason for review:** Interpolates a TTS embedding space to build /p/-/b/ phonetic continua for speech-perception research, measuring the acoustic cues and running a Ganong replication with listeners. It evaluates TTS output itself (accepted listener-study shape), but the purpose is stimulus generation for psycholinguistics (rejected curiosity shape).
+**Abstract excerpt:** Text-to-speech (TTS) technology has increasingly been used and investigated in speech research. Here we pursue and evaluate a novel application of TTS: the generation of phonetic continua for speech perception research by interpolation through a TTS embedding space.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2612.14389 | Xing-Audio Technical Report | arXiv | score: 0.58
+
+**Authors:** Yidan Cao, Hongjie Chen, Xiaomin Chen, et al.
+**Task guess:** [TTS, evaluation]
+**Reason for review:** Open speech technology stack report (data pipeline, 1.97M hours, ASR models, TELEVAL spoken-interaction benchmark, REAL-Judge speech preference evaluator, ASR and TTS services). Mostly ASR; how much synthesis and speech-output evaluation it contains is unclear from the abstract.
+**Abstract excerpt:** We present Xing-Audio, an open speech technology stack for real-world speech understanding and generation, bringing together scalable data infrastructure, large-scale speech resources, specialized models, evaluation frameworks, and ASR and TTS services. At its foundation is an open-source distributed pipeline that has produced 1.965 million hours of structured speech resources across Mandarin, English, and 10 Chinese dialect groups.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2612.20962 | QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model | arXiv | score: 0.42
+
+**Authors:** Van Le
+**Task guess:** [SCA]
+**Reason for review:** Vietnamese cultural-heritage multimodal model (OCR, Chu Nom philology, speech in) paired with a third-party TTS through a tone-aligned prosody projector. Speech output evaluation is minimal (SNR and round-trip CER on 12 WAVs); generation is peripheral to the contribution.
+**Abstract excerpt:** Preserving Vietnam's millennium-old Chu Nom (Han-Nom) documentary heritage requires simultaneous mastery of rare CJK Extension A-F ideographs, degraded vertical woodblock scans, bidirectional Chu Nom <-> Quoc ngu philology, and tonal Vietnamese speech. We introduce QVan-30B (vantbhp/QVan-30B, ~29B parameters), a single-repository multimodal open-weight model uniting a Stage-1 LoRA-merged PhoWhisper-large speech encoder, a SwiGLUAudioProjector (1280->5120), an expanded 260,096-token Qwen3.8-27B backbone (+6,144 Chu Nom ideographs; 48 Linear Gated-DeltaNet + 16 Full-Attention layers), and a 6-tone F0-aligned ProsodyHiddenProjector paired with 48 kHz VieNeu-TTS-v3-Turbo.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2612.21664 | Fish Audio Realtime1-Mini Technical Report | arXiv | score: 0.62
+
+**Authors:** Yifan Cheng, Shijia Liao, Jiahua Liu, et al.
+**Task guess:** [SCA]
+**Reason for review:** Speech-in, text-out reasoning model behind Fish Audio's full-duplex voice agent (tool calls, RL on simulated phone calls). The voice-agent precedent (VoiceAgentBench) and the FAMA shape conflict; note the full agent is ranked on the Artificial Analysis speech-to-speech leaderboard, though the paper's own model produces text.
+**Abstract excerpt:** We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-Mini-Thinker, a 35B-A3B hybrid linear-attention mixture-of-experts language model that reasons in an explicit thinking block before it replies or calls a tool.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2610.40738 | Apriel Voice 27B Preview: An Open Model for Speech, Reasoning, and Tool Use | arXiv | score: 0.62
+
+**Authors:** Aman Tiwari, Akshay Kalkunte, Akintunde Oladipo et al.
+**Task guess:** ['SCA']
+**Reason for review:** Voice-agent precedent (VoiceAgentBench) versus the FAMA speech-in, text-out shape: a deployed voice assistant with tool use whose own output is text and tool calls, with no speech output evaluated. Accepted at 0.72 in its filter batch, moved to review for consistency with 2612.01296 and 2612.21664.
+**Abstract excerpt:** A capable voice assistant must do more than recognize words; it must understand requests, reason over context, sustain conversations, and act through tools. We present Apriel Voice 27B Preview, an open speech-language model that unifies these capabilities within a shared reasoning backbone while retaining text and image input modalities.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---

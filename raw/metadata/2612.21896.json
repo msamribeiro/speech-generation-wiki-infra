@@ -31,10 +31,12 @@
   "pdf_source": "arxiv",
   "abstract": "Diffusion and flow matching based text-to-speech (TTS) models have achieved strong generation quality across both non-autoregressive and autoregressive architectures, yet their iterative sampling process remains a major latency bottleneck. Average velocity modeling serves as an effective acceleration mechanism for flow-matching-based TTS models, while current methodologies typically rely on instantaneous velocity learning and static time-sampling strategies. In this work, we propose the Boundary and Expansion Driven (BED) framework, a unified approach designed to enhance the efficiency of average velocity modeling. BED integrates boundary-condition-driven target reconstruction, which utilizes boundary condition to explicitly reconstruct short-interval targets, with a dynamic temporal-scale expansion strategy that facilitates a local-to-global curriculum learning process, thereby collectively bypassing the need for explicit instantaneous velocity learning. Experimental results on F5-TTS and a DiTAR-style Flow Matching model demonstrate that our approach enables high-fidelity synthesis in only three sampling steps, consistently outperforming SplitMeanFlow while substantially reducing the Real-Time Factor (RTF).",
   "arxiv_comment": "15 pages, 4 figures",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "Boundary and expansion-driven average-velocity training to accelerate flow-matching TTS.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

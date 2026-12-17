@@ -33,10 +33,13 @@
   "pdf_source": "arxiv",
   "abstract": "Evaluating voice preservation in speech-to-speech translation is challenging because language mismatch can distort speaker similarity and reverse output rankings. Target-language references can reduce this mismatch but may be difficult to obtain in practice. To address this issue, we adapt a WavLM baseline model for more reliable cross-lingual voice-preservation evaluation. Specifically, our two-stage framework first performs bilingual identity adaptation to improve cross-lingual speaker representation, and then distills ranking preferences derived from target-language references into source-reference scoring, while retaining language regularization throughout training. We further introduce PairAcc to evaluate model performance. On the Mandarin-English EMIME dataset, the adapted WavLM evaluator achieves 78.53% Human PairAcc and 75.26% Proxy PairAcc, improving human agreement by 6.78 percentage points over the WavLM baseline. We have released model checkpoints for use in voice-preservation evaluation at https://github.com/QwenAudio/FunResearch/tree/main/S2ST-VoiceEval",
   "arxiv_comment": null,
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "SCA",
+    "evaluation"
+  ],
+  "relevance_score": 0.8,
+  "relevance_note": "Cross-lingual voice-preservation evaluator for speech-to-speech translation output; S2ST tagged SCA.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
