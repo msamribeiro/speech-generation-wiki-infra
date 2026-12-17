@@ -1323,3 +1323,80 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
 
 ---
+
+## 2609.38627 | Marking Contour Tones in Yorùbá: A Typographic and Computational Proposal | arXiv | score: 0.42
+
+**Authors:** Kólá Túbòsún
+**Task guess:** []
+**Reason for review:** Primarily a Yoruba orthography/typography proposal; the only TTS link is an implementation in the TTSYoruba synthesizer whose architecture and listener evaluation are reported in a separate paper. Accept only if a tonal-language TTS text-frontend proposal with no synthesis evaluation clears the VietNormalizer (2603.04145) framing-plus-infrastructure bar; the sibling Tagalog diacritic dataset 2610.17597 in this batch was rejected as weaker.
+**Abstract excerpt:** Yorùbá is a tonal language in which contour tones pose persistent orthographic challenges. These are especially notable for personal names and lexical items whose conventional spellings avoid vowel lengthening that would otherwise provide a host syllable for the second tone.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2610.01012 | Watch Your Speech: Text-aware Video-to-Speech Synthesis with Textual Conditioning | arXiv | score: 0.62
+
+**Authors:** Gunwoo Lee, Yoori Oh, Yoseob Han
+**Task guess:** [TTS]
+**Reason for review:** Text-conditioned video-to-speech (flow matching). Lip-to-speech precedent is split (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected); the added text conditioning pulls it toward visual TTS, but the abstract does not establish a clear TTS-quality contribution.
+**Abstract excerpt:** Video-to-speech synthesis aims to generate natural-sounding speech from silent talking-face videos while ensuring phonetic accuracy. A fundamental challenge in this task is the inherent one-to-many mapping problem, where visual dynamics often lack sufficient information to uniquely determine the corresponding utterance.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2610.03125 | ParaGeo: Decomposing Paralinguistic Variation into a Shared Latent Geometry | arXiv | score: 0.5
+
+**Authors:** Yuhan Liu, Yuxuan Ou, Ruoxi Su, et al.
+**Task guess:** [SCA]
+**Reason for review:** Probes GLM-4-Voice's representations of its own synthesized audio across 80 requested paralinguistic controls and tests static/temporal interventions. Could be speech-LM interpretability with no generation (SPIRIT-shape reject) or groundwork for latent control of speech output; depends on whether the interventions change generated speech.
+**Abstract excerpt:** Speech delivery varies with both the requested paralinguistic attribute and the linguistic content. We introduce ParaGeo, a matched-content decomposition of paralinguistic variation in a frozen speech language model.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2610.04826 | EchoChat: Structured Cognitive Reasoning in Empathetic Spoken Dialogue | arXiv | score: 0.5
+
+**Authors:** Dingdong Wang, Shujie Liu, Yayue Deng, et al.
+**Task guess:** [SCA]
+**Reason for review:** Empathetic spoken-dialogue SpeechLLM (EchoDialogue-400K, acoustic-anchored attention, stage-aware RL, EchoEval). The abstract never says whether responses are spoken; if text-only it is the speech-in, text-out FAMA shape (the related EMODE 2610.06956 was rejected on that basis).
+**Abstract excerpt:** Empathetic spoken dialogue is a sophisticated cognitive process that requires not only recognizing emotions but also inferring a user's latent mental states to provide appropriate support. However, current SpeechLLMs often treat empathy as a direct input-to-response mapping, leading to "superficially warm" but emotionally hollow interactions.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2610.05575 | Can Prosodic Style Be Inferred from Text Alone? Evidence from Unsupervised Acoustic Clusters | arXiv | score: 0.65
+
+**Authors:** Abdul Rehman, Jian-Jun Zhang, Xiaosong Yang
+**Task guess:** [TTS]
+**Reason for review:** No system; tests whether text predicts acoustic prosodic-style clusters, framed entirely as checking an assumption underlying expressive TTS. Sits between the rejected prosody-analysis shape (2608.30260) and the accepted analysis-as-design-input-for-generation shape (2608.27848); leans accept.
+**Abstract excerpt:** Much of expressive text-to-speech research rests on an untested assumption that written text carries enough information to select an appropriate prosodic style for its delivery. Text-predicted style models improve listener preference, and expressive-appropriateness evaluation presupposes that context constrains style, yet neither measures the assumption itself.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2610.09321 | Dialect-Robust Speech Language Models with Synthetic Pseudo-Dialect Augmentation | arXiv | score: 0.45
+
+**Authors:** Shunsuke Mitsumori, Tomoya Mizumoto, Yusuke Fujita
+**Task guess:** []
+**Reason for review:** Uses a standard TTS model on LLM-generated dialect text to augment a speech LM, a genuine TTS-augmentation use (2506.04077 shape), but the trained model is evaluated only on dialect-to-English speech translation with text output (FAMA shape).
+**Abstract excerpt:** Speech Language Model (SLM) performance often degrades on dialects due to data scarcity. Conventional text-to-speech (TTS) augmentation struggles to cover diverse dialects as it requires a certain amount of real dialect speech.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2610.20471 | Quantizer Redundancy and Exact Index Recoding in a Frozen Neural Audio Codec | arXiv | score: 0.5
+
+**Authors:** Youssef Hemimy
+**Task guess:** [codec]
+**Reason for review:** Lossless recoding of residual-scalar-quantizer indices in a frozen neural audio codec to cut storage; reconstruction quality unchanged and nothing about generation. Unclear whether the codec and data are speech-specific (DashengTokenizer narrow accept vs SemanticVocoder/TQCodec reject).
+**Abstract excerpt:** Residual scalar quantization can produce highly dependent indices when successive stages reuse identical, unscaled grids. This case study examines that behavior in a frozen neural audio codec and develops an exact recoding procedure that reduces storage while preserving its decoder inputs.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---

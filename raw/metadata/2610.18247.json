@@ -27,10 +27,12 @@
   "pdf_source": "arxiv",
   "abstract": "Speech-to-speech translation should preserve not only what is said, but also who says it and how it is said. Existing end-to-end S2ST, speech MLLM, and cascade systems can preserve content or timbre, but often struggle to realize emotion, tone, rhythm, pauses, and pragmatic attitude in the target language. We propose PACT, a target-space pragmatic prompting framework for expressive and voice-preserving S2ST. PACT extracts source pragmatic cues, projects them into the target-language expression space, calibrates the projected representation to a realizable target subspace, and converts it into continuous prompts for a frozen speech generator. On bidirectional Spanish-English TOPI evaluation, PACT achieves the best overall performance among evaluated systems across content fidelity, voice preservation, and expression preservation metrics.",
   "arxiv_comment": "7 pages, 2 figures, 3 tables",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "SCA"
+  ],
+  "relevance_score": 0.84,
+  "relevance_note": "PACT pragmatic prompting of a frozen speech generator for expressive, voice-preserving speech-to-speech translation; S2ST tagged SCA as with 2608.27848 and DuraS2ST.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
