@@ -2,7 +2,7 @@
   "id": "2026.findings-emnlp.1284",
   "source_ids": {
     "acl": "2026.findings-emnlp.1284",
-    "arxiv": null,
+    "arxiv": "2610.01103",
     "doi": "10.18653/2026.findings-emnlp.1284"
   },
   "title": "ParaCalib: Semantically Calibrated Paralinguistic Modeling for Depression Detection",
@@ -21,7 +21,7 @@
   "year": 2026,
   "month": 10,
   "published_date": "2026-10-24",
-  "preprint_date": null,
+  "preprint_date": "2026-10-01",
   "conference_date": "2026-10-24",
   "ingested_date": null,
   "url": "https://aclanthology.org/2026.findings-emnlp.1284",
@@ -36,5 +36,8 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "arxiv_version": 1,
+  "version_date": "2026-10-01",
+  "version_estimated": false
 }

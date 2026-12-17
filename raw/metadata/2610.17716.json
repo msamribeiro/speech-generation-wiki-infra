@@ -1,0 +1,42 @@
+{
+  "id": "2610.17716",
+  "source_ids": {
+    "arxiv": "2610.17716"
+  },
+  "title": "Multimodal Contrastive Representation Learning Based Voice Conversion for Electrolaryngeal Speech Enhancement",
+  "authors": [
+    "Ding Ma",
+    "Jinyi Mi",
+    "Jiajun He",
+    "Kazuhiro Kobayashi",
+    "Naoki Nishio",
+    "Tomoki Toda"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-13",
+  "preprint_date": "2026-10-13",
+  "arxiv_version": 1,
+  "version_date": "2026-10-13",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.17716",
+  "pdf_url": "https://arxiv.org/pdf/2610.17716.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Electrolaryngeal (EL) speech suffers from severe acoustic mismatches with normal speech, resulting in degraded naturalness and intelligibility. These mismatches also make sequence-to-sequence voice conversion struggle to learn robust intermediate representations, hindering EL-speech-to-normal-speech conversion (EL2SP) performance. To address this, we propose a novel multimodal contrastive representation learning framework to 1) achieve richer multimodal-representation learning, and 2) facilitate the transferability of multimodal representations to speech-only EL2SP. First, EL speech and text representations are fused to learn multimodal representations for target speech generation, during which cross-modal contrastive learning is employed to encourage a semantically consistent speech--text representation space. Next, the fused representations are treated as a fixed target to guide speech-only representation learning through cross-stage contrastive learning, enabling multimodal knowledge to be transferred to the EL2SP task while preserving architectural and inference simplicity. Experimental results demonstrate that the proposed method consistently outperforms both the speech-only and multimodal-based baselines.",
+  "arxiv_comment": "Accepted to IEEE SLT 2026",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

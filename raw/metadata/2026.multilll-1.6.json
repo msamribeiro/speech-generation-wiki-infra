@@ -2,7 +2,7 @@
   "id": "2026.multilll-1.6",
   "source_ids": {
     "acl": "2026.multilll-1.6",
-    "arxiv": null,
+    "arxiv": "2610.14826",
     "doi": "10.18653/2026.multilll-1.6"
   },
   "title": "Cross-Lingual TTS for Indian Languages: A Benchmark and Inference-Time Duration Estimation Strategies",
@@ -18,7 +18,7 @@
   "year": 2026,
   "month": 11,
   "published_date": "2026-11-01",
-  "preprint_date": null,
+  "preprint_date": "2026-10-10",
   "conference_date": "2026-11-01",
   "ingested_date": null,
   "url": "https://aclanthology.org/2026.multilll-1.6",
@@ -33,5 +33,8 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "arxiv_version": 1,
+  "version_date": "2026-10-10",
+  "version_estimated": false
 }

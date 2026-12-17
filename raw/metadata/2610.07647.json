@@ -1,0 +1,38 @@
+{
+  "id": "2610.07647",
+  "source_ids": {
+    "arxiv": "2610.07647"
+  },
+  "title": "Loud and Clear: Dynamic Activation Steering for Improving Speech Intelligibility in Noisy Environments",
+  "authors": [
+    "Seymanur Akti",
+    "Alexander Waibel"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-06",
+  "preprint_date": "2026-10-06",
+  "arxiv_version": 1,
+  "version_date": "2026-10-06",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.07647",
+  "pdf_url": "https://arxiv.org/pdf/2610.07647.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Speech becomes less intelligible in noisy environments, and humans naturally adapt their voice to compensate. Inspired by this behavior, we investigate whether a text-to-speech (TTS) model can be guided to produce more intelligible speech using activation steering, without retraining. We focus on two characteristics of the Lombard effect: increased vocal effort and hyper-articulation. We introduce a prompt-relative steering mechanism that prevents steering effects from accumulating during generation while allowing their strength to be adjusted dynamically. Across seen and unseen speakers and multiple languages, our method produces systematic changes in Lombard-related acoustic features, preserves speaker similarity (89-95%), and reduces WER under background noise by 7-22% at 1 dB SNR. These results show that pretrained TTS models can be dynamically controlled to generate more intelligible speech without retraining.",
+  "arxiv_comment": "Submitted to ICASSP 2027",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

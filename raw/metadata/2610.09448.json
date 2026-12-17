@@ -1,0 +1,41 @@
+{
+  "id": "2610.09448",
+  "source_ids": {
+    "arxiv": "2610.09448"
+  },
+  "title": "Beyond Token Revision: Investigating Mask-and-Replace Diffusion for Zero-Shot Text-to-Speech",
+  "authors": [
+    "Hounsu Kim",
+    "Joonyong Park",
+    "Yuki Saito",
+    "Satoru Fukayama",
+    "Juhan Nam"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-07",
+  "preprint_date": "2026-10-07",
+  "arxiv_version": 1,
+  "version_date": "2026-10-07",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.09448",
+  "pdf_url": "https://arxiv.org/pdf/2610.09448.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Unlike autoregressive models, discrete diffusion-based models for zero-shot text-to-speech generate speech tokens in parallel and can revisit earlier predictions. Mask-and-replace training extends mask-only training by randomly replacing some tokens, and its gains are commonly attributed to self-correction, the ability to revise previously generated tokens. However, exposure to randomly perturbed context during training may itself improve generation, raising the question of whether these gains require inference-time token revision. To investigate this question, we use DeMaR, which combines mask-and-replace training with confidence-ranked mask-only sampling while preserving the total training corruption probability. Trained from scratch on LibriTTS, DeMaR achieves lower word error rates (WER) than autoregressive and mask-only diffusion baselines using the same speech tokenizer. This advantage persists when each token remains unchanged after first being unmasked. Matched training conditions on two heterogeneous speech tokenizers show that both noisy-context augmentation and replacement supervision improve WER under this restriction. These findings demonstrate training-side benefits of replacement beyond enabling inference-time token revision.",
+  "arxiv_comment": "5 pages, 1 figure, 3 tables. Under review",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

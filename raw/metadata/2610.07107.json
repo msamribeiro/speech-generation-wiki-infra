@@ -1,0 +1,42 @@
+{
+  "id": "2610.07107",
+  "source_ids": {
+    "arxiv": "2610.07107"
+  },
+  "title": "Neural Representations, Natural Connections: What Transfers From Human Speech Foundation Models to Animal Vocalizations?",
+  "authors": [
+    "Tomás Arias-Vergara",
+    "Christopher Hauer",
+    "Héloïse Brotier",
+    "Elmar Nöth",
+    "Andreas Maier",
+    "Lee Koren"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-05",
+  "preprint_date": "2026-10-05",
+  "arxiv_version": 1,
+  "version_date": "2026-10-05",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.07107",
+  "pdf_url": "https://arxiv.org/pdf/2610.07107.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Speech-pretrained models have shown promise in animal bioacoustics, but the factors governing their cross-species transfer remain poorly understood. We evaluate 15 frozen encoders spanning monolingual and multilingual speech, speaker verification, animal bioacoustics, and general audio on caller identification across four species and call-type classification across three. Differences between the strongest speech- and animal-pretrained representations range from $-0.027$ to $+0.119$ UAR; speech is significantly better in three of seven settings ($p<0.01$) and not significantly different in the remaining four. Controlled comparisons show no systematic advantage from increased language coverage or animal-domain pretraining, while frozen speaker-verification embeddings transfer poorly. The results also show that transfer is strongly layer-dependent: raw-waveform models peak early, whereas patch-spectrogram models peak deeper.",
+  "arxiv_comment": null,
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

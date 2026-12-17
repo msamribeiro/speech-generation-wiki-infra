@@ -1,0 +1,40 @@
+{
+  "id": "2610.08276",
+  "source_ids": {
+    "arxiv": "2610.08276"
+  },
+  "title": "Voice Anonymization Made Simple: Training-Free Anonymization with Projected Classifier-Free Guidance",
+  "authors": [
+    "Xiang Shi",
+    "Han Zhu",
+    "Ming Li",
+    "Xiaoxiao Miao"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-06",
+  "preprint_date": "2026-10-06",
+  "arxiv_version": 1,
+  "version_date": "2026-10-06",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.08276",
+  "pdf_url": "https://arxiv.org/pdf/2610.08276.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Voice anonymization aims to conceal speaker identity while preserving linguistic and paralinguistic information, yet many existing methods require dedicated training. We propose a training-free, two-stage anonymization method for pretrained flow-matching voice conversion systems. In the condition-construction stage, the source content representation is regenerated under a randomly selected speaker context to reduce residual source-speaker information while preserving linguistic content. In the speech-generation stage, the source speech is used to identify the generation direction associated with the original speaker, and the source-aligned component is suppressed while useful content guidance is retained. The proposed method modifies only inference-time conditioning and guidance, without updating any pretrained parameters. Experiments on VoicePrivacy 2026 Track 1 show that the two-stage method improves speaker privacy while maintaining competitive word error rate and emotion recognition performance.",
+  "arxiv_comment": null,
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

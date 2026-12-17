@@ -1,0 +1,42 @@
+{
+  "id": "2610.36126",
+  "source_ids": {
+    "arxiv": "2610.36126"
+  },
+  "title": "ConformalMOS: Uncertainty-Aware MOS Prediction with Conformal Intervals and Ordinal Modeling",
+  "authors": [
+    "Kehinde Elelu",
+    "Joshua E. Siegel",
+    "Mohammadali Saffary",
+    "Tashfain Ahmed",
+    "Simeon Babatunde",
+    "Ebuka Okpala"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-26",
+  "preprint_date": "2026-10-26",
+  "arxiv_version": 1,
+  "version_date": "2026-10-26",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.36126",
+  "pdf_url": "https://arxiv.org/pdf/2610.36126.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Accurate prediction of human Mean Opinion Scores (MOS) is crucial for evaluating synthetic speech quality in text-to-speech (TTS) and voice conversion (VC). Most MOS predictors output only point estimates and ignore uncertainty, limiting reliability in model selection and deployment. We propose ConformalMOS, a framework that augments MOS prediction with conformal prediction to produce statistically valid prediction intervals with guaranteed coverage under exchangeability, alongside point estimates. During training, MOS labels are modeled in an ordinal-aware manner by converting one-hot targets into Gaussian-smoothed distributions, preserving score ordering. This improves uncertainty calibration, particularly when softmax confidence is overconfident on out-of-distribution speech. On BVCC datasets, ConformalMOS achieves competitive accuracy (MSE = 0.08) while delivering empirically validated coverage, enhancing reliability for real-world TTS and VC deployment.",
+  "arxiv_comment": null,
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

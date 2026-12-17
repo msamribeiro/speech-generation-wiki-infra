@@ -1,0 +1,37 @@
+{
+  "id": "2611.24993",
+  "source_ids": {
+    "arxiv": "2611.24993"
+  },
+  "title": "The landscape of AI speech generation and deepfake detection",
+  "authors": [
+    "Simon King"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-18",
+  "preprint_date": "2026-11-18",
+  "arxiv_version": 1,
+  "version_date": "2026-11-18",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2611.24993",
+  "pdf_url": "https://arxiv.org/pdf/2611.24993.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Synthetic speech has reached a level of naturalness that can deceive listeners into believing they are hearing natural speech. This opens up the possibility of using synthetic speech deepfakes to mislead both human listeners and automated systems. One response to this threat is to attempt to automatically detect deepfakes. This report offers the reader a self-contained overview of the landscape of synthetic speech generation and speech deepfake detection. It is intended to be accessible to a general audience and therefore includes brief histories of both fields, definitions of all acronyms, a glossary of technical terms, and an extensive bibliography for those who wish to read more.",
+  "arxiv_comment": "80 pages including definitions of all acronyms, a glossary of technical terms, and a bibliography",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

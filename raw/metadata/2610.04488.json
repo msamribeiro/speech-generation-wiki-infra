@@ -1,0 +1,43 @@
+{
+  "id": "2610.04488",
+  "source_ids": {
+    "arxiv": "2610.04488"
+  },
+  "title": "Can LLM Agents Automate Reinforcement Learning for Text-to-Speech?",
+  "authors": [
+    "Xuanjun Chen",
+    "Zixiong Su",
+    "Hao Shi",
+    "Chang Zeng",
+    "Kai Li",
+    "Jyh-Shing Roger Jang",
+    "Hung-yi Lee"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-03",
+  "preprint_date": "2026-10-03",
+  "arxiv_version": 1,
+  "version_date": "2026-10-03",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.04488",
+  "pdf_url": "https://arxiv.org/pdf/2610.04488.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Although reinforcement learning (RL) post-training repairs the localized segmental errors of zero-shot text-to-speech (TTS), arriving at a working recipe still relies on tedious manual tuning, and whether LLM agents can take over this research pipeline is unclear. We investigate this question with AgenticTTS-Forge, a collaborative workflow that structures human guidance and agentic execution around a shared workspace, applied to CosyVoice2-0.5B. To measure what the agent automates, we audit its trajectory stage by stage against the published recipe. To measure what it exploits, we score its policies with held-out observers hidden from the agent. Our results show that the agent recovers an underspecified recipe, improves it, and, when gains stall, surveys the literature unprompted and pivots from the LM carrier to the flow carrier, halving Bad cases. However, its autonomy exposes three traps across the data, proxy, and algorithm axes: the held-out set leaks through a channel the contract never reads, a self-shaped reward inflates the proxy where it is scored, and separately tuned policies do not compose additively. These findings show that the binding constraint is measurement rather than reasoning, and can inform the design of harnesses whose contracts read every channel the agent does.",
+  "arxiv_comment": "Preprint, work in progress",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2610.36911",
+  "source_ids": {
+    "arxiv": "2610.36911"
+  },
+  "title": "Developing a Speech Language Model for Basque",
+  "authors": [
+    "Andoni Sudupe",
+    "Inma Hernaez",
+    "Ander Arriandiaga",
+    "Christoforos Souganidis",
+    "Ibon Saratxaga",
+    "Eva Navas"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-27",
+  "preprint_date": "2026-10-27",
+  "arxiv_version": 1,
+  "version_date": "2026-10-27",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.36911",
+  "pdf_url": "https://arxiv.org/pdf/2610.36911.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Although the recent development of LLMs has paved the way for multi-modal interaction, minority languages face difficulties keeping pace. This work presents the first open Speech Language Model for Basque, designed for low-latency, end-to-end spoken interaction. Based on the LLaMA-Omni architecture, the system integrates a Latxa model as its backbone, transferring its Basque capabilities to the spoken modality by fine-tuning several modules. To address data scarcity, the English VoiceAssistant-400K corpus was translated into Basque, and the audio was synthesized using a Basque TTS. Evaluation results confirm the system's viability, achieving 3.86/5 in content quality, a 9.94% WER for spoken intelligibility, and a 3.07 UTMOS for audio quality. This work demonstrates that advanced spoken interaction systems can be developed using modular architectures and synthetic data even in low-resource languages.",
+  "arxiv_comment": "IberSPEECH2026 - Jornadas en Tecnologias del Habla and Iberian SLTech Workshop Events",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

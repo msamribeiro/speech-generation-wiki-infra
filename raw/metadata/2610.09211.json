@@ -1,0 +1,42 @@
+{
+  "id": "2610.09211",
+  "source_ids": {
+    "arxiv": "2610.09211"
+  },
+  "title": "BanglaBox: A Phonetically-Balanced Corpus and Data-Efficient Foundation-Model Adaptation for Bangla Text-to-Speech with Zero-Shot Voice Cloning",
+  "authors": [
+    "Emtiaz Uddin Ahmed",
+    "Araf Mahmud",
+    "Sajib Hossain",
+    "Tarikul Islam Tamiti",
+    "Sajid Fardin Dipto",
+    "Anomadarshi Barua"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-06",
+  "preprint_date": "2026-10-06",
+  "arxiv_version": 1,
+  "version_date": "2026-10-06",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.09211",
+  "pdf_url": "https://arxiv.org/pdf/2610.09211.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "We present a recipe for adapting English-pretrained autoregressive TTS foundation models to underrepresented languages, demonstrated on Bangladeshi Bangla. Existing Bangla TTS corpora are small and single-speaker, and to our knowledge no open zero-shot voice-cloning system is available for the Bangladeshi register. We contribute a phonetically- and gender-balanced two-tier Bangladeshi Bangla corpus balanced via a tiered Jensen-Shannon divergence objective over conjunct clusters (juktakkhor), together with three fine-tuning changes: a merge-consistent tokenizer extension, Bangla text normalization, and a prompt-masked dual-loss objective. These changes preserve zero-shot cloning across the language switch. Our BanglaEval protocol applies Wilcoxon signed-rank tests with Bonferroni correction over native-speaker ratings. BanglaBox attains near-natural Naturalness, outperforms commercial and open-source baselines on Naturalness, Speaker Similarity, and Clarity, and reaches speaker similarity comparable to prior few-shot results while using approximately 7x less Bangla fine-tuning audio. We further validate the recipe beyond our own test split using a seven-category stress set of difficult real-world text, the public BnTTS evaluation benchmarks, and naturally occurring Bangla that no language model wrote. All artifacts, including the corpus, weights, code, and complete evaluation materials, are released publicly and unconditionally.",
+  "arxiv_comment": "24 pages, 6 figures, 25 tables, and 1 algorithm. Includes appendices and the ACL Responsible NLP Checklist. Corpus, model weights, code, and evaluation materials: https://huggingface.co/Banglabox",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

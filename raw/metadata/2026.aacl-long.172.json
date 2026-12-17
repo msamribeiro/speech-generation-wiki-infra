@@ -2,7 +2,7 @@
   "id": "2026.aacl-long.172",
   "source_ids": {
     "acl": "2026.aacl-long.172",
-    "arxiv": null,
+    "arxiv": "2610.33036",
     "doi": "10.18653/2026.aacl-long.172"
   },
   "title": "A Benchmark for Controllable Speaking-Style Captioning in Audio-Language Models",
@@ -22,7 +22,7 @@
   "year": 2026,
   "month": 11,
   "published_date": "2026-11-06",
-  "preprint_date": null,
+  "preprint_date": "2026-10-15",
   "conference_date": "2026-11-06",
   "ingested_date": null,
   "url": "https://aclanthology.org/2026.aacl-long.172",
@@ -37,5 +37,8 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "arxiv_version": 2,
+  "version_date": "2026-10-27",
+  "version_estimated": false
 }

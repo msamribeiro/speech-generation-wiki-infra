@@ -1,0 +1,40 @@
+{
+  "id": "2612.12071",
+  "source_ids": {
+    "arxiv": "2612.12071"
+  },
+  "title": "Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS",
+  "authors": [
+    "Gauri Tripathi",
+    "Akash Paswan",
+    "Adarsh Arigala",
+    "Srinivasan Umesh"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-07",
+  "preprint_date": "2026-12-07",
+  "arxiv_version": 1,
+  "version_date": "2026-12-07",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.12071",
+  "pdf_url": "https://arxiv.org/pdf/2612.12071.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Mel-spectrograms are widely used as acoustic targets for alignment-free flow-matching text-to-speech (TTS). We explore continuous neural codec latents as an alternative, demonstrating improvements in synthesis quality and training convergence with AudioDec. Within A-DMA, we replace mel-spectrogram targets with continuous AudioDec latents and reconstruct speech through a frozen codec decoder. On LibriSpeech-PC test-clean, the AudioDec-based system achieves 1.74% word error rate and 4.16 UTMOS, compared with 2.24% and 4.05 for the mel-based baseline. A 23-listener study further supports improved perceived speech quality, with MOS increasing from 3.90 to 4.14. Under the adopted frame-based batching configuration, the system reaches the baseline's final word error rate in approximately 180k rather than 400k updates. Improvements in intelligibility and predicted quality also extend to noisy and bandwidth-degraded reference conditions. Reconstruction studies across AudioDec, EnCodec, and DAC, together with a learned DAC bottleneck experiment, provide complementary analysis of acoustic target selection. These results demonstrate the potential of continuous AudioDec targets and motivate acoustic target design as a practical direction for improving alignment-free TTS.",
+  "arxiv_comment": "10 pages, 4 figures, 8 tables",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

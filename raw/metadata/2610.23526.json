@@ -1,0 +1,41 @@
+{
+  "id": "2610.23526",
+  "source_ids": {
+    "arxiv": "2610.23526"
+  },
+  "title": "Interpreting SSL Representations for Spoof Detection: a WavLM Study",
+  "authors": [
+    "Mohamed Mallat",
+    "Michele Panariello",
+    "Massimiliano Todisco",
+    "Nicholas Evans",
+    "Anthony Larcher"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-16",
+  "preprint_date": "2026-10-16",
+  "arxiv_version": 1,
+  "version_date": "2026-10-16",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.23526",
+  "pdf_url": "https://arxiv.org/pdf/2610.23526.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Self-supervised speech models such as WavLM achieve strong spoofing detection performance, yet which layers encode the most spoof-relevant information and what acoustic properties they capture remain opaque. We present a layer-wise interpretability study of WavLM using the ASVspoof 5 database, combining three complementary analyses: (i) per-layer linear probing with attack-level evaluation across speech synthesis, voice conversion, and adversarial attacks; (ii) a canonical correlation analysis (CCA) linking layer representations to spoofing-relevant acoustic features; (iii) an exhaustive grid search over layer subsets showing that use of five layers outperforms full thirteen-layer pooling. CCA analysis reveals that, while most acoustic features peak in alignment with mid-layers and then decay, voice quality measures jitter, shimmer, and the harmonics-to-noise ratio show the opposite trend, with correlation increasing toward later layers. Embedding visualisations reveal that deeper layers capture a continuous acoustic similarity among attacks rather than discrete categories, suggesting these layers encode fundamental synthesis artifacts rather than attack-specific signatures.",
+  "arxiv_comment": "5 pages, 4 figures, 1 table. Published at IWBF 2026. An extended abstract of this work was presented as a poster at Odyssey 2026",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

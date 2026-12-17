@@ -2,7 +2,7 @@
   "id": "2026.emnlp-main.2397",
   "source_ids": {
     "acl": "2026.emnlp-main.2397",
-    "arxiv": null,
+    "arxiv": "2610.18439",
     "doi": "10.18653/2026.emnlp-main.2397"
   },
   "title": "Estimating Surprisal from the Speech Signal",
@@ -22,7 +22,7 @@
   "year": 2026,
   "month": 10,
   "published_date": "2026-10-24",
-  "preprint_date": null,
+  "preprint_date": "2026-10-13",
   "conference_date": "2026-10-24",
   "ingested_date": null,
   "url": "https://aclanthology.org/2026.emnlp-main.2397",
@@ -37,5 +37,7 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "version_date": "2026-10-14",
+  "version_estimated": false
 }

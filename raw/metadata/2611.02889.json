@@ -1,0 +1,41 @@
+{
+  "id": "2611.02889",
+  "source_ids": {
+    "arxiv": "2611.02889"
+  },
+  "title": "Tug of Watts: A study on the Energy - Accuracy Trade-off of Large Language Models on Medical Question Answering Tasks",
+  "authors": [
+    "Viju Sudhi",
+    "Giulio Billi",
+    "Andreea Scrob",
+    "Regina Stodden",
+    "Philipp Cimiano"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-03",
+  "preprint_date": "2026-11-02",
+  "arxiv_version": null,
+  "version_date": "2026-11-03",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2611.02889",
+  "pdf_url": "https://arxiv.org/pdf/2611.02889.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Large Language Models (LLMs) are increasingly used in medical question answering (QA) systems. While recent works aim at incrementally improving the downstream task accuracy, an empirical estimation of the models' energy consumption and the associated carbon footprints is often overlooked. In this study, we demonstrate how practitioners can estimate energy consumption and arrive at reliable emission estimates for medical QA tasks available in the OpenMedical-LLM leaderboard by investigating 13 LLMs from 3 model families ranging from 270M to 14B parameters. We discuss how one can critically interpret energy versus accuracy trade-offs for a set of models for a given task. With this work, we underline that reporting disjoint energy and accuracy metrics alone does not suffice for careful trade-off assessments, but it also demands systematic construction and interpretation of joint trade-off metrics. We envisage such studies aiding practitioners in adopting better and more efficient models for their task and helping them become active participants in building sustainable LLM pipelines.",
+  "arxiv_comment": "Accepted to \"Workshop on GREEN-AI: Grounding Research on Energy- and resource-Efficient Networks for sustainable AI\", Co-Located with CIKM 2026, November 08, 2026, Rome, Italy",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

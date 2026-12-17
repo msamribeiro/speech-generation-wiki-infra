@@ -1,0 +1,39 @@
+{
+  "id": "2611.09057",
+  "source_ids": {
+    "arxiv": "2611.09057"
+  },
+  "title": "Real-Time Short-Response Selection for Spoken Dialogue Systems",
+  "authors": [
+    "Hien Ohnaka",
+    "Kazuyo Onishi",
+    "Koichiro Yoshino"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-06",
+  "preprint_date": "2026-11-06",
+  "arxiv_version": 1,
+  "version_date": "2026-11-06",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2611.09057",
+  "pdf_url": "https://arxiv.org/pdf/2611.09057.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "To realize spoken dialogue systems that can interact naturally with users, it is important for the system to respond to user utterances at appropriate timings. To achieve such natural turn-taking, the system needs not only to predict appropriate response timings but also to mask delays caused by language generation and speech synthesis so that they are not perceived by the user. We propose a real-time short-response selection task that can be integrated with existing turn-taking models to mask generation delay. To address this task, the proposed model learns the mapping between dialogue context and short responses using contrastive learning. When a turn-taking event is detected, the system selects a response from a set of pre-generated candidates. The selected response is played while the main response is being generated. Experimental results show that the proposed method learns to select short responses based on dialogue context, outperforming random and LLM-based baselines. Moreover, integrating response selection maintained turn-taking prediction performance and added minimal processing overhead.",
+  "arxiv_comment": "10 pages, 2 figures, 7 tables",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

@@ -2,7 +2,7 @@
   "id": "2026.emnlp-main.378",
   "source_ids": {
     "acl": "2026.emnlp-main.378",
-    "arxiv": null,
+    "arxiv": "2610.05080",
     "doi": "10.18653/2026.emnlp-main.378"
   },
   "title": "Tracing a Sparse Emotion-Control Circuit in LLM-Based Text-to-Speech",
@@ -19,7 +19,7 @@
   "year": 2026,
   "month": 10,
   "published_date": "2026-10-24",
-  "preprint_date": null,
+  "preprint_date": "2026-10-04",
   "conference_date": "2026-10-24",
   "ingested_date": null,
   "url": "https://aclanthology.org/2026.emnlp-main.378",
@@ -34,5 +34,8 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "arxiv_version": 1,
+  "version_date": "2026-10-04",
+  "version_estimated": false
 }

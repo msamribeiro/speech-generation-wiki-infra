@@ -1,0 +1,40 @@
+{
+  "id": "2610.10865",
+  "source_ids": {
+    "arxiv": "2610.10865"
+  },
+  "title": "Disentangling Linguistic and Paralinguistic Information with Routed Sparse Autoencoders",
+  "authors": [
+    "Beimnet Bekele Guta",
+    "Xiaoyu Yang",
+    "Guangzhi Sun",
+    "Philip C. Woodland"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-07",
+  "preprint_date": "2026-10-07",
+  "arxiv_version": 1,
+  "version_date": "2026-10-07",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.10865",
+  "pdf_url": "https://arxiv.org/pdf/2610.10865.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Self-supervised speech encoders contain linguistic and paralinguistic information in a shared, entangled representation space. We combine a TopK sparse autoencoder with route-specific supervision and cross-factor adversaries. Across frozen SPEAR and WavLM encoders, independent probes show factor-specific retention and suppression: linguistic information remains stronger in the linguistic route, while paralinguistic factors, including speaker identity, emotion, and prosody, are retained in the paralinguistic route and substantially reduced in the linguistic route. The route organisation learned on LibriSpeech persists on MSP-Podcast without representation-side retraining. Feature-space route interventions further transfer the swapped factor while largely preserving the information carried by the unchanged route. These results show consistent route-selective separation across encoders, corpora, independent probes, and representation-level interventions.",
+  "arxiv_comment": "In submission",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

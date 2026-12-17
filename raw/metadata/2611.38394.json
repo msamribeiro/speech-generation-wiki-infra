@@ -1,0 +1,40 @@
+{
+  "id": "2611.38394",
+  "source_ids": {
+    "arxiv": "2611.38394"
+  },
+  "title": "Text-to-Music Models for Chiptune Video Game Music Generation",
+  "authors": [
+    "Igor Mattos dos Santos Varejão",
+    "Felipe Ferreira Marra",
+    "João Carlos Santana Silveira",
+    "Lucas Nascimento Ferreira"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-28",
+  "preprint_date": "2026-11-28",
+  "arxiv_version": 1,
+  "version_date": "2026-11-28",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2611.38394",
+  "pdf_url": "https://arxiv.org/pdf/2611.38394.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Modern text-to-music (T2M) models can generate music across different genres, but few have been explored for video game music. In this paper, we investigate autoregressive T2M models for Nintendo Entertainment System (NES) music, as the NES provides a standardized video game music space where all pieces are composed for four synthesizers. NES music is accessible in multiple representations: audio signal, MIDI, and synth machine code (NLM). Thus, we propose three transformer models with a shared architecture: an audio model and two symbolic models for MIDI and NLM. To support our audio model, we first evaluate EnCodec and DAC as neural audio codecs for NES music. While DAC outperforms EnCodec, both codecs perform worse on NES music than on general non-chiptune music (MTG-Jamendo). Using DAC as the neural codec for the audio model, we compare our three models against a MusicGen baseline. Results show that all of them outperform the baseline, and that the symbolic models outperform the audio-based one, even when it is pre-trained on MTG-Jamendo, suggesting that state-of-the-art neural codecs struggle to reconstruct chiptune video game music.",
+  "arxiv_comment": "Project page: https://ivarejao.github.io/nes-music-gen/",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

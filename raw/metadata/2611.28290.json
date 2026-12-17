@@ -1,0 +1,38 @@
+{
+  "id": "2611.28290",
+  "source_ids": {
+    "arxiv": "2611.28290"
+  },
+  "title": "Preserving Prosody in Speaker Anonymization",
+  "authors": [
+    "Kevin Everson",
+    "Mari Ostendorf"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-20",
+  "preprint_date": "2026-11-20",
+  "arxiv_version": 1,
+  "version_date": "2026-11-20",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2611.28290",
+  "pdf_url": "https://arxiv.org/pdf/2611.28290.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Effective prosody modeling is essential in natural speech generation applications, but complications arise in speaker anonymization, since speaker attributes are present in acoustic correlates of prosody. Our work aims to improve previous reported tradeoffs between effective speaker obfuscation and preservation of prosodic content. To this end, we integrate an existing pretrained privacy-preserving prosody encoder into a speech synthesis model, enabling prosody-preserving speaker anonymization. By conditioning speech generation on prosody features, we find that human subjects more reliably perceive intended prosodic meaning, while anonymization performance is competitive with previous work.",
+  "arxiv_comment": "Submitted to ICASSP 2027",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

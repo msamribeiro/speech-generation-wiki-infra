@@ -1,0 +1,39 @@
+{
+  "id": "2612.01053",
+  "source_ids": {
+    "arxiv": "2612.01053"
+  },
+  "title": "Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution",
+  "authors": [
+    "Tarini Sai Padmanabhuni",
+    "Sanjith Kumar",
+    "Ayush Sahu"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-01",
+  "preprint_date": "2026-12-01",
+  "arxiv_version": 1,
+  "version_date": "2026-12-01",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.01053",
+  "pdf_url": "https://arxiv.org/pdf/2612.01053.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Short, low-semantic vocalisations such as uh, um and mm-hmm carry almost no lexical content, which suggests that they might expose a speech generator's fingerprint more cleanly than words. We test this in three generator families (vocoder copy-synthesis, open zero-shot text-to-speech and a commercial service with cloned voices), with every synthetic clip paired to a real recording of the same speaker and words, and with speakers, voices and source recordings disjoint between training and test. Within their own condition, fillers are about as informative as duration-matched content words, and for commercial speech more so. As training material for full sentences, however, they are worse: with filler- and word-trained attributors matched on training speakers and clips, and with confidence intervals that include training variance, the deficit exceeds five points for every main feature in the two text-to-speech families. We show why a fingerprint that is demonstrably shared by fillers and sentences still transfers poorly. Part of the deficit is a condition-wide shift in feature space, which a deployable normalisation against genuine recordings of each material type removes: for vocoders, fillers then train about as well as words for four of the five main features. The rest reflects how the generator renders fillers: in the text-to-speech families only 26 to 49% of the fillers' generator signal lies in the subspace that separates generators on sentences, against 76 to 88% for short crops cut from sentences (both at the SSL models' CNN output). Isolated vocoded clips also carry onset and offset artefacts, which we separate from clip length. We report which detection-side claims hold up only weakly, and give recommendations for evaluating short-clip attribution.",
+  "arxiv_comment": null,
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}
