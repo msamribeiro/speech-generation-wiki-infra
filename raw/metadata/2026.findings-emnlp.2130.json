@@ -25,10 +25,12 @@
   "pdf_path": null,
   "pdf_source": "anthology",
   "abstract": "Speech inpainting reconstructs missing or corrupted speech segments, enabling restoration of damaged virtual lectures and online presentations. While existing audio-only approaches perform well for short gaps, their performance degrades significantly for long-duration missing regions. In this work, we introduce a novel multimodal speech inpainting framework that leverages accompanying presentation slides as semantic grounding for reconstructing both short and long missing speech segments (10 ms–1500 ms). Our approach reformulates speech inpainting from a local signal-reconstruction problem into a contextual speech generation task using a LALM. To improve acoustic flexibility during generation, we propose ASG, a token-grouping strategy that relaxes conventional hard-label training. In addition, we incorporate an auxiliary CTC objective to improve alignment between generated speech and target lexical content. Experiments on the M3AV-CHI benchmark demonstrate that the proposed multimodal framework substantially outperforms an audio-only baseline and consistently improves intelligibility and reconstruction quality across challenging long-duration gaps. Code and demo samples are available online.https://github.com/yanir1/Speech-Inpainting",
-  "task": [],
-  "relevance_score": null,
-  "relevance_note": null,
-  "status": "pending",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.8,
+  "relevance_note": "Slide-grounded speech inpainting reformulated as contextual speech generation with an LALM, with intelligibility and reconstruction metrics.",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

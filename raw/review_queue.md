@@ -1147,3 +1147,179 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user confirmed accept (2026-11-07): imperceptible anti-cloning perturbations evaluated against multiple VC and TTS models, the Mimic Blocker (interspeech-2025-1625) / NaVo (interspeech-2026-2944) shape; SceneGuard (audible noise) and De-AntiFake (attacks on protections) rejects do not apply. task: [VC, TTS].
 
 ---
+
+## 2026.aacl-long.172 | A Benchmark for Controllable Speaking-Style Captioning in Audio-Language Models | IJCNLP-AACL | score: 0.55
+
+**Authors:** Shreeram Suresh Chandra, Ashwyn Sharma, Liang Lu, et al.
+**Task guess:** [evaluation]
+**Reason for review:** Speaking-style captioning benchmark for audio-language models; understanding-only (ALM-benchmark reject rule) but style captions are the annotation backbone of instruction-guided TTS, so scope depends on whether that service role counts.
+**Abstract excerpt:** Speaking-style captioning (SSC) aims to generate natural language descriptions of how speech is delivered, capturing paralinguistic attributes such as vocal timbre, prosody, and expressivity. Many downstream applications, including conversational AI agents, controllable speech generation, and large-scale audio annotation, require dimension-specific style captions that describe targeted aspects of speech (e.g., speaker traits, emotion, or delivery style), rather than a single undifferentiated description.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.emnlp-industry.195 | VoiceAgentGuard: Contract-Gated Tool Release for Production Voice Agents | EMNLP | score: 0.60
+
+**Authors:** Emmanuelle Bourigault, Pauline Bourigault
+**Task guess:** [SCA]
+**Reason for review:** VoiceAgentBench shape (agentic tool use behind a voice interface) but a text-level authorization gate whose only speech component is a real-speech check; unclear whether the precedent should extend from benchmarks to runtime guards.
+**Abstract excerpt:** Voice agents increasingly issue tool calls that disclose private information or modify external state. Correct intent recognition is not sufficient for authorization when identity, entity values, confirmation, or policy evidence is stale, missing, or contradictory.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.emnlp-industry.36 | Towards Fluid Consultations: Design and Real-World Evaluation of a Multi-Agent, Full-Duplex Health AI Assistant | EMNLP | score: 0.55
+
+**Authors:** Zhoujian Sun, Minghui Yang, Jian Wang, et al.
+**Task guess:** [SCA]
+**Reason for review:** Deployed full-duplex health assistant (SCA scope) but the contribution is the multi-agent clinical reasoning and engagement study; unclear whether the duplex voice layer is studied or a black box (S2S tutoring-demo reject shape).
+**Abstract excerpt:** Access to reliable health consultation is a critical global challenge. While large language models show promise, their practical utility is typically limited by high input barriers, lack of adaptive response strategies for complex scenarios, and insufficient real-world evaluation.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.emnlp-industry.77 | Conversation Coach: A Voice-enabled AI System that Helps Practice Difficult Workplace Conversations | EMNLP | score: 0.45
+
+**Authors:** Fanyou Wu, Suraj Maharjan, Ainur Yessenalina, et al.
+**Task guess:** [SCA]
+**Reason for review:** Close to the S2S tutoring-demo reject shape (curiosity-paper rule), but it does compare end-to-end S2S against cascaded ASR-LLM-TTS on latency, barge-in and cost.
+**Abstract excerpt:** Effective manager-employee communication is critical for retaining high performers and developing underperformers, yet training managers in these skills remains costly. Text-based chatbots offer a scalable approach but cannot provide realistic rehearsal: managers need to practice speaking aloud to build confidence before high-stakes conversations.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.emnlp-main.144 | Audio-Reward-R1: Reasoning Reward Model for Unified Audio Understanding and Generation | EMNLP | score: 0.62
+
+**Authors:** Hao Gu, Xiaocheng Yang, Jinyang Wu, et al.
+**Task guess:** [evaluation]
+**Reason for review:** Audio reward model and benchmark covering audio generation preference; unclear from the abstract how much of the generation side is speech/TTS versus general audio and music.
+**Abstract excerpt:** Multimodal Reward Models are critical for aligning Multimodal Large Language Models with human preferences. However, existing reward models offer limited interpretability and struggle to deliver reliable preference judgments in audio-centric scenarios.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.emnlp-main.2248 | DentalVoice: EMR Grounded Synthetic Dental Speech Dialogues for AI Scribes | EMNLP | score: 0.45
+
+**Authors:** Zihan Wang, Yi Zhou, Xuliang Yu, et al.
+**Task guess:** [TTS]
+**Reason for review:** Generated 274 h dental dialogue speech dataset for AI-scribe ASR and note extraction; TTS-as-data, but unclear whether it engages with the TTS methodologically (2506.04077 shape) or only uses it as a tool for an ASR benchmark.
+**Abstract excerpt:** Dental AI scribes convert chairside dental speech into structured electronic medical records (EMRs). Public data for this task is scarce because dental visits include private speech, regional language, and noisy operatory audio.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.emnlp-main.2700 | MENASpeechBank: A Reference Voice Bank with Persona-Conditioned Multi-Turn Conversations for SpeechLLMs | EMNLP | score: 0.55
+
+**Authors:** Zien Sheikh Ali, Hunzalah Hassan Bhatti, Rabindra Nath Nandi, et al.
+**Task guess:** [TTS]
+**Reason for review:** Reference voice bank plus speaker-conditioned synthetic user-turn audio with synthetic-vs-human evaluation (2506.04077 shape), but the target is speech-in AudioLLM training data, so synthesis is a data tool.
+**Abstract excerpt:** Audio large language models (AudioLLMs) enable instruction following over speech and general audio, but progress is limited by the scarcity of diverse, conversational, and instruction-aligned speech-text data. This gap is particularly pronounced for persona-grounded and dialectal interactions, where collecting real multi-speaker recordings remains costly and slow.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.emnlp-main.381 | Unlocking the Spoken Style: Mechanistic Localization and Lightweight Control of Orality in LLMs | EMNLP | score: 0.50
+
+**Authors:** Zhigen Li, Yanmeng Wang, Jianxiang Peng, et al.
+**Task guess:** [TTS]
+**Reason for review:** Text-level orality control for LLMs framed as input to voice-agent TTS (2608.27848 design-input shape), but no speech is synthesized or evaluated per the abstract.
+**Abstract excerpt:** Voice agents typically use text-first pipeline for safety, but large language model (LLM) outputs are often overly written, making even high-quality text-to-speech (TTS) sound robotic. This is especially problematic in domains such as healthcare and sales, where different audiences require graded orality control.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.emnlp-main.737 | FlexLTS: A Unified Paradigm for Content-Accurate Lip-to-Speech Synthesis with Optional Lip Reading | EMNLP | score: 0.65
+
+**Authors:** Zhechen Liu, Shuang Yang, Shiguang Shan, et al.
+**Task guess:** [TTS]
+**Reason for review:** Lip-to-speech synthesis model; precedent is mixed (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected after review), so non-text-input synthesis scope needs a call.
+**Abstract excerpt:** Lip-to-speech (LTS) synthesis aims to generate intelligible speech from silent lip movements, but the ambiguous visual-to-phoneme mapping makes content-accurate synthesis challenging. Existing methods mainly follow two routes: (1) direct synthesis from lip movements and (2) synthesis dependent on an external lip-reading model.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.findings-aacl.121 | BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment | IJCNLP-AACL | score: 0.50
+
+**Authors:** Jingxi Liang, Pengze Guo, Zhiwen Xie, et al.
+**Task guess:** [SCA, evaluation]
+**Reason for review:** LALMs as judges of empathetic spoken responses including vocal warmth and prosodic attunement; borders the ALM-understanding reject rule but touches the speaking-style exception.
+**Abstract excerpt:** Large Audio Language Models (LALMs) are increasingly applied in affective and conversational AI, yet their ability to align with human empathetic judgments in spoken dialogue remains poorly understood. We introduce BAEmpEval, a multimodal evaluation framework for analyzing empathetic response judgment in instruction-following LALMs under subjective conversational settings.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.findings-aacl.78 | Audio Editing in the Era of Foundation Models: A Survey | IJCNLP-AACL | score: 0.60
+
+**Authors:** Changhao Pan, YiFei Fan, Fan Zhuo, et al.
+**Task guess:** [TTS]
+**Reason for review:** Survey of foundation-model audio editing; speech editing likely one major section alongside music and sound.
+**Abstract excerpt:** Audio editing aims to modify a given synthetic or real-world audio signal to satisfy specific user needs. As a promising yet challenging direction in AIGC, it has attracted increasing attention.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.findings-emnlp.1371 | Thinking While Speaking: Inference-Time Knowledge Transfer for Responsive and Intelligent Conversational Voice Agents | EMNLP | score: 0.45
+
+**Authors:** Vidya Srinivas, Zachary Englhardt, Vikram Iyer, et al.
+**Task guess:** [SCA]
+**Reason for review:** Talker/Reasoner conversational infill for voice-agent latency, but appears to operate entirely in text with small LMs; voice-agent framing without a speech component.
+**Abstract excerpt:** Voice agents face a fundamental tension: the reasoning, retrieval, and tool use that make foundation models capable are iterative and slow, while conversational interaction demands prompt responses. Smaller, real-time models meet the latency bar but do not match foundation models on complex tasks, leaving current voice agents to trade off responsiveness and capability.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.findings-emnlp.2212 | Auditing Speaker-Level Metadata Utility in Text-Residual Prosody Prediction | EMNLP | score: 0.50
+
+**Authors:** Gaeun Kim, Jihyun Park, Sohee Jang, et al.
+**Task guess:** [TTS]
+**Reason for review:** Audit of speaker metadata utility in text-residual prosody predictors on VCTK/L2-ARCTIC; prosody prediction is a TTS component, but it is an attribution analysis with no synthesis (curiosity rule vs 2512.16832).
+**Abstract excerpt:** Text only partially determines prosodic realization, leaving residual variation that may align with speaker-level metadata such as regional accent or first-language (L1) background. However, because these labels are assigned to speakers, their predictive gains may overlap with broader speaker-associated structure rather than uniquely reflect category-level prosodic effects.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.findings-emnlp.2398 | Interleaved Speech Language Models Latently Work In Text | EMNLP | score: 0.50
+
+**Authors:** Talia Sternberg, Gallil Maimon, Yossi Adi
+**Task guess:** [SCA]
+**Reason for review:** Interpretability of interleaved speech-text generative SLMs (latent transcription); generative models studied, but comprehension-internals analysis borders the curiosity rule.
+**Abstract excerpt:** Speech language models (SLMs) increasingly combine speech and text, often by interleaving their tokens within a single sequence. Yet how these two modalities interact in the model’s latent space remains unclear.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.findings-emnlp.997 | LoSATok: Low-Dimensional Semantic-Acoustic Tokenizer for Cross-Domain Audio Understanding and Generation | EMNLP | score: 0.60
+
+**Authors:** Zhisheng Zhang, Xiang Li, Yixuan Zhou, et al.
+**Task guess:** [codec]
+**Reason for review:** Tri-domain audio tokenizer reporting DiT generation gains on speech; DashengTokenizer narrow-accept only if a genuine speech-reconstruction or TTS benchmark is reported, unclear from abstract.
+**Abstract excerpt:** Audio tokenizers are fundamental to unifying audio understanding and generation. Understanding requires high-level semantics, while generation demands semantic and acoustic details.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2026.mint-1.1 | Multi-modal, Multi-Speaker Dialogue Turns Modeling with Multi-modal LLMs | workshop | score: 0.55
+
+**Authors:** Lukas Hilgert, Jan Niehues
+**Task guess:** [SCA]
+**Reason for review:** Multimodal next-speaker prediction for multi-party dialogue systems; turn-taking-adjacent (TurnBench precedent) but a workshop dataset with rule-based baselines only.
+**Abstract excerpt:** State-of-the-art dialogue systems focus on two-person dialogue and explicit indication of who is speaking. However, for using LLM-based AI systems in multi-speaker environments, it is necessary to determine who is speaking next.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
