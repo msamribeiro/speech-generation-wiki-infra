@@ -1,0 +1,36 @@
+{
+  "id": "2026.trustaudio-1.4",
+  "source_ids": {
+    "acl": "2026.trustaudio-1.4",
+    "arxiv": null,
+    "doi": "10.18653/2026.trustaudio-1.4"
+  },
+  "title": "Activation-Level Characterization of Cross-Model Adversarial Jailbreak Transferability in Speech Language Models",
+  "authors": [
+    "Rahaf Alshahrani",
+    "Ayana Niwa"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "workshop",
+  "venue_type": "workshop",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-01",
+  "preprint_date": null,
+  "conference_date": "2026-11-01",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.trustaudio-1.4",
+  "pdf_url": "https://aclanthology.org/2026.trustaudio-1.4.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Cross-model adversarial jailbreak transferability poses a security challenge for speech-language models (SLMs), as adversarial audio examples generated on one model can remain effective on other architectures. Previous work has shown that transferred attacks against SLMs are feasible, but it remains unclear how transferred adversarial inputs are reflected in the internal representations of different models. We investigate cross-model adversarial jailbreak transferability by combining behavioral evaluation with layer-wise activation analysis across heterogeneous SLMs. Using 386 PGD-based adversarial jailbreak examples provided by SPIRIT that satisfied SPIRIT’s original success criterion on the source model, Qwen2-Audio, we evaluate them on other SLMs without further optimization, revealing substantial differences in behavioral vulnerability across models. Conditional on source-model success, LLaMA-Omni reaches an attack success rate of 98.7% and Qwen2.5-Omni only 2.1%, while 86.5% of the examples also satisfy our stricter criterion on the source model Qwen2-Audio. We further analyze layer wise activation shifts between clean and adversarial inputs in LLaMA-Omni and the source Qwen2-Audio. In both models, activation shifts generally increase toward deeper transformer layers, with the largest changes occurring in the final layers. These findings characterize how adversarial inputs are reflected in internal representations under a cross-model transfer setting.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

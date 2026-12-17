@@ -15,7 +15,7 @@ See also: [docs/design/fetchers.md](design/fetchers.md), [docs/citation-discover
 |--------|--------|-------|
 | `arxiv.py` | arXiv API (keyword search) | cs.SD, eess.AS, cs.CL |
 | `arxiv_oai.py` | arXiv OAI-PMH (date range) | bulk harvest |
-| `acl.py` | ACL Anthology | proceedings scrape |
+| `acl.py` | ACL Anthology | proceedings scrape; `--events emnlp-2026 ijcnlp-2026` fetches one event's volumes plus its co-located Findings and workshops; `--include-ids FILE` writes hand-triaged keyword misses (the keyword filter is tuned for arXiv's speech categories and drops much in-scope work on general-NLP venues, so triage the dropped speech-word titles by hand) |
 | `isca.py` | ISCA archive | Interspeech, ASRU, SLT |
 | `openreview.py` | OpenReview API | ICLR, NeurIPS |
 | `citation_discovery_fetch.py` | `raw/citation_index.json` | citation-graph candidates |

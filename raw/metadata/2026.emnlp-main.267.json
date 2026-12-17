@@ -1,0 +1,41 @@
+{
+  "id": "2026.emnlp-main.267",
+  "source_ids": {
+    "acl": "2026.emnlp-main.267",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.267"
+  },
+  "title": "EmbodiChat: Towards Zero-Latency Text-driven Talking Face Generation for Embodied Dialogue",
+  "authors": [
+    "Tiecheng Zhang",
+    "Huan Yu",
+    "Zhu Runjie",
+    "Zequan Xu",
+    "Wei Wang",
+    "Kaixiang Huang",
+    "Jin Wang"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.267",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.267.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Seamless translation of natural language into embodied behaviors remains critical for open domain embodied dialogue. We formalize this task as mapping large language model text to synchronized speech and facial animations. Prevailing cascaded Text to Speech (TTS) and Talking Face Generation (TFG) pipelines suffer from prohibitive latency and poor cross platform generalizability. We present EmbodiChat, an end-to-end real-time dialogue system overcoming these bottlenecks. The key insight of EmbodiChat is that TTS acoustic representations capture pure “articulatory intent,” making them far more robust than audio-derived semantic features. Aligning facial generation directly onto this representation without additional adapters enables decoupled audio visual synthesis, fundamentally eliminating the serial latency of conventional audio first architectures. Concurrently, our framework decodes these representations into hardware agnostic action sequences. EmbodiChat achieves a stable Time-to-First-Audio (TTFA) of about 150 ms on a consumer GPU, significantly outperforming mainstream methods. Furthermore, it delivers a 3x speedup relative to its ablated audio driven baseline while maintaining comparable animation quality. Deployment across two distinct embodied agent platforms configurations demonstrates a robust, practically deployable text driven solution for embodied dialogue. The data, code and model will be released at https://github.com/JiangMingZi/Embodi_Chat",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

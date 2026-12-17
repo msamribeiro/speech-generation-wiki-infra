@@ -1,7 +1,8 @@
 {
   "id": "2605.27984",
   "source_ids": {
-    "arxiv": "2605.27984"
+    "arxiv": "2605.27984",
+    "doi": "10.18653/2026.findings-emnlp.1878"
   },
   "title": "KVoiceBench, KOpenAudioBench, and KMMAU: Agent-Driven Korean Speech Benchmarks for Evaluating SpeechLMs",
   "authors": [
@@ -22,7 +23,7 @@
   "arxiv_version": 1,
   "version_date": "2026-05-27",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-10-24",
   "ingested_date": "2026-10-25",
   "url": "https://arxiv.org/abs/2605.27984",
   "pdf_url": "https://arxiv.org/pdf/2605.27984.pdf",
@@ -51,5 +52,8 @@
       "model": "claude-opus-5-5",
       "commit": "1ec963a"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-emnlp.1878",
+  "peer_reviewed_venue": "EMNLP",
+  "peer_reviewed_venue_type": "conference"
 }

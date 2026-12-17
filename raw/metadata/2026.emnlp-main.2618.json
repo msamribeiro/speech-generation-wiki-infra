@@ -1,0 +1,40 @@
+{
+  "id": "2026.emnlp-main.2618",
+  "source_ids": {
+    "acl": "2026.emnlp-main.2618",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.2618"
+  },
+  "title": "DuplexGen: Adaptive Synthesis of Human-AI Turn-Taking Dialogues",
+  "authors": [
+    "Takyoung Kim",
+    "Kang-wook Kim",
+    "Tony Woo",
+    "Julia Hirschberg",
+    "Gunhee Kim",
+    "Dilek Hakkani-Tür"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.2618",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.2618.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Effective spoken AI assistants must decide not only what to say, but also when to say it. Although appropriate AI turn-taking behavior is inherently scenario-dependent, current approaches fall short in complementary ways: human-human speech corpora capture natural timing phenomena but provide little AI-role grounding or scenario-specific norms, while heuristic or prompted synthesis methods inject turn-taking behaviors without grounding them in human preferences. We introduce DuplexGen, a human-calibrated framework that generates synthetic human-AI dialogues with scenario-adaptive turn-taking. DuplexGen transforms text dialogues into spoken-style transcripts, marks candidate intra-utterance action slots, and calibrates LLM predictions using a small set of slot-level human preference annotations. Across six tasks spanning cooperative and competitive interactions, DuplexGen aligns substantially more closely with human preferences than uncalibrated prompting and models trained solely on generic human-human data; furthermore, a full-duplex model trained on DuplexGen-generated data exhibits distinctive, human-preferred turn-taking behaviors across scenarios.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

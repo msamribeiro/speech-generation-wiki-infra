@@ -1,0 +1,41 @@
+{
+  "id": "2026.aacl-long.172",
+  "source_ids": {
+    "acl": "2026.aacl-long.172",
+    "arxiv": null,
+    "doi": "10.18653/2026.aacl-long.172"
+  },
+  "title": "A Benchmark for Controllable Speaking-Style Captioning in Audio-Language Models",
+  "authors": [
+    "Shreeram Suresh Chandra",
+    "Ashwyn Sharma",
+    "Liang Lu",
+    "Xiutian Zhao",
+    "Leda Sari",
+    "Björn Schuller",
+    "Berrak Sisman"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "IJCNLP-AACL",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-06",
+  "preprint_date": null,
+  "conference_date": "2026-11-06",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.aacl-long.172",
+  "pdf_url": "https://aclanthology.org/2026.aacl-long.172.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Speaking-style captioning (SSC) aims to generate natural language descriptions of how speech is delivered, capturing paralinguistic attributes such as vocal timbre, prosody, and expressivity. Many downstream applications, including conversational AI agents, controllable speech generation, and large-scale audio annotation, require dimension-specific style captions that describe targeted aspects of speech (e.g., speaker traits, emotion, or delivery style), rather than a single undifferentiated description. However, existing work lacks a unified formulation for controllable speaking-style captioning. We address this gap by formulating SSC as an instruction-following audio-language task, where explicit instructions specify the speaking-style dimensions to be described. We introduce StyleInstructCaps, the first standardized benchmark for controllable speaking-style captioning in audio-language models. StyleInstructCaps provides a dataset and evaluation framework that measures metadata groundedness, hallucination, instruction-following ability, generalization to unseen instructions and audio datasets, and speaker-style consistency. Across nine state-of-the-art audio-language models, we find that strong instruction-following ability does not necessarily imply grounded speaking-style understanding, and that SSC-specific instruction-diverse training substantially improves groundedness, controllability, and speaker consistency.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026.emnlp-industry.114",
+  "source_ids": {
+    "acl": "2026.emnlp-industry.114",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-industry.114"
+  },
+  "title": "Voice of Australian-AI: Learning Australian Assistant Voice Without Caricature",
+  "authors": [
+    "Yue Yang",
+    "Maxwell Twelftree",
+    "Luke Borgnolo",
+    "David Lemphers",
+    "Amanda Baughan"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-industry.114",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-industry.114.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "LLM assistants deployed outside the United States often inherit US-centred interactional defaults. We introduce an Australian-facing assistant, and test whether local voice is better learned during fine-tuning or imposed with an inference-time prompt. We define Australian Voice as pragmatic alignment, directness, modesty, warmth, register control, and task fidelity, rather than slang or spelling substitution. We build a governed dataset from user research, human rewrites, contrastive negatives, reviewed synthetic examples, and replay data. In a blind evaluation by Australian English users (356 question-level ratings over 89 prompts), the raw 50% voice/replay mix scores best on all five dimensions (4.24/5; 102 best-pick wins). Prompted variants underperform every matched fine-tuned model.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

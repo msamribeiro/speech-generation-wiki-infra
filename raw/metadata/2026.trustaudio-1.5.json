@@ -1,0 +1,36 @@
+{
+  "id": "2026.trustaudio-1.5",
+  "source_ids": {
+    "acl": "2026.trustaudio-1.5",
+    "arxiv": null,
+    "doi": "10.18653/2026.trustaudio-1.5"
+  },
+  "title": "Human Perception of Arabic Fake Audio",
+  "authors": [
+    "Elsayed Issa",
+    "Yi-Fang Cheng"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "workshop",
+  "venue_type": "workshop",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-01",
+  "preprint_date": null,
+  "conference_date": "2026-11-01",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.trustaudio-1.5",
+  "pdf_url": "https://aclanthology.org/2026.trustaudio-1.5.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Audio deepfake research has focused on a few high resource languages, leaving human perception of synthesized Arabic speech unexplored. We present the current study of how human listeners perceive Arabic audio deepfakes. Thirty eight native speakers judged Modern Standard Arabic stimuli in two formats generated with proprietary and open-source models. The two formats are a binary task pairing genuine clips with text-to-speech counterparts and a unary task requiring single-clip authenticity judgments of voice-cloned political speech. The results showed that listeners performed only moderately above chance in both formats (binary: 62.9%; unary balanced accuracy: 64.6%). In the unary task, listeners showed a systematic bias toward judging audio as authentic (d'=0.77, c=0.27), accepting 45% of synthetic clips as real. Confidence was positively related to accuracy in the binary condition but inversely related in the unary condition. Because the two conditions also differ in synthesis method, speakers, and stimuli, we treat this as a descriptive contrast between conditions rather than an effect of task format. An exploratory coded analysis of participants’ rationales suggested that reasoning from subjective certainty was associated with lower accuracy and concrete perceptual cues with higher accuracy, while no cue category reliably predicted confidence. These findings suggest that individual listeners are an unreliable safeguard against Arabic fake audio detection, and motivate future direct comparisons with automatic detectors.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

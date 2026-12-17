@@ -1,0 +1,37 @@
+{
+  "id": "2026.mint-1.5",
+  "source_ids": {
+    "acl": "2026.mint-1.5",
+    "arxiv": null,
+    "doi": "10.18653/2026.mint-1.5"
+  },
+  "title": "Heads That Ask: Prosody of Questionhood in Whispering and Mutual (In)visibility of Speakers",
+  "authors": [
+    "Nasim Mahdinazhad Sardhaei",
+    "Marzena Zygis",
+    "Hamid Sharifzadeh"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "workshop",
+  "venue_type": "workshop",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-01",
+  "preprint_date": null,
+  "conference_date": "2026-10-01",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.mint-1.5",
+  "pdf_url": "https://aclanthology.org/2026.mint-1.5.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Whispering differs from voiced speech in the lack of fundamental frequency (F0) and is characterized by substantially reduced amplitude. This production study investigates how head movements are modulated in whispering when speakers are visible or not, while producing polar questions with rising intonation versus statements with flat intonation. An experiment with 15 German speakers shows that head movements are more pronounced in questions than in statements, with the strongest effects observed in normally spoken questions under mutual visibility. Overall, the findings suggest head movements serve as a flexible multimodal prosodic resource, aligning with acoustic cues in normal speech under favorable communicative conditions while functioning more independently as compensatory mechanism in whispered speech.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

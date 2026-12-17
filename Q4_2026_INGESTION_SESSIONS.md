@@ -27,16 +27,22 @@ accepted records are arXiv papers whose canonical date is an October or November
 pre-flight (COLM `2609.18677` 2026-10-06, ACM MM 2026 and others); DuraS2ST `2609.33742` is switched to
 its EMNLP 2026 ACL Anthology version (`2026.emnlp-main.1525`) and awaits re-parse. 23 of 24 are parsed.
 
+**Fetch window (user decision 2026-12-17):** the Q4 catch-up fetch runs through **2026-12-15**.
+Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quarter close in January.
+
 **Fetch coverage gaps (pre-flight):** Q4 is far from fully fetched; the quarter is still running.
 
-- **arXiv:** fetched only through 2026-09-30 (the 2026-11-07 top-up). October to December 2026 need a
+- **arXiv:** fetched only through 2026-09-30 (the 2026-11-07 top-up). 2026-10-01 to 2026-12-15 need a
   cs.SD/eess.AS (`scripts/fetch/arxiv.py`) and cs.CL (`scripts/fetch/arxiv_oai.py`) top-up, then filter,
   review queue, downloads and parse. Expect most of Q4's volume here.
-- **EMNLP 2026** (Budapest, October 24-29): on the ACL Anthology, not fetched (`BACKLOG.md` item: add
-  `("EMNLP", 2026)` to the `acl.py` date table, fetch main/Findings/industry/demos, dedup against the whole
-  corpus with the author screen). About 25-30 in-scope papers not in the corpus.
-- **AACL-IJCNLP 2026** (Hengqin, November 6-10): on the ACL Anthology, not fetched; needs the same
-  date-table entry and dedup.
+- **EMNLP 2026** (Budapest, October 24-29) and **IJCNLP-AACL 2026** (Hengqin, November 6-10):
+  **fetched 2026-12-17** (`acl.py --events emnlp-2026 ijcnlp-2026`, main, Findings, industry, demos and
+  co-located workshops; dated 2026-10-24 and 2026-11-06, workshops by their Anthology month). 69 new
+  records, 6 of them duplicates found by the author screen, so **63 pending filter**. 39 of them are
+  hand-triaged keyword misses (`docs/records/2026-12-17-emnlp-ijcnlp-aacl-2026-keyword-misses.txt`):
+  the keyword filter passes only 66 of 7,749 papers on these general-NLP venues and drops clearly
+  in-scope work (BACKLOG item). 14 frozen pages gained the proceedings link and note
+  (`docs/records/2026-12-17-emnlp-ijcnlp-aacl-2026-venue-links.yaml`).
 - **IEEE SLT 2026** (December 13-16), **ISCSLP, APSIPA ASC, NCMMSC 2026**: no fetcher and proceedings not
   yet on Crossref as of 2026-12-16. 19 Q3 pages carry acceptances to these venues and stay in Q3
   (user decision 2026-12-16; see `docs/records/2026-12-16-q3-venue-check.yaml`).
@@ -47,6 +53,12 @@ its EMNLP 2026 ACL Anthology version (`2026.emnlp-main.1525`) and awaits re-pars
 ---
 
 ## Next Session — Resume Here
+
+**2026-12-17: EMNLP 2026 and IJCNLP-AACL 2026 fetched** (fetch window locked to 2026-12-15). Next:
+filter the 63 pending ACL Anthology records (filter agent; borderline ones to the review queue), then the
+arXiv top-up 2026-10-01 to 2026-12-15 with dedup against the whole corpus (including the new ACL
+records), filter, review, downloads and parse (with the DuraS2ST re-parse). `2608.09930` is switched to
+its ACL version (`2026.emnlp-main.1857`) with `use_peer_reviewed.py` at its pre-flight.
 
 **2026-12-16: Q4 record bootstrapped** at the Q3 quarter close. Q4 2026: 24 accepted (23 parsed), 14
 ingested, 1 rejected. Next: check limits, ask which stream. For Q4 ingest, either pre-flight and ingest
@@ -206,7 +218,18 @@ inventing a new term unilaterally.
 
 ## Session Log
 
-(No sessions yet.)
+### 2026-12-17: Q4 fetch, EMNLP 2026 and IJCNLP-AACL 2026
+
+- Fetch window locked to 2026-12-15 (user); the rest of December comes at the quarter close.
+- `scripts/fetch/acl.py`: date-table entries `("EMNLP", 2026)` 2026-10-24 and `("IJCNLP-AACL", 2026)`
+  2026-11-06; IJCNLP-AACL and EACL Findings no longer mapped to ACL; new `--events` (one event's
+  volumes plus its co-located Findings and workshops, nothing else from the year) and `--include-ids`
+  (hand-triaged keyword misses written anyway; the filter agent still scores them).
+- 105 papers matched (66 keyword, 39 triaged): 69 new pending records, 6 duplicates rejected after the
+  author screen, 36 title matches to existing records. 14 frozen pages gained the EMNLP or IJCNLP-AACL
+  link and note, dates unchanged. TokenMapper `2609.12563` venue corrected to `IJCNLP-AACL`.
+- Health: ingest PASS (0 errors, 1,158 baseline warnings); metadata PASS (0 errors, 71 baseline
+  warnings, none on records touched today).
 
 ---
 

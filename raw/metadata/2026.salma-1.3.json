@@ -1,0 +1,36 @@
+{
+  "id": "2026.salma-1.3",
+  "source_ids": {
+    "acl": "2026.salma-1.3",
+    "arxiv": null,
+    "doi": "10.18653/2026.salma-1.3"
+  },
+  "title": "When How You Speak Changes What Models Refuse: Investigating Prosody-Conditioned Safety Divergence in Audio-Language Models",
+  "authors": [
+    "Akash Das",
+    "Ishan Roy"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "workshop",
+  "venue_type": "workshop",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-01",
+  "preprint_date": null,
+  "conference_date": "2026-10-01",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.salma-1.3",
+  "pdf_url": "https://aclanthology.org/2026.salma-1.3.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Audio-Language Models (ALMs) natively fuse lexical content with continuous paralinguistic acoustics such as intonation, tone, and speaker identity. While considerable progress has been made in aligning the semantic outputs of text-based models against harmful instructions, current ALM safety alignment evaluation largely treats speech as a noisy text channel, leaving modality-specific vulnerabilities unexamined. In this work, we introduce and investigate Prosody-Conditioned Safety Divergence: a vulnerability where an ALM’s safety behavior shifts systematically based entirely on paralinguistic variation, even when lexical semantic payload is held completely constant. Rather than assuming the existence of coarse, high-variance acoustic “authority” subspaces, we conduct a controlled causal analysis to track how specific prosodic manipulations—including variations in pitch contour and intensity—interact with safety-associated latent directions across the encoder, projector, and decoder layers. Our preliminary empirical evaluations characterize the localization of this divergence, establishing a framework for targeted inference-time interventions that restore alignment metrics without compromising baseline utility on benign speech tasks.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

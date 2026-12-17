@@ -1,7 +1,8 @@
 {
   "id": "2606.09295",
   "source_ids": {
-    "arxiv": "2606.09295"
+    "arxiv": "2606.09295",
+    "doi": "10.18653/2026.findings-aacl.123"
   },
   "title": "NüshuVoice: Reviving the Voice of Endangered Nüshu with Pitch-Aware Text-to-Speech",
   "authors": [
@@ -44,7 +45,7 @@
   "arxiv_version": 1,
   "version_date": "2026-06-08",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-11-06",
   "ingested_date": "2026-10-26",
   "url": "https://arxiv.org/abs/2606.09295",
   "pdf_url": "https://arxiv.org/pdf/2606.09295.pdf",
@@ -74,5 +75,8 @@
       "model": "claude-opus-5-5",
       "commit": "295f564"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-aacl.123",
+  "peer_reviewed_venue": "IJCNLP-AACL",
+  "peer_reviewed_venue_type": "conference"
 }

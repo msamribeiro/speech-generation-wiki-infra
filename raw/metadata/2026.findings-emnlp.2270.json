@@ -1,0 +1,40 @@
+{
+  "id": "2026.findings-emnlp.2270",
+  "source_ids": {
+    "acl": "2026.findings-emnlp.2270",
+    "arxiv": null,
+    "doi": "10.18653/2026.findings-emnlp.2270"
+  },
+  "title": "StreamAlign: Streaming Text-Aligned Speech Tokenization",
+  "authors": [
+    "Kang-wook Kim",
+    "Jinyoung Park",
+    "Jinsoo Kim",
+    "Sehun Lee",
+    "Tony Woo",
+    "Gunhee Kim"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.findings-emnlp.2270",
+  "pdf_url": "https://aclanthology.org/2026.findings-emnlp.2270.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Text-aligned speech tokenization methods have emerged to better align speech tokens with LLM token spaces, enabling more effective utilization of pretrained LLMs. However, they rely on offline automatic speech recognition (ASR), leading to two key limitations: (i) the need for complete utterances before tokenization, precluding real-time streaming, and (ii) vocabulary mismatch between ASR and LLMs, which reduces acoustic granularity from the subword to the word level. We introduce StreamAlign, a text-aligned speech tokenization framework that enables streaming tokenization for real-time speech–text joint modeling. StreamAlign performs online speech–text alignment by combining character-level RNN-Transducer alignment with word-level ASR guidance, mitigating ASR–LLM vocabulary mismatch while preserving recognition accuracy. A proactive word boundary classifier anticipates word completion at chunk boundaries, reducing tokenization latency from 560ms to 270 ms. On LibriSpeech, StreamAlign achieves the lowest WER and highest UTMOS among evaluated tokenizers. Furthermore, StreamAlign-SLM, a spoken language model trained on StreamAlign units, demonstrates the strongest overall performance in terms of both acoustic and semantic consistency on the SALMon and spoken StoryCloze benchmarks.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

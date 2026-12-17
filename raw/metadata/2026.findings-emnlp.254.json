@@ -1,0 +1,38 @@
+{
+  "id": "2026.findings-emnlp.254",
+  "source_ids": {
+    "acl": "2026.findings-emnlp.254",
+    "arxiv": null,
+    "doi": "10.18653/2026.findings-emnlp.254"
+  },
+  "title": "SEAM: Spectral Embedding Alignment and Merging for Low-Resource TTS",
+  "authors": [
+    "Walaa Othman",
+    "Baher Mohammad",
+    "Stamatios Lefkimmiatis",
+    "Ammar Ali"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.findings-emnlp.254",
+  "pdf_url": "https://aclanthology.org/2026.findings-emnlp.254.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Expanding the vocabulary of conditional text-to-speech (TTS) models typically requires extensive fine-tuning with paired audio, creating a major bottleneck for low-resource and cross-lingual adaptation. To address this, we introduce SEAM, a zero-audio initialization method that constructs embeddings for unseen tokens from known subtokens. Unlike standard pooling strategies that ignore sequential structure, SEAM applies a spectral filter to preserve temporal phonetic order and uses closed-form ridge regression to align the new embeddings with the pretrained conditioning manifold. Across three languages and two TTS architectures, SEAM matches baseline performance using up to four times less training data, reducing sample complexity by 75% compared to random initialization and mean pooling. Our approach provides a lightweight, reproducible, and theoretically grounded solution for vocabulary expansion in low-resource speech synthesis.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026.emnlp-main.2581",
+  "source_ids": {
+    "acl": "2026.emnlp-main.2581",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.2581"
+  },
+  "title": "ParaSpeechRAG: A Benchmark for Robust Speech Retrieval under Paralinguistic and Acoustic Perturbations",
+  "authors": [
+    "Alexandre Costa Ferro Filho",
+    "Marcos Paulo C M Queiroz",
+    "Matheus Franco Medeiros",
+    "Gabriel Orlow De Oliveira Sene",
+    "Murilo Alvares Silva",
+    "Diogo Fernandes Costa Silva",
+    "Arlindo Rodrigues Galvão Filho"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.2581",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.2581.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Speech Retrieval-Augmented Generation (Speech RAG) systems are increasingly used in real-world settings where spoken queries vary across speakers, emotions, and acoustic conditions. However, current evaluations primarily focus on clean-condition retrieval accuracy, leaving unclear whether these systems remain semantically invariant under paralinguistic variation. We introduce ParaSpeechRAG, a counterfactual robustness benchmark that isolates non-semantic acoustic factors while preserving lexical content. The benchmark spans controlled perturbations across speaker identity, emotion and prosody, additive noise, speaking rate, and codec compression, enabling systematic evaluation of semantic invariance in speech retrieval. We evaluate three retriever families: ASR-based cascades, speech-text multimodal retrievers (CLASP), and general-purpose audio-language models (GLAP). Results reveal a consistent robustness–accuracy trade-off: multimodal retrievers achieve higher performance under clean conditions but are substantially more sensitive to paralinguistic and acoustic perturbations, particularly emotion and noise. In contrast, ASR-based cascades are more robust to these variations due to their text-centric bottleneck, though with reduced expressive capacity. These findings highlight an overlooked dimension of instability in Speech RAG systems and underscore the need for robustness-aware evaluation beyond clean-condition benchmarks.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

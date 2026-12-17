@@ -1,3 +1,9 @@
+## 2026-12-17
+
+- review | EMNLP 2026 and IJCNLP-AACL 2026 fetch dedup (`scripts/fetch/acl.py --events emnlp-2026 ijcnlp-2026 --include-ids docs/records/2026-12-17-emnlp-ijcnlp-aacl-2026-keyword-misses.txt`: main, Findings, industry, demos and co-located workshops, 7,749 papers; 66 passed the keyword filter plus 39 hand-triaged keyword misses from 248 speech-word titles the filter dropped) | 105 matched | 69 new records written pending; 36 title matches to existing records (24 ingested left untouched, 11 rejected and DuraS2ST `2609.33742` gained the ACL source); author screen of the 69 against the whole corpus found 6 duplicates, set `is_duplicate`/`rejected` with the existing record canonical: `2026.emnlp-main.497` -> 2606.31247 FlexiSLM, `.1308` -> 2605.29948 HoliTok, `.1857` -> 2608.09930 (accepted, switch to the ACL version at ingest), `.1126` -> 2606.19453 (retitled survey), `2026.findings-emnlp.240` -> 2512.04720 M3-TTS (revised), `2026.emnlp-main.77` -> 2603.03297 TTSR (rejected reasoning paper); `2026.emnlp-main.378` checked and kept separate from 2606.01479 (different work, overlapping authors)
+- review | venue link added, frozen, dates unchanged | 14 papers | `docs/records/2026-12-17-emnlp-ijcnlp-aacl-2026-venue-links.yaml` via `scripts/migrate_peer_reviewed_versions.py --apply`: EMNLP 2026 2603.16783, 2604.16287, 2605.29859, 2601.19952, 2605.31530, 2508.02013, 2510.10774, 2510.22588, 2605.27984, 2606.03241, 2606.19453 (retitled), 2512.04720 (revised); IJCNLP-AACL 2026 Findings 2603.17231, 2606.09295
+- review | venue name | 2609.12563 TokenMapper `AACL` -> `IJCNLP-AACL` (the Anthology's name; the 2025 precedent 2601.13910), record, page and catalog row
+
 ## 2026-12-16
 
 - discover | 26996 entries (893 merge groups collapsed, 6 fuzzy candidates), 1531 corpus papers

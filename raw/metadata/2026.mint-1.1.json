@@ -1,0 +1,36 @@
+{
+  "id": "2026.mint-1.1",
+  "source_ids": {
+    "acl": "2026.mint-1.1",
+    "arxiv": null,
+    "doi": "10.18653/2026.mint-1.1"
+  },
+  "title": "Multi-modal, Multi-Speaker Dialogue Turns Modeling with Multi-modal LLMs",
+  "authors": [
+    "Lukas Hilgert",
+    "Jan Niehues"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "workshop",
+  "venue_type": "workshop",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-01",
+  "preprint_date": null,
+  "conference_date": "2026-10-01",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.mint-1.1",
+  "pdf_url": "https://aclanthology.org/2026.mint-1.1.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "State-of-the-art dialogue systems focus on two-person dialogue and explicit indication of who is speaking. However, for using LLM-based AI systems in multi-speaker environments, it is necessary to determine who is speaking next. In this work, we investigate how the task can be formulated and how multi-modal LLMs are able to perform it. First, we frame the task as multi-modal Next Speaker Prediction (mNSP) and create a multi-modal, multi-speaker NSP dataset from multiple existing dialogue datasets with different task setups. Second, we build dedicated systems for the mNSP task using multi-modal LLMs, and finally perform automatic evaluation, comparing them to rule-based baselines.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

@@ -16,8 +16,8 @@ entries:
   - {id: "2609.23729", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.findings-emnlp.236", url: "https://aclanthology.org/2026.findings-emnlp.236", verified_by: "ACL Anthology record 2026.findings-emnlp.236"}
   - {id: "2606.02739", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.findings-emnlp.851", url: "https://aclanthology.org/2026.findings-emnlp.851", verified_by: "ACL Anthology record 2026.findings-emnlp.851"}
   - {id: "2608.27848", venue: EMNLP, venue_type: conference, conference_date: "2026-10-24", doi: "10.18653/v1/2026.findings-emnlp.1253", url: "https://aclanthology.org/2026.findings-emnlp.1253", verified_by: "ACL Anthology record 2026.findings-emnlp.1253"}
-  # AACL-IJCNLP 2026 Findings (start 2026-11-06): Q3 -> Q4
-  - {id: "2609.12563", venue: AACL, venue_type: conference, conference_date: "2026-11-06", doi: "10.18653/v1/2026.findings-aacl.100", url: "https://aclanthology.org/2026.findings-aacl.100", verified_by: "ACL Anthology record 2026.findings-aacl.100 (exact title, 3/3 authors)"}
+  # IJCNLP-AACL 2026 Findings (start 2026-11-06): Q3 -> Q4
+  - {id: "2609.12563", venue: IJCNLP-AACL, venue_type: conference, conference_date: "2026-11-06", doi: "10.18653/v1/2026.findings-aacl.100", url: "https://aclanthology.org/2026.findings-aacl.100", verified_by: "ACL Anthology record 2026.findings-aacl.100 (exact title, 3/3 authors)"}
   # Re-dated within Q3
   - {id: "2608.03021", venue: ICME, venue_type: conference, conference_date: "2026-07-06", doi: "10.1109/icme66108.2026.11791401", url: "https://doi.org/10.1109/icme66108.2026.11791401", verified_by: "Crossref IEEE ICME 2026 deposit (exact title, first six authors), event start 2026-07-06"}
   - {id: "2607.24323", venue: IWAENC, venue_type: conference, conference_date: "2026-09-07", doi: "10.1109/iwaenc71538.2026.11798040", url: "https://doi.org/10.1109/iwaenc71538.2026.11798040", verified_by: "Crossref IEEE IWAENC 2026 deposit (exact title, 6/6 authors), event start 2026-09-07"}

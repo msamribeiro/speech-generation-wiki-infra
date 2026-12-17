@@ -1,7 +1,8 @@
 {
   "id": "2508.02013",
   "source_ids": {
-    "arxiv": "2508.02013"
+    "arxiv": "2508.02013",
+    "doi": "10.18653/2026.emnlp-main.2196"
   },
   "title": "SpeechRole: A Large-Scale Dataset and Benchmark for Evaluating Speech Role-Playing Agents",
   "authors": [
@@ -75,5 +76,9 @@
       "commit": "456739f"
     }
   ],
-  "integrated_date": "2026-06-02"
+  "integrated_date": "2026-06-02",
+  "conference_date": "2026-10-24",
+  "url_peer_reviewed": "https://aclanthology.org/2026.emnlp-main.2196",
+  "peer_reviewed_venue": "EMNLP",
+  "peer_reviewed_venue_type": "conference"
 }

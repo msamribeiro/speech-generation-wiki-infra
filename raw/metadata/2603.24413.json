@@ -1,7 +1,10 @@
 {
   "id": "2603.24413",
   "source_ids": {
-    "arxiv": "2603.24413"
+    "arxiv": "2603.24413",
+    "acl": "2026.findings-aacl.132",
+    "doi": "10.18653/2026.findings-aacl.132",
+    "url_acl": "https://aclanthology.org/2026.findings-aacl.132"
   },
   "title": "PINGALA: Prosody-Aware Decoding for Sanskrit Poetry Generation",
   "authors": [
@@ -13,16 +16,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "IJCNLP-AACL",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 3,
-  "published_date": "2026-03-25",
+  "month": 11,
+  "published_date": "2026-11-06",
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2603.24413",
-  "pdf_url": "https://arxiv.org/pdf/2603.24413.pdf",
+  "pdf_url": "https://aclanthology.org/2026.findings-aacl.132.pdf",
   "pdf_path": null,
-  "pdf_source": "arxiv",
+  "pdf_source": "anthology",
   "abstract": "Poetry generation in Sanskrit typically requires the verse to be semantically coherent and adhere to strict prosodic rules. In Sanskrit prosody, every line of a verse is typically a fixed length sequence of syllables adhering to prescribed binary patterns of syllable weights. We observe that instead of treating a verse as a monolithic sequence, segmenting them as grouped-lines leads to significant improvement in semantic coherence by 10\\% with comparable metrical adherence. Specifically, PINGALA, our proposed decoding approach is designed to encourage every line to have well-formed words and our token selection biases the model towards it by preferring longer tokens. Writing in Sanskrit follows phonemic orthography, hence using a phonetically aware transliteration scheme, SLP1, increased the metrical alignment by 46\\% with comparable semantic similarity, for a instruction fine-tuned large language models like Phi-4. We also introduce a new approach for reference-free evaluation using cross-encoders which achieved better alignment with true poetry instances.",
   "arxiv_comment": null,
   "task": [],
@@ -32,5 +35,7 @@
   "fetched_date": "2026-05-22",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "preprint_date": "2026-03-25",
+  "conference_date": "2026-11-06"
 }

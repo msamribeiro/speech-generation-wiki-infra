@@ -1,7 +1,8 @@
 {
   "id": "2512.04720",
   "source_ids": {
-    "arxiv": "2512.04720"
+    "arxiv": "2512.04720",
+    "doi": "10.18653/2026.findings-emnlp.240"
   },
   "title": "M3-TTS: Multi-modal DiT Alignment & Mel-latent for Zero-shot High-fidelity Speech Synthesis",
   "authors": [
@@ -63,5 +64,9 @@
       "model": "claude-sonnet-4-6",
       "commit": "2d38f07"
     }
-  ]
+  ],
+  "conference_date": "2026-10-24",
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-emnlp.240",
+  "peer_reviewed_venue": "EMNLP",
+  "peer_reviewed_venue_type": "conference"
 }

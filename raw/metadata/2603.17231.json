@@ -1,7 +1,8 @@
 {
   "id": "2603.17231",
   "source_ids": {
-    "arxiv": "2603.17231"
+    "arxiv": "2603.17231",
+    "doi": "10.18653/2026.findings-aacl.97"
   },
   "title": "Neuron-Level Emotion Control in Speech-Generative Large Audio-Language Models",
   "authors": [
@@ -22,7 +23,7 @@
   "arxiv_version": 1,
   "version_date": "2026-03-18",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-11-06",
   "ingested_date": "2026-08-19",
   "url": "https://arxiv.org/abs/2603.17231",
   "pdf_url": "https://arxiv.org/pdf/2603.17231.pdf",
@@ -51,5 +52,8 @@
       "model": "claude-sonnet-5",
       "commit": "c14883f"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-aacl.97",
+  "peer_reviewed_venue": "IJCNLP-AACL",
+  "peer_reviewed_venue_type": "conference"
 }

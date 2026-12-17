@@ -1,0 +1,39 @@
+{
+  "id": "2026.emnlp-industry.36",
+  "source_ids": {
+    "acl": "2026.emnlp-industry.36",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-industry.36"
+  },
+  "title": "Towards Fluid Consultations: Design and Real-World Evaluation of a Multi-Agent, Full-Duplex Health AI Assistant",
+  "authors": [
+    "Zhoujian Sun",
+    "Minghui Yang",
+    "Jian Wang",
+    "Jinjie Gu",
+    "Junwei Liu"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-industry.36",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-industry.36.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Access to reliable health consultation is a critical global challenge. While large language models show promise, their practical utility is typically limited by high input barriers, lack of adaptive response strategies for complex scenarios, and insufficient real-world evaluation. To address these gaps, we present a novel health AI assistant that integrates a low-latency full-duplex voice interface with a Multi-Agent System (MAS). The full-duplex design supports natural turn-taking, significantly lowering interaction barriers and quadrupling average conversation depth from 2.62 to 10.16 turns compared to text-based baselines. Furthermore, our MAS architecture decouples clinical reasoning from general conversation, effectively managing complex queries and boosting clinical performance scores by over 30% compared to single-agent baselines. We conducted the first large-scale analysis of an LLM-based health assistant deployed to the general public (N > 5,000), demonstrating superior user engagement and providing empirical evidence on the safety and utility of deploying such systems in realistic environments.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

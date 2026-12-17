@@ -1,0 +1,38 @@
+{
+  "id": "2026.findings-emnlp.1371",
+  "source_ids": {
+    "acl": "2026.findings-emnlp.1371",
+    "arxiv": null,
+    "doi": "10.18653/2026.findings-emnlp.1371"
+  },
+  "title": "Thinking While Speaking: Inference-Time Knowledge Transfer for Responsive and Intelligent Conversational Voice Agents",
+  "authors": [
+    "Vidya Srinivas",
+    "Zachary Englhardt",
+    "Vikram Iyer",
+    "Shwetak Patel"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.findings-emnlp.1371",
+  "pdf_url": "https://aclanthology.org/2026.findings-emnlp.1371.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Voice agents face a fundamental tension: the reasoning, retrieval, and tool use that make foundation models capable are iterative and slow, while conversational interaction demands prompt responses. Smaller, real-time models meet the latency bar but do not match foundation models on complex tasks, leaving current voice agents to trade off responsiveness and capability. We introduce conversational infill, where a small Talker model both fluently integrates streamed Reasoner model knowledge into its responses during inference and immediately generates contextually grounded responses to hide external Reasoner latency. We curate a 290,571-example dataset and demonstrate that this task is learnable across seven small language models (135M to 1.7B parameters).Our system, ConvFill, runs on an Apple M2 with millisecond-level latency, while remaining within 6.3% of corresponding frontier Reasoner performance. Conversational infill unlocks a new point on the latency–capability Pareto frontier, offering a practical path toward responsive and capable voice agents.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026.emnlp-main.2248",
+  "source_ids": {
+    "acl": "2026.emnlp-main.2248",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.2248"
+  },
+  "title": "DentalVoice: EMR Grounded Synthetic Dental Speech Dialogues for AI Scribes",
+  "authors": [
+    "Zihan Wang",
+    "Yi Zhou",
+    "Xuliang Yu",
+    "Hao WU",
+    "Qianyi Cai",
+    "Yi Cui",
+    "Minghao Yang",
+    "Hui Xiong"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.2248",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.2248.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Dental AI scribes convert chairside dental speech into structured electronic medical records (EMRs). Public data for this task is scarce because dental visits include private speech, regional language, and noisy operatory audio. We introduce DentalVoice, a Chinese dental dialogue and speech dataset for AI scribe research. It contains 13,861 multi-turn dialogues, 162,612 turns, and approximately 274 hours of generated speech. Each case is grounded in a real dental EMR, guided by a dental knowledge graph, conditioned on patient profiles, and augmented with chairside acoustic conditions. We validate the generated dialogues using LLM judges and clinical experts, finding that clinical knowledge retrieval improves safety and professionalism, while persona constraints enhance interaction realism. Next, we benchmark dental automatic speech recognition (ASR) and Subjective-Objective-Assessment-Plan (SOAP) note extraction. Results reveal persistent errors in dialectal ASR, dental terminology recognition, treatment normalization, and distinguishing planned from completed procedures.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

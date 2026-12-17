@@ -1,0 +1,38 @@
+{
+  "id": "2026.emnlp-main.596",
+  "source_ids": {
+    "acl": "2026.emnlp-main.596",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.596"
+  },
+  "title": "Why We Need Speech to Evaluate Speech Translation",
+  "authors": [
+    "Maike Züfle",
+    "Danni Liu",
+    "Vilém Zouhar",
+    "Jan Niehues"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.596",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.596.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Speech translation models are increasingly capable of preserving speech-specific information (e.g., speaker gender, prosody, and emphasis), yet evaluation metrics remain blind to such phenomena. We meta-evaluate both text- and speech-based quality estimation metrics on two contrastive datasets targeting gender agreement and prosody, and find that both fall short, even when given direct access to the speech signal. We then train SpeechCOMET, a family of quality estimation models with speech encoders, and evaluate a state-of-the-art SpeechLLM as a judge. Both match or exceed text-based COMET on standard quality estimation, but neither consistently assesses speech-specific phenomena. We identify three causes: (1) speech-specific features are not reliably preserved in current encoders, (2) models tend to ignore the speech source signal, and (3) quality estimation training data contains too few relevant examples. We release all models and code, and argue that progress requires dedicated speech-specific training data and models that genuinely condition on speech.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

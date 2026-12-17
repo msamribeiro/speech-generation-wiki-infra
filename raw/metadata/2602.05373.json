@@ -1,7 +1,10 @@
 {
   "id": "2602.05373",
   "source_ids": {
-    "arxiv": "2602.05373"
+    "arxiv": "2602.05373",
+    "acl": "2026.findings-emnlp.250",
+    "doi": "10.18653/2026.findings-emnlp.250",
+    "url_acl": "https://aclanthology.org/2026.findings-emnlp.250"
   },
   "title": "Speech-XL: Towards Long-Form Speech Understanding in Large Speech Language Models",
   "authors": [
@@ -16,16 +19,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "EMNLP",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 2,
-  "published_date": "2026-02-05",
+  "month": 10,
+  "published_date": "2026-10-24",
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2602.05373",
-  "pdf_url": "https://arxiv.org/pdf/2602.05373.pdf",
+  "pdf_url": "https://aclanthology.org/2026.findings-emnlp.250.pdf",
   "pdf_path": null,
-  "pdf_source": "arxiv",
+  "pdf_source": "anthology",
   "abstract": "Despite the growing success of Large Speech Language Models (LSLMs) in processing short-term acoustic signals, their extension to long-form audio understanding is severely bottlenecked. This limitation stems from the limited context length and the exorbitant memory footprints required for long-form inference. In this work, we propose Speech-XL, a new model that capitalizes on the intrinsic key-value (KV) sparsification capacity of Large Language Models (LLMs) to achieve high-ratio speech input compression. Specifically, we introduce a novel special token, the Speech Summarization Token (SST), for each speech interval to encapsulate the intra-interval speech information into its associated KV pairs. The SST module is trained via instruction fine-tuning, employing a curriculum learning strategy where the SST learns to compress information in a progressive manner--advancing from low-ratio (simple) to high-ratio (challenging) compression. Despite utilizing significantly less training data than other baselines, our model achieves highly competitive performance on major benchmarks, including LongSpeech and AUDIOMARATHON. By addressing the long-standing bottlenecks in long-form audio modeling, our approach offers a novel perspective on the condensation of extensive acoustic sequences.",
   "arxiv_comment": null,
   "task": [],
@@ -35,5 +38,7 @@
   "fetched_date": "2026-05-19",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "preprint_date": "2026-02-05",
+  "conference_date": "2026-10-24"
 }

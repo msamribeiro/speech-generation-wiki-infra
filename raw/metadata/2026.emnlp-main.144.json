@@ -1,0 +1,43 @@
+{
+  "id": "2026.emnlp-main.144",
+  "source_ids": {
+    "acl": "2026.emnlp-main.144",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.144"
+  },
+  "title": "Audio-Reward-R1: Reasoning Reward Model for Unified Audio Understanding and Generation",
+  "authors": [
+    "Hao Gu",
+    "Xiaocheng Yang",
+    "Jinyang Wu",
+    "Hongbo Zhao",
+    "Yunzhe Hao",
+    "Songcheng Xu",
+    "Ye Bai",
+    "Zhao You",
+    "Shidong Shang"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.144",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.144.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Multimodal Reward Models are critical for aligning Multimodal Large Language Models with human preferences. However, existing reward models offer limited interpretability and struggle to deliver reliable preference judgments in audio-centric scenarios. To address this gap, we propose Audio-Reward-R1, a reasoning-based reward model that supports both audio understanding and audio generation preference tasks. Audio-Reward-R1 formulates reward modeling as a structured reasoning process, producing dimension-level analyses prior to the final preference judgment. To enable reliable reasoning supervision, we construct a high-quality reasoning-enhanced audio preference dataset with structured reasoning traces aligned with preference annotations. Audio-Reward-R1 is first trained via supervised fine-tuning as a cold-start on this reasoning-enhanced dataset, followed by reinforcement learning with verifiable rewards. Finally, we introduce Audio-Reward-Bench, a human-verified evaluation benchmark for evaluating audio reward models across both audio understanding and audio generation preference tasks. Extensive experimental results demonstrate the effectiveness and reliability of Audio-Reward-R1.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026.salma-1.2",
+  "source_ids": {
+    "acl": "2026.salma-1.2",
+    "arxiv": null,
+    "doi": "10.18653/2026.salma-1.2"
+  },
+  "title": "Nuha-Speech: Building General-Purpose Arabic Speech-LLMs",
+  "authors": [
+    "Yingzhi Wang",
+    "Reem Alhazzani",
+    "Muhammad AL-Qurishi"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "workshop",
+  "venue_type": "workshop",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-01",
+  "preprint_date": null,
+  "conference_date": "2026-10-01",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.salma-1.2",
+  "pdf_url": "https://aclanthology.org/2026.salma-1.2.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "As Speech Large Language Models (speech-LLMs) become increasingly multilingual, Arabic remains significantly underrepresented, highlighting the need for dedicated infrastructure to train and evaluate Arabic speech-LLMs. To address this gap, we introduce Nuha-Speech, a comprehensive initiative to develop general-purpose Arabic speech-LLMs spanning dataset construction, model training, and systematic evaluation. Specifically, we constructed a large-scale Arabic Speech Question-Answering (SQA) corpus comprising over 1.5 million training samples to allow instruction tuning over a broad range of core speech tasks. Then, the corpus was used for supervised fine-tuning based on Qwen-Omni model variants at different scales. Finally, we designed an evaluation framework featuring diverse tasks and tailored metrics. Through this work, we aim to establish foundational infrastructures for Arabic Speech-LLMs under constraints imposed by limited Arabic speech resources.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

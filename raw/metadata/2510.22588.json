@@ -1,7 +1,8 @@
 {
   "id": "2510.22588",
   "source_ids": {
-    "arxiv": "2510.22588"
+    "arxiv": "2510.22588",
+    "doi": "10.18653/2026.findings-emnlp.1771"
   },
   "title": "UltraVoice: Scaling Fine-Grained Style-Controlled Speech Conversations for Spoken Dialogue Models",
   "authors": [
@@ -51,5 +52,9 @@
       "model": "claude-sonnet-5",
       "commit": "d69ddab"
     }
-  ]
+  ],
+  "conference_date": "2026-10-24",
+  "url_peer_reviewed": "https://aclanthology.org/2026.findings-emnlp.1771",
+  "peer_reviewed_venue": "EMNLP",
+  "peer_reviewed_venue_type": "conference"
 }

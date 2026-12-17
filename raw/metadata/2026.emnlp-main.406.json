@@ -1,0 +1,39 @@
+{
+  "id": "2026.emnlp-main.406",
+  "source_ids": {
+    "acl": "2026.emnlp-main.406",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.406"
+  },
+  "title": "BiMTokenizer: Preserving Semantic-Acoustic Balance in Low-Bitrate Speech Tokenization via Bidirectional State-Space Modeling",
+  "authors": [
+    "Xin Zhang",
+    "Lin Li",
+    "Chuanbo Liu",
+    "Jianquan Liu",
+    "Kong Aik Lee"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.406",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.406.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Speech codecs serve as bridges between continuous speech signals and large language models, yet face an inherent conflict between acoustic fidelity and semantic preservation. To mitigate this conflict, recent works increasingly adopt dual-tower architectures to decouple semantic and acoustic modeling with separate encoders. However, these dual-tower designs incur substantial architectural overhead. To avoid such complexity, we revisit the single-tower paradigm and propose \\textbf{BiMTokenizer}, a low-bitrate speech codec (around 1.1 kbps) combining a \\textbf{bidirectional state-space backbone} with \\textbf{Residual Spherical Leech Quantization (RSLQ)}. The bidirectional backbone strengthens temporal modeling, while RSLQ offers a fixed, well-separated lattice bottleneck for robust semantic and acoustic tokenization without learned-codebook collapse. Experiments show that BiMTokenizer achieves superior acoustic reconstruction and the lowest WER among low-bitrate codec baselines across both clean and noisy environments, while using less than half the parameters of recent dual-tower baselines. Furthermore, its robust semantic representations yield strong performance on downstream speech understanding tasks, confirming that a well-designed single-tower codec can preserve the semantic–acoustic balance at low bitrates. The code and model weights are available at https://github.com/ZhangXinWhut/BiMTokenizer.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

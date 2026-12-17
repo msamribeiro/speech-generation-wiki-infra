@@ -1,7 +1,8 @@
 {
   "id": "2601.19952",
   "source_ids": {
-    "arxiv": "2601.19952"
+    "arxiv": "2601.19952",
+    "doi": "10.18653/2026.emnlp-main.1712"
   },
   "title": "LTS-VoiceAgent: A Listen-Think-Speak Framework for Efficient Streaming Voice Interaction via Semantic Triggering and Incremental Reasoning",
   "authors": [
@@ -25,7 +26,7 @@
   "arxiv_version": 1,
   "version_date": "2026-01-26",
   "version_estimated": true,
-  "conference_date": null,
+  "conference_date": "2026-10-24",
   "ingested_date": "2026-08-12",
   "url": "https://arxiv.org/abs/2601.19952",
   "pdf_url": "https://arxiv.org/pdf/2601.19952.pdf",
@@ -55,5 +56,8 @@
       "model": "claude-sonnet-5",
       "commit": "e9c3bbc"
     }
-  ]
+  ],
+  "url_peer_reviewed": "https://aclanthology.org/2026.emnlp-main.1712",
+  "peer_reviewed_venue": "EMNLP",
+  "peer_reviewed_venue_type": "conference"
 }

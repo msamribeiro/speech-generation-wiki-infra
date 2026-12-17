@@ -1,0 +1,38 @@
+{
+  "id": "2026.emnlp-main.2331",
+  "source_ids": {
+    "acl": "2026.emnlp-main.2331",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.2331"
+  },
+  "title": "Multi-Faceted Interactivity Alignment in Full-Duplex Speech Models",
+  "authors": [
+    "Atsumoto Ohashi",
+    "Neil Zeghidour",
+    "Alexandre Défossez",
+    "Eugene Kharitonov"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.2331",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.2331.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Full-duplex spoken dialogue models can listen and speak simultaneously, making them a promising architecture for natural conversation. However, current models are trained solely with supervised learning through token-level likelihood maximization, which does not directly optimize interaction-level behaviors, causing interactivity issues such as excessive silence and ill-timed turn-taking. Recent work has applied reinforcement learning (RL) to improve interactivity, but existing methods address only a limited set of interactive behaviors in their rewards. In this work, we propose a post-training alignment method that comprehensively improves the interactivity of full-duplex spoken dialogue models through RL. We address the four canonical axes of interactivity: pause handling, turn-taking, backchanneling, and user interruption. For each axis, we extract short audio segments from human conversation corpora and optimize the model with axis-specific reward functions. An extra LLM-based reward for response quality prevents semantic degradation. We apply our method to two open-source models, Moshi and PersonaPlex, demonstrating consistent improvements in interactivity on both offline evaluation with pre-recorded audio and real-time multi-turn dialogue evaluation.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

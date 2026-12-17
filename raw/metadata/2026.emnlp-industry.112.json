@@ -1,0 +1,36 @@
+{
+  "id": "2026.emnlp-industry.112",
+  "source_ids": {
+    "acl": "2026.emnlp-industry.112",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-industry.112"
+  },
+  "title": "Perceptually Better, Semantically Worse: Measuring Speech Enhancement Impact on LLM-Based Voice Systems",
+  "authors": [
+    "Randy Frans Fela",
+    "Pejman Mowlaee"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-industry.112",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-industry.112.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Speech enhancement (SE) is commonly applied as a preprocessing step in spoken AI pipelines under the assumption that better audio quality improves downstream task performance. Whether SE-induced distortions propagate to downstream LLM task performance remains an open question. We introduce Output Divergence Rate (ODR), which measures how often SE changes an LLM’s intent classification relative to clean speech, and benchmark five conditions on 2,974 SLURP clips using Whisper large-v3 and wav2vec2-large cascades. Every condition produces ODR significantly above zero (p < 0.001, binomial test). MetricGAN+ more than doubles ODR versus unenhanced noisy speech (0.318 vs. 0.135) despite improving PESQ, and unmitigated echo reaches an ODR of 0.836 through speaker substitution, a failure WER cannot capture. Audio quality metrics range from near-zero to moderate correlation with ODR (SQUIM-MOS \\rho\\=\\-0.068, PESQ \\rho\\=\\-0.467). The MetricGAN+ and echo results replicate across ASR architectures, indicating that standard audio quality metrics are insufficient for LLM pipeline quality.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": null,
+  "status": "pending",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}
