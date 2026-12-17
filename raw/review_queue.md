@@ -1400,3 +1400,58 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
 
 ---
+
+## 2610.35432 | Probing the phon* representations of the Mimi codebooks | arXiv | score: 0.6
+
+**Authors:** Artem Saloev, Nicolas Ballier, Erin Pacquetet
+**Task guess:** [codec]
+**Reason for review:** Accepted at ICNLSP 2026. Phonetic probing of Mimi's first codebook (PNMI, forced alignment) with no codec change and no generation; Mimi is the Moshi codec, so the analysis is speech-specific, but it is analysis-of-existing-representation rather than codec design. Closest shapes: DashengTokenizer narrow codec accept vs the 2608.30260 analysis-only reject.
+**Abstract excerpt:** Neural audio codecs are increasingly used to encode speech for integration with large language models. This paper investigates the phonetic representations in the first codebook (CB0) of the Mimi codec.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2611.04390 | Do Multi-Turn Conversational Capabilities Carry Over from Text to Speech? A Parallel Multilingual Benchmark | arXiv | score: 0.5
+
+**Authors:** Jiaming Zhou, Pei Zhang, Shiwan Zhao, et al.
+**Task guess:** [SCA, evaluation]
+**Reason for review:** Multi-turn spoken-conversation benchmark for speech LMs (speech input vs transcript, ten languages). Spoken-agent framing fits the voice-agent rule (VoiceAgentBench), but it evaluates only text responses to speech input, the audio-understanding-benchmark reject shape under today's standing rule.
+**Abstract excerpt:** Successful multi-turn voice interaction requires models to retain information from earlier turns, follow persistent instructions, and track revisions to conversational state. These abilities are usually evaluated from transcripts, leaving open whether successes demonstrated from text carry over when the same turns are spoken, and whether this transfer is consistent across languages.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2611.04716 | Cross-Codec Robustness in Speech Watermarking | arXiv | score: 0.55
+
+**Authors:** Olli-Pekka Pauna, Xin Wang, Lauri Juvela
+**Task guess:** [codec]
+**Reason for review:** Zero-bit watermark generated with Descript Audio Codec and trained with neural-codec augmentation, tested against codec resynthesis and DSP attacks. Motivated by synthetic-speech disclosure, but the watermark is neither built into nor evaluated against a TTS/VC system, so it falls between the accepted TTS-watermarking shape and the rejected detection/forensics shape.
+**Abstract excerpt:** Generative speech models synthesize audio that is difficult to distinguish from human recordings. Synthetic speech can be watermarked as a proactive disclosure method, but watermarking models remain vulnerable to resynthesis attacks using neural audio codecs.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2611.09900 | KR A1: Design and Preliminary Evaluation of a Humanoid-Robot Interaction Prototype Integrating Personalized Voice Synthesis, Contextual Dialogue, and Emotion-Aware Response Generation | arXiv | score: 0.45
+
+**Authors:** Mahek Aanthu, Om Aanthu, Aaryan AK Aanthu
+**Task guess:** [TTS]
+**Reason for review:** Humanoid-robot mental-health prototype (Qwen2.5-3B, OpenVoice v2, emotion pipeline). Its only experiment evaluates cloned voices against references with eight objective metrics, so it does assess TTS output, but OpenVoice is used off the shelf and the paper is otherwise the black-box-TTS demo shape rejected on 2026-11-01.
+**Abstract excerpt:** This paper presents the design and preliminary evaluation of KR A1, a humanoid-robot interaction prototype that integrates personalized voice synthesis, contextual dialogue processing, and emotion-aware response generation for potential mental-healthcare applications. The system architecture combines a locally hosted large language model (Qwen2.5-3B-Instruct, served via Ollama) for natural-language understanding and response generation, OpenVoice v2 for zero-shot speaker-adaptive speech synthesis, and a two-tier emotion-processing pipeline comprising a keyword heuristic and LLM-based inference.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
+
+## 2611.12501 | Text Grouping Changes Completion-Time Comparisons in Long-Form Simultaneous Speech Translation | arXiv | score: 0.6
+
+**Authors:** Hieu Minh Truong, Dung D. Le
+**Task guess:** [TTS, evaluation]
+**Reason for review:** Simultaneous long-form speech-translation evaluation showing that how text updates are grouped before synthesis flips completion-time comparisons, with opposite effects for XTTS-v2 and Piper and a different pattern for CosyVoice 3. Makes real claims about TTS behaviour (2506.04077 shape), but the object of study is ST evaluation methodology, not synthesis.
+**Abstract excerpt:** Does grouping translation updates before speech synthesis change the measured completion gap between two translators? We compare StreamAtt with its fixed-audio-history baseline on ten English-German talks.
+
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+
+---
