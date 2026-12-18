@@ -1155,7 +1155,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Speaking-style captioning benchmark for audio-language models; understanding-only (ALM-benchmark reject rule) but style captions are the annotation backbone of instruction-guided TTS, so scope depends on whether that service role counts.
 **Abstract excerpt:** Speaking-style captioning (SSC) aims to generate natural language descriptions of how speech is delivered, capturing paralinguistic attributes such as vocal timbre, prosody, and expressivity. Many downstream applications, including conversational AI agents, controllable speech generation, and large-scale audio annotation, require dimension-specific style captions that describe targeted aspects of speech (e.g., speaker traits, emotion, or delivery style), rather than a single undifferentiated description.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): understanding-only style-captioning benchmark; link to instruction TTS is indirect
 
 ---
 
@@ -1166,7 +1166,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** VoiceAgentBench shape (agentic tool use behind a voice interface) but a text-level authorization gate whose only speech component is a real-speech check; unclear whether the precedent should extend from benchmarks to runtime guards.
 **Abstract excerpt:** Voice agents increasingly issue tool calls that disclose private information or modify external state. Correct intent recognition is not sufficient for authorization when identity, entity values, confirmation, or policy evidence is stale, missing, or contradictory.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): voice-agent framing but no speech output generated or evaluated; the speech-in, text-out FAMA shape wins over the VoiceAgentBench precedent
 
 ---
 
@@ -1177,7 +1177,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Deployed full-duplex health assistant (SCA scope) but the contribution is the multi-agent clinical reasoning and engagement study; unclear whether the duplex voice layer is studied or a black box (S2S tutoring-demo reject shape).
 **Abstract excerpt:** Access to reliable health consultation is a critical global challenge. While large language models show promise, their practical utility is typically limited by high input barriers, lack of adaptive response strategies for complex scenarios, and insufficient real-world evaluation.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): deployed voice system whose speech layer is a black-box component; the contribution lies outside speech generation (S2S tutoring-demo shape)
 
 ---
 
@@ -1188,7 +1188,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Close to the S2S tutoring-demo reject shape (curiosity-paper rule), but it does compare end-to-end S2S against cascaded ASR-LLM-TTS on latency, barge-in and cost.
 **Abstract excerpt:** Effective manager-employee communication is critical for retaining high performers and developing underperformers, yet training managers in these skills remains costly. Text-based chatbots offer a scalable approach but cannot provide realistic rehearsal: managers need to practice speaking aloud to build confidence before high-stakes conversations.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): compares end-to-end speech-to-speech with a cascaded ASR-LLM-TTS pipeline on latency, barge-in and cost, a real finding about spoken agents
 
 ---
 
@@ -1199,7 +1199,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Audio reward model and benchmark covering audio generation preference; unclear from the abstract how much of the generation side is speech/TTS versus general audio and music.
 **Abstract excerpt:** Multimodal Reward Models are critical for aligning Multimodal Large Language Models with human preferences. However, existing reward models offer limited interpretability and struggle to deliver reliable preference judgments in audio-centric scenarios.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): general audio reward model; speech generation not its focus
 
 ---
 
@@ -1210,7 +1210,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Generated 274 h dental dialogue speech dataset for AI-scribe ASR and note extraction; TTS-as-data, but unclear whether it engages with the TTS methodologically (2506.04077 shape) or only uses it as a tool for an ASR benchmark.
 **Abstract excerpt:** Dental AI scribes convert chairside dental speech into structured electronic medical records (EMRs). Public data for this task is scarce because dental visits include private speech, regional language, and noisy operatory audio.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): TTS only produces data for an ASR and note-extraction benchmark
 
 ---
 
@@ -1221,7 +1221,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Reference voice bank plus speaker-conditioned synthetic user-turn audio with synthetic-vs-human evaluation (2506.04077 shape), but the target is speech-in AudioLLM training data, so synthesis is a data tool.
 **Abstract excerpt:** Audio large language models (AudioLLMs) enable instruction following over speech and general audio, but progress is limited by the scarcity of diverse, conversational, and instruction-aligned speech-text data. This gap is particularly pronounced for persona-grounded and dialectal interactions, where collecting real multi-speaker recordings remains costly and slow.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): evaluates its speaker-conditioned synthetic speech against human speech, 2506.04077 shape
 
 ---
 
@@ -1232,7 +1232,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Text-level orality control for LLMs framed as input to voice-agent TTS (2608.27848 design-input shape), but no speech is synthesized or evaluated per the abstract.
 **Abstract excerpt:** Voice agents typically use text-first pipeline for safety, but large language model (LLM) outputs are often overly written, making even high-quality text-to-speech (TTS) sound robotic. This is especially problematic in domains such as healthcare and sales, where different audiences require graded orality control.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): text front-end for TTS: dataset and method for written-to-spoken rewriting aimed at TTS input; narrow accept, not a precedent for general LLM output-style papers; candidate for the Text Front-End concept
 
 ---
 
@@ -1243,7 +1243,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Lip-to-speech synthesis model; precedent is mixed (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected after review), so non-text-input synthesis scope needs a call.
 **Abstract excerpt:** Lip-to-speech (LTS) synthesis aims to generate intelligible speech from silent lip movements, but the ambiguous visual-to-phoneme mapping makes content-accurate synthesis challenging. Existing methods mainly follow two routes: (1) direct synthesis from lip movements and (2) synthesis dependent on an external lip-reading model.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): new lip-to-speech synthesis model evaluated on speech quality; standing rule 2026-12-17
 
 ---
 
@@ -1254,7 +1254,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** LALMs as judges of empathetic spoken responses including vocal warmth and prosodic attunement; borders the ALM-understanding reject rule but touches the speaking-style exception.
 **Abstract excerpt:** Large Audio Language Models (LALMs) are increasingly applied in affective and conversational AI, yet their ability to align with human empathetic judgments in spoken dialogue remains poorly understood. We introduce BAEmpEval, a multimodal evaluation framework for analyzing empathetic response judgment in instruction-following LALMs under subjective conversational settings.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): evaluates the speaking style of spoken responses (vocal warmth, prosodic attunement), the exception in the audio-understanding rule
 
 ---
 
@@ -1265,7 +1265,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Survey of foundation-model audio editing; speech editing likely one major section alongside music and sound.
 **Abstract excerpt:** Audio editing aims to modify a given synthetic or real-world audio signal to satisfy specific user needs. As a promising yet challenging direction in AIGC, it has attracted increasing attention.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): survey whose speech-editing coverage is core TTS territory; ingest with the survey template
 
 ---
 
@@ -1276,7 +1276,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Talker/Reasoner conversational infill for voice-agent latency, but appears to operate entirely in text with small LMs; voice-agent framing without a speech component.
 **Abstract excerpt:** Voice agents face a fundamental tension: the reasoning, retrieval, and tool use that make foundation models capable are iterative and slow, while conversational interaction demands prompt responses. Smaller, real-time models meet the latency bar but do not match foundation models on complex tasks, leaving current voice agents to trade off responsiveness and capability.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): voice-agent framing but no speech output generated or evaluated; the speech-in, text-out FAMA shape wins over the VoiceAgentBench precedent
 
 ---
 
@@ -1287,7 +1287,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Audit of speaker metadata utility in text-residual prosody predictors on VCTK/L2-ARCTIC; prosody prediction is a TTS component, but it is an attribution analysis with no synthesis (curiosity rule vs 2512.16832).
 **Abstract excerpt:** Text only partially determines prosodic realization, leaving residual variation that may align with speaker-level metadata such as regional accent or first-language (L1) background. However, because these labels are assigned to speakers, their predictive gains may overlap with broader speaker-associated structure rather than uniquely reflect category-level prosodic effects.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): analysis with no speech generated or evaluated as the contribution; curiosity rule (2608.30260 precedent)
 
 ---
 
@@ -1298,7 +1298,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Interpretability of interleaved speech-text generative SLMs (latent transcription); generative models studied, but comprehension-internals analysis borders the curiosity rule.
 **Abstract excerpt:** Speech language models (SLMs) increasingly combine speech and text, often by interleaving their tokens within a single sequence. Yet how these two modalities interact in the model’s latent space remains unclear.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): analysis with no speech generated or evaluated as the contribution; curiosity rule (2608.30260 precedent)
 
 ---
 
@@ -1309,7 +1309,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Tri-domain audio tokenizer reporting DiT generation gains on speech; DashengTokenizer narrow-accept only if a genuine speech-reconstruction or TTS benchmark is reported, unclear from abstract.
 **Abstract excerpt:** Audio tokenizers are fundamental to unifying audio understanding and generation. Understanding requires high-level semantics, while generation demands semantic and acoustic details.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________) — user 2026-12-17: decide at pre-flight by the DashengTokenizer test (accept on `codec` if the PDF reports a speech-reconstruction benchmark against known codecs, otherwise reject)
 
 ---
 
@@ -1320,7 +1320,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Multimodal next-speaker prediction for multi-party dialogue systems; turn-taking-adjacent (TurnBench precedent) but a workshop dataset with rule-based baselines only.
 **Abstract excerpt:** State-of-the-art dialogue systems focus on two-person dialogue and explicit indication of who is speaking. However, for using LLM-based AI systems in multi-speaker environments, it is necessary to determine who is speaking next.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): next-speaker prediction with rule-based baselines only; too thin for the TurnBench precedent
 
 ---
 
@@ -1331,7 +1331,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Primarily a Yoruba orthography/typography proposal; the only TTS link is an implementation in the TTSYoruba synthesizer whose architecture and listener evaluation are reported in a separate paper. Accept only if a tonal-language TTS text-frontend proposal with no synthesis evaluation clears the VietNormalizer (2603.04145) framing-plus-infrastructure bar; the sibling Tagalog diacritic dataset 2610.17597 in this batch was rejected as weaker.
 **Abstract excerpt:** Yorùbá is a tonal language in which contour tones pose persistent orthographic challenges. These are especially notable for personal names and lexical items whose conventional spellings avoid vowel lengthening that would otherwise provide a host syllable for the second tone.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): analysis with no speech generated or evaluated as the contribution; curiosity rule (2608.30260 precedent)
 
 ---
 
@@ -1342,7 +1342,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Text-conditioned video-to-speech (flow matching). Lip-to-speech precedent is split (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected); the added text conditioning pulls it toward visual TTS, but the abstract does not establish a clear TTS-quality contribution.
 **Abstract excerpt:** Video-to-speech synthesis aims to generate natural-sounding speech from silent talking-face videos while ensuring phonetic accuracy. A fundamental challenge in this task is the inherent one-to-many mapping problem, where visual dynamics often lack sufficient information to uniquely determine the corresponding utterance.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): new text-conditioned video-to-speech synthesis model evaluated on speech quality; standing rule 2026-12-17
 
 ---
 
@@ -1353,7 +1353,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Probes GLM-4-Voice's representations of its own synthesized audio across 80 requested paralinguistic controls and tests static/temporal interventions. Could be speech-LM interpretability with no generation (SPIRIT-shape reject) or groundwork for latent control of speech output; depends on whether the interventions change generated speech.
 **Abstract excerpt:** Speech delivery varies with both the requested paralinguistic attribute and the linguistic content. We introduce ParaGeo, a matched-content decomposition of paralinguistic variation in a frozen speech language model.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): analysis with no speech generated or evaluated as the contribution; curiosity rule (2608.30260 precedent)
 
 ---
 
@@ -1364,7 +1364,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Empathetic spoken-dialogue SpeechLLM (EchoDialogue-400K, acoustic-anchored attention, stage-aware RL, EchoEval). The abstract never says whether responses are spoken; if text-only it is the speech-in, text-out FAMA shape (the related EMODE 2610.06956 was rejected on that basis).
 **Abstract excerpt:** Empathetic spoken dialogue is a sophisticated cognitive process that requires not only recognizing emotions but also inferring a user's latent mental states to provide appropriate support. However, current SpeechLLMs often treat empathy as a direct input-to-response mapping, leading to "superficially warm" but emotionally hollow interactions.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________) — user 2026-12-17: decide at pre-flight: accept on `SCA` if the PDF shows spoken responses that are generated and evaluated, otherwise reject
 
 ---
 
@@ -1375,7 +1375,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** No system; tests whether text predicts acoustic prosodic-style clusters, framed entirely as checking an assumption underlying expressive TTS. Sits between the rejected prosody-analysis shape (2608.30260) and the accepted analysis-as-design-input-for-generation shape (2608.27848); leans accept.
 **Abstract excerpt:** Much of expressive text-to-speech research rests on an untested assumption that written text carries enough information to select an appropriate prosodic style for its delivery. Text-predicted style models improve listener preference, and expressive-appropriateness evaluation presupposes that context constrains style, yet neither measures the assumption itself.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): analysis framed entirely as testing an assumption behind expressive TTS, the 2608.27848 design-input precedent
 
 ---
 
@@ -1386,7 +1386,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Uses a standard TTS model on LLM-generated dialect text to augment a speech LM, a genuine TTS-augmentation use (2506.04077 shape), but the trained model is evaluated only on dialect-to-English speech translation with text output (FAMA shape).
 **Abstract excerpt:** Speech Language Model (SLM) performance often degrades on dialects due to data scarcity. Conventional text-to-speech (TTS) augmentation struggles to cover diverse dialects as it requires a certain amount of real dialect speech.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): TTS only produces augmentation data; results are speech translation to text
 
 ---
 
@@ -1397,7 +1397,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Lossless recoding of residual-scalar-quantizer indices in a frozen neural audio codec to cut storage; reconstruction quality unchanged and nothing about generation. Unclear whether the codec and data are speech-specific (DashengTokenizer narrow accept vs SemanticVocoder/TQCodec reject).
 **Abstract excerpt:** Residual scalar quantization can produce highly dependent indices when successive stages reuse identical, unscaled grids. This case study examines that behavior in a frozen neural audio codec and develops an exact recoding procedure that reduces storage while preserving its decoder inputs.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): storage engineering on a frozen codec, reconstruction unchanged, no speech-specific evaluation
 
 ---
 
@@ -1408,7 +1408,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Accepted at ICNLSP 2026. Phonetic probing of Mimi's first codebook (PNMI, forced alignment) with no codec change and no generation; Mimi is the Moshi codec, so the analysis is speech-specific, but it is analysis-of-existing-representation rather than codec design. Closest shapes: DashengTokenizer narrow codec accept vs the 2608.30260 analysis-only reject.
 **Abstract excerpt:** Neural audio codecs are increasingly used to encode speech for integration with large language models. This paper investigates the phonetic representations in the first codebook (CB0) of the Mimi codec.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): analysis with no speech generated or evaluated as the contribution; curiosity rule (2608.30260 precedent)
 
 ---
 
@@ -1419,7 +1419,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Multi-turn spoken-conversation benchmark for speech LMs (speech input vs transcript, ten languages). Spoken-agent framing fits the voice-agent rule (VoiceAgentBench), but it evaluates only text responses to speech input, the audio-understanding-benchmark reject shape under today's standing rule.
 **Abstract excerpt:** Successful multi-turn voice interaction requires models to retain information from earlier turns, follow persistent instructions, and track revisions to conversational state. These abilities are usually evaluated from transcripts, leaving open whether successes demonstrated from text carry over when the same turns are spoken, and whether this transfer is consistent across languages.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): voice-agent framing but no speech output generated or evaluated; the speech-in, text-out FAMA shape wins over the VoiceAgentBench precedent
 
 ---
 
@@ -1430,7 +1430,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Zero-bit watermark generated with Descript Audio Codec and trained with neural-codec augmentation, tested against codec resynthesis and DSP attacks. Motivated by synthetic-speech disclosure, but the watermark is neither built into nor evaluated against a TTS/VC system, so it falls between the accepted TTS-watermarking shape and the rejected detection/forensics shape.
 **Abstract excerpt:** Generative speech models synthesize audio that is difficult to distinguish from human recordings. Synthetic speech can be watermarked as a proactive disclosure method, but watermarking models remain vulnerable to resynthesis attacks using neural audio codecs.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): speech watermark not built into or evaluated against a TTS/VC system
 
 ---
 
@@ -1441,7 +1441,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Humanoid-robot mental-health prototype (Qwen2.5-3B, OpenVoice v2, emotion pipeline). Its only experiment evaluates cloned voices against references with eight objective metrics, so it does assess TTS output, but OpenVoice is used off the shelf and the paper is otherwise the black-box-TTS demo shape rejected on 2026-11-01.
 **Abstract excerpt:** This paper presents the design and preliminary evaluation of KR A1, a humanoid-robot interaction prototype that integrates personalized voice synthesis, contextual dialogue processing, and emotion-aware response generation for potential mental-healthcare applications. The system architecture combines a locally hosted large language model (Qwen2.5-3B-Instruct, served via Ollama) for natural-language understanding and response generation, OpenVoice v2 for zero-shot speaker-adaptive speech synthesis, and a two-tier emotion-processing pipeline comprising a keyword heuristic and LLM-based inference.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): deployed voice system whose speech layer is a black-box component; the contribution lies outside speech generation (S2S tutoring-demo shape)
 
 ---
 
@@ -1452,7 +1452,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Simultaneous long-form speech-translation evaluation showing that how text updates are grouped before synthesis flips completion-time comparisons, with opposite effects for XTTS-v2 and Piper and a different pattern for CosyVoice 3. Makes real claims about TTS behaviour (2506.04077 shape), but the object of study is ST evaluation methodology, not synthesis.
 **Abstract excerpt:** Does grouping translation updates before speech synthesis change the measured completion gap between two translators? We compare StreamAtt with its fixed-audio-history baseline on ten English-German talks.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): makes claims about TTS timing behaviour across XTTS-v2, Piper and CosyVoice 3, 2506.04077 shape
 
 ---
 
@@ -1463,7 +1463,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** General-audience 80-page overview of speech generation and speech deepfake detection. Synthesis is a substantial half of the scope, but detection (rejected as a standalone topic under AffectDF 2608.05507) is the other half, so it depends on whether a half-detection survey belongs in the corpus; if accepted, it takes the survey handling.
 **Abstract excerpt:** Synthetic speech has reached a level of naturalness that can deceive listeners into believing they are hearing natural speech. This opens up the possibility of using synthetic speech deepfakes to mislead both human listeners and automated systems.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________) — user 2026-12-17: decide at pre-flight: accept (survey template) if its synthesis half reviews TTS/VC methods technically (architectures, systems, evaluation), reject if it stays a general-audience overview
 
 ---
 
@@ -1474,7 +1474,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Scores L2 pronunciation from a frozen flow-matching TTS model's counterfactual velocity errors, with no audio generated. Makes real claims about what TTS models encode (close to the 2506.04077 TTS-engagement shape), but the task is pronunciation assessment, not generation.
 **Abstract excerpt:** Flow-matching text-to-speech (TTS) models learn how native speakers realize a text, yet this knowledge is used only for synthesis. We show that a frozen TTS model can score non-native (L2) pronunciation without generating audio.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): analysis with no speech generated or evaluated as the contribution; curiosity rule (2608.30260 precedent)
 
 ---
 
@@ -1485,7 +1485,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Smartphone ultrasound watermark binding live-call speech to articulatory motion, evaluated against replay, synthesized-speech and mimicry attacks. Motivated by TTS/VC voice scams, but the watermark sits on genuine speech and works as liveness detection; it is neither built into TTS/VC (EchoSeal shape) nor imperceptible protection evaluated against cloning models (Mimic Blocker/NaVo shape).
 **Abstract excerpt:** Recent advances in text-to-speech (TTS), voice conversion (VC), and AI-driven speech synthesis enable adversaries to convincingly impersonate trusted individuals during phone calls. Existing defenses often rely on offline analysis, degrade under telephony distortions, or remain vulnerable to adaptive attacks.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): liveness defence for live calls, nearer the detection side than anti-cloning protection
 
 ---
 
@@ -1496,7 +1496,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Evaluation framework with MRI-free controls for cine/tagged MRI-to-speech synthesis (synthesis network held fixed). Articulatory-signal-input synthesis has no standing rule; the closest precedent is brain-signal input, decided by hand (Brain2Speech-Net accepted, SENSE rejected). arXiv comment: accepted at SPIE Medical Imaging 2027.
 **Abstract excerpt:** Relating tongue motion measured with dynamic MRI to the speech it produces could inform rehabilitation after glossectomy. Prior studies have translated cine or tagged MRI into log-mel spectrograms and used the two-dimensional Pearson correlation between predicted and recorded spectrograms (Corr2D) to quantify the acoustic information captured by each imaging modality.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): medical-imaging evaluation protocol for MRI-to-speech; input modality outside scope, no new synthesis model
 
 ---
 
@@ -1507,7 +1507,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Paralinguistic listening-note on-policy distillation for speech LMs, judged on text replies (EchoMind, MMSU). Spoken-dialogue framing points toward the voice-agent precedent, but no speech output is generated or evaluated (FAMA shape); per the standing instruction this conflict goes to review.
 **Abstract excerpt:** A transcript preserves a speaker's words but omits the hesitation, stress or shift in tone that makes a different reply appropriate. In on-policy distillation from text-only language models to speech language models (SLMs), a transcript-only teacher's KL objective penalises conditional mutual information between the student's reply and the audio given the transcript.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): voice-agent framing but no speech output generated or evaluated; the speech-in, text-out FAMA shape wins over the VoiceAgentBench precedent
 
 ---
 
@@ -1518,7 +1518,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Interpolates a TTS embedding space to build /p/-/b/ phonetic continua for speech-perception research, measuring the acoustic cues and running a Ganong replication with listeners. It evaluates TTS output itself (accepted listener-study shape), but the purpose is stimulus generation for psycholinguistics (rejected curiosity shape).
 **Abstract excerpt:** Text-to-speech (TTS) technology has increasingly been used and investigated in speech research. Here we pursue and evaluate a novel application of TTS: the generation of phonetic continua for speech perception research by interpolation through a TTS embedding space.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): analysis with no speech generated or evaluated as the contribution; curiosity rule (2608.30260 precedent)
 
 ---
 
@@ -1529,7 +1529,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Open speech technology stack report (data pipeline, 1.97M hours, ASR models, TELEVAL spoken-interaction benchmark, REAL-Judge speech preference evaluator, ASR and TTS services). Mostly ASR; how much synthesis and speech-output evaluation it contains is unclear from the abstract.
 **Abstract excerpt:** We present Xing-Audio, an open speech technology stack for real-world speech understanding and generation, bringing together scalable data infrastructure, large-scale speech resources, specialized models, evaluation frameworks, and ASR and TTS services. At its foundation is an open-source distributed pipeline that has produced 1.965 million hours of structured speech resources across Mandarin, English, and 10 Chinese dialect groups.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): technical report dominated by ASR resources; synthesis is a minor part
 
 ---
 
@@ -1540,7 +1540,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Vietnamese cultural-heritage multimodal model (OCR, Chu Nom philology, speech in) paired with a third-party TTS through a tone-aligned prosody projector. Speech output evaluation is minimal (SNR and round-trip CER on 12 WAVs); generation is peripheral to the contribution.
 **Abstract excerpt:** Preserving Vietnam's millennium-old Chu Nom (Han-Nom) documentary heritage requires simultaneous mastery of rare CJK Extension A-F ideographs, degraded vertical woodblock scans, bidirectional Chu Nom <-> Quoc ngu philology, and tonal Vietnamese speech. We introduce QVan-30B (vantbhp/QVan-30B, ~29B parameters), a single-repository multimodal open-weight model uniting a Stage-1 LoRA-merged PhoWhisper-large speech encoder, a SwiGLUAudioProjector (1280->5120), an expanded 260,096-token Qwen3.8-27B backbone (+6,144 Chu Nom ideographs; 48 Linear Gated-DeltaNet + 16 Full-Attention layers), and a 6-tone F0-aligned ProsodyHiddenProjector paired with 48 kHz VieNeu-TTS-v3-Turbo.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): deployed voice system whose speech layer is a black-box component; the contribution lies outside speech generation (S2S tutoring-demo shape)
 
 ---
 
@@ -1551,7 +1551,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Speech-in, text-out reasoning model behind Fish Audio's full-duplex voice agent (tool calls, RL on simulated phone calls). The voice-agent precedent (VoiceAgentBench) and the FAMA shape conflict; note the full agent is ranked on the Artificial Analysis speech-to-speech leaderboard, though the paper's own model produces text.
 **Abstract excerpt:** We present Fish Audio Realtime1-Mini, the speech-in, text-out reasoning model behind Fish Audio's full-duplex real-time voice agent. It pairs a causal streaming audio encoder with Realtime1-Mini-Thinker, a 35B-A3B hybrid linear-attention mixture-of-experts language model that reasons in an explicit thinking block before it replies or calls a tool.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user accept (2026-12-17): speech-in, text-out model, but it is the reasoning core of a full-duplex voice agent ranked on a speech-to-speech leaderboard
 
 ---
 
@@ -1562,6 +1562,6 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Voice-agent precedent (VoiceAgentBench) versus the FAMA speech-in, text-out shape: a deployed voice assistant with tool use whose own output is text and tool calls, with no speech output evaluated. Accepted at 0.72 in its filter batch, moved to review for consistency with 2612.01296 and 2612.21664.
 **Abstract excerpt:** A capable voice assistant must do more than recognize words; it must understand requests, reason over context, sustain conversations, and act through tools. We present Apriel Voice 27B Preview, an open speech-language model that unifies these capabilities within a shared reasoning backbone while retaining text and image input modalities.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) — user reject (2026-12-17): voice-agent framing but no speech output generated or evaluated; the speech-in, text-out FAMA shape wins over the VoiceAgentBench precedent
 
 ---

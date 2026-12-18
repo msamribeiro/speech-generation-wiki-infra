@@ -67,12 +67,10 @@
   "pdf_source": "arxiv",
   "abstract": "A capable voice assistant must do more than recognize words; it must understand requests, reason over context, sustain conversations, and act through tools. We present Apriel Voice 27B Preview, an open speech-language model that unifies these capabilities within a shared reasoning backbone while retaining text and image input modalities. Built on the post-trained Gemma 4 26B-A4B checkpoint, Apriel Voice directly processes speech and generates both responses and tool calls without requiring a separate dialogue model. We introduce a two-stage training procedure to adapt the model to speech. The first stage establishes the speech interface, while the second jointly adapts the projector and backbone through supervised fine-tuning, text replay, and source-dependent cross-entropy and forward Kullback--Leibler divergence supervision. Automatically constructed speech-conditioned dialogues provide conversational training data, while local teacher serving, overlapping teacher and student computation, and fused full-vocabulary losses enable efficient online distillation. In thinking mode, Apriel Voice achieves a score of 98.90 on Big Bench Audio, 81.13 on Speech-BFCL, and a task success rate of 65.51% on $τ$-Voice, with a mean latency of 1.91 seconds. It also achieves 51.27% English EVA accuracy and 74.13% experience pass@1. Finally, we deploy Apriel Voice 27B Preview on a custom serving platform to support interactive voice interactions.",
   "arxiv_comment": null,
-  "task": [
-    "SCA"
-  ],
+  "task": [],
   "relevance_score": 0.62,
-  "relevance_note": "Open 27B voice-assistant speech LM with reasoning and tool use, deployed for interactive voice interaction; speech-in/text-and-tool-out, accepted under the voice-agent rule (VoiceAgentBench/AURA shape) though no speech output is evaluated. Moved to review 2026-12-17 for consistency: a voice agent whose output is text and tool calls (no speech output evaluated) is where the voice-agent precedent and the FAMA shape conflict; 2612.01296 and 2612.21664 went to review on the same ground.",
-  "status": "review",
+  "relevance_note": "Open 27B voice-assistant speech LM with reasoning and tool use, deployed for interactive voice interaction; speech-in/text-and-tool-out, accepted under the voice-agent rule (VoiceAgentBench/AURA shape) though no speech output is evaluated. Moved to review 2026-12-17 for consistency: a voice agent whose output is text and tool calls (no speech output evaluated) is where the voice-agent precedent and the FAMA shape conflict; 2612.01296 and 2612.21664 went to review on the same ground. User decision 2026-12-17: reject (voice-agent framing but no speech output generated or evaluated; the speech-in, text-out FAMA shape wins over the VoiceAgentBench precedent).",
+  "status": "rejected",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

@@ -32,8 +32,8 @@
     "TTS"
   ],
   "relevance_score": 0.62,
-  "relevance_note": "Text-conditioned video-to-speech with conditional flow matching; lip/video-to-speech precedent is split (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected), and the text conditioning moves it toward visual TTS but not clearly a TTS-quality contribution.",
-  "status": "review",
+  "relevance_note": "Text-conditioned video-to-speech with conditional flow matching; lip/video-to-speech precedent is split (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected), and the text conditioning moves it toward visual TTS but not clearly a TTS-quality contribution. User decision 2026-12-17: accept (new text-conditioned video-to-speech synthesis model evaluated on speech quality; standing rule 2026-12-17).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

@@ -33,12 +33,10 @@
   "pdf_source": "arxiv",
   "abstract": "A transcript preserves a speaker's words but omits the hesitation, stress or shift in tone that makes a different reply appropriate. In on-policy distillation from text-only language models to speech language models (SLMs), a transcript-only teacher's KL objective penalises conditional mutual information between the student's reply and the audio given the transcript. We introduce Shared-Note On-Policy Distillation (\\snopd{}), a two-stage method. Stage~A trains the SLM to write compact paralinguistic listening notes, and Stage~B freezes the acoustic projector while aligning student and teacher predictions via reverse KL given the student's own note. Supplying identical gold notes on EchoMind-Human Level-2 separates using a cue from recognising it: 120 updates with a transcript-only teacher lower a 7B student's accuracy from 75.3\\% after Stage~A to 67.8\\%, whereas sharing its note raises accuracy to 78.1\\%. With self-generated notes, Stage~B lifts the 7B student from 65.9\\% to 69.7\\%, while a 30B student already reaches 73.9\\% after Stage~A and 74.1\\% after Stage~B; both surpass a privileged-caption baseline whose teacher reads annotated cues during training. Zero-shot gains across six MMSU paralinguistic and prosodic tasks, reaching 62.4\\% on 7B and 69.4\\% on 30B, likewise arise mainly in Stage~A. On EchoMind-Human dialogue, two text judges rate 7B \\snopd{} above transcript-only distillation, while differing on whether Stage~B improves further over Stage~A.",
   "arxiv_comment": null,
-  "task": [
-    "SCA"
-  ],
+  "task": [],
   "relevance_score": 0.48,
-  "relevance_note": "Paralinguistic listening-note distillation for speech LMs evaluated on text replies; voice-agent precedent conflicts with the FAMA shape since no speech output is evaluated.",
-  "status": "review",
+  "relevance_note": "Paralinguistic listening-note distillation for speech LMs evaluated on text replies; voice-agent precedent conflicts with the FAMA shape since no speech output is evaluated. User decision 2026-12-17: reject (voice-agent framing but no speech output generated or evaluated; the speech-in, text-out FAMA shape wins over the VoiceAgentBench precedent).",
+  "status": "rejected",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

@@ -34,8 +34,8 @@
     "evaluation"
   ],
   "relevance_score": 0.5,
-  "relevance_note": "LALMs as judges of empathetic spoken responses including vocal warmth and prosodic attunement; borders the ALM-understanding reject rule but touches the speaking-style exception.",
-  "status": "review",
+  "relevance_note": "LALMs as judges of empathetic spoken responses including vocal warmth and prosodic attunement; borders the ALM-understanding reject rule but touches the speaking-style exception. User decision 2026-12-17: accept (evaluates the speaking style of spoken responses (vocal warmth, prosodic attunement), the exception in the audio-understanding rule).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

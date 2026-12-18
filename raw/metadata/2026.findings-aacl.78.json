@@ -53,8 +53,8 @@
     "TTS"
   ],
   "relevance_score": 0.6,
-  "relevance_note": "Survey of foundation-model audio editing; speech editing likely one major section alongside music and sound.",
-  "status": "review",
+  "relevance_note": "Survey of foundation-model audio editing; speech editing likely one major section alongside music and sound. User decision 2026-12-17: accept (survey whose speech-editing coverage is core TTS territory; ingest with the survey template).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

@@ -139,6 +139,12 @@ own. See [[feedback_corpus_scope_asr_false_accept]] for the full precedent chain
   Accepted: listener studies that evaluate TTS output itself with real raters (racial identity in
   TTS voices; robot TTS prosody with a fine-tuned Matcha-TTS and 160 raters), and watermarking
   built into TTS sampling. See [[feedback_corpus_scope_curiosity_papers]].
+- **Lip- and video-to-speech (standing rule, user 2026-12-17):** accept when the paper proposes a
+  new speech-synthesis model from lips or video (text conditioning allowed) and evaluates the
+  synthesized speech on quality or intelligibility; tag `TTS`. This settles the split precedent
+  (SLD-L2S and LightL2S ingested, LTA-L2S and LipSody rejected after review); accepted under it:
+  FlexLTS `2026.emnlp-main.737`, `2610.01012`. Other non-text inputs (MRI, EMG, brain signals) stay
+  case by case; MRI-to-speech evaluation `2611.33786` rejected.
 - **Review-queue decisions, 2026-11-07** (arXiv top-up; full reasons in `raw/review_queue.md`):
   - *Prosody analysis with no system:* the curiosity rule wins over the one-off `2512.16832`
     accept (`2608.30260` syntax-prosody rejected); an analysis framed entirely as design input

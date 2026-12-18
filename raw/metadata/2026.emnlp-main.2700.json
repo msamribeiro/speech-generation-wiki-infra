@@ -32,8 +32,8 @@
     "TTS"
   ],
   "relevance_score": 0.55,
-  "relevance_note": "Reference voice bank plus speaker-conditioned synthetic user-turn audio with synthetic-vs-human evaluation (2506.04077 shape), but the target is speech-in AudioLLM training data, so synthesis is a data tool.",
-  "status": "review",
+  "relevance_note": "Reference voice bank plus speaker-conditioned synthetic user-turn audio with synthetic-vs-human evaluation (2506.04077 shape), but the target is speech-in AudioLLM training data, so synthesis is a data tool. User decision 2026-12-17: accept (evaluates its speaker-conditioned synthetic speech against human speech, 2506.04077 shape).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

@@ -31,12 +31,10 @@
   "pdf_path": null,
   "pdf_source": "anthology",
   "abstract": "Dental AI scribes convert chairside dental speech into structured electronic medical records (EMRs). Public data for this task is scarce because dental visits include private speech, regional language, and noisy operatory audio. We introduce DentalVoice, a Chinese dental dialogue and speech dataset for AI scribe research. It contains 13,861 multi-turn dialogues, 162,612 turns, and approximately 274 hours of generated speech. Each case is grounded in a real dental EMR, guided by a dental knowledge graph, conditioned on patient profiles, and augmented with chairside acoustic conditions. We validate the generated dialogues using LLM judges and clinical experts, finding that clinical knowledge retrieval improves safety and professionalism, while persona constraints enhance interaction realism. Next, we benchmark dental automatic speech recognition (ASR) and Subjective-Objective-Assessment-Plan (SOAP) note extraction. Results reveal persistent errors in dialectal ASR, dental terminology recognition, treatment normalization, and distinguishing planned from completed procedures.",
-  "task": [
-    "TTS"
-  ],
+  "task": [],
   "relevance_score": 0.45,
-  "relevance_note": "Generated 274 h dental dialogue speech dataset for AI-scribe ASR and note extraction; TTS-as-data, but unclear whether it engages with the TTS methodologically (2506.04077 shape) or only uses it as a tool for an ASR benchmark.",
-  "status": "review",
+  "relevance_note": "Generated 274 h dental dialogue speech dataset for AI-scribe ASR and note extraction; TTS-as-data, but unclear whether it engages with the TTS methodologically (2506.04077 shape) or only uses it as a tool for an ASR benchmark. User decision 2026-12-17: reject (TTS only produces data for an ASR and note-extraction benchmark).",
+  "status": "rejected",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

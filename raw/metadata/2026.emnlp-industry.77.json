@@ -33,8 +33,8 @@
     "SCA"
   ],
   "relevance_score": 0.45,
-  "relevance_note": "Close to the S2S tutoring-demo reject shape (curiosity-paper rule), but it does compare end-to-end S2S against cascaded ASR-LLM-TTS on latency, barge-in and cost.",
-  "status": "review",
+  "relevance_note": "Close to the S2S tutoring-demo reject shape (curiosity-paper rule), but it does compare end-to-end S2S against cascaded ASR-LLM-TTS on latency, barge-in and cost. User decision 2026-12-17: accept (compares end-to-end speech-to-speech with a cascaded ASR-LLM-TTS pipeline on latency, barge-in and cost, a real finding about spoken agents).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

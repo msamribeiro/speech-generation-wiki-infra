@@ -253,3 +253,8 @@ paper pages mention G2P or grapheme-to-phoneme, mostly in passing; the number ge
       disambiguation, pronunciation lexicons), starting with `interspeech-2026-0887`
 - [ ] If there are enough, add a slug (e.g. `text-frontend`) to docs/schemas/vocabulary.md with a scope note, seed a
       concept stub, and tag those pages via review
+- [ ] Decide whether the concept also covers text-side preparation of TTS input beyond G2P and normalization (spoken-style
+      rewriting, prosodic markup). Candidates accepted 2026-12-17 (Q4 2026, not yet ingested): `2026.emnlp-main.381`
+      written-to-spoken rewriting with graded orality control (narrow accept: dataset and method aimed at TTS input, not a
+      precedent for general LLM output-style papers); also front-end work in the same queue such as `2611.30927`
+      (pronunciation control) and `2611.37197` (Japanese spoken-written reading gap)

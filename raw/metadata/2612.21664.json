@@ -58,8 +58,8 @@
     "SCA"
   ],
   "relevance_score": 0.62,
-  "relevance_note": "Speech-in, text-out reasoning model behind a full-duplex voice agent; voice-agent precedent conflicts with the FAMA shape, though the full agent is ranked on a speech-to-speech leaderboard.",
-  "status": "review",
+  "relevance_note": "Speech-in, text-out reasoning model behind a full-duplex voice agent; voice-agent precedent conflicts with the FAMA shape, though the full agent is ranked on a speech-to-speech leaderboard. User decision 2026-12-17: accept (speech-in, text-out model, but it is the reasoning core of a full-duplex voice agent ranked on a speech-to-speech leaderboard).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

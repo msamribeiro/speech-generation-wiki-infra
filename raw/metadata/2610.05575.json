@@ -32,8 +32,8 @@
     "TTS"
   ],
   "relevance_score": 0.65,
-  "relevance_note": "Tests whether text alone predicts acoustic prosodic-style clusters, framed entirely as checking an assumption of expressive TTS; no system built, sitting between the rejected prosody-analysis shape (2608.30260) and the accepted analysis-as-design-input-for-generation shape (2608.27848).",
-  "status": "review",
+  "relevance_note": "Tests whether text alone predicts acoustic prosodic-style clusters, framed entirely as checking an assumption of expressive TTS; no system built, sitting between the rejected prosody-analysis shape (2608.30260) and the accepted analysis-as-design-input-for-generation shape (2608.27848). User decision 2026-12-17: accept (analysis framed entirely as testing an assumption behind expressive TTS, the 2608.27848 design-input precedent).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

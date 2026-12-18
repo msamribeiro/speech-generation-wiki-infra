@@ -32,8 +32,8 @@
     "evaluation"
   ],
   "relevance_score": 0.6,
-  "relevance_note": "Measures how grouping text updates before synthesis (XTTS-v2, Piper, CosyVoice 3) changes completion-time comparisons in long-form simultaneous speech translation; makes genuine claims about TTS timing behaviour (2506.04077 shape) but the subject is ST evaluation.",
-  "status": "review",
+  "relevance_note": "Measures how grouping text updates before synthesis (XTTS-v2, Piper, CosyVoice 3) changes completion-time comparisons in long-form simultaneous speech translation; makes genuine claims about TTS timing behaviour (2506.04077 shape) but the subject is ST evaluation. User decision 2026-12-17: accept (makes claims about TTS timing behaviour across XTTS-v2, Piper and CosyVoice 3, 2506.04077 shape).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

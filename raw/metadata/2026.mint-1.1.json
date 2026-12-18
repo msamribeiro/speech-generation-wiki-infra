@@ -25,12 +25,10 @@
   "pdf_path": null,
   "pdf_source": "anthology",
   "abstract": "State-of-the-art dialogue systems focus on two-person dialogue and explicit indication of who is speaking. However, for using LLM-based AI systems in multi-speaker environments, it is necessary to determine who is speaking next. In this work, we investigate how the task can be formulated and how multi-modal LLMs are able to perform it. First, we frame the task as multi-modal Next Speaker Prediction (mNSP) and create a multi-modal, multi-speaker NSP dataset from multiple existing dialogue datasets with different task setups. Second, we build dedicated systems for the mNSP task using multi-modal LLMs, and finally perform automatic evaluation, comparing them to rule-based baselines.",
-  "task": [
-    "SCA"
-  ],
+  "task": [],
   "relevance_score": 0.55,
-  "relevance_note": "Multimodal next-speaker prediction for multi-party dialogue systems; turn-taking-adjacent (TurnBench precedent) but a workshop dataset with rule-based baselines only.",
-  "status": "review",
+  "relevance_note": "Multimodal next-speaker prediction for multi-party dialogue systems; turn-taking-adjacent (TurnBench precedent) but a workshop dataset with rule-based baselines only. User decision 2026-12-17: reject (next-speaker prediction with rule-based baselines only; too thin for the TurnBench precedent).",
+  "status": "rejected",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

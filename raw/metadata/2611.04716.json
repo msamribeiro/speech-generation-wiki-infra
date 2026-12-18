@@ -28,12 +28,10 @@
   "pdf_source": "arxiv",
   "abstract": "Generative speech models synthesize audio that is difficult to distinguish from human recordings. Synthetic speech can be watermarked as a proactive disclosure method, but watermarking models remain vulnerable to resynthesis attacks using neural audio codecs. This article investigates speech watermarking robustness across neural codec and digital signal processing attacks, when specific neural codecs are used for channel augmentation during training. We also present a novel zero-bit watermarking system that uses Descript Audio Codec as the generator. Our results demonstrate that the choice of augmentation codec significantly influences robustness generalization. Experiments show that augmentation with low-bitrate, high-quality neural codecs-Mimi and SNAC-results in promising robustness against unseen neural codecs and traditional attacks with limited quality impact.",
   "arxiv_comment": "Submitted to ICASSP 2027",
-  "task": [
-    "codec"
-  ],
+  "task": [],
   "relevance_score": 0.55,
-  "relevance_note": "Zero-bit speech watermarking with a DAC generator and robustness to neural-codec resynthesis attacks; watermarking of synthetic speech but not built into or evaluated against a TTS/VC system.",
-  "status": "review",
+  "relevance_note": "Zero-bit speech watermarking with a DAC generator and robustness to neural-codec resynthesis attacks; watermarking of synthetic speech but not built into or evaluated against a TTS/VC system. User decision 2026-12-17: reject (speech watermark not built into or evaluated against a TTS/VC system).",
+  "status": "rejected",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

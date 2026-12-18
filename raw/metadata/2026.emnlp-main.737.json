@@ -31,8 +31,8 @@
     "TTS"
   ],
   "relevance_score": 0.65,
-  "relevance_note": "Lip-to-speech synthesis model; precedent is mixed (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected after review), so non-text-input synthesis scope needs a call.",
-  "status": "review",
+  "relevance_note": "Lip-to-speech synthesis model; precedent is mixed (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected after review), so non-text-input synthesis scope needs a call. User decision 2026-12-17: accept (new lip-to-speech synthesis model evaluated on speech quality; standing rule 2026-12-17).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
