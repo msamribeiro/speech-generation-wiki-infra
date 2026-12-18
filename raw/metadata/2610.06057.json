@@ -1,7 +1,8 @@
 {
   "id": "2610.06057",
   "source_ids": {
-    "arxiv": "2610.06057"
+    "arxiv": "2610.06057",
+    "doi": "10.1007/978-3-032-37867-5_31"
   },
   "title": "A Comprehensive Objective Evaluation of Modern Text-to-Speech for Turkish Using Speech Quality Assessment Models",
   "authors": [
@@ -11,16 +12,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "SPECOM",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 10,
-  "published_date": "2026-10-05",
+  "month": 9,
+  "published_date": "2026-09-19",
   "preprint_date": "2026-10-05",
   "arxiv_version": 1,
   "version_date": "2026-10-05",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2026-09-19",
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2610.06057",
   "pdf_url": "https://arxiv.org/pdf/2610.06057.pdf",
@@ -38,5 +39,6 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "url_peer_reviewed": "https://doi.org/10.1007/978-3-032-37867-5_31"
 }

@@ -239,11 +239,14 @@ the paper's own pre-flight (`use_peer_reviewed.py` where the PDF is free; otherw
 | `2610.36911` | IberSPEECH 2026 | `10.21437/iberspeech.2026-55` | 2026-11-18 | ISCA archive PDF (free) |
 | `2610.01012` | BMVC 2026 | `10.5244/c.40.65` | conference start date (verify; Crossref has year only, deposit 2026-11-25) | BMVA PDF (free) |
 
-**Verified, leaves Q4 (needs a user decision, see Resume Here):** `2610.06057` SPECOM 2026 (LNCS,
-`10.1007/978-3-032-37867-5_31`, volume online 2026-09-19 -> Q3 2026, whose integration manifest is
-frozen); `2611.32795` Speech Prosody 2026 (`10.21437/speechprosody.2026-115`, 2026-05-26 -> Q2 2026,
-integrated); `2507.02115` SSW 13 (`10.21437/ssw.2025-36`, 2025-08-24 -> Q3 2025, integrated and
-reported).
+**Re-dated out of Q4 (user decision 2026-12-18):** `2610.06057` SPECOM 2026 -> Q3 2026 (2026-09-19);
+`2611.32795` Speech Prosody 2026 -> Q2 2026 (2026-05-26); `2507.02115` SSW 13 -> Q3 2025 (2025-08-24);
+and `2610.00063` -> Q3 2026 by its corrected arXiv date (2026-09-04). Record:
+`docs/records/2026-12-18-q4-preflight-redating.yaml`. **Ingest them in this sweep as usual** (each page
+carries its real date; select them explicitly, since date-window queries for Q4 no longer find them);
+integration goes through the historical corrective queue (BACKLOG "Late additions to closed quarters").
+Speech Prosody and SSW have free ISCA PDFs: switch with `use_peer_reviewed.py` at their pre-flight;
+SPECOM (Springer) keeps the preprint with the link and note.
 
 **Pending acceptances (keep the arXiv date and the "authors state that the paper is accepted to X"
 sentence):** SLT 2026 `2610.14479`, `2610.17716`, `2610.29150`, `2611.29557`, `2611.36921`,

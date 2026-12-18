@@ -1,7 +1,8 @@
 {
   "id": "2507.02115",
   "source_ids": {
-    "arxiv": "2507.02115"
+    "arxiv": "2507.02115",
+    "doi": "10.21437/SSW.2025-36"
   },
   "title": "Pronunciation Editing for Finnish Speech using Phonetic Posteriorgrams",
   "authors": [
@@ -11,16 +12,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "month": 10,
-  "published_date": "2026-10-07",
-  "preprint_date": "2026-02-07",
-  "arxiv_version": null,
-  "version_date": "2026-10-07",
+  "venue": "SSW",
+  "venue_type": "workshop",
+  "year": 2025,
+  "month": 8,
+  "published_date": "2025-08-24",
+  "preprint_date": "2025-07-02",
+  "arxiv_version": 3,
+  "version_date": "2026-02-07",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2025-08-24",
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2507.02115",
   "pdf_url": "https://arxiv.org/pdf/2507.02115.pdf",
@@ -37,5 +38,6 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "url_peer_reviewed": "https://doi.org/10.21437/SSW.2025-36"
 }

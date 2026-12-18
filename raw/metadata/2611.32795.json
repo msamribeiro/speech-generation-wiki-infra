@@ -1,7 +1,8 @@
 {
   "id": "2611.32795",
   "source_ids": {
-    "arxiv": "2611.32795"
+    "arxiv": "2611.32795",
+    "doi": "10.21437/SpeechProsody.2026-115"
   },
   "title": "Is Prosody Encoded in the Neural Audio Codec Mimi?",
   "authors": [
@@ -12,16 +13,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "Speech Prosody",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 11,
-  "published_date": "2026-11-24",
+  "month": 5,
+  "published_date": "2026-05-26",
   "preprint_date": "2026-11-24",
   "arxiv_version": 1,
   "version_date": "2026-11-24",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2026-05-26",
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2611.32795",
   "pdf_url": "https://arxiv.org/pdf/2611.32795.pdf",
@@ -38,5 +39,6 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "url_peer_reviewed": "https://doi.org/10.21437/SpeechProsody.2026-115"
 }
