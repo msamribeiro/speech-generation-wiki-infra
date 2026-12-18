@@ -24,7 +24,7 @@
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2611.35127",
   "pdf_url": "https://arxiv.org/pdf/2611.35127.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2611.35127.pdf",
   "pdf_source": "arxiv",
   "abstract": "Prior work has shown that voiceless fricatives exhibit statistically significant acoustic-phonetic deviations from natural speech across several TTS architectures. Whether these deviations generalize across broader paradigms, vary with phonetic context, and surface in perceptual representations remains open. We evaluate voiceless fricatives and stops at CV and VC boundaries across eight TTS systems spanning four architectural classes, using acoustic-phonetic features and RASTA-PLP cepstral coefficients. Deviations are consistent across all systems, confirming the trend is not architecture-specific. CV and VC boundaries produce asymmetric profiles, indicating different boundary-handling failures at each transition direction. Both feature sets recover the same patterns, suggesting the distortions are perceptually salient. Architecture-specific signatures link distinct deviation profiles to alignment strategy and other architectural nuances.",
   "arxiv_comment": "5 pages, 1 figure, 1 table. Submitted to Interspeech 2026",

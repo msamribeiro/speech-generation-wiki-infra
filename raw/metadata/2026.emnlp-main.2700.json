@@ -25,7 +25,7 @@
   "ingested_date": null,
   "url": "https://aclanthology.org/2026.emnlp-main.2700",
   "pdf_url": "https://aclanthology.org/2026.emnlp-main.2700.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2026.emnlp-main.2700.pdf",
   "pdf_source": "anthology",
   "abstract": "Audio large language models (AudioLLMs) enable instruction following over speech and general audio, but progress is limited by the scarcity of diverse, conversational, and instruction-aligned speech-text data. This gap is particularly pronounced for persona-grounded and dialectal interactions, where collecting real multi-speaker recordings remains costly and slow. We introduce MENASpeechBank, a reference speech bank comprising  from 124 speakers spanning multiple MENA countries, covering English, Modern Standard Arabic (MSA), and regional Arabic varieties. We develop a controllable data pipeline that (i) constructs persona profiles enriched with World Values Survey (WVS) inspired attributes, (ii) defines a taxonomy driven \\sim5Kconversational scenarios, (iii) matches personas to scenarios via semantic similarity, (iv) generates \\sim417K role-play conversations with an LLM where the user speaks as the persona and the assistant behaves as a helpful agent, and (v) produces speaker-conditioned user-turn audio (synthetic) from reference recordings to preserve speaker  diversity. We evaluate synthetic and human recorded conversations and provide an analysis. We will make the MENASpeechBank available for the community.(https://huggingface.co/datasets/QCRI/MenaSpeechBank)",
   "task": [

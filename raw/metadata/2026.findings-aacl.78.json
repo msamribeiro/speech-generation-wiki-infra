@@ -46,7 +46,7 @@
   "ingested_date": null,
   "url": "https://aclanthology.org/2026.findings-aacl.78",
   "pdf_url": "https://aclanthology.org/2026.findings-aacl.78.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2026.findings-aacl.78.pdf",
   "pdf_source": "anthology",
   "abstract": "Audio editing aims to modify a given synthetic or real-world audio signal to satisfy specific user needs. As a promising yet challenging direction in AIGC, it has attracted increasing attention. Recent advances in audio generation have made powerful generative models central to modern audio editing systems. This rapid progress has created a growing need to organize emerging tasks, methods, and resources into a coherent view. In this survey, we provide a comprehensive review of audio editing in the era of foundation models. We first present a unified taxonomy of existing editing tasks and then summarize the major foundation-model paradigms that support modern audio editing, covering representative approaches from both training-based and training-free perspectives. We further discuss related resources, including datasets, evaluation protocols, and data construction tools. Finally, we identify open challenges in this field and outline promising directions for future research. The accompanying repository is released at https://github.com/MM-Speech/AudioEditSurvey.",
   "task": [

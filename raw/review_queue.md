@@ -1309,7 +1309,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Tri-domain audio tokenizer reporting DiT generation gains on speech; DashengTokenizer narrow-accept only if a genuine speech-reconstruction or TTS benchmark is reported, unclear from abstract.
 **Abstract excerpt:** Audio tokenizers are fundamental to unifying audio understanding and generation. Understanding requires high-level semantics, while generation demands semantic and acoustic details.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________) — user 2026-12-17: decide at pre-flight by the DashengTokenizer test (accept on `codec` if the PDF reports a speech-reconstruction benchmark against known codecs, otherwise reject)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user 2026-12-17: decide at pre-flight by the DashengTokenizer test (accept on `codec` if the PDF reports a speech-reconstruction benchmark against known codecs, otherwise reject); applied 2026-12-18: accept (pre-flight PDF check: Table 4 reports SeedTTS-EN/ZH speech reconstruction (PESQ, STOI) against DAC and other codecs, and TTS on LibriTTS (WER, SIM, UTMOS); passes the DashengTokenizer test)
 
 ---
 
@@ -1364,7 +1364,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Empathetic spoken-dialogue SpeechLLM (EchoDialogue-400K, acoustic-anchored attention, stage-aware RL, EchoEval). The abstract never says whether responses are spoken; if text-only it is the speech-in, text-out FAMA shape (the related EMODE 2610.06956 was rejected on that basis).
 **Abstract excerpt:** Empathetic spoken dialogue is a sophisticated cognitive process that requires not only recognizing emotions but also inferring a user's latent mental states to provide appropriate support. However, current SpeechLLMs often treat empathy as a direct input-to-response mapping, leading to "superficially warm" but emotionally hollow interactions.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________) — user 2026-12-17: decide at pre-flight: accept on `SCA` if the PDF shows spoken responses that are generated and evaluated, otherwise reject
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user 2026-12-17: decide at pre-flight: accept on `SCA` if the PDF shows spoken responses that are generated and evaluated, otherwise reject; applied 2026-12-18: accept (pre-flight PDF check: the model generates spoken responses (joint reward includes emotionally aligned speech generation); human MOS-style rating of the generated speech and the VStyle benchmark)
 
 ---
 
@@ -1463,7 +1463,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** General-audience 80-page overview of speech generation and speech deepfake detection. Synthesis is a substantial half of the scope, but detection (rejected as a standalone topic under AffectDF 2608.05507) is the other half, so it depends on whether a half-detection survey belongs in the corpus; if accepted, it takes the survey handling.
 **Abstract excerpt:** Synthetic speech has reached a level of naturalness that can deceive listeners into believing they are hearing natural speech. This opens up the possibility of using synthetic speech deepfakes to mislead both human listeners and automated systems.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________) — user 2026-12-17: decide at pre-flight: accept (survey template) if its synthesis half reviews TTS/VC methods technically (architectures, systems, evaluation), reject if it stays a general-audience overview
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) — user 2026-12-17: decide at pre-flight: accept (survey template) if its synthesis half reviews TTS/VC methods technically (architectures, systems, evaluation), reject if it stays a general-audience overview; applied 2026-12-18: accept (pre-flight PDF check: the synthesis half reviews TTS/VC technically (front end, VC encoder, speaker encoder, acoustic modelling, waveform generation, evaluation, use cases); ingest with the survey template)
 
 ---
 

@@ -30,7 +30,7 @@
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2610.25942",
   "pdf_url": "https://arxiv.org/pdf/2610.25942.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2610.25942.pdf",
   "pdf_source": "arxiv",
   "abstract": "The user experience of speech interaction models has improved, benefiting from the modeling of paralinguistic attributes and advances in speech reconstruction paradigms. However, human communication follows extensive norms regarding non-verbal vocalizations (NVVs) spanning respiratory, affective, and discourse. The omission of these events imposes inherent limitations on the naturalness of current approaches. In this work, we cover 13 major types of NVVs and construct a natural dialogue dataset that conforms to human conversational norms through an automated synthesis pipeline. We enhance the ability of speech interaction models to generate contextually appropriate NVV events through multi-stage fine-tuning and NVV-aware GRPO (Group Relative Policy Optimization). Based on distinct modeling paradigms, we substantially improve the expressiveness of VocalNet and VITA-Qinyu in empathy interactions and role-play dialogues, and further discuss the architectural necessity for achieving high-quality natural speech generation.",
   "arxiv_comment": null,

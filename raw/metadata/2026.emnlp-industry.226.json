@@ -23,7 +23,7 @@
   "ingested_date": null,
   "url": "https://aclanthology.org/2026.emnlp-industry.226",
   "pdf_url": "https://aclanthology.org/2026.emnlp-industry.226.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2026.emnlp-industry.226.pdf",
   "pdf_source": "anthology",
   "abstract": "LLM-based voice agents are routinely cleared for deployment using synthetic audio regression suites, with engineering teams treating augmented commercial TTS as a safe proxy for real human callers. This paper presents the first systematic approach to quantify the profound behavioral drift that occurs when agents optimized on simulated audio are deployed in the real world. We demonstrate that the assumption of acoustic equivalence fundamentally fails: real production audio triggers 2-13 times more VAD misfires than synthetic data across Silero, WebRTC, and TEN-VAD, while simulated environments cause text-grounded turn detectors to artificially flip decisions 33% of the time, compared to just 3% in reality. A paired four-vendor TTS calibration sweep proves this misranking is structural: on every front-end component, optimizing thresholds for synthetic audio actively degrades real-world performance. To prevent teams from flying blind, we introduce a novel set of signal-layer metrics and an open-source framework to audit any simulator prior to adoption. Rather than testing the agent, our method tests the simulator against real target-domain interactions. By identifying where a simulator’s acoustics deviate from reality, teams can definitively know which front-end tuning decisions are safe to trust.",
   "task": [

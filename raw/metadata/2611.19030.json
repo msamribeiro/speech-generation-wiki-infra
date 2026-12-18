@@ -29,7 +29,7 @@
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2611.19030",
   "pdf_url": "https://arxiv.org/pdf/2611.19030.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2611.19030.pdf",
   "pdf_source": "arxiv",
   "abstract": "Instruction-guided text-to-speech (ITTS) lets users specify voice properties in natural language. Applications from conversational AI character voices to synthetic training data for downstream speech models depend on the system producing many distinct voices when the same broad category is requested repeatedly. No prior work audits whether ITTS outputs are in fact diverse, either compared to real speech or across attribute values. We evaluate seven open-source ITTS systems using speaker embeddings whose representational capacity we independently validate. Every system produces speaker distributions markedly narrower than real speech. Furthermore, female prompts produce less diverse voice pools than male prompts across most systems. In contrast, accent and emotion prompts barely alter speaker diversity in most systems, but reveal a strong controllability bias toward North American English and neutral speech. These results show that diversity and controllability capture complementary weaknesses, neither of which alone is sufficient to evaluate ITTS. Our code and data are available at https://github.com/dlion168/ITTS-Speaker-Diversity.",
   "arxiv_comment": "Submitted to ACL ARR 2026",

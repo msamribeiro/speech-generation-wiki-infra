@@ -22,16 +22,17 @@
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2611.24993",
   "pdf_url": "https://arxiv.org/pdf/2611.24993.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2611.24993.pdf",
   "pdf_source": "arxiv",
   "abstract": "Synthetic speech has reached a level of naturalness that can deceive listeners into believing they are hearing natural speech. This opens up the possibility of using synthetic speech deepfakes to mislead both human listeners and automated systems. One response to this threat is to attempt to automatically detect deepfakes. This report offers the reader a self-contained overview of the landscape of synthetic speech generation and speech deepfake detection. It is intended to be accessible to a general audience and therefore includes brief histories of both fields, definitions of all acronyms, a glossary of technical terms, and an extensive bibliography for those who wish to read more.",
   "arxiv_comment": "80 pages including definitions of all acronyms, a glossary of technical terms, and a bibliography",
   "task": [
-    "TTS"
+    "TTS",
+    "VC"
   ],
   "relevance_score": 0.62,
-  "relevance_note": "80-page general-audience overview of speech generation and deepfake detection; a survey covering synthesis as roughly half its scope, so scope depends on whether a half-detection survey is wanted.",
-  "status": "review",
+  "relevance_note": "80-page general-audience overview of speech generation and deepfake detection; a survey covering synthesis as roughly half its scope, so scope depends on whether a half-detection survey is wanted. User rule 2026-12-17, applied 2026-12-18: accept (pre-flight PDF check: the synthesis half reviews TTS/VC technically (front end, VC encoder, speaker encoder, acoustic modelling, waveform generation, evaluation, use cases); ingest with the survey template).",
+  "status": "accepted",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,

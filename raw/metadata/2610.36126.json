@@ -27,7 +27,7 @@
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2610.36126",
   "pdf_url": "https://arxiv.org/pdf/2610.36126.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2610.36126.pdf",
   "pdf_source": "arxiv",
   "abstract": "Accurate prediction of human Mean Opinion Scores (MOS) is crucial for evaluating synthetic speech quality in text-to-speech (TTS) and voice conversion (VC). Most MOS predictors output only point estimates and ignore uncertainty, limiting reliability in model selection and deployment. We propose ConformalMOS, a framework that augments MOS prediction with conformal prediction to produce statistically valid prediction intervals with guaranteed coverage under exchangeability, alongside point estimates. During training, MOS labels are modeled in an ordinal-aware manner by converting one-hot targets into Gaussian-smoothed distributions, preserving score ordering. This improves uncertainty calibration, particularly when softmax confidence is overconfident on out-of-distribution speech. On BVCC datasets, ConformalMOS achieves competitive accuracy (MSE = 0.08) while delivering empirically validated coverage, enhancing reliability for real-world TTS and VC deployment.",
   "arxiv_comment": null,

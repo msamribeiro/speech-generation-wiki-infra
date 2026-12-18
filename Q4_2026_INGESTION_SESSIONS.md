@@ -222,6 +222,38 @@ inventing a new term unilaterally.
 
 ---
 
+## Pre-flight venue findings (2026-12-18)
+
+Acceptance comments on the 2026-12-17 fetch, checked against Crossref (title plus authors). Apply each at
+the paper's own pre-flight (`use_peer_reviewed.py` where the PDF is free; otherwise preprint plus
+`url_peer_reviewed` and the italic note, StellarTTS precedent). "Submitted to" comments are ignored.
+
+**Verified, stays in Q4 (venue and date set at ingest):**
+
+| ID | Venue | Crossref | Date to use | Source PDF |
+|----|-------|----------|-------------|------------|
+| `2610.20181` | IEEE TASLP | `10.1109/taslpro.2026.3739170` | deposit 2026-10-01 (check the IEEE early-access date) | preprint (IEEE) |
+| `2611.22593` | IEEE TASLP (2027 issue) | `10.1109/taslpro.2026.3751937` | deposit 2026-11-10 (check early access) | preprint (IEEE) |
+| `2610.39885` | IEEE SPL | `10.1109/lsp.2026.3744302` | deposit 2026-10-16 (check early access) | preprint (IEEE) |
+| `2611.25569` | IEEE SPL | `10.1109/lsp.2026.3754950` | deposit 2026-11-17 (check early access) | preprint (IEEE) |
+| `2610.36911` | IberSPEECH 2026 | `10.21437/iberspeech.2026-55` | 2026-11-18 | ISCA archive PDF (free) |
+| `2610.01012` | BMVC 2026 | `10.5244/c.40.65` | conference start date (verify; Crossref has year only, deposit 2026-11-25) | BMVA PDF (free) |
+
+**Verified, leaves Q4 (needs a user decision, see Resume Here):** `2610.06057` SPECOM 2026 (LNCS,
+`10.1007/978-3-032-37867-5_31`, volume online 2026-09-19 -> Q3 2026, whose integration manifest is
+frozen); `2611.32795` Speech Prosody 2026 (`10.21437/speechprosody.2026-115`, 2026-05-26 -> Q2 2026,
+integrated); `2507.02115` SSW 13 (`10.21437/ssw.2025-36`, 2025-08-24 -> Q3 2025, integrated and
+reported).
+
+**Pending acceptances (keep the arXiv date and the "authors state that the paper is accepted to X"
+sentence):** SLT 2026 `2610.14479`, `2610.17716`, `2610.29150`, `2611.29557`, `2611.36921`,
+`2612.05671` (not on Crossref yet); SOICT 2026 `2610.25394`; WIFS 2026 `2611.04511`; AAAI 2027
+`2612.06192`, `2612.10275`, `2612.20609`, `2612.21367`; Findings of EACL 2027 `2611.30927`.
+NeurIPS 2026 `2610.04651`, `2611.05638`, `2611.12527`, `2611.18898` and the RTCA workshop paper
+`2610.08887` are behind the OpenReview gate (browser check by the user if wanted; the conference
+falls in Q4, so the quarter does not change). `2611.36104` says "Accepted version (post-print),
+(c) 2026 IEEE" with no venue: check page 1 at ingest.
+
 ## Session Log
 
 ### 2026-12-17: Q4 fetch, EMNLP 2026 and IJCNLP-AACL 2026

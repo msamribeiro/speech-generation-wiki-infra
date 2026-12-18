@@ -23,7 +23,7 @@
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2611.28290",
   "pdf_url": "https://arxiv.org/pdf/2611.28290.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2611.28290.pdf",
   "pdf_source": "arxiv",
   "abstract": "Effective prosody modeling is essential in natural speech generation applications, but complications arise in speaker anonymization, since speaker attributes are present in acoustic correlates of prosody. Our work aims to improve previous reported tradeoffs between effective speaker obfuscation and preservation of prosodic content. To this end, we integrate an existing pretrained privacy-preserving prosody encoder into a speech synthesis model, enabling prosody-preserving speaker anonymization. By conditioning speech generation on prosody features, we find that human subjects more reliably perceive intended prosodic meaning, while anonymization performance is competitive with previous work.",
   "arxiv_comment": "Submitted to ICASSP 2027",
