@@ -4,6 +4,8 @@
 - discover | 30021 entries (1045 merge groups collapsed, 8 fuzzy candidates), 1744 corpus papers
 
 
+- review | Q4 ingest pre-flight, first 25 of the sweep | switched to the free proceedings PDF and re-parsed (`use_peer_reviewed.py`, `batch_convert.py --ids`): 2507.02115 SSW 13 (ISCA `li25_ssw`), 2611.32795 Speech Prosody 2026 (ISCA `ballier26_speechprosody`), 2610.01012 BMVC 2026 (re-dated 2026-10-01 -> 2026-11-23, BMVC 2026 23-26 November, Lancaster; leaves the first 25) | workshop dates from the Anthology page-1 notice replace the month placeholder: `2026.salma-1.1`, `2026.salma-1.9`, `2026.winlp-main.7` 2026-10-28, `2026.mint-1.6` 2026-10-29, `2026.multilll-1.6` 2026-11-09, `2026.trustaudio-1.5` 2026-11-10 | arXiv twin found for `2026.mint-1.6` (2609.14666, `url_preprint`); none for `2026.salma-1.1`, `2026.salma-1.9`, `2026.winlp-main.7`
+
 ## 2026-12-18
 
 - review | Q4 pre-flight venue check (acceptance comments on the 2026-12-17 fetch, Crossref title plus authors) | 22 acceptance comments | verified and staying in Q4, applied per paper at ingest: TASLP 2610.20181, 2611.22593; SPL 2610.39885, 2611.25569; IberSPEECH 2026 2610.36911; BMVC 2026 2610.01012; pending (arXiv date kept): SLT 2026 x6, SOICT, WIFS, AAAI 2027 x4, EACL 2027, NeurIPS 2026 x4 plus one workshop paper (OpenReview gate) | findings in `Q4_2026_INGESTION_SESSIONS.md`

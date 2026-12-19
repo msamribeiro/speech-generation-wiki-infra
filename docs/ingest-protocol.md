@@ -44,7 +44,7 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
 ## 2. Candidate selection
 
 - Select by canonical `published_date` in `raw/metadata/{id}.json`, **never by arXiv ID prefix**.
-  `scripts/ingest/queue.py --from {start} --to {end} [--extra {ids}]` prints the queue in that order
+  `scripts/ingest/ingest_queue.py --from {start} --to {end} [--extra {ids}]` prints the queue in that order
   with pre-flight flags (unparsed, ACL record without `url_preprint`, venue, peer-reviewed PDF on
   disk, acceptance comment); `--extra` adds late additions re-dated into closed quarters.
   Mismatches in both directions are common.

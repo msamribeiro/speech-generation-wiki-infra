@@ -1,7 +1,8 @@
 {
   "id": "2610.01012",
   "source_ids": {
-    "arxiv": "2610.01012"
+    "arxiv": "2610.01012",
+    "doi": "10.5244/c.40.65"
   },
   "title": "Watch Your Speech: Text-aware Video-to-Speech Synthesis with Textual Conditioning",
   "authors": [
@@ -11,20 +12,20 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "BMVC",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 10,
-  "published_date": "2026-10-01",
+  "month": 11,
+  "published_date": "2026-11-23",
   "preprint_date": "2026-10-01",
   "arxiv_version": 1,
   "version_date": "2026-10-01",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2026-11-23",
   "ingested_date": null,
-  "url": "https://arxiv.org/abs/2610.01012",
-  "pdf_url": "https://arxiv.org/pdf/2610.01012.pdf",
-  "pdf_path": "raw/papers/2610.01012.pdf",
+  "url": "https://bmvc2026.bmva.org/proceedings/papers/paper_00272/",
+  "pdf_url": "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00272.pdf",
+  "pdf_path": "raw/papers/2610.01012.peer-reviewed.pdf",
   "pdf_source": "arxiv",
   "abstract": "Video-to-speech synthesis aims to generate natural-sounding speech from silent talking-face videos while ensuring phonetic accuracy. A fundamental challenge in this task is the inherent one-to-many mapping problem, where visual dynamics often lack sufficient information to uniquely determine the corresponding utterance. To address this, we propose Watch Your Speech (WYS), a video-to-speech synthesis framework that incorporates textual conditioning as an explicit linguistic cue to mitigate visual ambiguity. Our framework features an attention-based embedding fusion module that synergistically integrates textual context with video sequences, coupled with a conditional flow matching objective for high-fidelity speech generation. Extensive experiments on the LRS2 and LRS3 datasets demonstrate that WYS achieves superior performance, establishing new state-of-the-art results in audio-visual synchronization (LSE-C/D) while maintaining highly competitive textual accuracy (WER). Subjective evaluations further confirm that our model generates speech with near-human naturalness, validating the effectiveness of textual conditioning in content-controlled video-to-speech synthesis. Project page: https://github.com/gunwoo5034/Watch-your-Speech",
   "arxiv_comment": "Accepted to BMVC 2026",
@@ -37,5 +38,8 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "url_preprint": "https://arxiv.org/abs/2610.01012",
+  "pdf_path_preprint": "raw/papers/2610.01012.pdf",
+  "url_peer_reviewed": "https://bmvc2026.bmva.org/proceedings/papers/paper_00272/"
 }

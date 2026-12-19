@@ -42,7 +42,7 @@ Standing instructions (verbatim for every paper in this session; paper-specific 
 
 ## Paper-specific notes: common cases
 
-Add the matching lines after the block (from the queue flags of `scripts/ingest/queue.py` and the
+Add the matching lines after the block (from the queue flags of `scripts/ingest/ingest_queue.py` and the
 pre-flight findings in the quarter's session record).
 
 - **Switched to the peer-reviewed version** (`PRV`; `use_peer_reviewed.py` applied): primary

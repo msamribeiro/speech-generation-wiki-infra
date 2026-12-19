@@ -2,7 +2,8 @@
   "id": "2507.02115",
   "source_ids": {
     "arxiv": "2507.02115",
-    "doi": "10.21437/SSW.2025-36"
+    "doi": "10.21437/SSW.2025-36",
+    "isca": "li25_ssw"
   },
   "title": "Pronunciation Editing for Finnish Speech using Phonetic Posteriorgrams",
   "authors": [
@@ -23,9 +24,9 @@
   "version_estimated": false,
   "conference_date": "2025-08-24",
   "ingested_date": null,
-  "url": "https://arxiv.org/abs/2507.02115",
-  "pdf_url": "https://arxiv.org/pdf/2507.02115.pdf",
-  "pdf_path": "raw/papers/2507.02115.pdf",
+  "url": "https://www.isca-archive.org/ssw_2025/li25_ssw.html",
+  "pdf_url": "https://www.isca-archive.org/ssw_2025/li25_ssw.pdf",
+  "pdf_path": "raw/papers/2507.02115.peer-reviewed.pdf",
   "pdf_source": "arxiv",
   "abstract": "Synthesizing second-language (L2) speech is potentially highly valued for L2 language learning experience and feedback. However, due to the lack of L2 speech synthesis datasets, it is difficult to synthesize L2 speech for low-resourced languages. In this paper, we provide a practical solution for editing native speech to approximate L2 speech and present PPG2Speech, a diffusion-based multispeaker Phonetic-Posteriorgrams-to-Speech model that is capable of editing a single phoneme without text alignment. We use Matcha-TTS's flow-matching decoder as the backbone, transforming Phonetic Posteriorgrams (PPGs) to mel-spectrograms conditioned on external speaker embeddings and pitch. PPG2Speech strengthens the Matcha-TTS's flow-matching decoder with Classifier-free Guidance (CFG) and Sway Sampling. We also propose a new task-specific objective evaluation metric, the Phonetic Aligned Consistency (PAC), between the edited PPGs and the PPGs extracted from the synthetic speech for editing effects. We validate the effectiveness of our method on Finnish, a low-resourced, nearly phonetic language, using approximately 60 hours of data. We conduct objective and subjective evaluations of our approach to compare its naturalness, speaker similarity, and editing effectiveness with TTS-based editing. Our source code is published at https://github.com/aalto-speech/PPG2Speech.",
   "arxiv_comment": "Accepted by Proceeding of 13th edition of the Speech Synthesis Workshop; 5 pages, 1 figure",
@@ -39,5 +40,7 @@
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
-  "url_peer_reviewed": "https://doi.org/10.21437/SSW.2025-36"
+  "url_peer_reviewed": "https://www.isca-archive.org/ssw_2025/li25_ssw.html",
+  "url_preprint": "https://arxiv.org/abs/2507.02115",
+  "pdf_path_preprint": "raw/papers/2507.02115.pdf"
 }

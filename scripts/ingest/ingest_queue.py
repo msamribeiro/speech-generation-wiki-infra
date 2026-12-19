@@ -13,7 +13,7 @@ Flags per paper (they are prompts for the per-paper pre-flight, not decisions):
   CMT       the arXiv comment mentions acceptance or publication: check the pre-flight findings
 
 Usage:
-    .venv/bin/python scripts/ingest/queue.py --from 2026-10-01 --to 2026-12-31 \
+    .venv/bin/python scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31 \
         [--extra 2610.00063 2610.06057 ...] [--limit 12]
 """
 from __future__ import annotations
