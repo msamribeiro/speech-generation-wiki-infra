@@ -23,7 +23,7 @@
   "version_date": "2026-02-07",
   "version_estimated": false,
   "conference_date": "2025-08-24",
-  "ingested_date": null,
+  "ingested_date": "2026-12-19",
   "url": "https://www.isca-archive.org/ssw_2025/li25_ssw.html",
   "pdf_url": "https://www.isca-archive.org/ssw_2025/li25_ssw.pdf",
   "pdf_path": "raw/papers/2507.02115.peer-reviewed.pdf",
@@ -35,12 +35,24 @@
   ],
   "relevance_score": 0.86,
   "relevance_note": "PPG2Speech, a Matcha-TTS flow-matching PPG-to-speech model for single-phoneme pronunciation editing of Finnish speech; a direct speech-generation contribution.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "url_peer_reviewed": "https://www.isca-archive.org/ssw_2025/li25_ssw.html",
   "url_preprint": "https://arxiv.org/abs/2507.02115",
-  "pdf_path_preprint": "raw/papers/2507.02115.pdf"
+  "pdf_path_preprint": "raw/papers/2507.02115.pdf",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-19",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "1a132e4"
+    }
+  ]
 }
