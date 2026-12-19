@@ -263,6 +263,46 @@ NeurIPS 2026 `2610.04651`, `2611.05638`, `2611.12527`, `2611.18898` and the RTCA
 falls in Q4, so the quarter does not change). `2611.36104` says "Accepted version (post-print),
 (c) 2026 IEEE" with no venue: check page 1 at ingest.
 
+## Pre-flighted queue: batches 1-5 (2026-12-19)
+
+Order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31 --extra 2610.00063
+2610.06057 2611.32795 2507.02115`. Pre-flight done for all 25: dedup (2026-12-17 screen), venue check,
+proceedings switches and re-parse, page-1 scan, citing-page grep (no existing page cites any of them).
+Each prompt is `Ingest paper {id}` + the verbatim block in `docs/ingest-standing-block.md` + the note
+below ("none" = no paper-specific note).
+
+| Batch | # | ID | Paper | Paper-specific note |
+|---|---|---|---|---|
+| 1 | 1 | `2507.02115` | Pronunciation editing for Finnish (SSW 13) | Switched to the ISCA version: primary `paper.md`, `preprint/` context only; verify numbers against `raw/papers/2507.02115.peer-reviewed.pdf`; card `SSW 2025 · 2025 · Workshop` with `[→ Paper]` (ISCA) and `[→ Preprint]` (arXiv); no italic note. Late addition dated 2025-08-24 (Q3 2025). |
+| 1 | 2 | `2611.32795` | Is prosody encoded in Mimi? (Speech Prosody 2026) | Switched to the ISCA version, as above (`.peer-reviewed.pdf`); card `Speech Prosody · 2026 · Conference`. Late addition dated 2026-05-26 (Q2 2026). Analysis paper accepted on `codec` (Mimi probing). |
+| 1 | 3 | `2610.00063` | Pushing CPU speech synthesis to the wall | Technical report: card `arXiv · 2026 · Preprint`. Late addition dated 2026-09-04 (Q3 2026). |
+| 1 | 4 | `2610.06057` | Objective evaluation of modern TTS for Turkish (SPECOM 2026) | Preprint source (Springer PDF not retrievable): card `arXiv · 2026 · Preprint`, `url_peer_reviewed` set; one italic note after the abstract: "A [peer-reviewed version](https://doi.org/10.1007/978-3-032-37867-5_31) appeared at SPECOM 2026. This page, including its metrics and claims, summarizes the arXiv preprint." Late addition dated 2026-09-19 (Q3 2026). |
+| 1 | 5 | `2610.01952` | Shared-state local translations for training-free VC | none |
+| 2 | 6 | `2610.01961` | Multi-sample synthetic supervision for accent conversion | none |
+| 2 | 7 | `2610.03058` | Unsupervised phase and frequency tracking by inverse vocoding | none (accepted at 0.72: vocoder framed partly as F0 tracking; check the TTS relevance holds in the paper) |
+| 2 | 8 | `2610.03390` | DriftTTS (few-step TTS without distillation) | Same-name system: `2610.22960` is a different DriftTTS (different authors and method); say so and never link one for the other. |
+| 2 | 9 | `2610.04235` | Learning to watermark speech synthesis | none |
+| 2 | 10 | `2610.04488` | Can LLM agents automate RL for TTS? | none |
+| 3 | 11 | `2610.04757` | Prompt-consistency inference for zero-shot flow-matching TTS | none |
+| 3 | 12 | `2610.05215` | NeuMark-Native watermarking | none |
+| 3 | 13 | `2610.05575` | Can prosodic style be inferred from text alone? | Accepted by the user under the design-input precedent (analysis framed as testing an expressive-TTS assumption, no system built); describe it as analysis, no architecture tags. |
+| 3 | 14 | `2607.03666` | TRACE-EVC (text-guided emotional VC) | none |
+| 3 | 15 | `2610.06817` | Paradee (Kokoro-82M distilled to 8M) | none |
+| 4 | 16 | `2610.07524` | Region-aware masking for cross-lingual TTS | none |
+| 4 | 17 | `2607.10162` | Hearing like humans? Sound symbolism in TTS | none ("Submitted to SLT 2026" is not an acceptance) |
+| 4 | 18 | `2609.18677` | Voice of Reason (spoken math RL, COLM 2026) | COLM 2026 acceptance confirmed by the user (2026-11-26); the arXiv PDF is the camera-ready. Card and links per the user's COLM decision (forum link pending, 2026-12-19). |
+| 4 | 19 | `2609.27599` | EmphTTS | none ("Submitted to ICASSP 2027") |
+| 4 | 20 | `2610.07647` | Loud and Clear (activation steering for intelligibility) | none |
+| 5 | 21 | `2610.07727` | HiPLEX (full-duplex RL) | none |
+| 5 | 22 | `2610.08276` | Training-free voice anonymization | none |
+| 5 | 23 | `2610.08887` | Emotion directions in Moshi | Pending acceptance: end Field Significance with "The authors state that the paper is accepted to the NeurIPS 2026 Workshop on Real-Time Conversational Agents (RTCA); this page summarizes the arXiv preprint." |
+| 5 | 24 | `2610.09211` | BanglaBox | none |
+| 5 | 25 | `2610.14056` | Hearing's blind spots (perceptual compute allocation) | none (accepted at 0.72: TTS compute study without demonstrated savings; check the claims stay within what is measured) |
+
+Moved out of the first 25 by the pre-flight: `2610.01012` (BMVC 2026, now 2026-11-23), GS-Codec
+`2610.04651` and EchoChat `2610.04826` (NeurIPS 2026, now 2026-12-07, user-verified forum links), and
+the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their page-1 notices).
+
 ## Session Log
 
 ### 2026-12-17: Q4 fetch, EMNLP 2026 and IJCNLP-AACL 2026
