@@ -328,6 +328,7 @@ the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their p
 - Recurring agent slip: the `generation.date` left unquoted on 2 of 5 pages (fixed by hand; qc.py
   catches it). `numchk.py` now skips DOI prefixes.
 - Weekly limit 88% -> 91% over the five papers (about 0.6% per paper).
+- Wrap-up: merged to main (infra 26bfe7c, content 8cbe82b); site bumped to content 8cbe82b (site 7e6419c), Pages deploy succeeded.
 
 ### 2026-12-17: Q4 fetch, EMNLP 2026 and IJCNLP-AACL 2026
 
