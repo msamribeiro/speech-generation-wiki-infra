@@ -351,6 +351,8 @@ after the session batch is complete: check the paper page and resolve each flag 
 
 | Paper ID | Flag | Agent note |
 |----------|------|------------|
+| `2611.32795` | field_significance | `empirical-benchmark` vs `negative-result`: the paper challenges Mimi's semantic/acoustic codebook split on small-scale, partly informal evidence. Main session kept `empirical-benchmark` (a probe of an existing codec, not a failed method); awaiting user confirmation. |
+| `2610.06057` | source table labels | Table 1's SQUIM "PESQ" column holds about 0.99 and "STOI" about 3.7 to 3.9; STOI is bounded 0-1, so the labels appear swapped in the paper. The page reports the labels as printed. Proposed: one Limitations line noting the apparent swap; awaiting user decision. |
 
 ---
 
