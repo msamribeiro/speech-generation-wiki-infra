@@ -78,7 +78,27 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
     the user to check the venue's accepted-paper list in a browser and give the conference start
     date; on confirmation set `conference_date` and `peer_reviewed_venue`, re-apply the date rule
     (the paper may leave the quarter) and log `review | re-dated` (COLM 2026 `2609.18677`, start
-    2026-10-06, Q3 -> Q4; user, 2026-11-26). Refill the batch from the reserves.
+    2026-10-06, Q3 -> Q4; user, 2026-11-26). Refill the batch from the reserves. Give the user the
+    title, first authors and arXiv link of each paper to look up, and ask for the forum link.
+    Once verified (user, 2026-12-19): a camera-ready arXiv PDF (page-1 footer "40th Conference on
+    Neural Information Processing Systems (NeurIPS 2026)" or "Published as a conference paper at
+    COLM 2026") is presented as the conference version, as for ICML: `venue`/`venue_type` set,
+    `url` and `url_peer_reviewed` the forum, `url_preprint` arXiv, `source_ids.openreview`, conference
+    card, no italic note (GS-Codec `2610.04651`, EchoChat `2610.04826`, VIPBench `2611.05638`,
+    WaveGen `2611.12527`); an arXiv PDF still marked "Preprint." stays a preprint card with
+    `url_peer_reviewed` and the italic note (`2611.18898`). When a free proceedings PDF exists
+    (COLM: `proceedings.colm.cc`), switch with `use_peer_reviewed.py` instead (`2609.18677`).
+    NeurIPS 2026 ran in Sydney, Atlanta and Paris: its conference date is 2026-12-07, the first
+    main-conference day.
+  - **ACL Anthology workshop dates:** the fetcher dates workshop volumes by month (placeholder
+    `YYYY-MM-01`); page 1 of the Anthology PDF carries the workshop day ("October 28, 2026 ©2026
+    Association for Computational Linguistics"). Set `conference_date` from it and re-apply the date
+    rule (six EMNLP/IJCNLP-AACL 2026 workshop papers, 2026-12-19).
+  - **Late additions to closed quarters** (user, 2026-12-18): a record whose verified venue date or
+    corrected arXiv date falls in an already closed or integrated quarter is re-dated, ingested in the
+    current sweep (`ingest_queue.py --extra`), and added to the BACKLOG item "Late additions to closed
+    quarters" for the historical corrective integration; published snapshots and reports stay as
+    they are.
   - A venue copyright line on page 1 with no acceptance statement is the submission template, not
     an acceptance (AAAI 2027 template on `2609.14817`, 2026-11-26). The same holds for a workshop
     running header (DCASE 2026 on `2609.25379`, 2026-11-29); scan the page-1 header lines too, not
@@ -723,7 +743,7 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Non-canonical `venue_type` / card label | Agent writes `technical-report` / "Technical Report" against metadata `preprint` (2026-10-25) | Step 4 prompt, step 6 |
 | Task/architecture tag missing from `related_concepts` | Health check silent for architecture (2026-10-22, 2 of 4 pages; cured by an explicit per-tag coverage line in the prompt) | Step 6 |
 | Concept-tag scope mistag | Tag because the paper discusses it, not performs it | Step 6 |
-| Unquoted date or numeric-looking ID | Parsed as date object or float | Step 4 prompt, step 6 |
+| Unquoted date or numeric-looking ID | Parsed as date object or float; the `generation.date` field is the usual slip (2 of 5 pages, 2026-12-19) | Step 4 prompt, step 6 (`qc.py` lists it under unquoted dates) |
 | False "inconsistency" on page | Agent misreads per-group vs total or different conditions | Step 6 |
 | Agent self-report contradicts file | Narrated decision differs from the written frontmatter; or the summary names an error on the page without fixing it (2026-11-30, `2606.06740`: the summary said a phoneme-purity superlative "needs narrowing" but the page was unchanged; 2026-10-25, UNISON KL ordering; 2026-11-12, VoiceStar MaskGCT bullet) | Whole of step 6; act on every defect the summary mentions |
 | Batch undercount or list drift | 3 agents launched for a batch of 4, or wrong `#` range | Section 3 |
