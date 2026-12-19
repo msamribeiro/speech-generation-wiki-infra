@@ -24,7 +24,7 @@
   "version_date": "2026-11-24",
   "version_estimated": false,
   "conference_date": "2026-05-26",
-  "ingested_date": null,
+  "ingested_date": "2026-12-19",
   "url": "https://www.isca-archive.org/speechprosody_2026/ballier26_speechprosody.html",
   "pdf_url": "https://www.isca-archive.org/speechprosody_2026/ballier26_speechprosody.pdf",
   "pdf_path": "raw/papers/2611.32795.peer-reviewed.pdf",
@@ -36,12 +36,24 @@
   ],
   "relevance_score": 0.75,
   "relevance_note": "Probing analysis of prosodic information in the Mimi codec used by speech LMs; published at Speech Prosody 2026 per arXiv comment.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "url_peer_reviewed": "https://www.isca-archive.org/speechprosody_2026/ballier26_speechprosody.html",
   "url_preprint": "https://arxiv.org/abs/2611.32795",
-  "pdf_path_preprint": "raw/papers/2611.32795.pdf"
+  "pdf_path_preprint": "raw/papers/2611.32795.pdf",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-19",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "4e4c308"
+    }
+  ]
 }
