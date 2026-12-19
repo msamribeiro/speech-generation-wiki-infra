@@ -59,7 +59,8 @@ def main() -> int:
     nums = set(re.findall(r"(?<![\w.])\d+\.\d+(?![\w])", front + "\n" + body))
     missing = []
     for n in sorted(nums, key=float):
-        if n == pid or n in ids or re.search(rf"10\.\d+/[^\s)]*{re.escape(n)}", page):
+        if n == pid or n in ids or re.search(rf"10\.\d+/[^\s)]*{re.escape(n)}", page) \
+                or re.search(rf"(?<![\w.]){re.escape(n)}/", page):  # a DOI prefix such as 10.1007/
             continue
         variants = {n, n.lstrip("0") if n.startswith("0.") else n}
         if not any(v in norm for v in variants):
