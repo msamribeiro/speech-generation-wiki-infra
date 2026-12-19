@@ -1,7 +1,8 @@
 {
   "id": "2611.18898",
   "source_ids": {
-    "arxiv": "2611.18898"
+    "arxiv": "2611.18898",
+    "openreview": "n0PEFDbLxC"
   },
   "title": "Factorized Self-Supervised Speech Tokenization",
   "authors": [
@@ -17,13 +18,13 @@
   "venue": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "month": 11,
-  "published_date": "2026-11-13",
+  "month": 12,
+  "published_date": "2026-12-07",
   "preprint_date": "2026-11-13",
   "arxiv_version": 1,
   "version_date": "2026-11-13",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2026-12-07",
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2611.18898",
   "pdf_url": "https://arxiv.org/pdf/2611.18898.pdf",
@@ -40,5 +41,6 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "url_peer_reviewed": "https://openreview.net/forum?id=n0PEFDbLxC"
 }

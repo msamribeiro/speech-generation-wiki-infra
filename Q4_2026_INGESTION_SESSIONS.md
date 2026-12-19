@@ -299,6 +299,12 @@ below ("none" = no paper-specific note).
 | 5 | 24 | `2610.09211` | BanglaBox | none |
 | 5 | 25 | `2610.14056` | Hearing's blind spots (perceptual compute allocation) | none (accepted at 0.72: TTS compute study without demonstrated savings; check the claims stay within what is measured) |
 
+NeurIPS 2026 papers later in the queue (all dated 2026-12-07, verified by the user 2026-12-19):
+VIPBench `2611.05638` and WaveGen `2611.12527` are camera-readies presented as NeurIPS (card `NeurIPS ·
+2026 · Conference`, `[→ Paper]` forum, `[→ Preprint]` arXiv); `2611.18898` is the pre-acceptance arXiv
+version: card `arXiv · 2026 · Preprint` plus the italic note "A [peer-reviewed version](https://openreview.net/forum?id=n0PEFDbLxC)
+appeared at NeurIPS 2026. This page, including its metrics and claims, summarizes the arXiv preprint."
+
 Moved out of the first 25 by the pre-flight: `2610.01012` (BMVC 2026, now 2026-11-23), GS-Codec
 `2610.04651` and EchoChat `2610.04826` (NeurIPS 2026, now 2026-12-07, user-verified forum links), and
 the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their page-1 notices).

@@ -1,7 +1,8 @@
 {
   "id": "2611.12527",
   "source_ids": {
-    "arxiv": "2611.12527"
+    "arxiv": "2611.12527",
+    "openreview": "U9I8LBgt7t"
   },
   "title": "WaveGen: Truly End-to-End Waveform Generation via Internal Spectral Trajectory Learning",
   "authors": [
@@ -10,18 +11,18 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "NeurIPS",
+  "venue_type": "conference",
   "year": 2026,
-  "month": 11,
-  "published_date": "2026-11-09",
+  "month": 12,
+  "published_date": "2026-12-07",
   "preprint_date": "2026-11-09",
   "arxiv_version": 1,
   "version_date": "2026-11-09",
   "version_estimated": false,
-  "conference_date": null,
+  "conference_date": "2026-12-07",
   "ingested_date": null,
-  "url": "https://arxiv.org/abs/2611.12527",
+  "url": "https://openreview.net/forum?id=U9I8LBgt7t",
   "pdf_url": "https://arxiv.org/pdf/2611.12527.pdf",
   "pdf_path": "raw/papers/2611.12527.pdf",
   "pdf_source": "arxiv",
@@ -36,5 +37,7 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "url_peer_reviewed": "https://openreview.net/forum?id=U9I8LBgt7t",
+  "url_preprint": "https://arxiv.org/abs/2611.12527"
 }
