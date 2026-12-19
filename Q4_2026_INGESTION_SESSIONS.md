@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-19: ready for the ingest sweep.** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-19: batch 1 of the pre-flighted 25 ingested; resume with batch 2 (paper 6, `2610.01961`).** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -310,6 +310,24 @@ Moved out of the first 25 by the pre-flight: `2610.01012` (BMVC 2026, now 2026-1
 the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their page-1 notices).
 
 ## Session Log
+
+### 2026-12-19: batch 1 ingested (5 papers)
+
+- `2507.02115` PPG2Speech (SSW 2025, ISCA version; late addition, Q3 2025): moderate,
+  engineering-integration + evaluation-contribution. Paper inconsistency verified: §4.3.1 prose gives
+  unseen SECS 0.86, Table 3 gives 0.81 (0.86 is the seen value); page uses the table.
+- `2611.32795` Mimi prosody probing (Speech Prosody 2026, ISCA version; late addition, Q2 2026): low,
+  empirical-benchmark; only `neural-codec` (analysis, nothing else qualifies).
+- `2610.00063` CPU TTS serving report (late addition, Q3 2026): low, engineering-integration; no
+  architecture or concept tags (serving layer; never pad).
+- `2610.06057` Turkish TTS objective evaluation (SPECOM 2026, preprint plus link and note; late
+  addition, Q3 2026): low, empirical-benchmark; CosyVoice is CosyVoice 3 (reference [6]); possible
+  PESQ/STOI label swap in Table 1 left as printed (unverifiable).
+- `2610.01952` StateVC (training-free VC): moderate, architectural-novelty; `architecture: [GAN]` for the
+  frozen kNN-VC HiFi-GAN, no `gan-vocoder` (not trained here), overview figure embedded.
+- Recurring agent slip: the `generation.date` left unquoted on 2 of 5 pages (fixed by hand; qc.py
+  catches it). `numchk.py` now skips DOI prefixes.
+- Weekly limit 88% -> 91% over the five papers (about 0.6% per paper).
 
 ### 2026-12-17: Q4 fetch, EMNLP 2026 and IJCNLP-AACL 2026
 
