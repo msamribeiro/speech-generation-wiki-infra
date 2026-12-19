@@ -290,7 +290,7 @@ below ("none" = no paper-specific note).
 | 3 | 15 | `2610.06817` | Paradee (Kokoro-82M distilled to 8M) | none |
 | 4 | 16 | `2610.07524` | Region-aware masking for cross-lingual TTS | none |
 | 4 | 17 | `2607.10162` | Hearing like humans? Sound symbolism in TTS | none ("Submitted to SLT 2026" is not an acceptance) |
-| 4 | 18 | `2609.18677` | Voice of Reason (spoken math RL, COLM 2026) | COLM 2026 acceptance confirmed by the user (2026-11-26); the arXiv PDF is the camera-ready. Card and links per the user's COLM decision (forum link pending, 2026-12-19). |
+| 4 | 18 | `2609.18677` | Voice of Reason (spoken math RL, COLM 2026) | Switched to the COLM 2026 proceedings version (PDF found by the user, 2026-12-19): primary `paper.md`, `preprint/` context only; verify numbers against `raw/papers/2609.18677.peer-reviewed.pdf`; card `COLM · 2026 · Conference` with `[→ Paper]` (COLM proceedings) and `[→ Preprint]` (arXiv); no italic note. |
 | 4 | 19 | `2609.27599` | EmphTTS | none ("Submitted to ICASSP 2027") |
 | 4 | 20 | `2610.07647` | Loud and Clear (activation steering for intelligibility) | none |
 | 5 | 21 | `2610.07727` | HiPLEX (full-duplex RL) | none |
