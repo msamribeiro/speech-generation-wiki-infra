@@ -6,6 +6,7 @@
 - review | three deferred review papers decided at pre-flight from the PDF | 3 papers | accepted: `2026.findings-emnlp.997` LoSATok (SeedTTS reconstruction and TTS benchmark, DashengTokenizer test), 2610.04826 EchoChat (spoken responses with human MOS), 2611.24993 survey (technical TTS/VC half; survey template)
 - download | Q4 2026 accepted records without PDFs (`download_pdfs.py --published-from 2026-10-01 --published-to 2026-12-31`, three runs after two 1-2 hour background limits) | 229 of 229 on disk, 0 failed (Anthology and arXiv) | the per-paper OAI version lookup was taking over two minutes; replaced by the export API for latest-version pins
 - parse | Q4 2026 accepted records (`batch_convert.py --workers 2`) | 26 converted, 0 failed before the 2-hour background limit | 49 of 229 parsed, 180 pending; continue in a terminal
+- parse | Q4 2026 accepted records, batched (`batch_convert.py --workers 3 --limit 30/50`) | 92 converted, 0 failed (30 + 50 + 12; the third batch was stopped by the user) | 141 of 229 parsed, 88 pending
 
 ## 2026-12-17
 

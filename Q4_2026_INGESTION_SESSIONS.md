@@ -54,6 +54,14 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
+**2026-12-19: paused mid-parse.** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
+(ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: 141 of 229
+done, 88 pending**, 0 failed. Resume with `.venv/bin/python scripts/parse/batch_convert.py --workers 3
+--limit 45` (about 2 minutes per paper with three workers; two batches finish the queue; a
+background task stops at 2 hours). Then the chronological ingest sweep, applying the per-paper venue
+findings. Merge `work/ingest` to main at the session wrap-up (not yet merged).
+
 **2026-12-17: EMNLP 2026 and IJCNLP-AACL 2026 fetched** (fetch window locked to 2026-12-15). Next:
 filter the 63 pending ACL Anthology records (filter agent; borderline ones to the review queue), then the
 arXiv top-up 2026-10-01 to 2026-12-15 with dedup against the whole corpus (including the new ACL
