@@ -1,3 +1,9 @@
+## 2026-12-19
+
+- parse | Q4 2026 accepted records, final batches (`batch_convert.py --workers 3 --limit 45/43`) | 88 converted, 0 failed | 229 of 229 parsed, including the DuraS2ST `2609.33742` re-parse from its EMNLP 2026 Anthology PDF (preprint parse kept in `preprint/`)
+- discover | 30021 entries (1045 merge groups collapsed, 8 fuzzy candidates), 1744 corpus papers
+
+
 ## 2026-12-18
 
 - review | Q4 pre-flight venue check (acceptance comments on the 2026-12-17 fetch, Crossref title plus authors) | 22 acceptance comments | verified and staying in Q4, applied per paper at ingest: TASLP 2610.20181, 2611.22593; SPL 2610.39885, 2611.25569; IberSPEECH 2026 2610.36911; BMVC 2026 2610.01012; pending (arXiv date kept): SLT 2026 x6, SOICT, WIFS, AAAI 2027 x4, EACL 2027, NeurIPS 2026 x4 plus one workshop paper (OpenReview gate) | findings in `Q4_2026_INGESTION_SESSIONS.md`
