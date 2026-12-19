@@ -44,6 +44,9 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
 ## 2. Candidate selection
 
 - Select by canonical `published_date` in `raw/metadata/{id}.json`, **never by arXiv ID prefix**.
+  `scripts/ingest/queue.py --from {start} --to {end} [--extra {ids}]` prints the queue in that order
+  with pre-flight flags (unparsed, ACL record without `url_preprint`, venue, peer-reviewed PDF on
+  disk, acceptance comment); `--extra` adds late additions re-dated into closed quarters.
   Mismatches in both directions are common.
 - Only `status: accepted` with a parsed paper (`raw/parsed/{id}/`). Never ingest `pending`,
   `review` or `rejected` without explicit instruction.
@@ -240,7 +243,10 @@ column, not just the count. Repeat the check as a sweep at session close.
 ## 4. Per paper: launch the agent
 
 Spawn `speech-generation-ingest-agent` in the **foreground** (background agents cannot get
-Write/Edit approved). The prompt is `Ingest paper {id}` plus these standing instructions. Keep them
+Write/Edit approved). The prompt is `Ingest paper {id}` plus these standing instructions. The
+verbatim block, with the paper-specific note templates, is tracked in
+[ingest-standing-block.md](ingest-standing-block.md) (since 2026-12-19; earlier sessions rebuilt it
+in a scratch folder and lost it between sessions): change a rule there and here together. Keep them
 as one standing block copied verbatim into every prompt and add only paper-specific notes; rewriting
 the block per paper silently drops rules (2026-11-13: the scope stop rule and the
 `architectural-novelty` definition were lost on two papers):
@@ -374,7 +380,12 @@ worktree's 1,135):
 
 ```bash
 .venv/bin/python scripts/ingest/qc.py {id} --wiki-dir "$WIKI"
+.venv/bin/python scripts/ingest/numchk.py {id} --wiki-dir "$WIKI"
 ```
+
+`numchk.py` lists every decimal on the page that is not in the PDF text (peer-reviewed PDF and
+preprint both searched; paper IDs and DOIs skipped): each hit is a derived number, a rounding, a plot
+reading, or a value quoted from another corpus page, to check by hand.
 
 It prints the health check result, a frontmatter summary to read, and a list per check; an
 empty list means nothing was found. It covers quoting, the concept count, callouts, em dashes,
