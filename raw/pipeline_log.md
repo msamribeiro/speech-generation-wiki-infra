@@ -1,3 +1,7 @@
+## 2026-12-20
+
+- review | Q4 ingest scope stop (ingest agent stopped before writing; user decision 2026-12-20) | 1 paper | rejected: 2607.10162 "Hearing Like Humans? Sound Symbolism and Perceptual Alignment in Speech Language Models" (bouba/kiki perception study of eight speech LMs on human pseudoword recordings, text outputs only; no generation, conversion or synthetic-speech evaluation; curiosity-paper precedent) | accepted -> rejected
+
 ## 2026-12-19
 
 - parse | Q4 2026 accepted records, final batches (`batch_convert.py --workers 3 --limit 45/43`) | 88 converted, 0 failed | 229 of 229 parsed, including the DuraS2ST `2609.33742` re-parse from its EMNLP 2026 Anthology PDF (preprint parse kept in `preprint/`)

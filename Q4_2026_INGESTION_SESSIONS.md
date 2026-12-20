@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-20: all 25 pre-flighted papers done (24 ingested; `2607.10162` awaiting a scope decision). Next: pre-flight the next batches from `2610.09448`.** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-20: all 25 pre-flighted papers done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Next: pre-flight the next batches from `2610.09448`.** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -327,6 +327,7 @@ the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their p
   no compute saving demonstrated, stated first in Limitations. Main session dropped
   `subjective-evaluation` (single author-listener ABX pilot), consistent with Paradee `2610.06817`.
 - Health: ingest PASS (0 errors, 1,158 baseline warnings, 1,481 pages). Weekly limit 10% -> 13%.
+- Verification queue walked through with the user: eight items resolved (two page changes of significance or tags, two `self-supervised-speech` removals, `2607.10162` rejected). `self-supervised-speech` test made explicit: the SSL model must supply representations the generator works with (input, target or token space); a self-trained auxiliary encoder, or a speaker-verification or ASR model used as a loss, does not count.
 
 ### 2026-12-20: batch 4 (4 of 5 ingested, 1 stopped on scope)
 
@@ -427,14 +428,14 @@ after the session batch is complete: check the paper page and resolve each flag 
 |----------|------|------------|
 | `2611.32795` | field_significance | `empirical-benchmark` vs `negative-result`: the paper challenges Mimi's semantic/acoustic codebook split on small-scale, partly informal evidence. Main session kept `empirical-benchmark` (a probe of an existing codec, not a failed method). **Resolved 2026-12-19: user confirmed `empirical-benchmark`.** |
 | `2610.06057` | source table labels | Table 1's SQUIM "PESQ" column holds about 0.99 and "STOI" about 3.7 to 3.9; STOI is bounded 0-1, so the labels appear swapped in the paper. The page reports the labels as printed. **Resolved 2026-12-19 (user):** Key Results now says "the row labelled" for both, and a Limitations line notes the apparent swap with the range evidence; values kept under the paper's labels. |
-| `2610.01961` | field_significance | `architectural-novelty` (new supervision construction and categorical accent embeddings on an unchanged Vevo2 backbone, plain token cross-entropy) vs `engineering-integration`. |
-| `2610.03058` | concept scope / vocabulary gap | In scope only through singing copy-synthesis (the authors call reconstruction "evidence that the inferred parameters explain the signal"); DSP source-filter decoder fits no architecture term, so `architecture: []`, one concept (`singing`). Keep, or reject as analysis? |
-| `2610.03390` | related_concepts / vocabulary gap | `self-supervised-speech` rests on MelMAE, a small mel masked autoencoder the authors pretrain on LJSpeech and use as the drift feature space (ablation shows it matters), not a standard SSL model such as HuBERT/WavLM. Also no architecture term for a drift decoder (`transformer-enc-dec` under the duration-model rule). |
-| `2610.05215` | related_concepts | `self-supervised-speech` from frozen WavLM-Large and wav2vec 2.0 CTC used as training losses (ablation in Table 3), auxiliary to the watermark modules. Kept. |
-| `2607.03666` | related_concepts | `self-supervised-speech` qualifies (HuBERT units and emotion2vec are core inputs) but was left out at the six-slug cap in favour of `diffusion-tts` and `subjective-evaluation`. |
-| `2610.06817` | field_significance | `engineering-integration` vs `architectural-novelty`: the training-free phase-locking post-filter is arguably a new inference procedure. |
-| `2609.18677` | field_significance | `architectural-novelty` (audio-token-merging RL loss) vs `engineering-integration` (GRPO-style RL transferred from text LLMs, the paper's own framing); the merging loss shows only a small single-run gain. |
-| `2607.10162` | scope | Not ingested: speech-LM perception study (bouba/kiki), text outputs only. Reject under the curiosity-paper precedent, or accept as a speech-LM evaluation? |
+| `2610.01961` | field_significance | `architectural-novelty` (new supervision construction and categorical accent embeddings on an unchanged Vevo2 backbone, plain token cross-entropy) vs `engineering-integration`. **Resolved 2026-12-20 (user): changed to `engineering-integration`** (a data-construction recipe from known parts; no new structure, loss or inference procedure); overview figure removed. |
+| `2610.03058` | concept scope / vocabulary gap | In scope only through singing copy-synthesis (the authors call reconstruction "evidence that the inferred parameters explain the signal"); DSP source-filter decoder fits no architecture term, so `architecture: []`, one concept (`singing`). Keep, or reject as analysis? **Resolved 2026-12-20 (user): kept** (trains and evaluates a synthesis component; the page already frames it as analysis as much as vocoder). |
+| `2610.03390` | related_concepts / vocabulary gap | `self-supervised-speech` rests on MelMAE, a small mel masked autoencoder the authors pretrain on LJSpeech and use as the drift feature space (ablation shows it matters), not a standard SSL model such as HuBERT/WavLM. Also no architecture term for a drift decoder (`transformer-enc-dec` under the duration-model rule). **Resolved 2026-12-20 (user): `self-supervised-speech` dropped**, and `self-supervised` dropped from `training` (MelMAE is a self-trained single-dataset loss-feature encoder, not a general pretrained SSL representation). |
+| `2610.05215` | related_concepts | `self-supervised-speech` from frozen WavLM-Large and wav2vec 2.0 CTC used as training losses (ablation in Table 3), auxiliary to the watermark modules. Kept. **Resolved 2026-12-20 (user): dropped** (WavLM and wav2vec 2.0 serve only as speaker-verification and ASR losses; a metric used as a loss is still a metric). |
+| `2607.03666` | related_concepts | `self-supervised-speech` qualifies (HuBERT units and emotion2vec are core inputs) but was left out at the six-slug cap in favour of `diffusion-tts` and `subjective-evaluation`. **Resolved 2026-12-20 (user): no change** (HuBERT units come with the inherited DurFlex-EVC backbone; the other five slugs are required and `subjective-evaluation` adds a new MOS-I protocol variant). |
+| `2610.06817` | field_significance | `engineering-integration` vs `architectural-novelty`: the training-free phase-locking post-filter is arguably a new inference procedure. **Resolved 2026-12-20 (user): kept `engineering-integration`** (identity phase locking moved into an iSTFT decoder; a fix at the end of a distillation recipe, not the main contribution). |
+| `2609.18677` | field_significance | `architectural-novelty` (audio-token-merging RL loss) vs `engineering-integration` (GRPO-style RL transferred from text LLMs, the paper's own framing); the merging loss shows only a small single-run gain. **Resolved 2026-12-20 (user): kept `architectural-novelty`** (main session had recommended `engineering-integration`). |
+| `2607.10162` | scope | Not ingested: speech-LM perception study (bouba/kiki), text outputs only. Reject under the curiosity-paper precedent, or accept as a speech-LM evaluation? **Resolved 2026-12-20 (user): rejected** (curiosity-paper precedent; `raw/pipeline_log.md` 2026-12-20). |
 
 ---
 
