@@ -302,7 +302,8 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
 - Mitigation B: the agent writes **the paper page only**. Do not update `papers/index.md`,
   `wiki/index.md` counts, `log.md` or metadata; the main session does that (section 5). Paper-page
   assets (0 to 2 architecture figures, only for `architectural-novelty`) are the agent's.
-- Quote every date field, the `id` and every `related_papers` ID as strings in YAML (unquoted
+- Quote every date field (including `generation.date`, unquoted on 3 pages of the Q4 sweep),
+  the `id` and every `related_papers` ID as strings in YAML (unquoted
   numeric IDs parse as floats; GEPARD `2609.04222`, 2026-11-14). Write list fields (`task`,
   `architecture`, `conditioning`, `training`, `field_significance.type`) bracket-unquoted.
 - Use piped `[[id|Name]]` paper links in Wiki Connections (the SKILL.md template still shows the
@@ -335,6 +336,8 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
   reports are `Preprint`; ACL pages read `ACL · 2026 · Conference` (main) and
   `ACL 2026 (Findings) · 2026 · Conference`; a workshop page names the workshop with its year (`SIGUL 2026`,
   `NLPAICS 2026`) when metadata holds the placeholder `workshop`.
+- Card authors are surnames only (`**Surname et al.**`, `**Surname and Surname**`, `**Surname**`):
+  agents wrote first names on 3 of 5 pages without the rule (2026-12-20, Q4 batch 2).
 - Spell out the callout limit in the prompt: two at most, the abstract card included; only
   `[!abstract]`, `[!tip]`, `[!important]`, `[!warning]`, never `[!note]`.
 - Stop and flag, do not write, if the paper is scope-ambiguous. Agents sometimes write the page
@@ -343,6 +346,9 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
 - When Docling garbles a table (split or lost row labels, merged rows, swapped table numbers), read
   the PDF text with `pypdfium2` from `.venv` (`raw/papers/{id}.pdf`) and resolve it; never leave a
   "check against the PDF" note on the page.
+- Never mention the parsing pipeline on the page (Docling, "parsed text", parse table labels); cite
+  tables by the numbers printed in the PDF (`2610.07524`, 2026-12-20: "labelled Table 2 in the
+  parsed text").
 - Take every fact on the page from the paper itself, never from a model card or project page
   (Irodori-TTS architecture taken from its model card, `2609.17234`, 2026-11-29).
 - Never link a corpus page on a guess that a product or API is that model (CN-NewsTTS: the
@@ -558,6 +564,11 @@ intentional. Checks the health check does not (fully) cover:
     2026-10-31). A general-audio SSL encoder alone (AudioMAE, BEATs) is not a speech model and
     does not earn the slug (SemantiCodec `2405.00233`, user 2026-11-27; ALMTokenizer keeps it via
     wav2vec 2.0).
+    The SSL model must be pretrained and general-purpose and supply representations the generator
+    works with (input, target or token space). It does not count when it is a self-trained
+    single-dataset auxiliary encoder (DriftTTS `2610.03390` MelMAE drift-loss features) or a
+    speaker-verification or ASR model used only as a loss (NeuMark-Native `2610.05215`: WavLM-based
+    ECAPA and wav2vec 2.0 CTC losses); a metric used as a loss is still a metric (user, 2026-12-20).
   - `zero-shot-tts`: the paper's own system is evaluated on prompt-based cloning of speakers unseen
     in training. Omit it when the evaluated voices are in the training or fine-tuning data, even if
     the paper says "zero-shot" (user, 2026-10-24: Poly-SVC `2605.12310`, F5-TTS-DPS `2605.23859`),
