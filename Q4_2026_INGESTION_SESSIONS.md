@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-20: batches 1-4 of the pre-flighted 25 done (`2607.10162` awaiting a scope decision); resume with batch 5 (paper 21, `2610.07727`).** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-20: all 25 pre-flighted papers done (24 ingested; `2607.10162` awaiting a scope decision). Next: pre-flight the next batches from `2610.09448`.** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -310,6 +310,23 @@ Moved out of the first 25 by the pre-flight: `2610.01012` (BMVC 2026, now 2026-1
 the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their page-1 notices).
 
 ## Session Log
+
+### 2026-12-20: batch 5 ingested (5 papers); pre-flighted 25 done
+
+- `2610.07727` HiPLEX (Qualcomm / KAIST): moderate, architectural-novelty; two figures; Table 2-4
+  numbering and Appendices C-Q read from the PDF. `generation.date` unquoted (fixed by hand; the
+  quote reminder is now in every prompt).
+- `2610.08276` training-free voice anonymization (DKU / Xiaomi / CUHK-Shenzhen): moderate,
+  architectural-novelty (inference-time guidance); `task: [VC]` on frozen Seed-VC v2.
+- `2610.08887` emotion directions in Moshi (independent researcher): moderate, negative-result +
+  conceptual-contribution; RTCA pending-acceptance sentence; scope check passed (steered output
+  audio is scored). The agent's report of a duplicate `2308.10248` index row was false (one row).
+- `2610.09211` BanglaBox (independent researchers): moderate, dataset-contribution +
+  engineering-integration; one `[!warning]` on the indirect BnTTS comparison.
+- `2610.14056` Hearing's Blind Spots (Deployment Inc.): low, empirical-benchmark + negative-result;
+  no compute saving demonstrated, stated first in Limitations. Main session dropped
+  `subjective-evaluation` (single author-listener ABX pilot), consistent with Paradee `2610.06817`.
+- Health: ingest PASS (0 errors, 1,158 baseline warnings, 1,481 pages). Weekly limit 10% -> 13%.
 
 ### 2026-12-20: batch 4 (4 of 5 ingested, 1 stopped on scope)
 
