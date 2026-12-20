@@ -328,7 +328,7 @@ the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their p
   `subjective-evaluation` (single author-listener ABX pilot), consistent with Paradee `2610.06817`.
 - Health: ingest PASS (0 errors, 1,158 baseline warnings, 1,481 pages). Weekly limit 10% -> 13%.
 - Rules promoted to `docs/ingest-standing-block.md`, protocol section 4 and the ingest SKILL.md: surname-only card authors, no parsing-pipeline mentions, quoted `generation.date`, sharper `self-supervised-speech` test. `2609.18677` metadata author corrected (Graves -> Grave, user-verified).
-- Wrap-up: merged to main (infra 5bd6baa, content dda6064).
+- Wrap-up: merged to main (infra 5bd6baa, content dda6064); site bumped to content dda6064 (site 497ccab), Pages deploy succeeded.
 - Verification queue walked through with the user: eight items resolved (two page changes of significance or tags, two `self-supervised-speech` removals, `2607.10162` rejected). `self-supervised-speech` test made explicit: the SSL model must supply representations the generator works with (input, target or token space); a self-trained auxiliary encoder, or a speaker-verification or ASR model used as a loss, does not count.
 
 ### 2026-12-20: batch 4 (4 of 5 ingested, 1 stopped on scope)
