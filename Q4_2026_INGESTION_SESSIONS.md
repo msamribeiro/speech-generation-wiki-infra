@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-20: batches 1-3 of the pre-flighted 25 ingested; resume with batch 4 (paper 16, `2610.07524`).** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-20: batches 1-4 of the pre-flighted 25 done (`2607.10162` awaiting a scope decision); resume with batch 5 (paper 21, `2610.07727`).** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -311,6 +311,24 @@ the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their p
 
 ## Session Log
 
+### 2026-12-20: batch 4 (4 of 5 ingested, 1 stopped on scope)
+
+- `2610.07524` region-aware masking for cross-lingual TTS (Netflix): moderate, architectural-novelty;
+  `multilingual-tts` left out (all evaluated output is English). Main session removed a "labelled
+  Table 2 in the parsed text" line (the PDF prints Table 3); the parse-leak rule is now in every prompt.
+- `2607.10162` sound symbolism in speech LMs: **not written; the agent stopped on scope.** A bouba/kiki
+  perception study of eight speech LMs on human pseudoword recordings with text answers; no
+  generation, conversion or synthetic-speech evaluation (metadata relevance 0.55). Matches the
+  curiosity-paper reject precedent. Still `accepted`; awaiting the user's decision.
+- `2609.18677` Voice of Reason (Kyutai / Gradium, COLM 2026 proceedings version): moderate,
+  architectural-novelty (flagged); `task: [SCA]`; Table 1 rebuilt from the PDF. Metadata author
+  "Edouard Graves" vs "Grave" in the PDF; the page uses the PDF spelling, metadata left as fetched.
+- `2609.27599` EmphTTS (Aalto): moderate, architectural-novelty; Table 1 significance markers taken
+  from the PDF (the parse put them on the wrong rows).
+- `2610.07647` Loud and Clear (KIT / CMU): moderate, architectural-novelty (new inference-time
+  steering rule); `streaming-tts` from its streaming-mode evaluation.
+- Health: ingest PASS (0 errors, 1,158 baseline warnings, 1,476 pages). Weekly limit 6% -> 10%.
+
 ### 2026-12-20: batch 3 ingested (5 papers)
 
 - `2610.04757` prompt-consistency inference for zero-shot flow-matching TTS (Microsoft): moderate,
@@ -398,6 +416,8 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2610.05215` | related_concepts | `self-supervised-speech` from frozen WavLM-Large and wav2vec 2.0 CTC used as training losses (ablation in Table 3), auxiliary to the watermark modules. Kept. |
 | `2607.03666` | related_concepts | `self-supervised-speech` qualifies (HuBERT units and emotion2vec are core inputs) but was left out at the six-slug cap in favour of `diffusion-tts` and `subjective-evaluation`. |
 | `2610.06817` | field_significance | `engineering-integration` vs `architectural-novelty`: the training-free phase-locking post-filter is arguably a new inference procedure. |
+| `2609.18677` | field_significance | `architectural-novelty` (audio-token-merging RL loss) vs `engineering-integration` (GRPO-style RL transferred from text LLMs, the paper's own framing); the merging loss shows only a small single-run gain. |
+| `2607.10162` | scope | Not ingested: speech-LM perception study (bouba/kiki), text outputs only. Reject under the curiosity-paper precedent, or accept as a speech-LM evaluation? |
 
 ---
 
