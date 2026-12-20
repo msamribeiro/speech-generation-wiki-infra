@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-19: batch 1 of the pre-flighted 25 ingested; resume with batch 2 (paper 6, `2610.01961`).** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-20: batches 1-2 of the pre-flighted 25 ingested; resume with batch 3 (paper 11, `2610.04757`).** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -311,6 +311,26 @@ the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their p
 
 ## Session Log
 
+### 2026-12-20: batch 2 ingested (5 papers)
+
+- `2610.01961` multi-sample synthetic supervision for accent conversion (EURECOM): moderate,
+  architectural-novelty (flagged, see queue); `task: [VC]`, overview figure embedded.
+- `2610.03058` GOLF-inv, label-free F0 and phase tracking by inverse singing synthesis (QMUL): moderate,
+  architectural-novelty. In scope only through its copy-synthesis evaluation (Table 1, singing only,
+  no listening test); page `task: [singing]` (metadata `TTS` left as fetched), no architecture tags,
+  only `singing` (flagged, see queue).
+- `2610.03390` DriftTTS (UMass Amherst / WPI): moderate, architectural-novelty; same-name sentence for
+  `2610.22960` in Novelty Assessment. Main session reworded "the dominant quality lever" and added
+  the by-item MOS p-value (p = .044) next to the by-subject one (p = .31).
+- `2610.04235` THRIVE watermarking for autoregressive TTS (ECNU / Huaqiao): moderate,
+  architectural-novelty; only `autoregressive-codec-tts` (no watermarking concept; never pad).
+- `2610.04488` LLM agents automating RL for TTS (NTU / Shanda / NII / Tsinghua): moderate,
+  engineering-integration + conceptual-contribution; `flow-matching` kept (GRPO trains the FM decoder).
+- Recurring agent slip: card authors written with first names ("Weizhi Liu et al.") on 3 of 5
+  pages; fixed by hand to surnames. No unquoted dates this batch. `numchk.py` clean on all five.
+- Health: ingest PASS (0 errors, 1,158 baseline warnings, 1,467 pages).
+- Weekly limit 0% -> 4% over the five papers (after the reset).
+
 ### 2026-12-19: batch 1 ingested (5 papers)
 
 - `2507.02115` PPG2Speech (SSW 2025, ISCA version; late addition, Q3 2025): moderate,
@@ -354,6 +374,9 @@ after the session batch is complete: check the paper page and resolve each flag 
 |----------|------|------------|
 | `2611.32795` | field_significance | `empirical-benchmark` vs `negative-result`: the paper challenges Mimi's semantic/acoustic codebook split on small-scale, partly informal evidence. Main session kept `empirical-benchmark` (a probe of an existing codec, not a failed method). **Resolved 2026-12-19: user confirmed `empirical-benchmark`.** |
 | `2610.06057` | source table labels | Table 1's SQUIM "PESQ" column holds about 0.99 and "STOI" about 3.7 to 3.9; STOI is bounded 0-1, so the labels appear swapped in the paper. The page reports the labels as printed. **Resolved 2026-12-19 (user):** Key Results now says "the row labelled" for both, and a Limitations line notes the apparent swap with the range evidence; values kept under the paper's labels. |
+| `2610.01961` | field_significance | `architectural-novelty` (new supervision construction and categorical accent embeddings on an unchanged Vevo2 backbone, plain token cross-entropy) vs `engineering-integration`. |
+| `2610.03058` | concept scope / vocabulary gap | In scope only through singing copy-synthesis (the authors call reconstruction "evidence that the inferred parameters explain the signal"); DSP source-filter decoder fits no architecture term, so `architecture: []`, one concept (`singing`). Keep, or reject as analysis? |
+| `2610.03390` | related_concepts / vocabulary gap | `self-supervised-speech` rests on MelMAE, a small mel masked autoencoder the authors pretrain on LJSpeech and use as the drift feature space (ablation shows it matters), not a standard SSL model such as HuBERT/WavLM. Also no architecture term for a drift decoder (`transformer-enc-dec` under the duration-model rule). |
 
 ---
 
