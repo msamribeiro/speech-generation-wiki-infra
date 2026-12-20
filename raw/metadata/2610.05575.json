@@ -21,7 +21,7 @@
   "version_date": "2026-10-04",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-20",
   "url": "https://arxiv.org/abs/2610.05575",
   "pdf_url": "https://arxiv.org/pdf/2610.05575.pdf",
   "pdf_path": "raw/papers/2610.05575.pdf",
@@ -33,9 +33,21 @@
   ],
   "relevance_score": 0.65,
   "relevance_note": "Tests whether text alone predicts acoustic prosodic-style clusters, framed entirely as checking an assumption of expressive TTS; no system built, sitting between the rejected prosody-analysis shape (2608.30260) and the accepted analysis-as-design-input-for-generation shape (2608.27848). User decision 2026-12-17: accept (analysis framed entirely as testing an assumption behind expressive TTS, the 2608.27848 design-input precedent).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-20",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "d8eed6c"
+    }
+  ]
 }
