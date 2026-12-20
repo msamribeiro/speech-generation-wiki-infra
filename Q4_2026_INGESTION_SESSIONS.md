@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-20: batches 1-2 of the pre-flighted 25 ingested; resume with batch 3 (paper 11, `2610.04757`).** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-20: batches 1-3 of the pre-flighted 25 ingested; resume with batch 4 (paper 16, `2610.07524`).** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -311,6 +311,24 @@ the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their p
 
 ## Session Log
 
+### 2026-12-20: batch 3 ingested (5 papers)
+
+- `2610.04757` prompt-consistency inference for zero-shot flow-matching TTS (Microsoft): moderate,
+  architectural-novelty (a new inference procedure, per the SKILL.md definition); training-free, two
+  concepts only (`flow-matching`, `zero-shot-tts`).
+- `2610.05215` NeuMark-Native watermarking (Nagoya): moderate, architectural-novelty;
+  `self-supervised-speech` kept (WavLM and wav2vec 2.0 losses with ablation evidence; flagged).
+  THRIVE `2610.04235` not cited, so not linked.
+- `2610.05575` prosodic style from text (Bournemouth): moderate, negative-result +
+  evaluation-contribution; described as analysis under the design-input precedent, no architecture tags.
+- `2607.03666` TRACE-EVC (JHU): moderate, architectural-novelty + dataset-contribution; six concepts,
+  `self-supervised-speech` left out at the cap (flagged).
+- `2610.06817` Paradee (independent researcher): moderate, engineering-integration (flagged: the
+  training-free phase-locking post-filter could count as a new inference procedure).
+- Surname-only card note added to each prompt: no first-name slips this batch. `numchk.py` clean on
+  all five.
+- Health: ingest PASS (0 errors, 1,158 baseline warnings, 1,472 pages). Weekly limit 4% -> 6%.
+
 ### 2026-12-20: batch 2 ingested (5 papers)
 
 - `2610.01961` multi-sample synthetic supervision for accent conversion (EURECOM): moderate,
@@ -377,6 +395,9 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2610.01961` | field_significance | `architectural-novelty` (new supervision construction and categorical accent embeddings on an unchanged Vevo2 backbone, plain token cross-entropy) vs `engineering-integration`. |
 | `2610.03058` | concept scope / vocabulary gap | In scope only through singing copy-synthesis (the authors call reconstruction "evidence that the inferred parameters explain the signal"); DSP source-filter decoder fits no architecture term, so `architecture: []`, one concept (`singing`). Keep, or reject as analysis? |
 | `2610.03390` | related_concepts / vocabulary gap | `self-supervised-speech` rests on MelMAE, a small mel masked autoencoder the authors pretrain on LJSpeech and use as the drift feature space (ablation shows it matters), not a standard SSL model such as HuBERT/WavLM. Also no architecture term for a drift decoder (`transformer-enc-dec` under the duration-model rule). |
+| `2610.05215` | related_concepts | `self-supervised-speech` from frozen WavLM-Large and wav2vec 2.0 CTC used as training losses (ablation in Table 3), auxiliary to the watermark modules. Kept. |
+| `2607.03666` | related_concepts | `self-supervised-speech` qualifies (HuBERT units and emotion2vec are core inputs) but was left out at the six-slug cap in favour of `diffusion-tts` and `subjective-evaluation`. |
+| `2610.06817` | field_significance | `engineering-integration` vs `architectural-novelty`: the training-free phase-locking post-filter is arguably a new inference procedure. |
 
 ---
 
