@@ -1,5 +1,6 @@
 ## 2026-12-20
 
+- review | metadata author name corrected (fetch typo; user verified against the COLM proceedings PDF, 2026-12-20) | 1 record | 2609.18677 "Edouard Graves" -> "Edouard Grave"
 - review | Q4 ingest scope stop (ingest agent stopped before writing; user decision 2026-12-20) | 1 paper | rejected: 2607.10162 "Hearing Like Humans? Sound Symbolism and Perceptual Alignment in Speech Language Models" (bouba/kiki perception study of eight speech LMs on human pseudoword recordings, text outputs only; no generation, conversion or synthetic-speech evaluation; curiosity-paper precedent) | accepted -> rejected
 
 ## 2026-12-19
