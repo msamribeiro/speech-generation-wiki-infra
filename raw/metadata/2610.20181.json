@@ -23,7 +23,7 @@
   "version_date": "2026-10-14",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-20",
   "url": "https://arxiv.org/abs/2610.20181",
   "pdf_url": "https://arxiv.org/pdf/2610.20181.pdf",
   "pdf_path": "raw/papers/2610.20181.pdf",
@@ -35,7 +35,7 @@
   ],
   "relevance_score": 0.86,
   "relevance_note": "Noise-aware Lombard speech synthesis optimized for intelligibility with Flow-GRPO, for conversational agents in noise.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
@@ -43,5 +43,17 @@
   "journal_date": "2026-10-01",
   "peer_reviewed_venue": "IEEE TASLP",
   "peer_reviewed_venue_type": "journal",
-  "url_peer_reviewed": "https://doi.org/10.1109/TASLPRO.2026.3739170"
+  "url_peer_reviewed": "https://doi.org/10.1109/TASLPRO.2026.3739170",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-20",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "8de6d68"
+    }
+  ]
 }
