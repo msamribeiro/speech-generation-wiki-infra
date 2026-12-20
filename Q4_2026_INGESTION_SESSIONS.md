@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-20: batches 6-11 pre-flighted (30 papers, `2610.20181` to `2610.19774`; see "Pre-flighted queue: batches 6-11"). Next: ingest batch 6.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-21: batches 6-11 under way, 9 of 30 ingested (`2610.20181` to `2609.29217`). Next: #10 `2610.12993` (E3-System), then the rest of "Pre-flighted queue: batches 6-11".** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -363,6 +363,24 @@ Reserves, pre-flighted: `2610.20172` MultiPartyTurnBench (TurnBench precedent; n
 
 ## Session Log
 
+### 2026-12-20/21: batches 6-7 and #8-#9 ingested (9 papers)
+
+One paper at a time against the 5-hour usage window (user: stop at 90%; the window reset at 00:00 during
+#9, which closed the run). Usage per paper about 5% of the 5-hour window and 0.6% of the weekly limit
+(range +3 to +8%); agent runtimes 3 to 27 minutes, except AdaptDuplex at 2 h 14 min.
+
+| # | ID | Significance; concepts | Main-session notes |
+|---|---|---|---|
+| 1 | `2610.20181` NIL-TTS (TASLP) | moderate (`architectural-novelty`); flow-matching, rlhf-speech, zero-shot-tts, multilingual-tts, subjective-evaluation | Preprint card with the TASLP link and italic note. Clean. Also fixed the batch-1 first-name card on `2610.06057` (Ozkose). |
+| 2 | `2610.09448` DeMaR | moderate (`architectural-novelty`); diffusion-tts, zero-shot-tts | 0.29/0.14/0.04 pp deltas are the paper's own numbers. Flag queued. |
+| 3 | `2610.09831` gender-bias calibration | moderate (`architectural-novelty`); instruction-conditioned-tts, autoregressive-codec-tts | Binding Effect `2603.20743` cited and linked. Clean. |
+| 4 | `2610.10415` SteerSpeech | moderate (`architectural-novelty`); emotion-synthesis, autoregressive-codec-tts, subjective-evaluation | Table 1 rebuilt from the PDF by the agent. Clean. |
+| 5 | `2608.16235` NormToken | moderate (`architectural-novelty`); neural-codec, self-supervised-speech, voice-conversion, zero-shot-tts, flow-matching, autoregressive-codec-tts | Main session: `transformer-enc-dec` -> `autoregressive-LM` and `transformer-enc-dec-tts` -> `autoregressive-codec-tts` (the BART T2U decodes autoregressively; `transformer-enc-dec` is the non-autoregressive family). VC flag queued. |
+| 6 | `2610.11437` EDICT | moderate (`architectural-novelty`, `evaluation-contribution`); six concepts | Clean. |
+| 7 | `2610.11461` SRSP | moderate (`architectural-novelty`); instruction-conditioned-tts, rlhf-speech, autoregressive-codec-tts, evaluation-metrics | Main session dropped `flow-matching` from `architecture` (inherited CosyVoice3 decoder, no matching concept), index row synced. LLM judge only: `[!warning]`, no subjective-evaluation. |
+| 8 | `2607.29125` M3-DuplexBench | moderate (`evaluation-contribution`, `empirical-benchmark`); spoken-language-model, speech-to-speech, evaluation-metrics | Agent read one other paper page for field formatting (rule slip, no content copied). SALM-Duplex duplicate pair it noticed is already in BACKLOG. |
+| 9 | `2609.29217` AdaptDuplex | moderate (`architectural-novelty`); spoken-language-model, speech-to-speech, autoregressive-codec-tts, streaming-tts, rlhf-speech | Dated 2026-12-21 (ran across midnight). Clean. |
+
 ### 2026-12-20: batch 5 ingested (5 papers); pre-flighted 25 done
 
 - `2610.07727` HiPLEX (Qualcomm / KAIST): moderate, architectural-novelty; two figures; Table 2-4
@@ -490,6 +508,8 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2610.06817` | field_significance | `engineering-integration` vs `architectural-novelty`: the training-free phase-locking post-filter is arguably a new inference procedure. **Resolved 2026-12-20 (user): kept `engineering-integration`** (identity phase locking moved into an iSTFT decoder; a fix at the end of a distillation recipe, not the main contribution). |
 | `2609.18677` | field_significance | `architectural-novelty` (audio-token-merging RL loss) vs `engineering-integration` (GRPO-style RL transferred from text LLMs, the paper's own framing); the merging loss shows only a small single-run gain. **Resolved 2026-12-20 (user): kept `architectural-novelty`** (main session had recommended `engineering-integration`). |
 | `2607.10162` | scope | Not ingested: speech-LM perception study (bouba/kiki), text outputs only. Reject under the curiosity-paper precedent, or accept as a speech-LM evaluation? **Resolved 2026-12-20 (user): rejected** (curiosity-paper precedent; `raw/pipeline_log.md` 2026-12-20). |
+| `2610.09448` | field_significance | `architectural-novelty` (decoupled mask-and-replace training with mask-only sampling, adapted from D3RM) vs a controlled-analysis reading. Main session: keep (a new training objective on an unchanged backbone). |
+| `2608.16235` | task | `VC`: conversion is a downstream test of the tokenizer (reference-conditioned de-tokenizer), scored with WER/CER, SIM and speaking rate against VC baselines (X-VC, CosyVoice3 VC). Main session: keep (compared against dedicated VC systems on VC metrics). |
 
 ---
 
