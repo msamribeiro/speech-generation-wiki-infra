@@ -1,5 +1,6 @@
 ## 2026-12-20
 
+- review | Q4 ingest pre-flight, batches 6-11 (30 papers) | re-dated within Q4: 2610.20181 IEEE TASLP, Early Access 2026-10-01 (user, IEEE Xplore; DOI 10.1109/TASLPRO.2026.3739170), 2026-10-14 -> 2026-10-01 | 2607.04140 DELTA-TTS kept on its arXiv date: ICML 2026 SPIGM workshop (user, OpenReview v2DbAIl7sf), non-archival (2607.00946 precedent) | SLT 2026 acceptances 2610.14479, 2610.17716 still not on Crossref (pending)
 - review | metadata author name corrected (fetch typo; user verified against the COLM proceedings PDF, 2026-12-20) | 1 record | 2609.18677 "Edouard Graves" -> "Edouard Grave"
 - review | Q4 ingest scope stop (ingest agent stopped before writing; user decision 2026-12-20) | 1 paper | rejected: 2607.10162 "Hearing Like Humans? Sound Symbolism and Perceptual Alignment in Speech Language Models" (bouba/kiki perception study of eight speech LMs on human pseudoword recordings, text outputs only; no generation, conversion or synthetic-speech evaluation; curiosity-paper precedent) | accepted -> rejected
 

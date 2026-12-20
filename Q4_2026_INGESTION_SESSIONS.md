@@ -54,11 +54,11 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-20: all 25 pre-flighted papers done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Next: pre-flight the next batches from `2610.09448`.** Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-20: batches 6-11 pre-flighted (30 papers, `2610.20181` to `2610.19774`; see "Pre-flighted queue: batches 6-11"). Next: ingest batch 6.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
-findings. Merge `work/ingest` to main at the session wrap-up (not yet merged).
+findings. Merge `work/ingest` to main at each session wrap-up.
 
 **2026-12-17: EMNLP 2026 and IJCNLP-AACL 2026 fetched** (fetch window locked to 2026-12-15). Next:
 filter the 63 pending ACL Anthology records (filter agent; borderline ones to the review queue), then the
@@ -308,6 +308,58 @@ appeared at NeurIPS 2026. This page, including its metrics and claims, summarize
 Moved out of the first 25 by the pre-flight: `2610.01012` (BMVC 2026, now 2026-11-23), GS-Codec
 `2610.04651` and EchoChat `2610.04826` (NeurIPS 2026, now 2026-12-07, user-verified forum links), and
 the four EMNLP/IJCNLP-AACL workshop papers (now dated 2026-10-28/29 from their page-1 notices).
+
+## Pre-flighted queue: batches 6-11 (2026-12-20)
+
+Order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31` after the venue pass.
+Pre-flight done for all 30 plus two reserves: dedup against the whole corpus (title, abstract word
+overlap, full-name author overlap; no duplicate, the highest abstract similarity 0.19, author overlaps are
+same-group papers on other systems), page-1 scan, Crossref recheck of the SLT acceptances (still
+absent), citing-page grep (no existing page cites any of them). None passed through the review queue.
+Prompts as before: `Ingest paper {id}` + `docs/ingest-standing-block.md` + the note below.
+
+Venue pass: `2610.20181` IEEE TASLP verified (Crossref), Early Access 2026-10-01 read by the user on
+IEEE Xplore: `journal_date` set, re-dated 2026-10-14 -> 2026-10-01 (stays Q4, moves to the front).
+DELTA-TTS `2607.04140`: the user found the ICML 2026 SPIGM workshop paper (OpenReview
+`v2DbAIl7sf`); ICML workshops are non-archival (`2607.00946` precedent), so the arXiv date and preprint
+card stay. Its v3 page 1 carries a NeurIPS 2026 camera-ready footer that nothing else supports: the
+page does not mention NeurIPS.
+
+| Batch | # | ID | Paper | Paper-specific note |
+|---|---|---|---|---|
+| 6 | 1 | `2610.20181` | Noise-aware Lombard TTS via Flow-GRPO (IEEE TASLP) | Preprint source (IEEE PDF not retrievable): card `arXiv · 2026 · Preprint`, `url_peer_reviewed` set; one italic note after the abstract: "A [peer-reviewed version](https://doi.org/10.1109/TASLPRO.2026.3739170) appeared in IEEE Transactions on Audio, Speech and Language Processing. This page, including its metrics and claims, summarizes the arXiv preprint." `published_date` 2026-10-01 is the journal Early Access date; copy the date fields from metadata. |
+| 6 | 2 | `2610.09448` | Mask-and-replace diffusion for zero-shot TTS | none |
+| 6 | 3 | `2610.09831` | Gender-bias calibration in instruction TTS | Same four authors as the Binding Effect paper `2603.20743` (has a page); link it only if this paper cites it. |
+| 6 | 4 | `2610.10415` | SteerSpeech | none |
+| 6 | 5 | `2608.16235` | Speaker-normalized semantic tokens (NormToken) | The v2 PDF is retitled "NormToken: Speaker- and Duration-Normalized Semantic Speech Tokens via Iterative S2U-T2U Refinement": keep the metadata title in the frontmatter, call the system NormToken (Joycent precedent). |
+| 7 | 6 | `2610.11437` | EDICT (global timbre editing, local instruction control) | none |
+| 7 | 7 | `2610.11461` | Speech-rewarded style planning for conversational TTS | none |
+| 7 | 8 | `2607.29125` | M3-DuplexBench | Page 1 is an unfilled IEEE-journal template and the comment says "Submitted to SLT 2026": a submission, preprint card, no acceptance sentence. |
+| 7 | 9 | `2609.29217` | AdaptDuplex | none |
+| 7 | 10 | `2610.12993` | E3-System | none |
+| 8 | 11 | `2609.11523` | Post-training zero-shot TTS for emotion and duration control | none |
+| 8 | 12 | `2610.14479` | AphaVoice | Pending acceptance: end Field Significance with "The authors state that the paper is accepted to IEEE SLT 2026; this page summarizes the arXiv preprint." |
+| 8 | 13 | `2610.14694` | VoTSpeech | none |
+| 8 | 14 | `2610.14776` | Audio8-TTS (compact 0.6B TTS) | none |
+| 8 | 15 | `2610.15082` | GAMW (mel-domain watermarking inside TTS generation) | none (watermarking built into TTS generation is in scope) |
+| 9 | 16 | `2610.15353` | KOMOS (Korean MOS predictor) | none |
+| 9 | 17 | `2607.23027` | Singlish zero-shot TTS fine-tuning | Singlish is a variety of English: no `multilingual-tts` (single-language adaptation). |
+| 9 | 18 | `2608.07462` | SemBridge | SemaVoice `2605.16964` is a different system; never link one for the other. |
+| 9 | 19 | `2609.29889` | EditVoice | none |
+| 9 | 20 | `2610.16036` | Prime-EVC | none |
+| 10 | 21 | `2610.16276` | Preference post-training of continuous AR speech LMs | none |
+| 10 | 22 | `2610.17461` | Distilling text LMs into speech-to-speech LMs | none |
+| 10 | 23 | `2607.04140` | DELTA-TTS | Non-archival workshop: preprint card; end Field Significance with "The paper was presented at the non-archival ICML 2026 Workshop on Structured Probabilistic Inference & Generative Modeling; this page summarizes the arXiv preprint." Do not mention NeurIPS (the v3 page-1 footer is unverified). |
+| 10 | 24 | `2609.08703` | TontaubeV1 | none |
+| 10 | 25 | `2610.17716` | Contrastive VC for electrolaryngeal speech | Pending acceptance: "The authors state that the paper is accepted to IEEE SLT 2026; this page summarizes the arXiv preprint." Same group as `2606.01905` (has a page); link it only if cited. |
+| 11 | 26 | `2610.17838` | On-policy one-shot speaker personalization | none |
+| 11 | 27 | `2610.18247` | PACT (expressive voice-preserving S2ST) | Same authors as StressTransfer `2510.13194` and `2606.15266` (both have pages); link them only if cited. |
+| 11 | 28 | `2610.19499` | Revise-TTS | none |
+| 11 | 29 | `2610.19553` | Training-free long-form full-stream TTS | Analyzes VoXtream2 (`2603.13518`, has a page). |
+| 11 | 30 | `2610.19774` | Long-prompt zero-shot TTS benchmark (LP-TTS-Bench) | none |
+
+Reserves, pre-flighted: `2610.20172` MultiPartyTurnBench (TurnBench precedent; note none) and
+`2610.20955` codec probing for speaker traits (in scope on `codec`, as the Mimi probing paper; note none).
 
 ## Session Log
 

@@ -1,7 +1,8 @@
 {
   "id": "2610.20181",
   "source_ids": {
-    "arxiv": "2610.20181"
+    "arxiv": "2610.20181",
+    "doi": "10.1109/taslpro.2026.3739170"
   },
   "title": "Noise-Aware Lombard Speech Synthesis via Flow-GRPO for Intelligibility Optimization",
   "authors": [
@@ -16,7 +17,7 @@
   "venue_type": "preprint",
   "year": 2026,
   "month": 10,
-  "published_date": "2026-10-14",
+  "published_date": "2026-10-01",
   "preprint_date": "2026-10-14",
   "arxiv_version": 1,
   "version_date": "2026-10-14",
@@ -38,5 +39,9 @@
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "journal_date": "2026-10-01",
+  "peer_reviewed_venue": "IEEE TASLP",
+  "peer_reviewed_venue_type": "journal",
+  "url_peer_reviewed": "https://doi.org/10.1109/TASLPRO.2026.3739170"
 }
