@@ -27,7 +27,7 @@
   "version_date": "2026-10-12",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-21",
   "url": "https://arxiv.org/abs/2610.16276",
   "pdf_url": "https://arxiv.org/pdf/2610.16276.pdf",
   "pdf_path": "raw/papers/2610.16276.pdf",
@@ -39,9 +39,21 @@
   ],
   "relevance_score": 0.84,
   "relevance_note": "Preference post-training design study for continuous autoregressive speech LMs with flow-matching heads, measured by speech quality.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-21",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "26d130d"
+    }
+  ]
 }
