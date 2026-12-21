@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-21: all pre-flighted papers done: batches 6-11 (30), reserves R1-R2 and #31-#33 ingested; verification queue resolved except two new items. Next: pre-flight from `2610.22960` (DriftTTS one-stage; a different system from the ingested DriftTTS `2610.03390`). Not yet merged to main.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-21: all pre-flighted papers done: batches 6-11 (30), reserves R1-R2 and #31-#33 ingested; verification queue resolved. Next: pre-flight from `2610.22960` (DriftTTS one-stage; a different system from the ingested DriftTTS `2610.03390`). Not yet merged to main.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -575,8 +575,8 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2610.19499` | field_significance | low/`engineering-integration` (GRN and HBQ transferred from visual synthesis; GRN loses the controlled Table 4 comparison) vs `architectural-novelty`. Main session: keep. **Resolved 2026-12-21 (user): keep low / `engineering-integration`.** |
 | `2610.19553` | field_significance | `architectural-novelty` for a training-free inference procedure (cache window plus prompt attention bias) vs `engineering-integration`. Main session: keep (the definition names a new inference procedure). **Resolved 2026-12-21 (user): keep `architectural-novelty`.** |
 | `2610.19774` | concept scope | `prosody-control` for prosody cloning through a dedicated long-prompt encoder, no explicit user control. Main session: keep (prosody reproduction is the evaluated target). **Resolved 2026-12-21 (user): keep `prosody-control`.** |
-| `2610.21143` | field_significance | `architectural-novelty` (post-hoc decoupling of generation and synthesis token spaces) vs `engineering-integration` (speech-token BPE and vocabulary extension have prior work). Main session: keep. |
-| `2610.21452` | concept scope | `self-supervised-speech` omitted: the causal SPEAR SSL encoder feeds only the gesture-expression generator, not speech. Main session: keep omitted (speech-side tags only). |
+| `2610.21143` | field_significance | `architectural-novelty` (post-hoc decoupling of generation and synthesis token spaces) vs `engineering-integration` (speech-token BPE and vocabulary extension have prior work). Main session: keep. **Resolved 2026-12-21 (user): keep `architectural-novelty`.** |
+| `2610.21452` | concept scope | `self-supervised-speech` omitted: the causal SPEAR SSL encoder feeds only the gesture-expression generator, not speech. Main session: keep omitted (speech-side tags only). **Resolved 2026-12-21 (user): keep `self-supervised-speech` omitted (the SSL encoder feeds only the gesture-expression generator).** |
 
 ---
 
