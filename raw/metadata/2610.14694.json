@@ -25,7 +25,7 @@
   "version_date": "2026-10-10",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-21",
   "url": "https://arxiv.org/abs/2610.14694",
   "pdf_url": "https://arxiv.org/pdf/2610.14694.pdf",
   "pdf_path": "raw/papers/2610.14694.pdf",
@@ -37,9 +37,21 @@
   ],
   "relevance_score": 0.9,
   "relevance_note": "VoTSpeech decouples voice design from speech generation in instruction TTS via an explicit flow-predicted voice latent.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-21",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "bf79075"
+    }
+  ]
 }
