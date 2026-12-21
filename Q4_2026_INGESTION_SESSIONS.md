@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-21: batches 6-11 under way, 19 of 30 ingested (`2610.20181` to `2609.29889`). Next: #20 `2610.16036` (Prime-EVC), then the rest of "Pre-flighted queue: batches 6-11".** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-21: batches 6-11 done, all 30 ingested (`2610.20181` to `2610.19774`). Next: the two pre-flighted reserves `2610.20172` (MultiPartyTurnBench) and `2610.20955` (codec probing), then pre-flight the next batch from `2610.21143`. Not yet merged to main.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -363,6 +363,22 @@ Reserves, pre-flighted: `2610.20172` MultiPartyTurnBench (TurnBench precedent; n
 
 ## Session Log
 
+### 2026-12-21: #20-#30 ingested (11 papers); pre-flighted 30 done
+
+| # | ID | Significance; concepts | Main-session notes |
+|---|---|---|---|
+| 20 | `2610.16036` Prime-EVC | moderate (`architectural-novelty`); five concepts | Clean. |
+| 21 | `2610.16276` preference post-training study | moderate (`empirical-benchmark`); four concepts | Two "inconsistent" QC hits quote the paper's own wording. Flag queued. |
+| 22 | `2610.17461` TGSLM | moderate (`architectural-novelty`); spoken-language-model, autoregressive-codec-tts, flow-matching | Main session added `autoregressive-codec-tts` and its bullet (the backbone predicts Mimi semantic tokens autoregressively; the architecture tag needs its slug). |
+| 23 | `2607.04140` DELTA-TTS | moderate (`architectural-novelty`); five concepts | Non-archival ICML workshop sentence; no NeurIPS mention. EditVoice's `related_papers` entry now resolves. |
+| 24 | `2609.08703` TontaubeV1 | moderate (`architectural-novelty`); four concepts | Independent Researcher (no affiliation, logos or acknowledgements). |
+| 25 | `2610.17716` MCRL-VC | moderate (`architectural-novelty`); four concepts | SLT pending sentence. AR Transformer seq2seq VC kept as `transformer-enc-dec` (Tacotron and Tacotron 2 precedent). `2606.01905` not cited, not linked. |
+| 26 | `2610.17838` on-policy speaker personalization | moderate (`architectural-novelty`); four concepts | Clean. |
+| 27 | `2610.18247` PACT | moderate (`architectural-novelty`, `engineering-integration`); six concepts | The CosyVoice 3 / ref [22] citation mismatch on the page verified against the PDF. Same-author papers not cited, not linked. |
+| 28 | `2610.19499` Revise-TTS | low (`engineering-integration`); five concepts | Flag queued. |
+| 29 | `2610.19553` long-form full-stream TTS | moderate (`architectural-novelty`); four concepts | Flag queued. |
+| 30 | `2610.19774` LP-TTS-Bench | moderate (`evaluation-contribution`, `architectural-novelty`); six concepts | Main session reworded "OPD drives most of the gain" to "Effect of OPD" (the paper does not attribute most of the gain). Flag queued. |
+
 ### 2026-12-21: #10-#19 ingested (10 papers)
 
 One paper at a time with usage logged after each (untracked `../usage-tracking/`). Usage per paper about
@@ -531,6 +547,10 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2608.16235` | task | `VC`: conversion is a downstream test of the tokenizer (reference-conditioned de-tokenizer), scored with WER/CER, SIM and speaking rate against VC baselines (X-VC, CosyVoice3 VC). Main session: keep (compared against dedicated VC systems on VC metrics). |
 | `2610.12993` | concept scope | `disentanglement` rests on a data-driven mechanism (VC-built pseudo targets, ablated against GRL), not a loss, adversarial or factorization objective. Main session: keep (explicit training mechanism with ablation). |
 | `2609.29889` | field_significance | moderate vs high: claims the first variable-length NAR zero-shot TTS, but results are only competitive (SIM-o lags; 10K h English). Main session: keep moderate. |
+| `2610.16276` | field_significance | `empirical-benchmark` for a "what matters" study that also proposes a modified flow-matching DPO objective (time distribution, reference conditions with LoRA off, shared pair noise). Main session: add `architectural-novelty` (new training objective rule). |
+| `2610.19499` | field_significance | low/`engineering-integration` (GRN and HBQ transferred from visual synthesis; GRN loses the controlled Table 4 comparison) vs `architectural-novelty`. Main session: keep. |
+| `2610.19553` | field_significance | `architectural-novelty` for a training-free inference procedure (cache window plus prompt attention bias) vs `engineering-integration`. Main session: keep (the definition names a new inference procedure). |
+| `2610.19774` | concept scope | `prosody-control` for prosody cloning through a dedicated long-prompt encoder, no explicit user control. Main session: keep (prosody reproduction is the evaluated target). |
 
 ---
 
