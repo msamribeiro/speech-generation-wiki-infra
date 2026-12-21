@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-21: batches 6-11 under way, 9 of 30 ingested (`2610.20181` to `2609.29217`). Next: #10 `2610.12993` (E3-System), then the rest of "Pre-flighted queue: batches 6-11".** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-21: batches 6-11 under way, 19 of 30 ingested (`2610.20181` to `2609.29889`). Next: #20 `2610.16036` (Prime-EVC), then the rest of "Pre-flighted queue: batches 6-11".** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -363,6 +363,25 @@ Reserves, pre-flighted: `2610.20172` MultiPartyTurnBench (TurnBench precedent; n
 
 ## Session Log
 
+### 2026-12-21: #10-#19 ingested (10 papers)
+
+One paper at a time with usage logged after each (untracked `../usage-tracking/`). Usage per paper about
+5% of the 5-hour window, 0.7% weekly. Content-ingest writes allowed in the local Claude settings; some
+agents still ran 48-165 minutes, so a permission prompt is likely still stopping them.
+
+| # | ID | Significance; concepts | Main-session notes |
+|---|---|---|---|
+| 10 | `2610.12993` E3-System | moderate (`architectural-novelty`, `dataset-contribution`); six concepts incl. disentanglement | Flag queued (disentanglement via VC-built pseudo targets). |
+| 11 | `2609.11523` emotion/duration post-training | moderate (`architectural-novelty`, `empirical-benchmark`); six concepts | Clean. |
+| 12 | `2610.14479` AphaVoice | low (`engineering-integration`); five concepts | SLT 2026 pending sentence; Matcha-TTS tagging precedent; `[!warning]` (no human or clinical evaluation). |
+| 13 | `2610.14694` VoTSpeech | moderate (`architectural-novelty`); four concepts | Two baselines linked through the papers they are cited from, described as such. |
+| 14 | `2610.14776` Audio8-TTS | moderate (`architectural-novelty`, `engineering-integration`); five concepts | Human Elo reported without numbers; `subjective-evaluation` kept (real blind listening tests), limitation stated. |
+| 15 | `2610.15082` GAMW | moderate (`architectural-novelty`); flow-matching, autoregressive-codec-tts | Backbone-only slugs, as the two earlier watermarking pages. |
+| 16 | `2610.15353` KOMOS | moderate (`evaluation-contribution`); evaluation-metrics, subjective-evaluation | Clean. |
+| 17 | `2607.23027` Singlish TTS | moderate (`empirical-benchmark`); five concepts | No multilingual (metadata `task` keeps the fetched value). |
+| 18 | `2608.07462` SemBridge | moderate (`architectural-novelty`); six concepts | Page `task: [TTS, singing]` (singing evaluated); metadata keeps `[TTS, codec]`. |
+| 19 | `2609.29889` EditVoice | moderate (`architectural-novelty`); flow-matching, zero-shot-tts, subjective-evaluation | Main session added accepted `2607.04140` (DELTA-TTS, cited) to `related_papers`. Flag queued. |
+
 ### 2026-12-20/21: batches 6-7 and #8-#9 ingested (9 papers)
 
 One paper at a time against the 5-hour usage window (user: stop at 90%; the window reset at 00:00 during
@@ -510,6 +529,8 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2607.10162` | scope | Not ingested: speech-LM perception study (bouba/kiki), text outputs only. Reject under the curiosity-paper precedent, or accept as a speech-LM evaluation? **Resolved 2026-12-20 (user): rejected** (curiosity-paper precedent; `raw/pipeline_log.md` 2026-12-20). |
 | `2610.09448` | field_significance | `architectural-novelty` (decoupled mask-and-replace training with mask-only sampling, adapted from D3RM) vs a controlled-analysis reading. Main session: keep (a new training objective on an unchanged backbone). |
 | `2608.16235` | task | `VC`: conversion is a downstream test of the tokenizer (reference-conditioned de-tokenizer), scored with WER/CER, SIM and speaking rate against VC baselines (X-VC, CosyVoice3 VC). Main session: keep (compared against dedicated VC systems on VC metrics). |
+| `2610.12993` | concept scope | `disentanglement` rests on a data-driven mechanism (VC-built pseudo targets, ablated against GRL), not a loss, adversarial or factorization objective. Main session: keep (explicit training mechanism with ablation). |
+| `2609.29889` | field_significance | moderate vs high: claims the first variable-length NAR zero-shot TTS, but results are only competitive (SIM-o lags; 10K h English). Main session: keep moderate. |
 
 ---
 
