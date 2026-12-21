@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-21: batches 6-11 done, all 30 ingested (`2610.20181` to `2610.19774`). Next: the two pre-flighted reserves `2610.20172` (MultiPartyTurnBench) and `2610.20955` (codec probing), then pre-flight the next batch from `2610.21143`. Not yet merged to main.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-21: batches 6-11 done (30 ingested); reserve R1 `2610.20172` MultiPartyTurnBench ingested (main session added `evaluation-metrics`, TurnBench precedent); verification queue resolved. Next: R2 `2610.20955`, then #31-#33 (`2610.21143`, `2610.21452`, `2607.18317`, pre-flighted), then pre-flight from `2610.22960`. Not yet merged to main.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
