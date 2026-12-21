@@ -553,6 +553,9 @@ intentional. Checks the health check does not (fully) cover:
   - `disentanglement`: explicit training mechanism with ablation evidence. A separately pre-trained
     quantized stream for one factor, ablated against direct fusion, counts as such a mechanism
     (user, 2026-11-15, MeloCodec `2608.03021`: melody branch plus a timbre-under-pitch-shift test).
+    So does a data-construction mechanism, such as VC-built pseudo targets that re-voice one style
+    in several timbres, when it is ablated against an objective-based alternative (user, 2026-12-21,
+    E3-System `2610.12993`, ablated against gradient reversal).
   - `rlhf-speech`: a paper that runs RL or preference optimization on a speech model; a reward model
     for speech dialogue earns it even without an RL loop on a dialogue policy (WavReward,
     SDiaReward; `2026.acl-long.6`, user 2026-11-12). RL on a text-only LLM does not (Self-EmoQ).

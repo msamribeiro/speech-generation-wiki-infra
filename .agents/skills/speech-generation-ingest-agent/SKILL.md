@@ -568,7 +568,7 @@ Use these display names in `## Wiki Connections`. Do not open concept files to l
 
 **`spoken-language-model` usage rule:** Include this slug when an LLM consumes an external speech signal (understanding or speech-to-speech), whether the paper built or adapted the model or is a benchmark that feeds real audio into existing speech LMs and measures their behaviour (e.g., HumDial, VoxSafeBench, WildSpeech-Bench). Do NOT include it for text-only ablations with no audio, or for autoregressive TTS that only consumes its own generated speech tokens.
 
-**`disentanglement` usage rule:** Only include this slug if the paper's training objective explicitly separates speech attributes (e.g., content, speaker identity, style, prosody) into distinct representation spaces. Standard AR architectures with separate codebook layers or fast/slow codec streams do not qualify.
+**`disentanglement` usage rule:** Only include this slug if the paper's training objective explicitly separates speech attributes (e.g., content, speaker identity, style, prosody) into distinct representation spaces. A data-construction mechanism (e.g., VC-built pseudo targets that re-voice one style in several timbres) also qualifies when the paper ablates it. Standard AR architectures with separate codebook layers or fast/slow codec streams do not qualify.
 
 **`instruction-conditioned-tts` usage rule:** Only include this slug if the paper's system accepts natural language style instructions (e.g., "speak in a warm tone", "increase emphasis on key words") as a conditioning signal for TTS or VC. Do NOT include it for spoken conversational agents (SCA) that follow general dialogue or task instructions.
 
