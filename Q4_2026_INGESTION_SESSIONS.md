@@ -361,6 +361,18 @@ page does not mention NeurIPS.
 Reserves, pre-flighted: `2610.20172` MultiPartyTurnBench (TurnBench precedent; note none) and
 `2610.20955` codec probing for speaker traits (in scope on `codec`, as the Mimi probing paper; note none).
 
+**Next batch, pre-flighted 2026-12-21** (queue order after the two reserves; same checks: whole-corpus dedup
+by title, abstract and full-name authors, page-1 scan, citing-page grep, review queue; no duplicates, no
+citing pages, none from the review queue):
+
+| # | ID | Paper | Paper-specific note |
+|---|---|---|---|
+| R1 | `2610.20172` | MultiPartyTurnBench | none (TurnBench precedent) |
+| R2 | `2610.20955` | Codec probing for speaker traits | none (in scope on `codec`) |
+| 31 | `2610.21143` | CoSTA (compressed speech tokens for spoken dialogue models) | none (code released, per the arXiv comment) |
+| 32 | `2610.21452` | ELLSA 2 (full-duplex speech with expressions and gestures) | Same group as SALMONN-omni (`neurips-2025-AsRB5nmlOD`, 7 of 8 authors); link it only if cited. The first ELLSA has no corpus page. Gesture and expression generation is in scope as part of a full-duplex speech dialogue model; tag only the speech side. |
+| 33 | `2607.18317` | TTSYoruba (rule-based concatenative diphone TTS) | "Currently under review at Speech Communication" is a submission: preprint card, no acceptance sentence. Single language: no `multilingual-tts`, and no `multilingual` in `task` (the filter added it). Concatenative diphone synthesis has no architecture term: `architecture: []`. Its MOS study has 50 listeners. Published date 2026-10-16 is the v5 version date. |
+
 ## Session Log
 
 ### 2026-12-21: #20-#30 ingested (11 papers); pre-flighted 30 done
