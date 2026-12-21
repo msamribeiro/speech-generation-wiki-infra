@@ -1,10 +1,20 @@
 # Project Status
 
-Last updated: 2026-12-16
+Last updated: 2026-12-20
 
 The Q3 and Q4 2025, Q1 2026, and Q2 2026 content cycles are complete through quarterly reporting.
-Q2 is released and deployed. Q3 2026 integration is bootstrapped in dedicated worktrees; its
-canonical-date preflight and tracked manifest freeze are pending.
+Q2 is released and deployed. Q3 2026 integration is active in dedicated worktrees. Canonical-date
+preflight is complete, the historical corrective queue is deferred until after Q3 publication,
+and the deterministic 381-paper / 1,160-membership manifest is frozen. `subjective-evaluation`,
+`flow-matching`, `zero-shot-tts`, `spoken-language-model`, `evaluation-metrics`,
+`autoregressive-codec-tts`, `self-supervised-speech`, `neural-codec`, `speech-to-speech`,
+`multilingual-tts`, `emotion-synthesis`, `rlhf-speech`, `prosody-control`, and
+`instruction-conditioned-tts`, `voice-conversion`, `diffusion-tts`, `gan-vocoder`,
+`disentanglement`, `streaming-tts`, `fine-tuning`, `speaker-adaptation`,
+`transformer-enc-dec-tts`, and `singing` are complete through Phase 2. All 23 concepts and all
+1,160 frozen-manifest memberships are now integrated. Transformer encoder-decoder TTS closed with
+14 Q3 entries and 61 relevant claims; singing closed with 12 entries and 57 relevant claims. The
+next Q3 stage is reviewed cross-concept reconciliation.
 Q2 2026 ingestion is complete
 (162 ingested, 0 accepted, after the 2026-11-29 quarter-close venue check moved 13 pages to Q3; the two ICML/IJCAI holds moved to Q3 and were ingested on 2026-11-15); the active corpus priority is the Q3 2026
 frontier. The peer-reviewed-version rule and its verified Q1 batch are complete;
@@ -18,9 +28,8 @@ has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canon
 ## Current priorities
 
 1. Preserve the published Q4 snapshot and report as immutable historical artifacts.
-2. Complete Q3 integration preflight and freeze the deterministic manifest. The current preview
-   contains 381 eligible pages and 1,160 memberships across all 23 concepts. Resolve sequencing
-   for the separate historical corrective queue and approve the concept order before Phase 1. See
+2. Begin Q3 reviewed cross-concept reconciliation. Concept integration is complete for all 23
+   concepts and all 1,160 frozen-manifest memberships. See
    the [Q3 integration record](docs/records/2026-12-16-q3-2026-integration-sessions.md).
 3. Continue the corpus-wide peer-reviewed-version batches for historical frozen records, without
    duplicating the released migration path (the two Q2-held ICML/IJCAI records were re-dated and
@@ -118,7 +127,7 @@ non-authoritative.
 | Q4 2025 | Complete: 173 eligible pages, 2 intentional Tier-2 exclusions; late StellarTTS `2607.19859` (ASRU) ingested 2026-11-15, awaiting catch-up integration | Complete: all affected concepts plus corrective late evidence, 2,892 entries | Complete: 3,946 decisions finalized; bounded corrective evidence refresh passes | Complete: 23/23 concept pairs, field overview, immutable snapshot, and Q4 report |
 | Q1 2026 | Complete: 116 ingested, including one intentional unassigned paper | Complete: 453 memberships across 22 concepts | Finalized: 919 accepted, 4,395 rejected, 0 pending | Published: concept pairs, overview, snapshot, and report |
 | Q2 2026 | Complete: 162 ingested records, including one dedup pointer; 0 accepted (13 moved to Q3 by the 2026-11-29 venue check) | Complete: 573 memberships across 23 concepts | Finalized: 1,266 accepted, 4,363 rejected, 0 pending | Complete: 23 concept pairs, field overview, immutable snapshot, and Q2 report; merged and deployed 2026-12-16 |
-| Q3 2026 | Ingestion complete 2026-12-14; 381 ingested, 0 accepted, 241 rejected after the 2026-12-16 venue check moved 14 pages to Q4; quarter close complete 2026-12-16 | Bootstrapped: clean dedicated worktrees, passing baseline, deterministic preview of 1,160 memberships; preflight and manifest freeze pending | Not started | Not started |
+| Q3 2026 | Ingestion complete 2026-12-14; 381 ingested, 0 accepted, 241 rejected after the 2026-12-16 venue check moved 14 pages to Q4; quarter close complete 2026-12-16 | Complete: all 23 concepts through Phase 2; exact frozen-manifest closure at 1,160/1,160 memberships | Not started; reviewed broader-evidence derivations are stale after Q3 Phase 2 synthesis | Not started |
 
 Quarter counts above are by canonical `published_date` as of 2026-11-26 (the 25 citation-discovery pages of 2026-11-24 date from 2014 to 2023 and are not counted in these quarter rows). Per-quarter ingest
 status in `BACKLOG.md` (2026-09-27) predates the paper-date rule and is superseded by these counts.
