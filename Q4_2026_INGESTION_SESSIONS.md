@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-21: batches 6-11 done (30 ingested); reserve R1 `2610.20172` MultiPartyTurnBench ingested (main session added `evaluation-metrics`, TurnBench precedent); verification queue resolved. Next: R2 `2610.20955`, then #31-#33 (`2610.21143`, `2610.21452`, `2607.18317`, pre-flighted), then pre-flight from `2610.22960`. Not yet merged to main.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
+**2026-12-21: all pre-flighted papers done: batches 6-11 (30), reserves R1-R2 and #31-#33 ingested; verification queue resolved except two new items. Next: pre-flight from `2610.22960` (DriftTTS one-stage; a different system from the ingested DriftTTS `2610.03390`). Not yet merged to main.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
 (2026-12-19)**, 0 failed; citation index rebuilt. Next: the chronological ingest sweep, applying the per-paper venue
@@ -375,6 +375,18 @@ citing pages, none from the review queue):
 
 ## Session Log
 
+### 2026-12-21: reserves R1-R2 and #31-#33 ingested (5 papers)
+
+| # | ID | Significance; concepts | Main-session notes |
+|---|---|---|---|
+| R1 | `2610.20172` MultiPartyTurnBench | moderate (`evaluation-contribution`, `empirical-benchmark`); spoken-language-model, evaluation-metrics | Main session added `evaluation-metrics` (the `evaluation` task tag needs it; TurnBench and Full-Duplex-Bench precedent). |
+| R2 | `2610.20955` codec probing | moderate (`empirical-benchmark`, `evaluation-contribution`); neural-codec, evaluation-metrics | Analysis, no model; results mostly plots, numbers from the text and Table 4 only. |
+| 31 | `2610.21143` CoSTA | moderate (`architectural-novelty`); four concepts | Main session corrected "the external references score higher" to name Qwen2.5-Omni only (Kimi-Audio and GLM-4-Voice score below CoSTA). Flag queued. 55-minute run (likely an approval wait). |
+| 32 | `2610.21452` ELLSA 2 | moderate (`architectural-novelty`, `evaluation-contribution`); spoken-language-model, speech-to-speech, autoregressive-codec-tts | Main session added `autoregressive-codec-tts` (synthesizer fine-tuned in joint training; SALMONN-omni precedent). Speech-side tags only. Flag queued. |
+| 33 | `2607.18317` TTSYoruba | low (`engineering-integration`); subjective-evaluation | Preprint card (under review). Single concept, no architecture term. |
+
+Usage across the day: about 5.2% of the 5-hour window and 0.7% weekly per paper (untracked log in `../usage-tracking/`).
+
 ### 2026-12-21: #20-#30 ingested (11 papers); pre-flighted 30 done
 
 | # | ID | Significance; concepts | Main-session notes |
@@ -563,6 +575,8 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2610.19499` | field_significance | low/`engineering-integration` (GRN and HBQ transferred from visual synthesis; GRN loses the controlled Table 4 comparison) vs `architectural-novelty`. Main session: keep. **Resolved 2026-12-21 (user): keep low / `engineering-integration`.** |
 | `2610.19553` | field_significance | `architectural-novelty` for a training-free inference procedure (cache window plus prompt attention bias) vs `engineering-integration`. Main session: keep (the definition names a new inference procedure). **Resolved 2026-12-21 (user): keep `architectural-novelty`.** |
 | `2610.19774` | concept scope | `prosody-control` for prosody cloning through a dedicated long-prompt encoder, no explicit user control. Main session: keep (prosody reproduction is the evaluated target). **Resolved 2026-12-21 (user): keep `prosody-control`.** |
+| `2610.21143` | field_significance | `architectural-novelty` (post-hoc decoupling of generation and synthesis token spaces) vs `engineering-integration` (speech-token BPE and vocabulary extension have prior work). Main session: keep. |
+| `2610.21452` | concept scope | `self-supervised-speech` omitted: the causal SPEAR SSL encoder feeds only the gesture-expression generator, not speech. Main session: keep omitted (speech-side tags only). |
 
 ---
 
