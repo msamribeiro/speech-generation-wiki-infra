@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-23: batches 12-17 pre-flighted and all 30 ingested (#34-#63). Q4 at 99 ingested and 139 accepted; corpus 1,546 pages. 8 verification items open (Manual Verification Queue). Next: resolve them, then pre-flight from `2026.emnlp-main.2618` (DuplexGen). Not yet merged to main.**
+**2026-12-23: batches 12-17 pre-flighted and all 30 ingested (#34-#63). Q4 at 99 ingested and 139 accepted; corpus 1,546 pages. 8 verification items open (Manual Verification Queue). Then batches 18-19 pre-flighted (10 papers, #64-#73; see "Pre-flighted queue: batches 18-19"). Next: resolve the queue, then ingest from `2026.emnlp-main.2618` (DuplexGen). Not yet merged to main.**
 
 **2026-12-21: all pre-flighted papers done: batches 6-11 (30), reserves R1-R2 and #31-#33 ingested; verification queue resolved. Next: pre-flight from `2610.22960` (DriftTTS one-stage; a different system from the ingested DriftTTS `2610.03390`). Merged to main at the 2026-12-21 wrap-up.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
@@ -432,6 +432,40 @@ probing `2610.20955` precedent).
 | 17 | 61 | `2026.emnlp-main.2331` | Multi-faceted interactivity alignment (full-duplex) | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2606.11167. Same group as MoshiRAG `2604.12928` and Moshi `2410.00037` (have pages); link them only if cited. |
 | 17 | 62 | `2026.emnlp-main.2349` | Model Interruption Bench | Card `EMNLP · 2026 · Conference`; no arXiv twin. Same group as the Full-Duplex-Bench pages (`2503.04721`, `2507.23159`, `2510.07838`); link them only if cited. |
 | 17 | 63 | `2026.emnlp-main.2541` | TTS^2 (test-time scaling for flow TTS) | Card `EMNLP · 2026 · Conference`; no arXiv twin. |
+
+## Pre-flighted queue: batches 18-19 (2026-12-23)
+
+Queue order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31`, #64-#73, all EMNLP 2026
+Anthology records (canonical, dated 2026-10-24). Same checks as batches 12-17, all 10 clean: whole-corpus dedup
+(no duplicates; `2026.emnlp-main.378`'s arXiv version `2610.05080` is already a rejected duplicate), page 1 carries
+the EMNLP 2026 proceedings or Findings notice on every PDF, no corpus page cites any of the ten or their arXiv
+twins, all parsed. Review queue: `2026.emnlp-main.2700`, `.381` and `.737` were accepted there by the user on
+2026-12-17 (tell the agent not to stop on scope).
+
+Venue pass: arXiv twins set as `url_preprint` for six records (author lists identical; DuplexGen's Anthology
+"Tony Woo" is arXiv "Sang Hoon Woo"): `.2618` -> 2607.26178, `.2700` -> 2602.07036, `.378` -> 2610.05080,
+`.406` -> 2609.00562, `.995` -> 2609.03321, `2026.findings-emnlp.1201` -> 2603.23346; none for `.267`, `.381`,
+`.737`, `2026.findings-emnlp.1120`.
+
+Scope matches (surfaced, not re-decided): MENASpeechBank `.2700` evaluates its speaker-conditioned synthetic
+user speech against human speech (`2506.04077` shape); Unlocking the Spoken Style `.381` is a narrow accept as
+a text front-end for TTS (written-to-spoken rewriting; no speech may be synthesized; not a precedent for general
+LLM output-style papers); FlexLTS `.737` is lip-to-speech synthesis (SLD-L2S `2602.11477` and LightL2S
+`interspeech-2025-1478` precedent, standing rule 2026-12-17); EmbodiChat `.267` drives talking faces from TTS
+acoustic representations in a real-time dialogue system (speech-side tags only).
+
+| Batch | # | ID | Paper | Paper-specific note |
+|---|---|---|---|---|
+| 18 | 64 | `2026.emnlp-main.2618` | DuplexGen (turn-taking dialogue synthesis) | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2607.26178. Same group as Behavior-SD `2025.naacl-long.484` (has a page); link it only if cited. StreamAlign `2026.findings-emnlp.2270` (same authors, no page yet): do not link. |
+| 18 | 65 | `2026.emnlp-main.267` | EmbodiChat | Card `EMNLP · 2026 · Conference`; no arXiv twin. Speech-side tags only (talking-face generation has no concept). |
+| 18 | 66 | `2026.emnlp-main.2700` | MENASpeechBank | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2602.07036. Accepted by the user in the review queue: do not stop on scope. Same group as BnTTS `2025.findings-naacl.279` (has a page); link it only if cited. |
+| 18 | 67 | `2026.emnlp-main.378` | Sparse emotion-control circuit in LLM-based TTS | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2610.05080. Same group as the SAE emotion-control page `2606.01479`, Emo-BPO `interspeech-2026-1613` and AffectCodec `2605.11098` (have pages); link them only if cited. |
+| 18 | 68 | `2026.emnlp-main.381` | Unlocking the Spoken Style (orality control) | Card `EMNLP · 2026 · Conference`; no arXiv twin. Accepted by the user in the review queue as a text front-end for TTS: do not stop on scope. If no speech is synthesized, say so plainly and use no speech-output tags. |
+| 18 | 69 | `2026.emnlp-main.406` | BiMTokenizer | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2609.00562. |
+| 19 | 70 | `2026.emnlp-main.737` | FlexLTS (lip-to-speech) | Card `EMNLP · 2026 · Conference`; no arXiv twin. Accepted by the user in the review queue: do not stop on scope. |
+| 19 | 71 | `2026.emnlp-main.995` | Decoupled data for FSM-based full-duplex dialogue | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2609.03321. |
+| 19 | 72 | `2026.findings-emnlp.1120` | Multi-neighbor token prediction for codec LMs | Card `EMNLP 2026 (Findings) · 2026 · Conference`; no arXiv twin. Same group as EmoVoice `2504.12867`, VARSTok `2509.04685` and UniCodec `2025.acl-long.937` (have pages); link them only if cited. |
+| 19 | 73 | `2026.findings-emnlp.1201` | RelayS2S | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2603.23346. |
 
 ## Session Log
 
