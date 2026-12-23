@@ -24,7 +24,7 @@
   "version_date": "2026-10-22",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-23",
   "url": "https://arxiv.org/abs/2610.26929",
   "pdf_url": "https://arxiv.org/pdf/2610.26929.pdf",
   "pdf_path": "raw/papers/2610.26929.pdf",
@@ -36,9 +36,21 @@
   ],
   "relevance_score": 0.86,
   "relevance_note": "43-hour multi-speaker Sanskrit recitation corpus for meter-aware Text-to-Recite synthesis, benchmarking TTS systems with UTMOS and native-listener subjective tests.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-23",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "4958c52"
+    }
+  ]
 }
