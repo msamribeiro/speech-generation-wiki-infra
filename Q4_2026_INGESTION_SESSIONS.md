@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-23: batches 12-17 pre-flighted (30 papers, #34-#63; see "Pre-flighted queue: batches 12-17"). Next: ingest them one at a time from `2610.22960`, logging usage after each.**
+**2026-12-23: batches 12-17 pre-flighted and all 30 ingested (#34-#63). Q4 at 99 ingested and 139 accepted; corpus 1,546 pages. 8 verification items open (Manual Verification Queue). Next: resolve them, then pre-flight from `2026.emnlp-main.2618` (DuplexGen). Not yet merged to main.**
 
 **2026-12-21: all pre-flighted papers done: batches 6-11 (30), reserves R1-R2 and #31-#33 ingested; verification queue resolved. Next: pre-flight from `2610.22960` (DriftTTS one-stage; a different system from the ingested DriftTTS `2610.03390`). Merged to main at the 2026-12-21 wrap-up.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
@@ -437,6 +437,22 @@ probing `2610.20955` precedent).
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-23: #34-#63 ingested (30 papers); pre-flighted 30 done
+
+All 30 pre-flighted papers of batches 12-17 were ingested one at a time (Mitigation B; cleanup, QC and numchk after each; content and infra commits pushed per paper). No scope stops. Q4 now 99 ingested, 139 accepted; corpus 1,546 pages.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 39 | `2610.25942` Speech LLMs That Breathe | Main session added `autoregressive-codec-tts` and `flow-matching` (architecture tags without their slugs) plus two Wiki Connections bullets. |
+| 40 | `2610.26168` VISAGENT | Main session added `autoregressive-codec-tts` (same omission). From #41 every prompt carries the explicit architecture-to-slug mapping line; no further omissions. |
+| 45 | `2610.29150` Where Does Timbre Hide | Main session removed `self-supervised-speech` and `subjective-evaluation` against the standing rules, with their bullets. Queued. |
+| 50 | `2608.09930` Beyond Naturalness | Switched to EMNLP `2026.emnlp-main.1857` at pre-flight; page from the peer-reviewed PDF. |
+| 56-63 | EMNLP 2026 records | Industry Track cards read `EMNLP 2026 (Industry) · 2026 · Conference` (Findings pattern; the ACL 2025 precedent used the plain card, so the user may prefer that). Four records carry `[→ Preprint]` arXiv twins. |
+| 61 | `2026.emnlp-main.2331` | Moshi linked (cited base model); MoshiRAG not cited, not linked. |
+| 62 | `2026.emnlp-main.2349` | Full-Duplex-Bench pages linked (cited in related work). |
+
+Agent-flagged and main-session judgments queued: 8 items (2610.27403, 2607.08409, 2609.29768, 2610.29150, 2610.29345, 2610.29351, 2610.32042, 2026.emnlp-main.202). Several agent runs took 7 to 48 minutes, likely approval waits; the tool and path of those prompts are still unidentified. Usage about 3.8% of the 5-hour window and 0.5% weekly per paper (untracked log in `../usage-tracking/`).
+
 ### 2026-12-21: reserves R1-R2 and #31-#33 ingested (5 papers)
 
 | # | ID | Significance; concepts | Main-session notes |
@@ -639,6 +655,14 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2610.19774` | concept scope | `prosody-control` for prosody cloning through a dedicated long-prompt encoder, no explicit user control. Main session: keep (prosody reproduction is the evaluated target). **Resolved 2026-12-21 (user): keep `prosody-control`.** |
 | `2610.21143` | field_significance | `architectural-novelty` (post-hoc decoupling of generation and synthesis token spaces) vs `engineering-integration` (speech-token BPE and vocabulary extension have prior work). Main session: keep. **Resolved 2026-12-21 (user): keep `architectural-novelty`.** |
 | `2610.21452` | concept scope | `self-supervised-speech` omitted: the causal SPEAR SSL encoder feeds only the gesture-expression generator, not speech. Main session: keep omitted (speech-side tags only). **Resolved 2026-12-21 (user): keep `self-supervised-speech` omitted (the SSL encoder feeds only the gesture-expression generator).** |
+| `2610.27403` | field_significance | `[empirical-benchmark, engineering-integration]` for intonational-tune steering (causal localization plus known difference-of-means steering). Precedents differ: SteerSpeech `2610.10415` is `architectural-novelty`; the authors' codec-probing page `2603.14035` is `negative-result` + `conceptual-contribution`. Kept as written. |
+| `2607.08409` | vocabulary gap | Better Call GRPO (an LLM-based ASR trained only on Qwen3-TTS speech; user-accepted in triage): `architecture: []`, `task: [TTS]` as nearest tag, related_concepts `[rlhf-speech, spoken-language-model]`. Precedent `2506.04077` is tagged by its TTS system (`autoregressive-LM`, zero-shot-tts, speaker-adaptation, evaluation-metrics). Kept as written. |
+| `2609.29768` | field_significance | `empirical-benchmark` vs `architectural-novelty`: new weight-reuse layouts inside F5-TTS Small, but the sharing mechanisms are borrowed (Universal Transformers, ALBERT, Subformer) and the contribution is the controlled comparison. Kept as written. |
+| `2610.29150` | concept scope | Main session removed `self-supervised-speech` (no generator consumes the SSL representations) and `subjective-evaluation` (45 listeners rated filtered natural speech, not system output). related_concepts now `[evaluation-metrics, neural-codec]`. Confirm. |
+| `2610.29345` | concept scope / field_significance | (a) `speaker-adaptation` kept for training-free activation steering of a frozen model toward a target speaker; (b) type `[negative-result]`, alternatives `empirical-benchmark` or `conceptual-contribution`. Kept as written. |
+| `2610.29351` | task / concept scope | `VC` task dropped (no dedicated VC system; Seed-VC only builds the accent-free anchor and the cascade baseline), `voice-conversion` kept in related_concepts because VC-built anchors are part of the method. Kept as written. |
+| `2610.32042` | concept scope | X-Dubbing: `rlhf-speech` and training `RLHF` kept for DPO on a text-output translator with preferences scored on the synthesized speech; `zero-shot-tts` dropped at the cap of 6. Kept as written. |
+| `2026.emnlp-main.202` | concept scope | TTS-Hub: `autoregressive-LM` + `autoregressive-codec-tts` for Parler-TTS, which the paper describes only as Transformer-based (tagged by corpus convention); alternatives `transformer-enc-dec` or omit. Kept as written. |
 
 ---
 
