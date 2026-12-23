@@ -1,3 +1,7 @@
+## 2026-12-23
+
+- review | Q4 ingest pre-flight, batches 12-17 (30 papers) | switched to the peer-reviewed version and re-parsed (`use_peer_reviewed.py --from-duplicate`, `batch_convert.py --ids`): 2608.09930 -> EMNLP 2026 `2026.emnlp-main.1857`, re-dated 2026-10-22 -> 2026-10-24 | arXiv twins set as `url_preprint` (title words plus first-author surname, identical author lists): 2026.emnlp-industry.77 -> 2609.00441, 2026.emnlp-main.1151 -> 2606.01804, 2026.emnlp-main.1277 -> 2610.12248, 2026.emnlp-main.2331 -> 2606.11167; none for 2026.emnlp-industry.226, 2026.emnlp-main.202, .2349, .2541 | pending acceptances SOICT 2026 2610.25394 and SLT 2026 2610.29150 still not on Crossref
+
 ## 2026-12-20
 
 - review | Q4 ingest pre-flight, batches 6-11 (30 papers) | re-dated within Q4: 2610.20181 IEEE TASLP, Early Access 2026-10-01 (user, IEEE Xplore; DOI 10.1109/TASLPRO.2026.3739170), 2026-10-14 -> 2026-10-01 | 2607.04140 DELTA-TTS kept on its arXiv date: ICML 2026 SPIGM workshop (user, OpenReview v2DbAIl7sf), non-archival (2607.00946 precedent) | SLT 2026 acceptances 2610.14479, 2610.17716 still not on Crossref (pending)

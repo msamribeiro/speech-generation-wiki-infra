@@ -54,6 +54,8 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
+**2026-12-23: batches 12-17 pre-flighted (30 papers, #34-#63; see "Pre-flighted queue: batches 12-17"). Next: ingest them one at a time from `2610.22960`, logging usage after each.**
+
 **2026-12-21: all pre-flighted papers done: batches 6-11 (30), reserves R1-R2 and #31-#33 ingested; verification queue resolved. Next: pre-flight from `2610.22960` (DriftTTS one-stage; a different system from the ingested DriftTTS `2610.03390`). Merged to main at the 2026-12-21 wrap-up.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
 (ingest them in this sweep; see "Pre-flight venue findings"), all 229 with PDFs. **Parse: all 229 done
@@ -372,6 +374,64 @@ citing pages, none from the review queue):
 | 31 | `2610.21143` | CoSTA (compressed speech tokens for spoken dialogue models) | none (code released, per the arXiv comment) |
 | 32 | `2610.21452` | ELLSA 2 (full-duplex speech with expressions and gestures) | Same group as SALMONN-omni (`neurips-2025-AsRB5nmlOD`, 7 of 8 authors); link it only if cited. The first ELLSA has no corpus page. Gesture and expression generation is in scope as part of a full-duplex speech dialogue model; tag only the speech side. |
 | 33 | `2607.18317` | TTSYoruba (rule-based concatenative diphone TTS) | "Currently under review at Speech Communication" is a submission: preprint card, no acceptance sentence. Single language: no `multilingual-tts`, and no `multilingual` in `task` (the filter added it). Concatenative diphone synthesis has no architecture term: `architecture: []`. Its MOS study has 50 listeners. Published date 2026-10-16 is the v5 version date. |
+
+## Pre-flighted queue: batches 12-17 (2026-12-23)
+
+Queue order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31`, #34-#63 (after the
+switch below `2608.09930` sorts after `2610.32214`). Same checks as batches 6-11, all 30 clean: whole-corpus
+dedup (title, abstract, full-name authors; no duplicates, overlaps are same-group papers on other systems),
+page-1 scan of every PDF (no prior-publication notices; ACL records carry the EMNLP 2026 notice), Crossref
+recheck of the pending acceptances (SOICT `2610.25394`, SLT `2610.29150`: still absent), citing-page grep
+(only NSV-Shift `2609.33899` lists `2608.19515` in `related_papers`), review queue (`2607.08409` and
+`2026.emnlp-industry.77` accepted there by the user: tell the agent not to stop on scope).
+
+Venue pass: `2608.09930` switched to its EMNLP 2026 version (`use_peer_reviewed.py --from-duplicate`,
+`2026.emnlp-main.1857`; re-dated 2026-10-22 -> 2026-10-24) and re-parsed from the Anthology PDF (preprint parse
+in `preprint/`). arXiv twins found for four ACL-canonical records (title words plus first-author surname,
+author lists identical) and set as `url_preprint`: `2026.emnlp-industry.77` -> 2609.00441,
+`2026.emnlp-main.1151` -> 2606.01804, `2026.emnlp-main.1277` -> 2610.12248, `2026.emnlp-main.2331` ->
+2606.11167; none for `2026.emnlp-industry.226`, `2026.emnlp-main.202`, `.2349`, `.2541`.
+
+Scope matches (surfaced, not re-decided): Hear2Act `2608.19515` is a spoken-assistant behaviour benchmark
+with instruction-TTS-rendered user audio (AURA / VoiceAgentBench and NSV-Shift precedents); EgoVoice
+`2026.emnlp-main.1277` fine-tunes an omni model with speech output on IndexTTS2-resynthesized data (when to
+speak: turn-taking precedent); Audio Front-End Decoupling `2026.emnlp-industry.226` measures commercial TTS
+as a stand-in for real callers on VAD and turn detection (`2506.04077` shape); Where Does Timbre Hide
+`2610.29150` is a speaker-information probing study framed for generation with a 45-listener test (codec
+probing `2610.20955` precedent).
+
+| Batch | # | ID | Paper | Paper-specific note |
+|---|---|---|---|---|
+| 12 | 34 | `2610.22960` | DriftTTS (one-stage, single-step) | A different system from the DriftTTS page `2610.03390`; never link one for the other. |
+| 12 | 35 | `2610.23678` | Qwen3-TTS conditioning, domains and failure modes | Analysis of Qwen3-TTS (`2601.15621`, has a page); link baselines with pages. |
+| 12 | 36 | `2608.19515` | Hear2Act | NSV-Shift `2609.33899` (has a page) lists this paper; link it only if this paper cites it. In scope as a spoken-assistant benchmark (VoiceAgentBench precedent): do not stop on scope. |
+| 12 | 37 | `2610.25259` | VoxDub (bilingual lip-synced dubbing dataset) | none |
+| 12 | 38 | `2610.25394` | MixiSpeech (one-step Vietnamese TTS) | Pending acceptance: end Field Significance with "The authors state that the paper is accepted to SOICT 2026; this page summarizes the arXiv preprint." |
+| 13 | 39 | `2610.25942` | Speech LLMs that breathe (non-verbal vocalizations) | Same group as VocalNet `2025.emnlp-main.989` and VocalBench `2505.15727` (both have pages); link them only if cited. |
+| 13 | 40 | `2610.26168` | VISAGENT | none |
+| 13 | 41 | `2610.27403` | Steering intonational tunes in TTS | Same two authors as `2603.14035` (has a page); link it only if cited. |
+| 13 | 42 | `2607.08409` | Better Call GRPO (synthetic-speech-only training) | Accepted by the user in the review queue: do not stop on scope. "Submitted to SLT 2026" is a submission: preprint card, no acceptance sentence. |
+| 13 | 43 | `2610.28035` | LoCA | none |
+| 14 | 44 | `2609.29768` | Looped transformers for flow-matching TTS | none |
+| 14 | 45 | `2610.29150` | Where Does Timbre Hide? | Pending acceptance: "The authors state that the paper is accepted to IEEE SLT 2026; this page summarizes the arXiv preprint." Probing study, no dedicated VC system: no `VC` task tag (the filter added it). |
+| 14 | 46 | `2610.29345` | Decodability Is Not Controllability | Same five authors as `2610.29351` (#53, no page yet): do not link it. |
+| 14 | 47 | `2610.29434` | RubatoCodec | none |
+| 14 | 48 | `2610.30470` | HeyGen Voice (technical report) | Technical report: preprint card. |
+| 15 | 49 | `2610.30477` | EmoFI-TTS | none |
+| 15 | 50 | `2610.26929` | ShlokaDhara (Sanskrit recitation corpus) | Single language: no `multilingual-tts`. |
+| 15 | 51 | `2610.29351` | Dual-reference guidance for accent control | Same authors as `2610.29345` (#46, ingested by then); link it only if cited. |
+| 15 | 52 | `2610.31796` | DRAMA-Eval | Same group as VoiceSculptor `2601.10629` and `2609.14740` (have pages); link them only if cited. |
+| 15 | 53 | `2610.32042` | X-Dubbing | Same group as Dub-S2ST `2025.findings-emnlp.524` (has a page) and DIAL-S2ST (#54); link Dub-S2ST only if cited. |
+| 16 | 54 | `2610.32214` | DIAL-S2ST | Same group as X-Dubbing (#53, ingested by then) and Dub-S2ST; link them only if cited. |
+| 16 | 55 | `2608.09930` | Beyond Naturalness (probing automated TTS evaluators) | EMNLP 2026 version: card `EMNLP · 2026 · Conference`, `[→ Paper]` ACL Anthology plus `[→ Preprint]` arXiv; the parse is the Anthology PDF; copy the date fields from metadata. Same group as EVA-Bench `2026.findings-emnlp.2182` (no page yet): do not link it. |
+| 16 | 56 | `2026.emnlp-industry.226` | Audio Front-End Decoupling | Industry track: card `EMNLP 2026 (Industry) · 2026 · Conference`; no arXiv twin. In scope (synthetic-voice evaluation for voice agents): do not stop on scope. |
+| 16 | 57 | `2026.emnlp-industry.77` | Conversation Coach | Accepted by the user in the review queue: do not stop on scope. Card `EMNLP 2026 (Industry) · 2026 · Conference`, `[→ Preprint]` 2609.00441. |
+| 16 | 58 | `2026.emnlp-main.1151` | SpeechEditBench | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2606.01804. Same group as NormToken `2608.16235` and DSA-Tokenizer `2601.09239`; link them only if cited. |
+| 17 | 59 | `2026.emnlp-main.1277` | EgoVoice | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2610.12248. |
+| 17 | 60 | `2026.emnlp-main.202` | TTS-Hub (modular LoRAs) | Card `EMNLP · 2026 · Conference`; no arXiv twin. |
+| 17 | 61 | `2026.emnlp-main.2331` | Multi-faceted interactivity alignment (full-duplex) | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2606.11167. Same group as MoshiRAG `2604.12928` and Moshi `2410.00037` (have pages); link them only if cited. |
+| 17 | 62 | `2026.emnlp-main.2349` | Model Interruption Bench | Card `EMNLP · 2026 · Conference`; no arXiv twin. Same group as the Full-Duplex-Bench pages (`2503.04721`, `2507.23159`, `2510.07838`); link them only if cited. |
+| 17 | 63 | `2026.emnlp-main.2541` | TTS^2 (test-time scaling for flow TTS) | Card `EMNLP · 2026 · Conference`; no arXiv twin. |
 
 ## Session Log
 
