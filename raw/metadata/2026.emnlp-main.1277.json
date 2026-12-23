@@ -18,7 +18,7 @@
   "published_date": "2026-10-24",
   "preprint_date": null,
   "conference_date": "2026-10-24",
-  "ingested_date": null,
+  "ingested_date": "2026-12-23",
   "url": "https://aclanthology.org/2026.emnlp-main.1277",
   "pdf_url": "https://aclanthology.org/2026.emnlp-main.1277.pdf",
   "pdf_path": "raw/papers/2026.emnlp-main.1277.pdf",
@@ -29,10 +29,22 @@
   ],
   "relevance_score": 0.74,
   "relevance_note": "Proactive spoken assistant that learns when to speak and what to say, fine-tuned omni-model with DPO; when-to-speak follows the TurnBench turn-taking precedent.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
-  "url_preprint": "https://arxiv.org/abs/2610.12248"
+  "url_preprint": "https://arxiv.org/abs/2610.12248",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-23",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "bbd012b"
+    }
+  ]
 }
