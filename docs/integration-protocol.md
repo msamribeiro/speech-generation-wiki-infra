@@ -216,8 +216,14 @@ approves that bundle. The standard theme sequence is:
 1. whole-theme agent triage;
 2. one existing-authority carry-forward bundle;
 3. one or a few semantic acceptance bundles;
-4. one categorized rejection closure; and
-5. reconciliation validation plus a theme checkpoint.
+4. one categorized rejection closure;
+5. reconciliation validation plus a theme checkpoint; and
+6. a theme summary in the content log, also presented to the user.
+
+Write each theme summary as one coherent paragraph of fewer than 200 words. Capture the main
+trends and shared conclusions established by the reviewed relationships, including material
+limitations. Use plain language suitable for a technical reader, with only necessary technical
+terms and straightforward sentences. Keep the summary focused on the evidence and conclusions.
 
 If late evidence changes only derived support for existing reviewed relationships, run a bounded
 corrective refresh. Do not regenerate or silently rewrite the finalized human-review run.
