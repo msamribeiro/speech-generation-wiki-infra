@@ -521,6 +521,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-24: #83-#87 ingested (batch 21 end, batch 22)
+
+Corpus 1,570 pages; Q4 123 ingested, 115 accepted. Batch 21 (#79-#83) complete.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 83 | `2610.34688` STIA | Page `task: [TTS]`; metadata `[TTS, VC]` left as filtered (an impersonation attack, not a conversion system). SpInv linked. Queued. |
+| 84 | `2610.34807` ImageTTS | Clean. Flow-matching objective, so no `diffusion-tts`. SpeechEdit not cited. Queued (type call). |
+| 85 | `2610.35008` Persona-line conflict CoT TTS | The main session added the evaluated backbone IndexTTS 2.5 (`2601.03888`) to `related_papers` (not in the reference list). `2608.31035` not cited. |
+| 86 | `2610.36126` ConformalMOS | Clean (UTMOS precedent for `self-supervised-speech`). The page notes a calibration-error cell and a width trend that contradict the paper's own Eq. 8 and prose. The main session verified both on the rendered Figure 2 (wav2vec α = 0.2: coverage 0.920, error printed 0.020). |
+| 87 | `2610.37912` Segmental accent evaluation | Clean. `task: [evaluation]` (metadata `[evaluation, TTS, VC]`). AccentBox and Pairwise Evaluation cited and linked; the other two same-author papers not cited. |
+
 ### 2026-12-24: #79-#82 ingested (batch 21 start)
 
 Corpus 1,565 pages; Q4 118 ingested, 120 accepted. Batch 20 (#74-#78) complete.
