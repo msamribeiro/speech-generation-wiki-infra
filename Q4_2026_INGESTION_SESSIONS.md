@@ -469,7 +469,20 @@ acoustic representations in a real-time dialogue system (speech-side tags only).
 
 ## Session Log
 
+**2026-12-24 wrap-up:** the 2026-12-23 session ended after pre-flighting batches 18-19 without a wrap-up (connection dropped; state recovered from the repos and the transcript, nothing lost). Verification queue resolved (8 items, two page edits); STATUS updated; `work/ingest` merged to main in both repos.
+
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
+
+### 2026-12-24: verification queue resolved (8 items)
+
+All 8 items queued on 2026-12-23 were decided one at a time with the user (see Manual Verification Queue). Six kept as written. Two page edits, both passing QC and the ingest health check:
+
+| ID | Change |
+|---|---|
+| `2610.29150` Where Does Timbre Hide | `self-supervised-speech` restored with a Wiki Connections bullet: the concept's layer-specialization and speaker-leakage claims cover probing studies, so "no generator consumes the features" is not the test. `subjective-evaluation` stays removed (listeners rated filtered natural speech). |
+| `2026.emnlp-main.202` TTS-Hub | `instruction-conditioned-tts` added (sixth slug) and a `[[2402.01912\|Parler-TTS]]` bullet added; the architecture tags match Parler-TTS's own page. |
+
+Precedents confirmed: an off-the-shelf generator used only as a data source gets no architecture tag (`2607.08409`), while an off-the-shelf model whose output conditions the method keeps its concept slug (`2610.29351`, VC-built anchor); plain difference-of-means steering is not `architectural-novelty`, a trained steering transform is (`2610.27403` vs. SteerSpeech `2610.10415`).
 
 ### 2026-12-23: #34-#63 ingested (30 papers); pre-flighted 30 done
 

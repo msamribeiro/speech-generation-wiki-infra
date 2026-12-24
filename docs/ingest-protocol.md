@@ -562,7 +562,9 @@ intentional. Checks the health check does not (fully) cover:
   - `self-supervised-speech`: only when the method itself uses a self-supervised speech model
     (HuBERT, WavLM, wav2vec2, w2v-BERT, data2vec-based models such as emotion2vec; user,
     2026-10-24, AffectCodec `2605.23373`), never Whisper (supervised) and never when SSL appears
-    only in an evaluation metric (WavLM speaker similarity). An SSL model applied only to the
+    only in an evaluation metric (WavLM speaker similarity). A study whose object is SSL representations
+    themselves (layer-wise probes, token leakage) earns it without any generator consuming them
+    (Where Does Timbre Hide `2610.29150`, user 2026-12-24). An SSL model applied only to the
     visual stream (AV-HuBERT as a lip encoder) does not count (HoliDubber `2606.09098`; user,
     2026-10-31). A general-audio SSL encoder alone (AudioMAE, BEATs) is not a speech model and
     does not earn the slug (SemantiCodec `2405.00233`, user 2026-11-27; ALMTokenizer keeps it via
@@ -638,6 +640,13 @@ Scratchpad wipes (2026-12-07 and 2026-12-12, twice in one session): the session 
 be emptied mid-session. Rebuild the standing block, `mk.py` and the per-paper notes from the
 transcript (the tool results and the agent subagent logs hold the full text) before the next
 paper; nothing in the repos is affected.
+
+Dropped connection between tasks (2026-12-24): when a session ends without its wrap-up, recover
+from tracked state first (`git status` and `git log` in both worktrees, ahead/behind against
+`origin/work/ingest` and `origin/main`, the session doc's "Resume Here"), then confirm the last
+step against the previous transcript (`~/.claude/projects/<worktree path>/<session>.jsonl`, last
+assistant messages). Per-paper commits and pushes mean a finished step is already on the remote;
+what is usually missing is only the wrap-up (STATUS, merge, memory).
 
 ## 9. Session close
 
