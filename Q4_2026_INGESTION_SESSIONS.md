@@ -521,6 +521,19 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-24: #88-#93 ingested (batches 22-23; pre-flighted queue complete)
+
+Corpus 1,576 pages; Q4 129 ingested, 109 accepted. All 30 pre-flighted papers (#64-#93) are ingested.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 88 | `2026.salma-1.1` TurnStyle | Generates style-prompt text only, with no speech synthesized. The page is written; corpus fit is queued for a user decision. The main session removed `autoregressive-LM` (frozen Llama). |
+| 89 | `2026.salma-1.9` Am I Audible Now? | Clean. `[neural-codec]` only. The main session reset frontmatter `venue` from "SALMA 2026" to "workshop" (majority precedent; card keeps SALMA 2026). |
+| 90 | `2026.winlp-main.7` AmhTTS | The main session removed `GAN` (HiFi-GAN not trained) and added `fine-tuning`. The page notes the §6.3 prose vs Table 7 mismatch (41.9/4.9 vs 41.8/6.1), which the main session verified in the PDF. |
+| 91 | `2608.02673` dots.tts.edit | Clean. dots.tts and HoliTok are cited and linked. Queued (no `speech-editing` slug; the metadata author list is missing 1 of 10). |
+| 92 | `2610.29123` Mandarin character-level prosody | Clean. The F0-gap observation was verified against §3.1 and Table 3. Queued (`neural-codec` for the tokenizer analysis). |
+| 93 | `2610.38316` DRC-TTS | The main session fixed the card (`arXiv · 2026 · Preprint`). Frozen Mimi, so no `neural-codec`. `2604.12438` not cited. |
+
 ### 2026-12-24: #83-#87 ingested (batch 21 end, batch 22)
 
 Corpus 1,570 pages; Q4 123 ingested, 115 accepted. Batch 21 (#79-#83) complete.
