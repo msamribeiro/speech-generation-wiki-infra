@@ -552,6 +552,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-24: #94-#98 ingested (batch 24)
+
+Corpus 1,581 pages; Q4 134 ingested, 104 accepted. Batch 24 complete.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 94 | `2610.38384` Irish pronunciation-supervised TTS | Clean. `[autoregressive-codec-tts, rlhf-speech, evaluation-metrics]` (Qwen3-TTS fully fine-tuned; reward-ranked fine-tuning). |
+| 95 | `2026.mint-1.6` MINT VAP turn-taking | Clean. `[self-supervised-speech]` only (frozen CPC). Queued (inconsistent turn-taking precedent tags). |
+| 96 | `2610.39427` EmpDPO | Clean. `[rlhf-speech, prosody-control, flow-matching, multilingual-tts, subjective-evaluation]`. |
+| 97 | `2610.39885` AKDQ | IEEE SPL preprint page with the italic note. Clean. Queued (Early Access date). |
+| 98 | `2610.40372` Audio-prompt selection | Clean; frozen TTS systems, so `architecture: []`. Queued (type call). |
+
 ### 2026-12-24: #88-#93 ingested (batches 22-23; pre-flighted queue complete)
 
 Corpus 1,576 pages; Q4 129 ingested, 109 accepted. All 30 pre-flighted papers (#64-#93) are ingested.
