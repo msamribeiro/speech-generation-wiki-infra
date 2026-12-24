@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-23: batches 12-17 pre-flighted and all 30 ingested (#34-#63). Q4 at 99 ingested and 139 accepted; corpus 1,546 pages. Then batches 18-19 pre-flighted (10 papers, #64-#73; see "Pre-flighted queue: batches 18-19"). 2026-12-24: verification queue resolved (8 items; 2 page edits: `2610.29150` regained `self-supervised-speech`, `2026.emnlp-main.202` gained `instruction-conditioned-tts` and a Parler-TTS link). Next: ingest from `2026.emnlp-main.2618` (DuplexGen). Not yet merged to main.**
+**2026-12-23: batches 12-17 pre-flighted and all 30 ingested (#34-#63). Q4 at 99 ingested and 139 accepted; corpus 1,546 pages. Then batches 18-19 pre-flighted (10 papers, #64-#73; see "Pre-flighted queue: batches 18-19"). 2026-12-24: verification queue resolved (8 items; 2 page edits: `2610.29150` regained `self-supervised-speech`, `2026.emnlp-main.202` gained `instruction-conditioned-tts` and a Parler-TTS link). Next: ingest from `2026.emnlp-main.2618` (DuplexGen). Merged to main at the 2026-12-24 wrap-up. Later on 2026-12-24: batches 20-23 pre-flighted (20 papers, #74-#93; see "Pre-flighted queue: batches 20-23"), 30 papers now ready (#64-#93).**
 
 **2026-12-21: all pre-flighted papers done: batches 6-11 (30), reserves R1-R2 and #31-#33 ingested; verification queue resolved. Next: pre-flight from `2610.22960` (DriftTTS one-stage; a different system from the ingested DriftTTS `2610.03390`). Merged to main at the 2026-12-21 wrap-up.** Earlier the same day: all 25 papers of batches 1-5 done (24 ingested; `2607.10162` rejected on scope); verification queue resolved. Fetch (to 2026-12-15), dedup, filter, review queue, venue pre-flight
 and downloads are done: 225 accepted Q4 records plus 4 late additions re-dated into closed quarters
@@ -466,6 +466,54 @@ acoustic representations in a real-time dialogue system (speech-side tags only).
 | 19 | 71 | `2026.emnlp-main.995` | Decoupled data for FSM-based full-duplex dialogue | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2609.03321. |
 | 19 | 72 | `2026.findings-emnlp.1120` | Multi-neighbor token prediction for codec LMs | Card `EMNLP 2026 (Findings) · 2026 · Conference`; no arXiv twin. Same group as EmoVoice `2504.12867`, VARSTok `2509.04685` and UniCodec `2025.acl-long.937` (have pages); link them only if cited. |
 | 19 | 73 | `2026.findings-emnlp.1201` | RelayS2S | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2603.23346. |
+
+## Pre-flighted queue: batches 20-23 (2026-12-24)
+
+Queue order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31`, #74-#93 (queue positions 11-30
+after batches 18-19). Same checks as batches 18-19: whole-corpus title dedup plus full-name author screen (overlaps
+compared system by system; all distinct papers), page 1 of every PDF read with `pypdfium2`, citing-page grep under the
+canonical ID and any arXiv twin, all parsed, review-queue decisions checked.
+
+Venue pass:
+- **arXiv twins set as `url_preprint` for five ACL records:**
+  - `2026.findings-emnlp.1437` -> 2609.13076
+  - `.2182` -> 2605.13841 (arXiv v3 adds three authors after the ten in the Anthology list)
+  - `.2270` -> 2609.09719 (Anthology "Tony Woo" = arXiv "Sang Hoon Woo", as for DuplexGen)
+  - `.254` -> 2610.26252
+  - `.997` -> 2605.27840
+- **No twin found for:** `.2130`, `.296`, `2026.salma-1.1`, `2026.salma-1.9`, `2026.winlp-main.7`. The search used title words plus first-author surname, then looser title-only queries.
+- **Basque SLM `2610.36911` (IberSPEECH 2026, Crossref `10.21437/iberspeech.2026-55`, "Pre-flight venue findings"):** switched to the ISCA archive version with `use_peer_reviewed.py --apply` and re-parsed; page 1 carries the IberSPEECH 2026 notice.
+  - It is now dated 2026-11-18, so it left this slice; DRC-TTS `2610.38316` took position #93.
+  - Basque SLM's pre-flight is done, and it comes up at its own queue position: card `IberSPEECH · 2026 · Conference`, `[→ Paper]` ISCA, `[→ Preprint]` arXiv.
+  - Scope: the paper generates spoken responses (WER, UTMOS), so it is not the text-output speech-LM reject.
+- **DuraS2ST `2609.33742`** was switched to `2026.emnlp-main.1525` on 2026-12-01 and re-parsed from the EMNLP PDF on 2026-12-18 (page 1 confirmed); page ID stays `2609.33742`.
+
+Citing pages: `2609.34648` lists dots.tts.edit `2608.02673` in `related_papers` (becomes a live link at ingest); nothing
+else cites any of the twenty or their twins. Author-overlap notes below name papers with a page that share several authors;
+they are not affiliation claims (verify against the PDF), so link them only if the paper cites them.
+
+| Batch | # | ID | Paper | Paper-specific note |
+|---|---|---|---|---|
+| 20 | 74 | `2026.findings-emnlp.1437` | MP-Bench (multiparty voice-agent benchmark) | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2609.13076. Author overlap with Full-Duplex-Bench v1.5 `2507.23159`, v2 `2510.07838` and the SLM survey `2504.08528` (have pages); link only if cited. |
+| 20 | 75 | `2026.findings-emnlp.2130` | Listening to the Slides (multimodal LLM speech inpainting) | Card `EMNLP 2026 (Findings) · 2026 · Conference`; no arXiv twin. |
+| 20 | 76 | `2026.findings-emnlp.2182` | EVA-Bench (end-to-end voice-agent evaluation) | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2605.13841. Author overlap with `2608.09930` (has a page); link only if cited. |
+| 20 | 77 | `2026.findings-emnlp.2270` | StreamAlign (streaming text-aligned speech tokenization) | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2609.09719. Same authors as DuplexGen `2026.emnlp-main.2618` (#64, ingested first) and overlapping with Behavior-SD `2025.naacl-long.484`; link only if cited. |
+| 20 | 78 | `2026.findings-emnlp.254` | SEAM (spectral embedding alignment and merging, low-resource TTS) | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2610.26252. |
+| 21 | 79 | `2026.findings-emnlp.296` | S2M-Inject (speech-prompted voice cloning for music generation) | Card `EMNLP 2026 (Findings) · 2026 · Conference`; no arXiv twin. Author overlap with UniSonate `2604.22209` and `2606.07015` (have pages); link only if cited. |
+| 21 | 80 | `2026.findings-emnlp.997` | LoSATok (low-dimensional semantic-acoustic tokenizer) | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2605.27840. Accepted in the review queue on the DashengTokenizer test (Table 4 speech reconstruction against DAC and others, LibriTTS TTS): do not stop on scope; speech-side tags only. Same author list as UniSRCodec `2601.02776`, overlap with VoxCPM `2509.24650` (have pages); link only if cited. |
+| 21 | 81 | `2609.33742` | DuraS2ST (duration-aligned S2ST) | Summarize the EMNLP version (parse is the Anthology PDF). Card `EMNLP · 2026 · Conference`, `[→ Paper]` `2026.emnlp-main.1525`, `[→ Preprint]` 2609.33742; no italic note. |
+| 21 | 82 | `2610.34408` | LeanTTS | none |
+| 21 | 83 | `2610.34688` | STIA (speaker impersonation by speech-token inversion) | Cites SpInv `2607.16870` as [4] (has a page, same group): link it. Check the `VC` record tag against the VC rule (the attack synthesizes attacker-chosen text from leaked representations). |
+| 22 | 84 | `2610.34807` | ImageTTS (image DiT repurposed for TTS) | Author overlap with SpeechEdit `2601.12480` (has a page); link only if cited. |
+| 22 | 85 | `2610.35008` | Persona-line conflict in chain-of-thought TTS | "Submitted to ICASSP 2027" is not an acceptance. Same two authors as `2608.31035` (has a page); link only if cited. |
+| 22 | 86 | `2610.36126` | ConformalMOS | none |
+| 22 | 87 | `2610.37912` | Segmental accent evaluation beyond speaker similarity | Author overlap with AccentBox `2409.09098`, `interspeech-2025-2283`, `interspeech-2026-2749`, `2601.19786` (have pages); link only if cited. |
+| 22 | 88 | `2026.salma-1.1` | TurnStyle (style-prompt suggestion for instruction TTS) | Card `SALMA 2026 · 2026 · Workshop`; no arXiv twin. |
+| 23 | 89 | `2026.salma-1.9` | Am I Audible Now? (prosody in neural audio codecs) | Card `SALMA 2026 · 2026 · Workshop`; no arXiv twin. |
+| 23 | 90 | `2026.winlp-main.7` | AmhTTS (Amharic TTS) | Card `WiNLP 2026 · 2026 · Workshop`; no arXiv twin. |
+| 23 | 91 | `2608.02673` | dots.tts.edit | Parse is v4 (2026-10-28, the canonical date). Cites dots.tts `2606.07080` (Lian et al., 2026; has a page): link it. Author overlap with HoliTok `2605.29948`; link only if cited. |
+| 23 | 92 | `2610.29123` | Character-level prosody control for Mandarin TTS | "under review" is not an acceptance. |
+| 23 | 93 | `2610.38316` | DRC-TTS (dual-resolution codec TTS for Malay) | Same two authors as `2604.12438` (has a page); link only if cited. |
 
 ## Session Log
 
