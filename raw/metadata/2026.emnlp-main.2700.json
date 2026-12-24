@@ -22,7 +22,7 @@
   "published_date": "2026-10-24",
   "preprint_date": null,
   "conference_date": "2026-10-24",
-  "ingested_date": null,
+  "ingested_date": "2026-12-24",
   "url": "https://aclanthology.org/2026.emnlp-main.2700",
   "pdf_url": "https://aclanthology.org/2026.emnlp-main.2700.pdf",
   "pdf_path": "raw/papers/2026.emnlp-main.2700.pdf",
@@ -33,10 +33,22 @@
   ],
   "relevance_score": 0.55,
   "relevance_note": "Reference voice bank plus speaker-conditioned synthetic user-turn audio with synthetic-vs-human evaluation (2506.04077 shape), but the target is speech-in AudioLLM training data, so synthesis is a data tool. User decision 2026-12-17: accept (evaluates its speaker-conditioned synthetic speech against human speech, 2506.04077 shape).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
-  "url_preprint": "https://arxiv.org/abs/2602.07036"
+  "url_preprint": "https://arxiv.org/abs/2602.07036",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-24",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "a6e3023"
+    }
+  ]
 }
