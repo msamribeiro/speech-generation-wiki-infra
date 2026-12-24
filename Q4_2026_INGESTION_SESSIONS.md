@@ -521,6 +521,17 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-24: #68-#71 ingested (Q4 batch 18 end, batch 19 start)
+
+The user asked to keep going until close to the session limit, so no go-ahead pause between groups of four. Corpus 1,554 pages; Q4 107 ingested, 131 accepted.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 68 | `2026.emnlp-main.381` Unlocking the Spoken Style | No speech synthesized (text front-end narrow accept). The agent left `related_concepts` empty; the main session added `fine-tuning` with a bullet (empty-list rule). Queued (significance). |
+| 69 | `2026.emnlp-main.406` BiMTokenizer | The main session added `autoregressive-LM` to `architecture` to match `autoregressive-codec-tts` (the paper's own downstream AR TTS). The agent run took 69 minutes. The DualCodec double page is already a BACKLOG item. Queued. |
+| 70 | `2026.emnlp-main.737` FlexLTS | The main session removed `self-supervised-speech` (AV-HuBERT on the visual stream only, HoliDubber rule). TTS fallback for lip-to-speech, queued. |
+| 71 | `2026.emnlp-main.995` FSM full-duplex decoupled data | Clean; `related_concepts: [speech-to-speech]` only (cascade; the LLM reads ASR text). |
+
 ### 2026-12-24: #64-#67 ingested (Q4 batch 18, first 4 papers)
 
 Pre-flighted 20 more papers first (batches 20-23, #74-#93), so 30 are ready. Then #64-#67 were ingested one at a time (Mitigation B; cleanup, QC and numchk after each; content and infra commits pushed per paper). No scope stops. Corpus 1,550 pages; Q4 103 ingested, 135 accepted.
