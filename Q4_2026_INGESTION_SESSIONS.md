@@ -521,6 +521,17 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-24: #72-#75 ingested (batch 19 end, batch 20 start)
+
+Corpus 1,558 pages; Q4 111 ingested, 127 accepted. Batches 18-19 (#64-#73) complete.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 72 | `2026.findings-emnlp.1120` Multi-neighbor token prediction | The main session added `subjective-evaluation` (MOS/SMOS labelled "Subjective evaluation"; rater pool not described). Queued. |
+| 73 | `2026.findings-emnlp.1201` RelayS2S | Clean. KAME (2510.02327) is not in the corpus; `2609.30773` is a follow-up on KAME, not KAME itself, so it is correctly unlinked. |
+| 74 | `2026.findings-emnlp.1437` MP-Bench | The main session removed `subjective-evaluation` (annotators rated transcripts). The cause was the main-session prompt note ("audio or responses"); later prompts say "never transcripts or text". Queued. |
+| 75 | `2026.findings-emnlp.2130` Listening to the Slides | Clean. Step-Audio 2 LoRA-adapted for speech inpainting; `autoregressive-codec-tts` and `spoken-language-model`. |
+
 ### 2026-12-24: #68-#71 ingested (Q4 batch 18 end, batch 19 start)
 
 The user asked to keep going until close to the session limit, so no go-ahead pause between groups of four. Corpus 1,554 pages; Q4 107 ingested, 131 accepted.
