@@ -21,7 +21,7 @@
   "published_date": "2026-10-24",
   "preprint_date": "2026-10-04",
   "conference_date": "2026-10-24",
-  "ingested_date": null,
+  "ingested_date": "2026-12-24",
   "url": "https://aclanthology.org/2026.emnlp-main.378",
   "pdf_url": "https://aclanthology.org/2026.emnlp-main.378.pdf",
   "pdf_path": "raw/papers/2026.emnlp-main.378.pdf",
@@ -32,7 +32,7 @@
   ],
   "relevance_score": 0.88,
   "relevance_note": "Mechanistic emotion-control circuit in LLM-based TTS with activation patching on synthesized speech.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
@@ -40,5 +40,17 @@
   "arxiv_version": 1,
   "version_date": "2026-10-04",
   "version_estimated": false,
-  "url_preprint": "https://arxiv.org/abs/2610.05080"
+  "url_preprint": "https://arxiv.org/abs/2610.05080",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-24",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "46afa65"
+    }
+  ]
 }

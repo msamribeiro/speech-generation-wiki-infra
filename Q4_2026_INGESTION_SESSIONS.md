@@ -521,6 +521,17 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-24: #64-#67 ingested (Q4 batch 18, first 4 papers)
+
+Pre-flighted 20 more papers first (batches 20-23, #74-#93), so 30 are ready. Then #64-#67 were ingested one at a time (Mitigation B; cleanup, QC and numchk after each; content and infra commits pushed per paper). No scope stops. Corpus 1,550 pages; Q4 103 ingested, 135 accepted.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 64 | `2026.emnlp-main.2618` DuplexGen | Same-name paper `2608.16053` noted on the page and linked only as a distinct work (the batch 18-19 pre-flight note had missed it). `task: [SCA]`: it fine-tunes the full-duplex PersonaPlex. The two paper discrepancies on the page (4B SOC cell; Table 9 0.352 vs Table 6 0.335) were verified against the PDF. |
+| 65 | `2026.emnlp-main.267` EmbodiChat | The main session removed `autoregressive-codec-tts` (frozen GPT-SoVITS reused unchanged, `interspeech-2026-0919` rule) with its bullet. Page `task: [TTS]` (metadata `[TTS, SCA]`). Speech is never evaluated. Queued. |
+| 66 | `2026.emnlp-main.2700` MENASpeechBank | The main session removed `zero-shot-tts` (unseen status of the XTTS-v2 references not established, `2606.05367` rule) with its bullet. Page `task: [TTS, SCA]`. Queued. |
+| 67 | `2026.emnlp-main.378` Emotion-control circuit | Kept the agent's types; queued. The PDF author "Ye Gao" is "Ashley Gao" in the Anthology metadata; the metadata name was kept (DuplexGen "Tony Woo" precedent; the card uses surnames only). |
+
 ### 2026-12-24: verification queue resolved (8 items)
 
 All 8 items queued on 2026-12-23 were decided one at a time with the user (see Manual Verification Queue). Six kept as written. Two page edits, both passing QC and the ingest health check:
@@ -760,6 +771,7 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2026.emnlp-main.202` | concept scope | TTS-Hub: `autoregressive-LM` + `autoregressive-codec-tts` for Parler-TTS, which the paper describes only as Transformer-based (tagged by corpus convention); alternatives `transformer-enc-dec` or omit. Kept as written. **Resolved 2026-12-24 (user): architecture tags kept** (Parler-TTS's own page `2402.01912` carries the same tags); **`instruction-conditioned-tts` added** (text-prompted backbones, natural-language prompting baseline, composition limits) and a Wiki Connections bullet for `[[2402.01912|Parler-TTS]]`. |
 | `2026.emnlp-main.267` | concept_scope, field_significance | EmbodiChat. The contribution is talking-face generation driven by a frozen GPT-SoVITS's acoustic tokens, plus a chunked streaming vocoder decode. The speech output is never evaluated (no MOS, WER or speaker similarity), only TTFA/RTF latency. Changes: the agent set `task: [TTS]` (metadata `[TTS, SCA]`; no speech input is described, the dialogue path is measured only for latency). At QC the main session dropped `autoregressive-codec-tts` (frozen backbone reused unchanged; `interspeech-2026-0919` rule), leaving `related_concepts: [streaming-tts]`. Open: (a) is `moderate` too high with no speech evaluation? Recommendation: `low`. (b) Scope was confirmed at pre-flight (speech-side only); re-confirm. |
 | `2026.emnlp-main.2700` | concept_scope | MENASpeechBank. The agent tagged `zero-shot-tts` for off-the-shelf XTTS-v2 single-reference cloning, whose output is measured (WER, NISQA, speaker similarity against human re-recordings). The paper never states that the reference speakers are unseen, and MSA references come partly from public QASR. The main session removed it at QC (`2606.05367` rule: unseen status cannot be established), leaving `related_concepts: [spoken-language-model]`. The agent also set `task: [TTS, SCA]` (metadata `[TTS]`), because the paper LoRA-fine-tunes Qwen2.5-Omni and benchmarks audio LLMs on the spoken turns. Recommendation: keep both changes. |
+| `2026.emnlp-main.378` | field_significance, concept_scope | Sparse emotion-control circuit (frozen IndexTTS2 plus LLaSA-1B; no weights updated). The agent set `[conceptual-contribution, evaluation-contribution]` and kept it at QC. `conceptual-contribution` excludes primarily experimental papers, and this one is experimental, but the SAE emotion-control precedent `2606.01479` carries it; `evaluation-contribution` fits the two new pair-relative intervention scores. `evaluation-metrics` was omitted (the scores are internal intervention readouts, not validated against human judgment). LLaSA-1B is evaluated but absent from the reference list; linked to Llasa `2502.04128` as an evaluated system. Recommendation: keep as is, or swap `conceptual-contribution` for `empirical-benchmark` as for Where Does Timbre Hide `2610.29150`. |
 
 ---
 
