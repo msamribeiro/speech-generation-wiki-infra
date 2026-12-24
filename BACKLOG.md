@@ -81,7 +81,6 @@ Execute the redesigned three-stage pipeline in the wiki content repo. Integratio
 
 ## Wiki Quality Improvements [P1 · planned]
 
-- [ ] **New concept `speech-editing` (added 2026-12-24, user decision on the dots.tts.edit verification item)**: the slug is in the Concept Page Registry (`docs/content.md`), `config/health_check.yaml` and the ingest/review/lightweight skills (with a usage rule), and is tagged on `2608.02673` only. Until a concept exists, `related_concepts_exist` warns on every page that carries it. Work: (1) back-tag existing editing pages against the usage rule (candidates: SpeechEdit `2601.12480`, AuK `2609.08936`, Step-Audio-EditX `2511.03601`, SpeechEditBench `2026.emnlp-main.1151`, VoiceCraft `2403.16973`; grep titles and abstracts for "speech editing"/"edit" for more); (2) create `_claims/speech-editing.yaml` through the integration agent at the next integration cycle (Phase 1 over all tagged papers, then Phase 2), and render its Overview and In Depth pages; (3) add it to the concept index and `overview.md` table at render time.
 - [x] Run review pass on all papers flagged by `health_check.py --module ingest` — 138 papers reviewed across Interspeech 2025, ACL/EMNLP/NAACL/COLING, and arXiv; 0 errors corpus-wide; record at `docs/records/2026-06-29-health-check-review-pass.md` *(completed 2026-06-29)*
 - [ ] Manual verification pass — open PDFs and spot-check the 68 flagged items (metric corrections, causal claims, "first" claims, specific quantitative ranges) recorded in `docs/records/2026-06-29-health-check-review-pass.md`; correct any confirmed errors in the wiki pages; prioritise metric corrections first
 - [ ] Run page quality audit — adoption claims in Field Significance, wrong abstract callout types, field_significance.type mismatches, citation verb phrases in Context sections, spurious self-supervised-speech tags; the automatable subset is handled by the Pipeline Health Suite ingest module; this item covers remaining targeted editorial review for foundational and high-significance pages
@@ -245,8 +244,12 @@ for the next boundary.
 - [ ] **S2ST task rule**: `[TTS]` vs `[SCA]` split; see "Tag Schema Audit" below.
 - [ ] **Other gaps** (watermarking, assistive and pathological speech, efficient synthesis, speaker representations,
       synthetic-data recipes, dubbing and timing, listener perception, evaluation-only analyses): see "Tag Schema Audit".
-- [x] **`speech-editing`** (concept): promoted mid-ingestion on 2026-12-24 (dots.tts.edit verification item), before this
-      rule was set. Back-tagging and the concept YAML are tracked under "Wiki Quality Improvements".
+- [ ] **`speech-editing`** (concept): the paper's own system modifies a region or attribute of existing speech (content,
+      emotion, prosody, pauses, paralinguistics) while preserving the rest, and evaluates the edit; a benchmark running
+      editing systems on real audio also qualifies. Not whole-utterance resynthesis or VC, nor infilling used only as
+      pretraining. Briefly promoted on 2026-12-24 and reverted the same day under the rule above. Candidates:
+      dots.tts.edit `2608.02673`, SpeechEdit `2601.12480`, AuK `2609.08936`, Step-Audio-EditX `2511.03601`,
+      SpeechEditBench `2026.emnlp-main.1151`, VoiceCraft `2403.16973` (grep titles and abstracts for more).
 
 ## Tag Schema Audit [P2 · deferred]
 

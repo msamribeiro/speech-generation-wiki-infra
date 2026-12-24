@@ -421,7 +421,7 @@ INGEST_RESULT: {"id": "{ID}", "success": false, "reason": "{brief reason}"}
 Write as bracket-unquoted YAML: `related_concepts: [flow-matching, zero-shot-tts]`, or
 `related_concepts: []` if none apply. Never quote the slugs and never use a YAML block list.
 
-`flow-matching` | `diffusion-tts` | `autoregressive-codec-tts` | `transformer-enc-dec-tts` | `gan-vocoder` | `zero-shot-tts` | `voice-conversion` | `multilingual-tts` | `emotion-synthesis` | `prosody-control` | `streaming-tts` | `spoken-language-model` | `speech-to-speech` | `instruction-conditioned-tts` | `speech-editing` | `neural-codec` | `self-supervised-speech` | `disentanglement` | `speaker-adaptation` | `rlhf-speech` | `evaluation-metrics` | `subjective-evaluation`
+`flow-matching` | `diffusion-tts` | `autoregressive-codec-tts` | `transformer-enc-dec-tts` | `gan-vocoder` | `zero-shot-tts` | `voice-conversion` | `multilingual-tts` | `emotion-synthesis` | `prosody-control` | `streaming-tts` | `spoken-language-model` | `speech-to-speech` | `instruction-conditioned-tts` | `neural-codec` | `self-supervised-speech` | `disentanglement` | `speaker-adaptation` | `rlhf-speech` | `evaluation-metrics` | `subjective-evaluation`
 
 **`self-supervised-speech` usage rule:** Only include this slug if the paper's own system uses a self-supervised model (HuBERT, WavLM, wav2vec 2.0, data2vec, or similar) as a core component of its architecture or training. Do NOT include it if the paper uses Whisper (which is fully supervised), merely cites SSL work in related work, or compares against SSL baselines. The test: does this paper's method depend on self-supervised pre-training?
 
@@ -430,8 +430,6 @@ Write as bracket-unquoted YAML: `related_concepts: [flow-matching, zero-shot-tts
 **`disentanglement` usage rule:** Only include this slug if the paper's training objective explicitly separates speech attributes (content, speaker identity, style, prosody) into distinct representation spaces. Standard codebook architectures with separate layers do not qualify.
 
 **`instruction-conditioned-tts` usage rule:** Only include this slug if the paper's system accepts natural language style instructions as a conditioning signal for TTS or VC. Do NOT include it for spoken conversational agents that follow general dialogue instructions.
-
-**`speech-editing` usage rule:** Only include this slug if the paper's own system modifies a region or attribute of existing speech while preserving the rest and evaluates the edit (or is a benchmark running editing systems on real audio). Not for whole-utterance resynthesis, whole-utterance VC, or infilling used only as pretraining.
 
 ---
 

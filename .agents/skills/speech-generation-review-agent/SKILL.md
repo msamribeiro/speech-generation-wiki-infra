@@ -423,7 +423,7 @@ Write as bracket-unquoted YAML: `related_concepts: [flow-matching, zero-shot-tts
 the slugs and never use a YAML block list. If an existing page uses quoted or block-list form,
 normalize it to this canonical form while correcting the slugs.
 
-`flow-matching` | `diffusion-tts` | `autoregressive-codec-tts` | `transformer-enc-dec-tts` | `gan-vocoder` | `zero-shot-tts` | `voice-conversion` | `multilingual-tts` | `emotion-synthesis` | `prosody-control` | `streaming-tts` | `spoken-language-model` | `speech-to-speech` | `instruction-conditioned-tts` | `speech-editing` | `neural-codec` | `self-supervised-speech` | `disentanglement` | `speaker-adaptation` | `rlhf-speech` | `evaluation-metrics` | `subjective-evaluation`
+`flow-matching` | `diffusion-tts` | `autoregressive-codec-tts` | `transformer-enc-dec-tts` | `gan-vocoder` | `zero-shot-tts` | `voice-conversion` | `multilingual-tts` | `emotion-synthesis` | `prosody-control` | `streaming-tts` | `spoken-language-model` | `speech-to-speech` | `instruction-conditioned-tts` | `neural-codec` | `self-supervised-speech` | `disentanglement` | `speaker-adaptation` | `rlhf-speech` | `evaluation-metrics` | `subjective-evaluation`
 
 **`self-supervised-speech`**: Only include if the paper's own system uses HuBERT, WavLM, wav2vec 2.0, data2vec, or similar as a core component. Not for Whisper (supervised), not for papers that merely cite SSL work.
 
@@ -432,8 +432,6 @@ normalize it to this canonical form while correcting the slugs.
 **`disentanglement`**: Only include if the training objective explicitly separates speech attributes (content, speaker identity, style, prosody) into distinct representation spaces. Standard AR codebook layers do not qualify.
 
 **`instruction-conditioned-tts`**: Only include if the system accepts natural language style instructions as a conditioning signal for TTS or VC. Not for spoken conversational agents following general dialogue instructions.
-
-**`speech-editing`**: Only include if the paper's own system modifies a region or attribute of existing speech while preserving the rest and evaluates the edit (or is a benchmark running editing systems on real audio). Not for whole-utterance resynthesis, whole-utterance VC, or infilling used only as pretraining.
 
 **`prompt-conditioned`** (conditioning field): Only use when the system is conditioned on an audio prompt at inference time. Not for fixed d-vector/x-vector speaker embeddings.
 
