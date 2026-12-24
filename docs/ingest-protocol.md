@@ -717,6 +717,9 @@ is empty. Before the quarter is handed to integration (user, 2026-11-22):
    are added by the yearly venue sweep (`BACKLOG.md`) as a link and note, without re-dating frozen
    pages.
 4. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
+   Check that every concept or tag candidate raised in the quarter's verification queue is listed in
+   BACKLOG "Candidate Concepts and Tags" with its pages, ready for the promotion gate that opens the
+   integration cycle (`docs/integration-protocol.md` §2; user, 2026-12-24).
 5. **Archive the quarter's record and bootstrap the next** (user, 2026-12-16), in one commit:
    - `git mv` the root session doc (`Q{n}_{year}_INGESTION_SESSIONS.md`) to
      `docs/records/{date}-q{n}-{year}-ingestion-sessions.md` and give it an archive header
