@@ -25,7 +25,7 @@
   "published_date": "2026-10-24",
   "preprint_date": null,
   "conference_date": "2026-10-24",
-  "ingested_date": null,
+  "ingested_date": "2026-12-24",
   "url": "https://aclanthology.org/2026.emnlp-main.381",
   "pdf_url": "https://aclanthology.org/2026.emnlp-main.381.pdf",
   "pdf_path": "raw/papers/2026.emnlp-main.381.pdf",
@@ -36,9 +36,21 @@
   ],
   "relevance_score": 0.5,
   "relevance_note": "Text-level orality control for LLMs framed as input to voice-agent TTS (2608.27848 design-input shape), but no speech is synthesized or evaluated per the abstract. User decision 2026-12-17: accept (text front-end for TTS: dataset and method for written-to-spoken rewriting aimed at TTS input; narrow accept, not a precedent for general LLM output-style papers; candidate for the Text Front-End concept).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-24",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "5031ea9"
+    }
+  ]
 }
