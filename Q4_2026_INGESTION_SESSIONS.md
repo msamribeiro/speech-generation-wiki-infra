@@ -521,6 +521,17 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-24: #79-#82 ingested (batch 21 start)
+
+Corpus 1,565 pages; Q4 118 ingested, 120 accepted. Batch 20 (#74-#78) complete.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 79 | `2026.findings-emnlp.296` S2M-Inject | Agent's tags kept: `multilingual-tts` out, `instruction-conditioned-tts` in. Queued. |
+| 80 | `2026.findings-emnlp.997` LoSATok | Agent's `flow-matching` kept (authors train the DiT). The main session added it to `architecture`. Queued. |
+| 81 | `2609.33742` DuraS2ST | Clean (EMNLP 2026 version). |
+| 82 | `2610.34408` LeanTTS | Clean. `[flow-matching, zero-shot-tts, multilingual-tts, gan-vocoder]`. Preset-voice tokens not tagged `speaker-adaptation`. Queued. |
+
 ### 2026-12-24: #76-#78 ingested (batch 20 end)
 
 Corpus 1,561 pages; Q4 114 ingested, 124 accepted.
