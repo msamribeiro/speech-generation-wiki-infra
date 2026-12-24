@@ -521,6 +521,16 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-24: #76-#78 ingested (batch 20 end)
+
+Corpus 1,561 pages; Q4 114 ingested, 124 accepted.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 76 | `2026.findings-emnlp.2182` EVA-Bench | The main session removed `speech-to-speech` (benchmark of existing agents) and added `subjective-evaluation` (linguists label agent audio, STEB rule). The pre-flight author note was wrong (the Anthology PDF has all 13 authors). Queued. |
+| 77 | `2026.findings-emnlp.2270` StreamAlign | Clean. `[neural-codec, spoken-language-model, subjective-evaluation]` (AMT raters on continuations). |
+| 78 | `2026.findings-emnlp.254` SEAM | The main session removed `diffusion-tts` (frozen VibeVoice head, contribution in the input embeddings). Queued. |
+
 ### 2026-12-24: #72-#75 ingested (batch 19 end, batch 20 start)
 
 Corpus 1,558 pages; Q4 111 ingested, 127 accepted. Batches 18-19 (#64-#73) complete.
@@ -800,6 +810,7 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2026.findings-emnlp.1120` | concept_scope | Multi-neighbor token prediction (MNCE). The agent left out `subjective-evaluation` because no rater pool is described. The main session added it with a bullet: the paper labels its MOS/SMOS study "(2) Subjective evaluation", separately from automatic UTMOS. Kept the agent's `zero-shot-tts` (training on LibriTTS 960h/Emilia; test on LibriSpeech-PC test-clean and SEED test-en). Kept `neural-codec` (§2 measures codec reconstruction under nearest-neighbour token swaps; three codecs compared). Recommendation: keep all four. |
 | `2026.findings-emnlp.1437` | concept_scope | MP-Bench. The agent tagged `subjective-evaluation` for 13 annotators rating 280 agent responses as transcripts (the main-session prompt note had said "audio or responses", which misled it). The main session removed the tag with its bullet: humans rating transcripts do not count (F-Actor `2026.findings-acl.242`, Self-EmoQ). Kept `evaluation-metrics` (the GPT-5 judge is validated against human labels, κ 0.646). DuplexCascade `2603.09180` is linked as a Table 3 row although absent from the reference list. Recommendation: keep. |
 | `2026.findings-emnlp.2182` | concept_scope | EVA-Bench. The main session removed `speech-to-speech` with its bullet: the paper only scores existing agents, and only `spoken-language-model` is exempt from that rule. It added `subjective-evaluation`: human linguists label agent output audio for Speech Fidelity to validate the judge (STEB `2606.25529` precedent); the agent had read this as label-building. Correction to the pre-flight note: the Anthology PDF lists all 13 authors, the same as arXiv; the fetched `authors` field holds 10 (`authors_full` 13). Recommendation: keep. |
+| `2026.findings-emnlp.254` | concept_scope | SEAM. The agent flagged its own `diffusion-tts`; the main session removed it with its bullet. The VibeVoice diffusion head is frozen and reused unchanged, and SEAM's contribution is the text-token embedding initialization, an input pathway (`interspeech-2026-0919` rule). `diffusion` stays in `architecture`; `autoregressive-codec-tts` stays (the AR backbones are fine-tuned). Recommendation: keep. |
 
 ---
 
