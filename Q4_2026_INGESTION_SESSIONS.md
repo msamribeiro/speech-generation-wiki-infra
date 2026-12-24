@@ -552,6 +552,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-24: #99-#103 ingested (batch 25; pre-flighted queue complete)
+
+Corpus 1,586 pages; Q4 139 ingested, 99 accepted. All 40 pre-flighted papers (#64-#103) are ingested.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 99 | `2610.40505` Interpretable acoustic features (SAE) | Clean. `[autoregressive-codec-tts, prosody-control]`, matching the CosyVoice3 SAE precedent `2606.10029`. Frozen models, so `architecture: []`. |
+| 100 | `2611.00690` TransDubber (timeline-preserving S2ST) | Clean. Six slugs, including `rlhf-speech`; the CosyVoice 3 flow decoder is frozen, so no `flow-matching`. |
+| 101 | `2611.03718` NepTTS-Bench / NepaliMOS | Clean (UTMOS precedent for `self-supervised-speech`, wav2vec 2.0 backbone). The code-release contradiction (abstract vs §I) is verified in the PDF. |
+| 102 | `2607.23811` Apple decoupled temporal-depth "DiT" | Clean. A cross-entropy RVQ-token generator with DiT-style conditioning (verified), so `autoregressive-LM`. Queued (codec task). |
+| 103 | `2611.02602` Prosody in ASR encoders (EoT) | Clean, `[negative-result]`. Queued (`self-supervised-speech` comes only from the replication). |
+
 ### 2026-12-24: #94-#98 ingested (batch 24)
 
 Corpus 1,581 pages; Q4 134 ingested, 104 accepted. Batch 24 complete.
