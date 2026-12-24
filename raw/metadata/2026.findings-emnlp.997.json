@@ -23,7 +23,7 @@
   "published_date": "2026-10-24",
   "preprint_date": null,
   "conference_date": "2026-10-24",
-  "ingested_date": null,
+  "ingested_date": "2026-12-24",
   "url": "https://aclanthology.org/2026.findings-emnlp.997",
   "pdf_url": "https://aclanthology.org/2026.findings-emnlp.997.pdf",
   "pdf_path": "raw/papers/2026.findings-emnlp.997.pdf",
@@ -34,10 +34,22 @@
   ],
   "relevance_score": 0.6,
   "relevance_note": "Tri-domain audio tokenizer reporting DiT generation gains on speech; DashengTokenizer narrow-accept only if a genuine speech-reconstruction or TTS benchmark is reported, unclear from abstract. User rule 2026-12-17, applied 2026-12-18: accept (pre-flight PDF check: Table 4 reports SeedTTS-EN/ZH speech reconstruction (PESQ, STOI) against DAC and other codecs, and TTS on LibriTTS (WER, SIM, UTMOS); passes the DashengTokenizer test).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
-  "url_preprint": "https://arxiv.org/abs/2605.27840"
+  "url_preprint": "https://arxiv.org/abs/2605.27840",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-24",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "3c3bebe"
+    }
+  ]
 }
