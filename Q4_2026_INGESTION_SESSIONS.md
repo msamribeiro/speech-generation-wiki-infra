@@ -467,6 +467,37 @@ acoustic representations in a real-time dialogue system (speech-side tags only).
 | 19 | 72 | `2026.findings-emnlp.1120` | Multi-neighbor token prediction for codec LMs | Card `EMNLP 2026 (Findings) · 2026 · Conference`; no arXiv twin. Same group as EmoVoice `2504.12867`, VARSTok `2509.04685` and UniCodec `2025.acl-long.937` (have pages); link them only if cited. |
 | 19 | 73 | `2026.findings-emnlp.1201` | RelayS2S | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2603.23346. |
 
+## Pre-flighted queue: batches 24-25 (2026-12-24)
+
+Queue order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31`, #94-#103 (queue positions 1-10
+after #64-#93). Same checks as batches 20-23. Whole-corpus title dedup: no match. Full-name author screen: same-group papers only. Page 1 of every PDF was read with
+`pypdfium2`. arXiv twin search: no other versions. The citing-page grep under each ID (and `2609.14666`) found no page citing any of them. All are parsed, and none
+passed through the review queue.
+
+Venue pass:
+- `2610.39885` AKDQ: the IEEE SPL acceptance is verified on Crossref (`10.1109/lsp.2026.3744302`, year only). The IEEE PDF is not retrievable, so it follows the TASLP
+  precedent (`2610.20181`): preprint card, `url_peer_reviewed` set, plus one italic note. `published_date` stays 2026-10-29 (arXiv)
+  until the Early Access date is read on IEEE Xplore. Either date is in Q4, so this is queued for the user, not blocking.
+- `2607.23811`: the comment "11 pages, ICASSP" has no proceedings record (no Crossref match; the PDF is an 11-page Apple
+  technical report with no venue notice), so it is treated as a submission. Preprint, v3 date.
+- `2610.39427` ("Submitted to ICASSP 2027"), `2610.40505` ("Under review") and `2611.00690` ("Working in progress"): preprints.
+- `2026.mint-1.6`: MINT 2026 workshop, with the arXiv twin `2609.14666` already in `url_preprint`.
+- Scope: `2026.mint-1.6` (VAP turn-taking with visual cues) and `2611.02602` (prosody in ASR encoders for end-of-turn
+  detection) follow the turn-taking precedent (`interspeech-2025-2660`, `2601.13835`, `2509.20410`), so both stay in as SCA.
+
+| Batch | # | ID | Paper | Paper-specific note |
+|---|---|---|---|---|
+| 24 | 94 | `2610.38384` | Irish pronunciation-supervised TTS | Single author; page-1 affiliation "Laneguage". Card `Preprint`. |
+| 24 | 95 | `2026.mint-1.6` | Multimodal turn-taking cues with VAP | Card `MINT 2026 · 2026 · Workshop` plus `[→ Preprint]` 2609.14666. Link the Triadic VAP page `interspeech-2025-2660` and `2601.13835` only if cited. |
+| 24 | 96 | `2610.39427` | EmpDPO | Submitted to ICASSP 2027 (preprint). Same group as VoiceDesigner `2608.13613`: link it only if cited. |
+| 24 | 97 | `2610.39885` | AKDQ | IEEE SPL: preprint card, `url_peer_reviewed`, and the italic note "A [peer-reviewed version](https://doi.org/10.1109/LSP.2026.3744302) appeared in IEEE Signal Processing Letters. This page, including its metrics and claims, summarizes the arXiv preprint." Same group as many codec pages (VoCodec, PACodec, CFMDCTCodec): link only if cited. |
+| 24 | 98 | `2610.40372` | Audio-prompt selection for zero-shot TTS | Same authors as `2604.10580`: link only if cited. |
+| 25 | 99 | `2610.40505` | Interpretable acoustic features in AR voice-cloning TTS | An interpretability study: the analysed models earn no architecture slugs. Same group as ParaSpeechCaps `2025.emnlp-main.180` and VoiceCraft-X `2511.12347`: link only if cited. |
+| 25 | 100 | `2611.00690` | Timeline-preserving S2ST | `speech-to-speech` (S2S translation). Same group as VoiceStar and CtrlSpeech: link only if cited. |
+| 25 | 101 | `2611.03718` | NepTTS-Bench / NepaliMOS | `task: [TTS, evaluation]`; a benchmark plus MOS predictor. Scored systems earn none of their concepts. |
+| 25 | 102 | `2607.23811` | Decoupled temporal-depth DiT (Apple) | Preprint (v3). Organization Apple. |
+| 25 | 103 | `2611.02602` | Prosody in ASR encoders for end-of-turn detection | SCA (turn-taking precedent). Organization Uniphore. Whisper-type encoders never earn `self-supervised-speech`. |
+
 ## Pre-flighted queue: batches 20-23 (2026-12-24)
 
 Queue order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31`, #74-#93 (queue positions 11-30
