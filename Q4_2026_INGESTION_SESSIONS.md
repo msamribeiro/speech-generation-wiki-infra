@@ -54,6 +54,8 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
+**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). Next: ingest from `2611.04282` (TTSonic), one at a time.**
+
 **2026-12-24 (later): all 40 pre-flighted papers ingested (#64-#103; batches 18-25). Corpus 1,586 pages; Q4 at 139 ingested and 99 accepted. Last ingested: `2611.02602`. No papers are pre-flighted. Next: pre-flight from queue position 1 of `ingest_queue.py --from 2026-10-01 --to 2026-12-31` (currently `2611.04282` TTSonic, then `2611.04511`, accepted at WIFS 2026: check the venue). Verification queue resolved (23 items). New rule (user): ingest never adds a concept slug or task term; candidates go to BACKLOG "Candidate Concepts and Tags" (now `turn-taking`, `speech-editing`, plus older pointers) and are decided at the gate before the Q4 integration manifest freeze (`docs/integration-protocol.md` §2). Cadence: one paper at a time, foreground agent, per-paper cleanup/QC/numchk and commits, batch summaries every 4-5 papers, about 2% of the 5-hour window per paper. Merged to main at this wrap-up.**
 
 **2026-12-23: batches 12-17 pre-flighted and all 30 ingested (#34-#63). Q4 at 99 ingested and 139 accepted; corpus 1,546 pages. Then batches 18-19 pre-flighted (10 papers, #64-#73; see "Pre-flighted queue: batches 18-19"). 2026-12-24: verification queue resolved (8 items; 2 page edits: `2610.29150` regained `self-supervised-speech`, `2026.emnlp-main.202` gained `instruction-conditioned-tts` and a Parler-TTS link). Next: ingest from `2026.emnlp-main.2618` (DuplexGen). Merged to main at the 2026-12-24 wrap-up. Later on 2026-12-24: batches 20-23 pre-flighted (20 papers, #74-#93; see "Pre-flighted queue: batches 20-23"), 30 papers now ready (#64-#93).**
@@ -468,6 +470,71 @@ acoustic representations in a real-time dialogue system (speech-side tags only).
 | 19 | 71 | `2026.emnlp-main.995` | Decoupled data for FSM-based full-duplex dialogue | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2609.03321. |
 | 19 | 72 | `2026.findings-emnlp.1120` | Multi-neighbor token prediction for codec LMs | Card `EMNLP 2026 (Findings) · 2026 · Conference`; no arXiv twin. Same group as EmoVoice `2504.12867`, VARSTok `2509.04685` and UniCodec `2025.acl-long.937` (have pages); link them only if cited. |
 | 19 | 73 | `2026.findings-emnlp.1201` | RelayS2S | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2603.23346. |
+
+## Pre-flighted queue: batches 26-31 (2026-12-24)
+
+Queue order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31`, #104-#133 (queue positions 1-30
+after #64-#103). Same checks as batches 24-25:
+- whole-corpus title dedup;
+- an author screen against ingested records (overlaps compared system by system; all are distinct papers);
+- page 1 of every PDF read with `pypdfium2`;
+- a citing-page grep under each ID and any arXiv twin (no page cites any of the thirty);
+- all thirty are parsed;
+- review-queue decisions checked.
+
+Venue pass:
+- **ACM MM 2026 (three papers: `2607.15755`, `2607.24430`, `2607.26541`):**
+  - Verified on Crossref (Proceedings of the 34th ACM International Conference on Multimedia, published 2026-11-09, which matches `published_date`). DOIs are already in `url_peer_reviewed`.
+  - Page 1 of each arXiv PDF is the ACM camera-ready (copyright block, ISBN and the "ACM Reference Format" proceedings citation). The camera-ready rule therefore applies, as for ICML: present the page as the ACM MM version.
+  - Frontmatter: `venue: ACM MM`, `venue_type: conference`, `url` set to the DOI, `url_preprint` set to arXiv.
+  - Card `ACM MM · 2026 · Conference` with `[→ Paper]` (DOI) and `[→ Preprint]` (arXiv). No italic note.
+- **WIFS 2026 `2611.04511`:** a pending acceptance, with no Crossref record. Keep the preprint card and arXiv date, and end Field Significance with: "The authors state that the paper is accepted to WIFS 2026; this page summarizes the arXiv preprint."
+- **arXiv twins set as `url_preprint`:**
+  - `2026.findings-aacl.121` -> 2612.21810
+  - `2026.findings-aacl.78` -> 2606.23139 (a June preprint that is not in the corpus)
+  - `2026.multilll-1.6` -> 2610.14826 (that arXiv record is already rejected as `is_duplicate` of the Anthology record)
+- **No twin found:** `2026.trustaudio-1.5`.
+- **Not acceptances:** "Submitted to ICASSP 2027" (`2611.06010`), "Submitted to IEEE TASLP" (`2611.11179`, page-1 IEEE submission notice), "Submitted to ACL ARR" (`2611.19030`) and "work in progress" (`2611.06403`). All stay preprints.
+- **`2612.02468`:** the ID prefix is December, but the arXiv API gives v1 on 2026-11-04, which matches `published_date`.
+- **Scope:**
+  - Accepted in human triage (`raw/review_queue.md`; tell the agent not to stop on scope): `2026.findings-aacl.121`, `2026.findings-aacl.78`, `2607.26541` and `2611.12501`.
+  - `2026.trustaudio-1.5` is a listener study judging synthetic Arabic speech. This is the "listener studies evaluating TTS output itself" accept (2026-11-01).
+- **Candidate concepts:** `2026.findings-aacl.78` and `2611.08251` are speech-editing papers. `speech-editing` is a BACKLOG candidate, not a slug: add no new slug or tag, and record the paper IDs under the BACKLOG candidate at ingest.
+
+Author-overlap notes name papers with a page that share several authors. They are not affiliation claims, so verify against the PDF, and link them only if the paper cites them.
+
+| Batch | # | ID | Paper | Paper-specific note |
+|---|---|---|---|---|
+| 26 | 104 | `2611.04282` | TTSonic (composable, controllable speech generation) | Check the record's `VC` tag against the VC rule. Organization: check page 1 (the demo is on bytedance.github.io). |
+| 26 | 105 | `2611.04511` | Detector-guided vocoder training for adversarial TTS | WIFS 2026 pending acceptance: preprint card plus the sentence above. |
+| 26 | 106 | `2611.06010` | Holistic parallel supervision for expressive S2ST | Submitted to ICASSP 2027 (preprint). `speech-to-speech` (S2S translation). Author overlap with TRACE-EVC `2607.03666` and `2608.27848`. |
+| 26 | 107 | `2611.06403` | Ruby-OPD (on-policy distillation for pronunciation in flow-matching TTS) | Work in progress (preprint). Author overlap with E3-System `2610.12993`. |
+| 26 | 108 | `2611.06982` | Speculative listening for chunk-interleaved full-duplex SLMs | Author overlap with SimulS2ST-Omni `2607.19810` and `2609.36951`. |
+| 27 | 109 | `2612.02468` | Swarlekha (Chatterbox adapted for Nepali) | Single-language adaptation does not earn `multilingual-tts`. Zero-shot cloning is TTS, not `VC`. |
+| 27 | 110 | `2611.08011` | Route-DMD (task-routed distribution matching distillation) | Author overlap with AuK `2609.08936`, GROW `2608.03215`, UltraVoice `2510.22588` and VoxCanvas (#113). |
+| 27 | 111 | `2026.findings-aacl.121` | BAEmpEval (LALMs judging empathetic spoken responses) | Card `IJCNLP-AACL 2026 (Findings) · 2026 · Conference` plus `[→ Preprint]` 2612.21810. Accepted in triage (speaking-style exception). The judged LALMs earn no concepts. |
+| 27 | 112 | `2026.findings-aacl.78` | Audio editing survey | Survey template (`## Scope and Coverage`, tag `survey`). Card `IJCNLP-AACL 2026 (Findings) · 2026 · Conference` plus `[→ Preprint]` 2606.23139. Accepted in triage. `speech-editing` goes to the BACKLOG candidate only. |
+| 27 | 113 | `2611.08251` | VoxCanvas-41M (instruction-based speech editing dataset) | `speech-editing` goes to the BACKLOG candidate only. Author overlap with AuK `2609.08936` and UltraVoice `2510.22588`. |
+| 28 | 114 | `2611.09057` | Real-time short-response selection for spoken dialogue | SCA. |
+| 28 | 115 | `2611.10162` | M5-TTS (mini-scale multilingual, multi-dialect TTS LM with MTP) | Apply the `multilingual-tts` rule to the evaluated languages. Author overlap with FlashTTS `2606.09141`, X-Pred MeanFlow `2609.12728`, OmniCodec `2603.20638` and others. |
+| 28 | 116 | `2611.11179` | Guidance at pure noise erodes speaker similarity (few-step flow-matching TTS) | Submitted to TASLP (preprint). |
+| 28 | 117 | `2026.multilll-1.6` | Cross-lingual TTS benchmark for Indian languages | Card `MultiLLL 2026 · 2026 · Workshop` plus `[→ Preprint]` 2610.14826. `task: [TTS, evaluation]`. Author overlap with Pixel-TTS `2606.14750` and `2606.06740`. |
+| 28 | 118 | `2607.15755` | AuEmoChat (authentic emotion in conversational speech synthesis) | ACM MM camera-ready card (above). Author overlap with Chain-Talker `2025.findings-acl.101` and `2509.06074`. |
+| 29 | 119 | `2607.24430` | Let Me Look at You (facial expression for conversational TTS) | ACM MM camera-ready card. Author overlap with UniTalker `2508.04585` and Chain-Talker `2025.findings-acl.101`. |
+| 29 | 120 | `2607.26541` | Prosody-driven jailbreaks in audio LLMs | ACM MM camera-ready card. Accepted in triage: do not stop on scope. The TTS used to build stimuli earns no TTS concepts. |
+| 29 | 121 | `2611.12406` | REAL (evidence-linked lifelikeness reward model) | `task: [evaluation, TTS]`. Author overlap with GOAT-SLM `2507.18119`. |
+| 29 | 122 | `2611.12501` | Text grouping in long-form simultaneous speech translation | Accepted in triage (`2506.04077` shape). XTTS-v2, Piper and CosyVoice 3 are scored systems and earn none of their concepts. |
+| 29 | 123 | `2026.trustaudio-1.5` | Human perception of Arabic fake audio | Card `TrustAudio 2026 · 2026 · Workshop`; no arXiv twin. `subjective-evaluation` only if real listeners rate the audio. |
+| 30 | 124 | `2611.10035` | Ninada (split-graph VITS streaming, twelve scripts) | Single author. Apply the `multilingual-tts` rule. |
+| 30 | 125 | `2611.13811` | Antalia-2 Mini (7.6M-parameter Turkish TTS trained on synthetic speech) | Technical report (preprint card). |
+| 30 | 126 | `2611.13875` | DialInstruct-TTS (multi-turn interactive expressive TTS) | Same three authors as `2605.25504` and `2608.00998`. |
+| 30 | 127 | `2611.14043` | ESDCodec (ultra-low-bitrate codec, semantic disentanglement) | `task: [codec]`. Apply the disentanglement rule (explicit mechanism plus ablation). Organization: WeChat. |
+| 30 | 128 | `2611.14774` | Data-efficient LLM adaptation to full-duplex spoken dialogue | SCA. |
+| 31 | 129 | `2611.15464` | RSE-TTS (shared text-aware reference encoding) | none |
+| 31 | 130 | `2611.16525` | ZONOS3-Mini technical report | Same four authors as ZONOS2 `2606.24320`, which has a page. This is a separate system and gets a separate page; link ZONOS2 if cited. Organization: Zyphra. |
+| 31 | 131 | `2611.19030` | Speaker diversity in instruction-guided TTS | Submitted to ACL ARR (preprint). `task: [TTS, evaluation]`. Author overlap with `2603.20743`, `2609.24163`, `2610.09831` and `2509.13989`. |
+| 31 | 132 | `2611.19145` | Cross-token transfer for data-efficient non-verbal TTS | Organization: Meta. Author overlap with `2604.08709`. |
+| 31 | 133 | `2611.19787` | Rethinking post-training for expressive zero-shot TTS | Author overlap with Interactive TTS `2609.25707` and From Script to Drama `2609.33362`. |
 
 ## Pre-flighted queue: batches 24-25 (2026-12-24)
 

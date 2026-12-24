@@ -39,5 +39,6 @@
   "canonical_id": null,
   "arxiv_version": 1,
   "version_date": "2026-10-10",
-  "version_estimated": false
+  "version_estimated": false,
+  "url_preprint": "https://arxiv.org/abs/2610.14826"
 }
