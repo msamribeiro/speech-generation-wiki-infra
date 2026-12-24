@@ -532,7 +532,7 @@ Common errors to avoid: do not assign `architectural-novelty` to papers that use
 Write as bracket-unquoted YAML: `related_concepts: [flow-matching, zero-shot-tts]`. Never quote
 the slugs and never use a YAML block list.
 
-`flow-matching` | `diffusion-tts` | `autoregressive-codec-tts` | `transformer-enc-dec-tts` | `gan-vocoder` | `zero-shot-tts` | `voice-conversion` | `multilingual-tts` | `emotion-synthesis` | `prosody-control` | `streaming-tts` | `spoken-language-model` | `speech-to-speech` | `instruction-conditioned-tts` | `neural-codec` | `self-supervised-speech` | `disentanglement` | `speaker-adaptation` | `rlhf-speech` | `evaluation-metrics` | `subjective-evaluation`
+`flow-matching` | `diffusion-tts` | `autoregressive-codec-tts` | `transformer-enc-dec-tts` | `gan-vocoder` | `zero-shot-tts` | `voice-conversion` | `multilingual-tts` | `emotion-synthesis` | `prosody-control` | `streaming-tts` | `spoken-language-model` | `speech-to-speech` | `instruction-conditioned-tts` | `speech-editing` | `neural-codec` | `self-supervised-speech` | `disentanglement` | `speaker-adaptation` | `rlhf-speech` | `evaluation-metrics` | `subjective-evaluation`
 
 ### Concept title map for wikilinks
 
@@ -554,6 +554,7 @@ Use these display names in `## Wiki Connections`. Do not open concept files to l
 | `spoken-language-model` | `[[spoken-language-model|Spoken Language Model]]` |
 | `speech-to-speech` | `[[speech-to-speech|Speech-to-Speech]]` |
 | `instruction-conditioned-tts` | `[[instruction-conditioned-tts|Instruction-Conditioned TTS]]` |
+| `speech-editing` | `[[speech-editing|Speech Editing]]` |
 | `neural-codec` | `[[neural-codec|Neural Audio Codec]]` |
 | `self-supervised-speech` | `[[self-supervised-speech|Self-Supervised Speech]]` |
 | `disentanglement` | `[[disentanglement|Disentanglement]]` |
@@ -571,6 +572,8 @@ Use these display names in `## Wiki Connections`. Do not open concept files to l
 **`disentanglement` usage rule:** Only include this slug if the paper's training objective explicitly separates speech attributes (e.g., content, speaker identity, style, prosody) into distinct representation spaces. A data-construction mechanism (e.g., VC-built pseudo targets that re-voice one style in several timbres) also qualifies when the paper ablates it. Standard AR architectures with separate codebook layers or fast/slow codec streams do not qualify.
 
 **`instruction-conditioned-tts` usage rule:** Only include this slug if the paper's system accepts natural language style instructions (e.g., "speak in a warm tone", "increase emphasis on key words") as a conditioning signal for TTS or VC. Do NOT include it for spoken conversational agents (SCA) that follow general dialogue or task instructions.
+
+**`speech-editing` usage rule:** Only include this slug if the paper's own system modifies a region or attribute of existing speech (content, emotion, prosody, pauses, paralinguistics) while preserving the rest of the utterance, and the paper evaluates the edit; a speech-editing benchmark that runs editing systems on real audio also qualifies. Do NOT include it for whole-utterance resynthesis, voice conversion of an entire utterance, or TTS that only infills during training (masked-prediction pretraining) without an editing evaluation.
 
 **`prompt-conditioned` usage rule (conditioning field):** Only use `prompt-conditioned` in the `conditioning` field when the system is conditioned on an audio prompt (a short reference clip used to control style or speaker) at inference time. This is standard in zero-shot TTS. Do NOT use it when the paper uses a fixed d-vector/x-vector speaker embedding trained from a speaker ID label, or when audio appears only as conversational context in an SCA system.
 

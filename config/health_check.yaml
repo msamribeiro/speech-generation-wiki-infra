@@ -21,6 +21,7 @@ integrate:
     - speech-to-speech
     - instruction-conditioned-tts
     - singing
+    - speech-editing
     - neural-codec
     - self-supervised-speech
     - disentanglement
