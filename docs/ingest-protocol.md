@@ -491,7 +491,9 @@ intentional. Checks the health check does not (fully) cover:
   a page without a concept. Tag the closest existing slug instead, and say in the Wiki Connections
   bullet what the page contributes to it (`interspeech-2026-1443` +`fine-tuning`, zero-metric process
   paper; `interspeech-2026-1777` +`multilingual-tts`, benchmark of public checkpoints across languages).
-  Gaps are collected in the P2 "Tag Schema Audit" item in `BACKLOG.md`. `fine-tuning` is a valid slug
+  Gaps are collected in "Candidate Concepts and Tags" in `BACKLOG.md` (with the older detail under
+  "Tag Schema Audit"). Ingest never adds a new slug or task term: record the paper as a candidate and
+  queue it; promotion happens only at the quarter gate before integration (user, 2026-12-24). `fine-tuning` is a valid slug
   (vocabulary "Training Paradigm", concept page exists); agents have called it invalid (2026-12-13).
 - VITS is tagged `architecture: [VAE, GAN]` with `gan-vocoder` in `related_concepts` when the
   paper trains or fine-tunes it (user, 2026-10-22; older VITS pages are not backfilled).

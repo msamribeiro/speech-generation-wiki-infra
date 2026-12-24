@@ -211,11 +211,42 @@ vocabulary design decision (docs/schemas/vocabulary.md) before any filter/ingest
 - [ ] Define the new controlled-vocabulary term(s) for spoken-dialog-understanding tasks (DST, turn-taking, intent
       tracking) distinct from TTS/VC/SCA generation
 - [ ] Decide whether this is a new `task` value, a new `concept`, or both
-- [ ] Consider a turn-taking concept (user, 2026-11-14): first candidates are the ingested turn-taking evaluation
+- [ ] Consider a turn-taking concept (user, 2026-11-14; now tracked in "Candidate Concepts and Tags" above): first candidates are the ingested turn-taking evaluation
       pages TurnNat `2607.01345`, SPEARBench `2607.05365`, `2606.31055` and Phoenix-VAD `2509.20410`, which
       currently carry only `evaluation-metrics` or speech-LM slugs
 - [ ] Re-review papers previously rejected/flagged under the FAMA/MLC-SLM pattern once the vocabulary exists, to see
       which would now qualify on their own merits (not retroactively, just going forward)
+
+## Candidate Concepts and Tags [P1 · gate before each quarter's integration manifest freeze]
+
+Register of possible new concept slugs, task terms and scope-note changes surfaced during ingest. **Promotion rule
+(user, 2026-12-24):** ingest never adds a slug or task term. It tags the closest existing slug, records the paper
+here, and queues the call. Candidates are promoted only at a quarter boundary, as a gate before the next integration
+manifest is frozen (`docs/integration-protocol.md` §2), once enough papers support them. Promotion means adding the slug
+to the vocabulary/registry, `config/health_check.yaml` and the agent skills with a usage rule, back-tagging the
+listed pages through review, and letting integration and render build the concept. Candidates not promoted stay here
+for the next boundary.
+
+**Next gate: before freezing the Q4 2026 integration manifest.**
+
+- [ ] **`turn-taking`** (concept): turn-taking prediction, endpointing and end-of-turn detection, and full-duplex floor
+      control for spoken conversational agents. Pages currently tagged by proximity only. Candidates: Triadic VAP
+      `interspeech-2025-2660`, turn-taking survey `2025.iwsds-1.27`, Phoenix-VAD `2509.20410`, prosodic/lexical cues
+      `2601.13835`, DualTurn `2603.08216`, Endpoint Anticipation `2606.13450`, `2606.31055`, TurnNat `2607.01345`,
+      SPEARBench `2607.05365`, TurnBench `2608.25218`, Full-Duplex-Bench `2503.04721`, DuplexGen
+      `2026.emnlp-main.2618`, FSM full-duplex `2026.emnlp-main.995`, MINT VAP `2026.mint-1.6` and ASR-encoder prosody
+      for end-of-turn detection `2611.02602` (the last two carry only `self-supervised-speech`). Related cleanup,
+      held for the same gate: Triadic VAP carries `spoken-language-model` and `speech-to-speech`, which the current
+      rules would not allow (no LLM; not dialogue generation, S2ST or a cascade). Overlaps the Spoken Dialog
+      Understanding item below; decide them together.
+- [ ] **`text-frontend`** (concept): see "Text Front-End Concept" below.
+- [ ] **`V2S`-style task term** (speech from video, lips or brain signals): see the Content Stage item; pages use the
+      `task: [TTS]` fallback and are flagged in each session's verification queue (e.g. FlexLTS `2026.emnlp-main.737`).
+- [ ] **S2ST task rule**: `[TTS]` vs `[SCA]` split; see "Tag Schema Audit" below.
+- [ ] **Other gaps** (watermarking, assistive and pathological speech, efficient synthesis, speaker representations,
+      synthetic-data recipes, dubbing and timing, listener perception, evaluation-only analyses): see "Tag Schema Audit".
+- [x] **`speech-editing`** (concept): promoted mid-ingestion on 2026-12-24 (dots.tts.edit verification item), before this
+      rule was set. Back-tagging and the concept YAML are tracked under "Wiki Quality Improvements".
 
 ## Tag Schema Audit [P2 · deferred]
 

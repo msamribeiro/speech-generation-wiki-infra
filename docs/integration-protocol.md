@@ -70,6 +70,11 @@ preflight gate, not a closeout cleanup task.
 
 ## 2. Freeze one deterministic quarter manifest
 
+Before freezing, run the candidate-concept gate: review "Candidate Concepts and Tags" in `BACKLOG.md`
+and decide each candidate with the user (promote, keep waiting, or drop). Promote before the manifest is
+computed, so that back-tagged `related_concepts` are part of it; never promote mid-ingestion or mid-cycle
+(user, 2026-12-24).
+
 Create one authoritative manifest in the active session record before Phase 1. It must state:
 
 - evidence cutoff and inclusive date range;
