@@ -21,7 +21,7 @@
   "published_date": "2026-10-24",
   "preprint_date": null,
   "conference_date": "2026-10-24",
-  "ingested_date": null,
+  "ingested_date": "2026-12-24",
   "url": "https://aclanthology.org/2026.emnlp-main.737",
   "pdf_url": "https://aclanthology.org/2026.emnlp-main.737.pdf",
   "pdf_path": "raw/papers/2026.emnlp-main.737.pdf",
@@ -32,9 +32,21 @@
   ],
   "relevance_score": 0.65,
   "relevance_note": "Lip-to-speech synthesis model; precedent is mixed (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected after review), so non-text-input synthesis scope needs a call. User decision 2026-12-17: accept (new lip-to-speech synthesis model evaluated on speech quality; standing rule 2026-12-17).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-24",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "f3f6d9c"
+    }
+  ]
 }
