@@ -41,7 +41,7 @@
   "published_date": "2026-10-24",
   "preprint_date": null,
   "conference_date": "2026-10-24",
-  "ingested_date": null,
+  "ingested_date": "2026-12-24",
   "url": "https://aclanthology.org/2026.findings-emnlp.2182",
   "pdf_url": "https://aclanthology.org/2026.findings-emnlp.2182.pdf",
   "pdf_path": "raw/papers/2026.findings-emnlp.2182.pdf",
@@ -53,10 +53,22 @@
   ],
   "relevance_score": 0.82,
   "relevance_note": "End-to-end voice-agent evaluation with bot-to-bot audio simulation and experience metrics (VoiceAgentBench shape).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
-  "url_preprint": "https://arxiv.org/abs/2605.13841"
+  "url_preprint": "https://arxiv.org/abs/2605.13841",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-24",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "2bc43e9"
+    }
+  ]
 }
