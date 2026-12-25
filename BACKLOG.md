@@ -257,7 +257,8 @@ for the next boundary.
       model to a new, low-resource language (LoRA or full fine-tuning, data recipes), evaluated in that language only, so
       `multilingual-tts` does not apply and `speaker-adaptation` does not fit. Surfaced 2026-12-25 by Swarlekha
       `2612.02468` (Chatterbox for Nepali). Check related pages before the gate (Irish `2610.38384`, AmhTTS
-      `2026.winlp-main.7`, DRC-TTS `2610.38316`, SEAM `2026.findings-emnlp.254`; grep for more) and decide against the
+      `2026.winlp-main.7`, DRC-TTS `2610.38316`, SEAM `2026.findings-emnlp.254`, Antalia-2 Mini `2611.13811`
+      (Turkish, synthetic-data distillation; 2026-12-25); grep for more) and decide against the
       `fine-tuning` stopgap.
 
 ## Tag Schema Audit [P2 · deferred]
