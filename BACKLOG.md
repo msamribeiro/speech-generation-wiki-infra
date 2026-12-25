@@ -266,6 +266,15 @@ for the next boundary.
       output (speaker diversity, gender or age bias across prompts). Surfaced 2026-12-25 by speaker diversity in
       instruction-guided TTS `2611.19030` (tagged `instruction-conditioned-tts`, `evaluation-metrics`). Check related
       pages before the gate (gender bias calibration `2610.09831`; grep for more).
+- [ ] **Conversational TTS** (concept, name open, e.g. `conversational-tts`; user, 2026-12-25): TTS conditioned on
+      multi-turn dialogue history (text, speech, sometimes visual context) so the next turn's emotion and prosody fit the
+      conversation. Currently spread across `autoregressive-codec-tts`, `emotion-synthesis` and, when an LLM reads the
+      history speech, `spoken-language-model`. Candidates: AuEmoChat `2607.15755`, FacialTalker `2607.24430`, Chain-Talker
+      `2025.findings-acl.101`, UniTalker `2508.04585`, conversational TTS with cascaded prompting `2604.08709`,
+      DialInstruct-TTS `2611.13875`; about 35 TTS pages mention conversational speech synthesis (grep before the gate).
+      Decide together with a possible **voice agents** concept (user, same date): a split of the dialogue sub-paradigm of
+      `speech-to-speech` (244 pages) covering cascaded and end-to-end voice agents, which would overlap the `turn-taking`
+      candidate and the `SCA` task tag. Both would be concept slugs, not task tags.
 - [ ] **Non-verbal vocalization generation** (concept, name open, e.g. `nonverbal-vocalization`): laughter, breaths,
       coughs and similar tokens in TTS output, currently tagged `emotion-synthesis` by proximity (SynParaSpeech
       `2509.14946`, NVSpeech `2508.04195`). Surfaced 2026-12-25 by cross-token transfer `2611.19145`. Check related
