@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). #104-#108 (batch 26) ingested 2026-12-24/25. Next: ingest from `2612.02468` (Swarlekha, #109), one at a time.**
+**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). #104-#108 (batch 26) ingested 2026-12-24/25. 2026-12-25: #109-#113 (batch 27) ingested. Next: ingest from `2611.09057` (short-response selection, #114), one at a time.**
 
 **2026-12-24 (later): all 40 pre-flighted papers ingested (#64-#103; batches 18-25). Corpus 1,586 pages; Q4 at 139 ingested and 99 accepted. Last ingested: `2611.02602`. No papers are pre-flighted. Next: pre-flight from queue position 1 of `ingest_queue.py --from 2026-10-01 --to 2026-12-31` (currently `2611.04282` TTSonic, then `2611.04511`, accepted at WIFS 2026: check the venue). Verification queue resolved (23 items). New rule (user): ingest never adds a concept slug or task term; candidates go to BACKLOG "Candidate Concepts and Tags" (now `turn-taking`, `speech-editing`, plus older pointers) and are decided at the gate before the Q4 integration manifest freeze (`docs/integration-protocol.md` §2). Cadence: one paper at a time, foreground agent, per-paper cleanup/QC/numchk and commits, batch summaries every 4-5 papers, about 2% of the 5-hour window per paper. Merged to main at this wrap-up.**
 
@@ -620,6 +620,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 **2026-12-24 wrap-up:** the 2026-12-23 session ended after pre-flighting batches 18-19 without a wrap-up (connection dropped; state recovered from the repos and the transcript, nothing lost). Verification queue resolved (8 items, two page edits); STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `d14bed1` (site `f1c2455`); Pages deploy succeeded, new and edited pages return 200.
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
+
+### 2026-12-25: #109-#113 ingested (batch 27)
+
+Corpus 1,596 pages; Q4 149 ingested, 89 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals apart from arXiv IDs in links).
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 109 | `2612.02468` Swarlekha | The main session removed `flow-matching` from `architecture` (frozen S3Gen; TransDubber precedent). Queued as a vocabulary gap; new BACKLOG candidate "Low-resource language adaptation". |
+| 110 | `2611.08011` Route-DMD | Clean. The teacher AuK is linked. Editing (MMAE) and processing tasks are reported in prose only. ID added to the `speech-editing` candidate. |
+| 111 | `2026.findings-aacl.121` BAEmpEval | Clean (the `inconsistent` QC hit is the paper's own interface note). Queued: `subjective-evaluation` is borderline (raters build gold labels); only two slugs. |
+| 112 | `2026.findings-aacl.78` Audio editing survey | Clean; `conceptual-contribution`. The page's author list follows the PDF (16 authors). Queued; ID added to the `speech-editing` candidate. |
+| 113 | `2611.08251` VoxCanvas-41M | Clean; `dataset-contribution`. Queued: `instruction-conditioned-tts` stands in for speech editing, and the level is at the moderate/high boundary. ID added to the `speech-editing` candidate. |
 
 ### 2026-12-24/25: #104-#108 ingested (batch 26)
 
