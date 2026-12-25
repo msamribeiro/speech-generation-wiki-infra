@@ -20,7 +20,7 @@
   "version_date": "2026-11-09",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-25",
   "url": "https://arxiv.org/abs/2611.12501",
   "pdf_url": "https://arxiv.org/pdf/2611.12501.pdf",
   "pdf_path": "raw/papers/2611.12501.pdf",
@@ -33,9 +33,21 @@
   ],
   "relevance_score": 0.6,
   "relevance_note": "Measures how grouping text updates before synthesis (XTTS-v2, Piper, CosyVoice 3) changes completion-time comparisons in long-form simultaneous speech translation; makes genuine claims about TTS timing behaviour (2506.04077 shape) but the subject is ST evaluation. User decision 2026-12-17: accept (makes claims about TTS timing behaviour across XTTS-v2, Piper and CosyVoice 3, 2506.04077 shape).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-25",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "cda8995"
+    }
+  ]
 }
