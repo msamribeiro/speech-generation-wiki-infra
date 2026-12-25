@@ -621,6 +621,10 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-25: verification queue resolved (22 rows, #104-#133)
+
+Decided with the user in seven groups of similar calls. Page edits (all passing the ingest health check): AuEmoChat `2607.15755` gains `spoken-language-model` (now consistent with FacialTalker, Chain-Talker and UniTalker); ESDCodec `2611.14043` drops `gan-vocoder` (inherited DAC adversarial loss); ZONOS3-Mini `2611.16525` gains `GAN` in `architecture`. Metadata: Ruiqi Li added to `2026.findings-aacl.78` (RSE-TTS's list was already complete in `authors_full`). Rule clarified in docs/ingest-protocol.md: the standard cloning test sets count as unseen-speaker evidence for `zero-shot-tts`. BACKLOG additions for the quarter gate: conversational TTS and voice agents, a language-expansion framing for `multilingual-tts`, a `streaming-tts` scope note, speech-LM safety and audio-LLM-as-judge under "Other gaps", and an M5-TTS v2 re-check. All other rows accepted as written.
+
 ### 2026-12-25: #129-#133 ingested (batch 31)
 
 Corpus 1,616 pages; Q4 169 ingested, 69 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals). This empties the batches 26-31 pre-flight queue.
