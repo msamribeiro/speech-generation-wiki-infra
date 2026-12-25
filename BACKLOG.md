@@ -235,7 +235,8 @@ for the next boundary.
       SPEARBench `2607.05365`, TurnBench `2608.25218`, Full-Duplex-Bench `2503.04721`, DuplexGen
       `2026.emnlp-main.2618`, FSM full-duplex `2026.emnlp-main.995`, MINT VAP `2026.mint-1.6` and ASR-encoder prosody
       for end-of-turn detection `2611.02602`, and real-time short-response selection `2611.09057` (2026-12-25; the
-      last three carry only `self-supervised-speech`). Related cleanup,
+      last three carry only `self-supervised-speech`). Word-level full-duplex floor control on a frozen LLM `2611.14774`
+      (2026-12-25). Related cleanup,
       held for the same gate: Triadic VAP carries `spoken-language-model` and `speech-to-speech`, which the current
       rules would not allow (no LLM; not dialogue generation, S2ST or a cascade). Overlaps the Spoken Dialog
       Understanding item below; decide them together.

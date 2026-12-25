@@ -1048,6 +1048,7 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2611.10035` | concept scope | Ninada: `multilingual-tts` excluded (12 languages from 24 separately trained single-language VITS checkpoints behind a router; no system trained across languages). Two slugs (`streaming-tts`, `gan-vocoder`). Main session: keep (strict reading of the rule). |
 | `2611.13875` | vocabulary gap | DialInstruct-TTS: span-level revision across turns (masked flow inpainting with latent clamping) is speech editing, which has no slug. ID added to the BACKLOG `speech-editing` candidate. `flow-matching` kept: the backbone is frozen, but a trained ControlNet branch copied from its DiT blocks injects the controls. Main session: keep as written. |
 | `2611.14043` | concept scope | ESDCodec: `gan-vocoder` for a GAN-trained codec decoder with a vocoder-derived subband condition network (does the scope note cover codec decoders?). `disentanglement` left out (no ablation removes the SSL distillation). DualCodec linked as `interspeech-2025-0468` (the cited version; the DualCodec duplicate pair is already a BACKLOG item). Main session: keep as written. |
+| `2611.14774` | concept scope | An LLM Is All You Need: full-duplex floor control (pause, yield and onset tokens; frame-level state machine) is the core subject but has no slug yet; added to the `turn-taking` BACKLOG candidates. Also tagged `streaming-tts` and `autoregressive-codec-tts` for the trained frame-synchronous Mimi-token talker. Main session: keep as written. |
 
 ---
 
