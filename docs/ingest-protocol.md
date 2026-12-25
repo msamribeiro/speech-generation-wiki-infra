@@ -581,6 +581,9 @@ intentional. Checks the health check does not (fully) cover:
     the paper says "zero-shot" (user, 2026-10-24: Poly-SVC `2605.12310`, F5-TTS-DPS `2605.23859`),
     and when unseen status cannot be established (base model's training data unknown, targets
     from a common public corpus such as ESD; `2606.05367`, user 2026-10-31).
+    The standard cloning test sets built from held-out speakers (Seed-TTS-eval, CV3-eval, MiniMax)
+    count as unseen-speaker evidence unless the paper says otherwise (RSE-TTS `2611.15464` keeps the
+    tag; Ruby-OPD `2611.06403`, prompts from the public JVS corpus, omits it; user, 2026-12-25).
   - `autoregressive-codec-tts`: neural-codec-token autoregression, not mel-frame AR models. For AR
     generation over continuous latents, apply it only when the paper itself trains and evaluates
     that codec or VAE as a codec (Locodec `2607.29363`, dots.tts `2606.07080`); a frozen or
