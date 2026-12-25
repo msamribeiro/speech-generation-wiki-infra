@@ -110,6 +110,7 @@ Execute the redesigned three-stage pipeline in the wiki content repo. Integratio
 - [ ] Vocabulary gap: no `architecture` term for neural controlled/ordinary differential equations (continuous-time dynamics). Page on fallback (user, 2026-11-25): `2609.11725` NCDE acoustic model inside StyleTTS 2, tagged with the host system (`transformer-enc-dec, diffusion, GAN, hybrid`) and the CDE named in prose. Decide alongside the other vocabulary gaps once more pages need it.
 - [ ] Design a mechanism for editing already ingested or integrated papers (a living wiki). Today a correction to a page can ripple into claim YAMLs, the registry, immutable snapshots with input digests, and rendered pages, with no supported path for it. Raised 2026-10-19 while resolving the Q2 verification queue (duplicate pairs, concept-tag removals, task/metadata divergence). Deferred by the user
 - [ ] Decide whether paper-page `task` or metadata `task` is authoritative. As of 2026-10-19, 210 of 935 ingested records have a page `task` that differs from the metadata `task` (e.g. `2604.20842` page `[SCA, evaluation]` vs metadata `[TTS, evaluation]`; `2603.17231` page `[VC]` vs `[TTS]`). Metadata `task` is filter-stage output and the ingest skill never writes it back; `docs/schemas/metadata.md` has no rule. Options: document the page as authoritative and sync metadata with a script (check the metadata invariant first, since `task` is not a pipeline-state field), or leave the filter value alone and document the divergence. Deferred by the user
+- [ ] Re-check M5-TTS `2611.10162` if an arXiv v2 appears (2026-12-25): the metadata abstract reports "a 10-listener evaluation" that v1 (the ingested PDF) does not contain; the page follows v1 (no human MOS, no `subjective-evaluation`). If v2 adds the test, review the page against it (the ingested-version-stays-canonical rule still applies to dates).
 - [ ] Write wiki/about.md: 3-repo structure, project philosophy, ingest pipeline overview, how to contribute or report errors; link from wiki/index.md
 
 ## Infrastructure [P1 · planned]
@@ -246,6 +247,9 @@ for the next boundary.
 - [ ] **S2ST task rule**: `[TTS]` vs `[SCA]` split; see "Tag Schema Audit" below.
 - [ ] **Other gaps** (watermarking, assistive and pathological speech, efficient synthesis, speaker representations,
       synthetic-data recipes, dubbing and timing, listener perception, evaluation-only analyses): see "Tag Schema Audit".
+      Added 2026-12-25: speech-LM safety and adversarial robustness (prosody-driven jailbreaks `2607.26541`, tagged
+      `spoken-language-model` only; first page on the topic, and similar safety-internals papers were rejected as out
+      of scope), and audio LLM as judge as an evaluation method (suggested at BAEmpEval `2026.findings-aacl.121`).
 - [ ] **`speech-editing`** (concept): the paper's own system modifies a region or attribute of existing speech (content,
       emotion, prosody, pauses, paralinguistics) while preserving the rest, and evaluates the edit; a benchmark running
       editing systems on real audio also qualifies. Not whole-utterance resynthesis or VC, nor infilling used only as
