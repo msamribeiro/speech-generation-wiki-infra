@@ -262,6 +262,18 @@ for the next boundary.
       `2026.winlp-main.7`, DRC-TTS `2610.38316`, SEAM `2026.findings-emnlp.254`, Antalia-2 Mini `2611.13811`
       (Turkish, synthetic-data distillation; 2026-12-25); grep for more) and decide against the
       `fine-tuning` stopgap.
+      Broader framing (user, 2026-12-25): cover any TTS work that extends to new languages, whether or not one
+      system is trained across them. Two options for the gate: (a) widen the `multilingual-tts` scope note to
+      "multilingual and language-expansion TTS" (single-language adaptation, per-language model families such as
+      Ninada `2611.10035`, 12 languages from 24 single-language VITS models behind a router), keeping claims about
+      cross-lingual transfer as their own clusters; or (b) a separate language-expansion concept next to an unchanged
+      `multilingual-tts`. Either way, re-check the pages that the strict rule excluded (2026-10-22 single-language
+      adaptation precedent).
+- [ ] **`streaming-tts` scope note** (2026-12-25): the slug has no written scope note (only the list in
+      `config/health_check.yaml`). Write one at the gate: what counts as streaming (incremental text input,
+      chunked or frame-synchronous output, measured latency) versus fast offline synthesis. Test cases: `2611.12501`
+      (incremental-synthesis timing in simultaneous speech translation), `2611.14774` (frame-synchronous talker),
+      Ninada `2611.10035`.
 - [ ] **TTS bias and fairness audits** (concept, name open, e.g. `tts-fairness`): demographic disparity in synthetic
       output (speaker diversity, gender or age bias across prompts). Surfaced 2026-12-25 by speaker diversity in
       instruction-guided TTS `2611.19030` (tagged `instruction-conditioned-tts`, `evaluation-metrics`). Check related
