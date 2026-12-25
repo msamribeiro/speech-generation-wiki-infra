@@ -1046,6 +1046,7 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2607.26541` | vocabulary gap | Prosody-driven jailbreaks (accepted in triage): one slug, `spoken-language-model` (the object of study is speech LMs consuming external speech). Speech-LM safety and adversarial robustness has no slug; candidate for the gate together with the BACKLOG "Other gaps" list. Azure TTS stimuli earn no TTS concepts. Main session: keep as written. |
 | `2611.12501` | concept scope | Text grouping in simultaneous speech translation (accepted in triage): `streaming-tts` for the paper's own incremental-synthesis timing experiments (per-update vs grouped requests; CosyVoice 3 continuing text input). `streaming-tts` has no written scope note (only listed in `config/health_check.yaml`). `speech-to-speech` for the StreamAtt-to-TTS cascade it runs. Main session: keep as written. |
 | `2611.10035` | concept scope | Ninada: `multilingual-tts` excluded (12 languages from 24 separately trained single-language VITS checkpoints behind a router; no system trained across languages). Two slugs (`streaming-tts`, `gan-vocoder`). Main session: keep (strict reading of the rule). |
+| `2611.13875` | vocabulary gap | DialInstruct-TTS: span-level revision across turns (masked flow inpainting with latent clamping) is speech editing, which has no slug. ID added to the BACKLOG `speech-editing` candidate. `flow-matching` kept: the backbone is frozen, but a trained ControlNet branch copied from its DiT blocks injects the controls. Main session: keep as written. |
 
 ---
 
