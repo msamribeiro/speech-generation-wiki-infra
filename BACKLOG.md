@@ -262,6 +262,10 @@ for the next boundary.
       `2026.winlp-main.7`, DRC-TTS `2610.38316`, SEAM `2026.findings-emnlp.254`, Antalia-2 Mini `2611.13811`
       (Turkish, synthetic-data distillation; 2026-12-25); grep for more) and decide against the
       `fine-tuning` stopgap.
+- [ ] **TTS bias and fairness audits** (concept, name open, e.g. `tts-fairness`): demographic disparity in synthetic
+      output (speaker diversity, gender or age bias across prompts). Surfaced 2026-12-25 by speaker diversity in
+      instruction-guided TTS `2611.19030` (tagged `instruction-conditioned-tts`, `evaluation-metrics`). Check related
+      pages before the gate (gender bias calibration `2610.09831`; grep for more).
 
 ## Tag Schema Audit [P2 · deferred]
 
