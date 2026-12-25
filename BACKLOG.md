@@ -266,6 +266,11 @@ for the next boundary.
       output (speaker diversity, gender or age bias across prompts). Surfaced 2026-12-25 by speaker diversity in
       instruction-guided TTS `2611.19030` (tagged `instruction-conditioned-tts`, `evaluation-metrics`). Check related
       pages before the gate (gender bias calibration `2610.09831`; grep for more).
+- [ ] **Non-verbal vocalization generation** (concept, name open, e.g. `nonverbal-vocalization`): laughter, breaths,
+      coughs and similar tokens in TTS output, currently tagged `emotion-synthesis` by proximity (SynParaSpeech
+      `2509.14946`, NVSpeech `2508.04195`). Surfaced 2026-12-25 by cross-token transfer `2611.19145`. Check related
+      pages before the gate (`2508.05385`, NV-Bench `2603.15352`, NVBench `2604.16211`, `2604.17435`, `2610.25942`;
+      grep for more).
 
 ## Tag Schema Audit [P2 · deferred]
 
