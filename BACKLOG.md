@@ -250,6 +250,12 @@ for the next boundary.
       pretraining. Briefly promoted on 2026-12-24 and reverted the same day under the rule above. Candidates:
       dots.tts.edit `2608.02673`, SpeechEdit `2601.12480`, AuK `2609.08936`, Step-Audio-EditX `2511.03601`,
       SpeechEditBench `2026.emnlp-main.1151`, VoiceCraft `2403.16973` (grep titles and abstracts for more).
+- [ ] **Low-resource language adaptation** (concept, name open, e.g. `low-resource-tts`): adapting a pretrained TTS
+      model to a new, low-resource language (LoRA or full fine-tuning, data recipes), evaluated in that language only, so
+      `multilingual-tts` does not apply and `speaker-adaptation` does not fit. Surfaced 2026-12-25 by Swarlekha
+      `2612.02468` (Chatterbox for Nepali). Check related pages before the gate (Irish `2610.38384`, AmhTTS
+      `2026.winlp-main.7`, DRC-TTS `2610.38316`, SEAM `2026.findings-emnlp.254`; grep for more) and decide against the
+      `fine-tuning` stopgap.
 
 ## Tag Schema Audit [P2 · deferred]
 
