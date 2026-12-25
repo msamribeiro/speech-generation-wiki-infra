@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). #104-#108 (batch 26) ingested 2026-12-24/25. 2026-12-25: #109-#113 (batch 27) ingested. Next: ingest from `2611.09057` (short-response selection, #114), one at a time.**
+**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). #104-#108 (batch 26) ingested 2026-12-24/25. 2026-12-25: #109-#113 (batch 27) ingested. #114-#118 (batch 28) ingested. Next: ingest from `2607.24430` (Let Me Look at You, #119), one at a time.**
 
 **2026-12-24 (later): all 40 pre-flighted papers ingested (#64-#103; batches 18-25). Corpus 1,586 pages; Q4 at 139 ingested and 99 accepted. Last ingested: `2611.02602`. No papers are pre-flighted. Next: pre-flight from queue position 1 of `ingest_queue.py --from 2026-10-01 --to 2026-12-31` (currently `2611.04282` TTSonic, then `2611.04511`, accepted at WIFS 2026: check the venue). Verification queue resolved (23 items). New rule (user): ingest never adds a concept slug or task term; candidates go to BACKLOG "Candidate Concepts and Tags" (now `turn-taking`, `speech-editing`, plus older pointers) and are decided at the gate before the Q4 integration manifest freeze (`docs/integration-protocol.md` §2). Cadence: one paper at a time, foreground agent, per-paper cleanup/QC/numchk and commits, batch summaries every 4-5 papers, about 2% of the 5-hour window per paper. Merged to main at this wrap-up.**
 
@@ -620,6 +620,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 **2026-12-24 wrap-up:** the 2026-12-23 session ended after pre-flighting batches 18-19 without a wrap-up (connection dropped; state recovered from the repos and the transcript, nothing lost). Verification queue resolved (8 items, two page edits); STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `d14bed1` (site `f1c2455`); Pages deploy succeeded, new and edited pages return 200.
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
+
+### 2026-12-25: #114-#118 ingested (batch 28)
+
+Corpus 1,601 pages; Q4 154 ingested, 84 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals apart from arXiv IDs in links).
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 114 | `2611.09057` Short-response selection | Clean; only `self-supervised-speech` (frozen HuBERT, as for the other turn-taking pages). Outputs are never evaluated as speech. Queued; ID added to the `turn-taking` candidate. |
+| 115 | `2611.10162` M5-TTS | Clean, six slugs. Queued: the arXiv abstract's "10-listener evaluation" is absent from v1 (the only version), so the page follows the PDF (VoiceJudge only). |
+| 116 | `2611.11179` Guidance at pure noise (FSU) | Clean. Queued: moderate/high boundary; few-step guidance has no slug. |
+| 117 | `2026.multilll-1.6` Indian cross-lingual TTS benchmark | Clean. Card `MultiLLL 2026 · 2026 · Workshop` plus `[→ Preprint]`. Table 3 Malayalam rows restored from the PDF. The corpus reached 1,600 pages. |
+| 118 | `2607.15755` AuEmoChat | First ACM MM camera-ready card (venue ACM MM, url to the DOI, preprint link). Queued: `spoken-language-model` omitted, although the same group's Chain-Talker and UniTalker carry it. |
 
 ### 2026-12-25: #109-#113 ingested (batch 27)
 
