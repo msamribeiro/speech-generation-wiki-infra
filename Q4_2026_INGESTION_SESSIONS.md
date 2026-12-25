@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). Next: ingest from `2611.04282` (TTSonic), one at a time.**
+**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). #104-#108 (batch 26) ingested 2026-12-24/25. Next: ingest from `2612.02468` (Swarlekha, #109), one at a time.**
 
 **2026-12-24 (later): all 40 pre-flighted papers ingested (#64-#103; batches 18-25). Corpus 1,586 pages; Q4 at 139 ingested and 99 accepted. Last ingested: `2611.02602`. No papers are pre-flighted. Next: pre-flight from queue position 1 of `ingest_queue.py --from 2026-10-01 --to 2026-12-31` (currently `2611.04282` TTSonic, then `2611.04511`, accepted at WIFS 2026: check the venue). Verification queue resolved (23 items). New rule (user): ingest never adds a concept slug or task term; candidates go to BACKLOG "Candidate Concepts and Tags" (now `turn-taking`, `speech-editing`, plus older pointers) and are decided at the gate before the Q4 integration manifest freeze (`docs/integration-protocol.md` §2). Cadence: one paper at a time, foreground agent, per-paper cleanup/QC/numchk and commits, batch summaries every 4-5 papers, about 2% of the 5-hour window per paper. Merged to main at this wrap-up.**
 
@@ -620,6 +620,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 **2026-12-24 wrap-up:** the 2026-12-23 session ended after pre-flighting batches 18-19 without a wrap-up (connection dropped; state recovered from the repos and the transcript, nothing lost). Verification queue resolved (8 items, two page edits); STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `d14bed1` (site `f1c2455`); Pages deploy succeeded, new and edited pages return 200.
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
+
+### 2026-12-24/25: #104-#108 ingested (batch 26)
+
+Corpus 1,591 pages; Q4 144 ingested, 94 accepted. All checks passed for all five (`qc.py` PASS, `numchk.py` 0 unmatched decimals).
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 104 | `2611.04282` TTSonic | Clean. `VC` kept (own VC mode, Seed VC benchmark, three dedicated VC baselines). Table 9 row labels rebuilt from the PDF. Queued: `neural-codec` dropped at the six-slug cap. |
+| 105 | `2611.04511` Detector-guided vocoder training | Clean. WIFS 2026 pending-acceptance sentence. MUSHRA (20 expert listeners) is shown only as a plot, so its value is "not reported". |
+| 106 | `2611.06010` Holistic parallel supervision for expressive S2ST | Clean. `[dataset-contribution, engineering-integration]` (VC-DUB data recipe). The +1.29 MOS gain is the paper's own figure (verified). TRACE-EVC is not cited, so it is not linked. |
+| 107 | `2611.06403` Ruby-OPD | Clean; one slug (`flow-matching`). Queued as a vocabulary gap (pronunciation control); the ID is added to the BACKLOG "Text Front-End Concept" candidate. |
+| 108 | `2611.06982` Speculative listening (full-duplex SLMs) | Clean. Affiliations verified on page 1. Agent wall time was about 12.8 hours (the token count was normal). |
 
 ### 2026-12-24: #99-#103 ingested (batch 25; pre-flighted queue complete)
 
