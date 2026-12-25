@@ -617,7 +617,7 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 ## Session Log
 
-**2026-12-25 wrap-up:** 30 pages over 2026-12-24/25 (batches 26-31, #104-#133), Q4 at 169 ingested and 69 accepted, corpus 1,616 pages; verification queue resolved (22 rows in seven grouped decisions); `zero-shot-tts` rule clarified; STATUS updated; `work/ingest` merged to main in both repos.
+**2026-12-25 wrap-up:** 30 pages over 2026-12-24/25 (batches 26-31, #104-#133), Q4 at 169 ingested and 69 accepted, corpus 1,616 pages; verification queue resolved (22 rows in seven grouped decisions); `zero-shot-tts` rule clarified; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `d29989e` (site `0bdacb0`); Pages deploy succeeded, new and edited pages return 200.
 
 **2026-12-24 wrap-up:** the 2026-12-23 session ended after pre-flighting batches 18-19 without a wrap-up (connection dropped; state recovered from the repos and the transcript, nothing lost). Verification queue resolved (8 items, two page edits); STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `d14bed1` (site `f1c2455`); Pages deploy succeeded, new and edited pages return 200.
 
