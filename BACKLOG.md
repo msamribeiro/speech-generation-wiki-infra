@@ -249,7 +249,8 @@ for the next boundary.
       editing systems on real audio also qualifies. Not whole-utterance resynthesis or VC, nor infilling used only as
       pretraining. Briefly promoted on 2026-12-24 and reverted the same day under the rule above. Candidates:
       dots.tts.edit `2608.02673`, SpeechEdit `2601.12480`, AuK `2609.08936`, Step-Audio-EditX `2511.03601`,
-      SpeechEditBench `2026.emnlp-main.1151`, VoiceCraft `2403.16973` (grep titles and abstracts for more).
+      SpeechEditBench `2026.emnlp-main.1151`, VoiceCraft `2403.16973`, Route-DMD `2611.08011` (distilled AuK
+      student, MMAE editing scores; 2026-12-25) (grep titles and abstracts for more).
 - [ ] **Low-resource language adaptation** (concept, name open, e.g. `low-resource-tts`): adapting a pretrained TTS
       model to a new, low-resource language (LoRA or full fine-tuning, data recipes), evaluated in that language only, so
       `multilingual-tts` does not apply and `speaker-adaptation` does not fit. Surfaced 2026-12-25 by Swarlekha
