@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). #104-#108 (batch 26) ingested 2026-12-24/25. 2026-12-25: #109-#113 (batch 27) ingested. #114-#118 (batch 28) ingested. #119-#123 (batch 29) ingested. Next: ingest from `2611.10035` (Ninada, #124), one at a time.**
+**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). #104-#108 (batch 26) ingested 2026-12-24/25. 2026-12-25: #109-#113 (batch 27) ingested. #114-#118 (batch 28) ingested. #119-#123 (batch 29) ingested. #124-#128 (batch 30) ingested. Next: ingest from `2611.15464` (RSE-TTS, #129), one at a time.**
 
 **2026-12-24 (later): all 40 pre-flighted papers ingested (#64-#103; batches 18-25). Corpus 1,586 pages; Q4 at 139 ingested and 99 accepted. Last ingested: `2611.02602`. No papers are pre-flighted. Next: pre-flight from queue position 1 of `ingest_queue.py --from 2026-10-01 --to 2026-12-31` (currently `2611.04282` TTSonic, then `2611.04511`, accepted at WIFS 2026: check the venue). Verification queue resolved (23 items). New rule (user): ingest never adds a concept slug or task term; candidates go to BACKLOG "Candidate Concepts and Tags" (now `turn-taking`, `speech-editing`, plus older pointers) and are decided at the gate before the Q4 integration manifest freeze (`docs/integration-protocol.md` §2). Cadence: one paper at a time, foreground agent, per-paper cleanup/QC/numchk and commits, batch summaries every 4-5 papers, about 2% of the 5-hour window per paper. Merged to main at this wrap-up.**
 
@@ -620,6 +620,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 **2026-12-24 wrap-up:** the 2026-12-23 session ended after pre-flighting batches 18-19 without a wrap-up (connection dropped; state recovered from the repos and the transcript, nothing lost). Verification queue resolved (8 items, two page edits); STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `d14bed1` (site `f1c2455`); Pages deploy succeeded, new and edited pages return 200.
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
+
+### 2026-12-25: #124-#128 ingested (batch 30)
+
+Corpus 1,611 pages; Q4 164 ingested, 74 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals apart from arXiv IDs in links).
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 124 | `2611.10035` Ninada | Organization "Independent Researcher" (no affiliation on page 1). Queued. |
+| 125 | `2611.13811` Antalia-2 Mini | Organization PatientDesk AI. Added to the low-resource-language BACKLOG candidate. |
+| 126 | `2611.13875` DialInstruct-TTS | NAIST. `flow-matching` kept (trained ControlNet branch on a frozen flow DiT). `speech-editing` BACKLOG candidate. Queued. |
+| 127 | `2611.14043` ESDCodec | WeChat / Tencent Inc. `disentanglement` omitted (no ablation). Queued: `gan-vocoder` scope for a codec decoder. |
+| 128 | `2611.14774` An LLM Is All You Need | AveraLabs. Full-duplex floor control added to the `turn-taking` BACKLOG candidates. Queued. |
 
 ### 2026-12-25: #119-#123 ingested (batch 29)
 
