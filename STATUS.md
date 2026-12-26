@@ -139,11 +139,16 @@ after settled through.
 
 | Source | Fetched through | Settled through | Unsettled days below settled through |
 |---|---|---|---|
-| cs.SD + eess.AS (`arxiv.py`) | 2026-12-15 (run 2026-12-17) | 2026-12-03 | 2026-08-10 to 2026-08-19 (fetched 2026-08-23 only; Q3 recheck in BACKLOG) |
-| cs.CL (`arxiv_oai.py`) | 2026-12-15 (run 2026-12-17) | 2026-12-03 | 2026-08-10 to 2026-08-19 (same) |
+| cs.SD + eess.AS (`arxiv.py`) | 2026-12-23 (run 2026-12-26) | 2026-12-12 | none |
+| cs.CL (`arxiv_oai.py`) | 2026-12-23 (run 2026-12-26) | 2026-12-12 | none |
 
-Derivation from `raw/fetch_log.jsonl`: 2026-08-23 run, window May 25 to Aug 23, settled to Aug 9;
-2026-11-07 run, Aug 20 to Sep 30, settled to Sep 30; 2026-12-17 run, Oct 1 to Dec 15, settled to Dec 3.
+Derivation from the runs (local `raw/fetch_log.jsonl`; tracked as `fetch` lines in `raw/pipeline_log.md` from 2026-12-26): 2026-08-23 run, window May 25 to Aug 23, settled to Aug 9;
+2026-11-07 run, Aug 20 to Sep 30, settled to Sep 30; 2026-12-17 run, Oct 1 to Dec 15, settled to Dec 3;
+2026-12-26 runs, Aug 10 to Aug 19 (Q3 recheck) and Dec 4 to Dec 23, settled to Dec 12. The
+2026-12-26 runs found two papers announced after the window covering their submission date had run:
+SceneTTS-Bench `2609.26255` (submitted Aug 13, a Q3 2026 late addition) and I, ERICA `2612.41148`
+(submitted Dec 10, announced after the Dec 17 run). Next fetch: from 2026-12-13 (the Q4 closing
+re-fetch; on or after 2027-01-14 it settles the whole quarter).
 
 ## Paper dates
 

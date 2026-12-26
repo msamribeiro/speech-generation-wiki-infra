@@ -1,0 +1,40 @@
+{
+  "id": "2612.38633",
+  "source_ids": {
+    "arxiv": "2612.38633"
+  },
+  "title": "VOX: Language Models Speak in Waveforms",
+  "authors": [
+    "Albert Du",
+    "Yanqing Liu"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-23",
+  "preprint_date": "2026-12-23",
+  "arxiv_version": 1,
+  "version_date": "2026-12-23",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.38633",
+  "pdf_url": "https://arxiv.org/pdf/2612.38633.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Across generative modalities, a foundational question is re-emerging: must generative models rely on lossy tokenizers and separate decoders, or can they operate directly in raw signal space? While pixel-space vision models (e.g., JiT, PixelDiT) show that large-patch x-prediction with hierarchical refinement eliminates VAEs, zero-shot TTS still relies heavily on discrete codecs, continuous codec latents, or mel-spectrograms with external vocoders. First-generation raw-waveform TTS models such as WavTTS (160 samples at 16 kHz) and BareWave (768 samples at 24 kHz) use from-scratch non-autoregressive DiTs that require upfront duration estimates, lack KV-caching, and are incompatible with causal autoregressive multimodal LLMs. We present VOX, a single-stage framework enabling a pretrained text LLM (Qwen3-4B) to speak directly in raw 24 kHz waveforms at a 1,024-sample patch scale (24 Hz), with no discrete audio vocabulary, duration predictor, or standalone vocoder. VOX unifies inter-chunk causal autoregression (KV-cache across 2-second chunks and dynamic stopping) with intra-chunk bidirectional x-prediction flow matching. To overcome the Three Walls of large-patch raw-waveform LMs (the semantic-phase gap, frequency-resolution bottleneck, and speaker-context entanglement), VOX introduces time-frequency decoupling: (1) a dual-resolution hierarchy (24 Hz Semantic Backbone to 96 Hz Harmonic Refiner) separates semantic planning from fine harmonic synthesis; and (2) Acoustic Grounding with early-time WavLM REPA anchors phonetic formation, while late-time speaker supervision and decoupled speaker conditioning preserve speaker identity without compromising intelligibility or fidelity. Trained on 100K hours of Emilia speech, VOX achieves 2.59% WER, 0.66 SIM-O, and 3.89 UTMOS at 32 NFE on Seed-TTS-Eval (EN) in 24 kHz raw waveform space, establishing the first AR Waveform Space benchmark.",
+  "arxiv_comment": null,
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.92,
+  "relevance_note": "Raw-waveform autoregressive zero-shot TTS language model without codecs or external vocoders.",
+  "status": "accepted",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

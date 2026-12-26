@@ -37,7 +37,9 @@ cover this:
 - **Fetched through**: the end date of the latest fetch window.
 - **Settled through**: the latest date covered by a fetch that ran at least 14 days after that date,
   that is the earlier of the window end and the run date minus 14 days, taken over all runs. It
-  can be rebuilt from `raw/fetch_log.jsonl` (run timestamp plus window).
+  can be rebuilt from `raw/fetch_log.jsonl` (run timestamp plus window), but that file is local and
+  gitignored, so the `STATUS.md` table and a `fetch` line in `raw/pipeline_log.md` (windows, counts,
+  both dates) are the tracked record.
 
 Rules:
 
@@ -51,7 +53,7 @@ Rules:
 3. A paper the re-fetch finds after the quarter was integrated is a late addition to a closed
    quarter (BACKLOG "Late additions to closed quarters"): ingested with its real date, integrated
    through the corrective queue, published snapshots unchanged.
-4. After every arXiv run, update both dates in `STATUS.md`.
+4. After every arXiv run, update both dates in `STATUS.md` and log a `fetch` line.
 
 Venue fetchers (ACL Anthology, ISCA, OpenReview) fetch whole events, not date windows; a top-up
 re-fetches the whole event.

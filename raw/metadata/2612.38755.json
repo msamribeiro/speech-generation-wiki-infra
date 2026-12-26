@@ -1,0 +1,43 @@
+{
+  "id": "2612.38755",
+  "source_ids": {
+    "arxiv": "2612.38755"
+  },
+  "title": "LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming",
+  "authors": [
+    "Xin Jin",
+    "Biao Liu",
+    "Haoyuan Xie",
+    "Zengqiang Shang",
+    "Pengyuan Zhang"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-23",
+  "preprint_date": "2026-12-23",
+  "arxiv_version": 1,
+  "version_date": "2026-12-23",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.38755",
+  "pdf_url": "https://arxiv.org/pdf/2612.38755.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Real-time zero-shot text-to-speech must preserve the voice of an unseen speaker while delivering audio fast enough for continuous playback. We present LeanTTS, a 58M-parameter model for streaming English and Mandarin synthesis. LeanTTS uses chunkwise flow matching to generate acoustic latents conditioned on the target text, a short reference recording, and previously generated chunks. Each completed chunk is decoded and released immediately. With eight sampling steps per chunk and reference audio registered in advance, LeanTTS achieves a real-time factor of 0.669, below all four compact baselines. On both language subsets of Seed-TTS, it achieves higher speaker similarity than all four compact baselines, with an English word error rate of 2.86% and a Mandarin character error rate of 2.74%. Four-step distribution matching distillation further reduces the real-time factor by 59% and the median time to first audio by 268 ms, with a modest decrease in synthesis quality. Demo page: https://11jo17e.github.io/LeanTTS-demo-page/",
+  "arxiv_comment": null,
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.9,
+  "relevance_note": "Compact 58M streaming zero-shot TTS with chunkwise flow matching for English and Mandarin.",
+  "status": "accepted",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

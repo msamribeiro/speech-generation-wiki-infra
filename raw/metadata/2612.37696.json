@@ -1,0 +1,44 @@
+{
+  "id": "2612.37696",
+  "source_ids": {
+    "arxiv": "2612.37696"
+  },
+  "title": "LAST: Towards Unifying Voice Conversion and Speaker Anonymization Across Languages",
+  "authors": [
+    "Yudong Li",
+    "Junwen Qiu",
+    "Yingda Shen",
+    "Ruixiang Hang",
+    "Ruihai Jing",
+    "Zhizheng Wu"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-22",
+  "preprint_date": "2026-12-22",
+  "arxiv_version": 1,
+  "version_date": "2026-12-22",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.37696",
+  "pdf_url": "https://arxiv.org/pdf/2612.37696.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Speaker Anonymization (SA) and Voice Conversion (VC) are closely related forms of speaker-identity manipulation with distinct goals: SA makes speech unlinkable to the source speaker, whereas VC converts speech toward a target identity. This distinction matters in practice: although many SA methods are developed by adapting VC systems, a VC model with strong target-speaker similarity can still preserve source-speaker cues and thus provide weak anonymization under attack. To suppress such cues, SA often relies on strong identity-disrupting operations, which may remove linguistic information and overfit models to training languages. Recent work further transfers such anonymization-based mechanisms to VC for reducing source-speaker leakage. However, we find that naively incorporating anonymization into VC introduces a similar overfitting to training languages. These observations reveal a fundamental tension: effective speaker-identity suppression is needed to reduce leakage, yet existing ways of imposing it can compromise generalization to unseen languages. To address this tension, we propose LAST (Language-Agnostic Speaker Transformation), which reformulates SA and VC as a self-supervised speaker-transformation problem. LAST incorporates source-dissimilar transformations into a self-supervised reconstruction objective, encouraging the model to manipulate speaker identity without entangling speaker transformation with language-specific patterns. This formulation exploits the complementary roles of SA and VC, reducing source-speaker leakage while preserving intelligibility on languages absent from training. Experiments across multiple generative paradigms and self-supervised speech representations show that LAST improves both VC and SA while maintaining strong generalization to unseen languages.",
+  "arxiv_comment": "Accepted to AAAI 2027. Project page: https://amphionteam.github.io/LAST",
+  "task": [
+    "VC"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "Language-agnostic self-supervised speaker transformation unifying voice conversion and speaker anonymization with cross-lingual generalization.",
+  "status": "accepted",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

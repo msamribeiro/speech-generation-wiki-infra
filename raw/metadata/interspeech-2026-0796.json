@@ -2,7 +2,8 @@
   "id": "interspeech-2026-0796",
   "source_ids": {
     "isca": "bargum26_interspeech",
-    "doi": "10.21437/Interspeech.2026-796"
+    "doi": "10.21437/Interspeech.2026-796",
+    "arxiv": "2612.28111"
   },
   "title": "Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion",
   "authors": [
@@ -47,5 +48,6 @@
       "model": "claude-opus-5-5",
       "commit": "d093adb"
     }
-  ]
+  ],
+  "url_preprint": "https://arxiv.org/abs/2612.28111"
 }

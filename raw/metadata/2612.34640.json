@@ -1,0 +1,38 @@
+{
+  "id": "2612.34640",
+  "source_ids": {
+    "arxiv": "2612.34640"
+  },
+  "title": "Which Partials Move: A 12-TET Pull Above the Band Edge of a Neural Codec Decoder",
+  "authors": [
+    "Shivam Chauhan",
+    "Nikhil Ranjan"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-21",
+  "preprint_date": "2026-12-21",
+  "arxiv_version": 1,
+  "version_date": "2026-12-21",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.34640",
+  "pdf_url": "https://arxiv.org/pdf/2612.34640.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Neural synthesis pulls output tuning toward 12-TET, as recently reported for mel-to-audio vocoders. We ask where inside a neural audio codec that happens. At low bitrate a decoder transmits a tone's lower partials and invents the rest above a band edge that rises with bitrate within a codec. The transmitted fundamental stays put through EnCodec, whereas the vocoder we measure moves it by 3.1 cents (a cent is a hundredth of a semitone). The invented partials land most of the way onto the harmonic ladder of the nearest 12-TET pitch, and a pitch estimator fitting across the edge averages them, reporting a displacement no partial underwent: a median of 4.37 cents over twenty-four stimuli. Where the invented partials land follows the decoder's fine-tuning corpus. When only EnCodec's decoder is fine-tuned, so that every arm reads bit-identical tokens, retuning its corpus by 33 cents moves the decoder's grid by 32.7 +/- 2.8 cents at seed-level spread, while grid-preserving resamplings leave it in place. Classical codecs show no pull. At a 440 Hz reference six of eleven measurable neural conditions show the effect, four by more than five cents across two codec families and under every variance treatment; the other two fall below their own detection floors. The practical exposure falls on full-band harmonic fitting, ours more than salience-based tools. After one round trip, 22 of 200 Carnatic and 11 of 60 Turkish makam recordings switch to fitting 12-TET better than their own corpus's measured degrees, while a period tracker is largely spared. The remedy is simple where it applies: fit no partial above the edge, leaving margin below it in tools that weight the upper spectrum more heavily than ours. The band-edge account replaced a pre-registered one that failed, and its registered pass on fifteen fresh checkpoints is a consistency check rather than a confirmation.",
+  "arxiv_comment": "Accepted at ICLR 2027. 10 pages main text, 12 figures, 48 tables; extensive appendix",
+  "task": [],
+  "relevance_score": 0.3,
+  "relevance_note": "Psychoacoustic analysis of 12-TET pitch pull in neural codec decoders measured on tones and Carnatic/makam music recordings; no speech data or speech-generation evaluation (TQCodec/SemanticVocoder music-only reject shape).",
+  "status": "rejected",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

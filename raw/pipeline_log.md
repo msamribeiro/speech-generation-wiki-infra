@@ -1,3 +1,9 @@
+## 2026-12-26
+
+- fetch | arXiv top-up under the fetch-coverage rules (docs/fetch.md, user 2026-12-26) | `arxiv.py` cs.SD+eess.AS 2026-08-10..08-19 (Q3 recheck): 134 discovered, 19 passed filter, 2 written, 17 skipped; 2026-12-04..12-23: 295 discovered, 46 passed, 22 written, 24 skipped | `arxiv_oai.py` cs.CL 2026-08-10..08-19: 994 discovered, 9 passed, 0 written; 2026-12-04..12-23: 2,823 discovered, 38 passed, 6 written, 32 skipped | 30 new pending records; late announcements caught: 2609.26255 (submitted 2026-08-13) and 2612.41148 (submitted 2026-12-10) | fetched through 2026-12-23, settled through 2026-12-12 (STATUS.md)
+- review | 2612.28111 duplicate flags | `is_duplicate: true`, `canonical_id: interspeech-2026-0796` (same title and authors); canonical record gained `source_ids.arxiv` and `url_preprint`, page frontmatter and card gained the preprint link
+- filter | arXiv top-up fetched 2026-12-26 (`arxiv.py` cs.SD+eess.AS and `arxiv_oai.py` cs.CL, windows 2026-08-10..08-19 and 2026-12-04..12-23) | 30 pending papers scored | 20 accepted, 4 review, 6 rejected | 2612.28111 rejected as a duplicate of ingested interspeech-2026-0796 (is_duplicate/canonical_id not set by the filter) | runtime: claude-code | provider: anthropic | model: claude-opus-5-5
+
 ## 2026-12-23
 
 - review | Q4 ingest pre-flight, batches 18-19 (10 papers) | arXiv twins set as `url_preprint` (title words plus first-author surname, author lists identical unless noted): 2026.emnlp-main.2618 -> 2607.26178 (Anthology "Tony Woo" = arXiv "Sang Hoon Woo", other five identical), 2026.emnlp-main.2700 -> 2602.07036, 2026.emnlp-main.378 -> 2610.05080 (the existing duplicate record), 2026.emnlp-main.406 -> 2609.00562, 2026.emnlp-main.995 -> 2609.03321, 2026.findings-emnlp.1201 -> 2603.23346 | none found for 2026.emnlp-main.267, .381, .737, 2026.findings-emnlp.1120 | whole-corpus dedup clean, page 1 carries the EMNLP 2026 notice on all 10

@@ -1,0 +1,45 @@
+{
+  "id": "2609.26255",
+  "source_ids": {
+    "arxiv": "2609.26255"
+  },
+  "title": "SceneTTS-Bench: A Benchmark for Scene-Level TTS in Drama Dubbing",
+  "authors": [
+    "Yizhong Geng",
+    "Yanliang Li",
+    "Jinghan Yang",
+    "Tianhan Jiang",
+    "Yingming Gao",
+    "Ya Li"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 8,
+  "published_date": "2026-08-13",
+  "preprint_date": "2026-08-13",
+  "arxiv_version": 1,
+  "version_date": "2026-08-13",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2609.26255",
+  "pdf_url": "https://arxiv.org/pdf/2609.26255.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Text-to-speech systems are increasingly used for drama dubbing, yet evaluation protocols remain sentence-level, leaving critical scene-level behaviors insufficiently measured. We present SceneTTS-Bench, a benchmark that evaluates TTS along three dimensions: timbre consistency across character turns, emotional expressiveness on high-tension utterances, and rhythm coherence under segmented long-form synthesis. The corpus comprises real-world and generated drama scripts totaling 160 bilingual scenes and approximately 10,300 utterances, with real-world scripts serving as the primary source (100 scenes) and generated scripts as a supplementary source (60 scenes), demonstrating the framework's extensibility through synthetic data augmentation. A backend-agnostic Canonical Intermediate Representation ensures fair cross-system comparison. Three automatic pipelines produce per-utterance diagnostics: Speaker Consistency Score for timbre-drift detection, Under-Acting Ratio for under-acting identification, and Rate Discontinuity Ratio for rate-discontinuity quantification. Experiments on four TTS systems confirm that each system exhibits distinct weaknesses and that scene-level rankings diverge substantially from sentence-level metrics. Benchmark resources are publicly available at https://piedpiperg.github.io/scenetts-bench/ .",
+  "arxiv_comment": "7 pages, 3 figures; submitted to the ACM Multimedia (ACM MM) 2026 Dataset Track",
+  "task": [
+    "TTS",
+    "evaluation"
+  ],
+  "relevance_score": 0.92,
+  "relevance_note": "Scene-level TTS benchmark for drama dubbing (timbre consistency, emotional expressiveness, long-form rhythm); a core synthetic-speech evaluation resource.",
+  "status": "accepted",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

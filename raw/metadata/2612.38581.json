@@ -1,0 +1,48 @@
+{
+  "id": "2612.38581",
+  "source_ids": {
+    "arxiv": "2612.38581"
+  },
+  "title": "ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation",
+  "authors": [
+    "Runchuan Ye",
+    "Weiqin Li",
+    "Haoxu Wang",
+    "Bajian Xiang",
+    "Jiawei Jin",
+    "Cheng Wen",
+    "Han Zhao",
+    "Xiangang Li",
+    "Zhiyong Wu"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-23",
+  "preprint_date": "2026-12-23",
+  "arxiv_version": 1,
+  "version_date": "2026-12-23",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.38581",
+  "pdf_url": "https://arxiv.org/pdf/2612.38581.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Reinforcement learning (RL) post-training can effectively align text-to-speech with human preferences, yet extending it to speech expressiveness leaves two open questions: can we automatically construct expressiveness preferences to augment human annotations, thereby training a reliable judge, and can we deploy such a judge as a reward model to guide RL post-training? To answer both questions, we introduce \\textbf{ExpCritic}, a human-aligned expressiveness judge trained via \\textbf{bidirectional synthetic preference augmentation}. We first design a bidirectional synthesis pipeline that resynthesizes flat utterances into expressive ones and vice versa while preserving text and timbre, forming clean contrastive pairs without extra labeling. Augmenting human annotations with these synthetic pairs, we fine-tune an audio large language model via pairwise modeling, reaching 82.25\\% AUC (+7.14\\% over the best baseline) on \\textsc{ExpCritic-Eval} and generalizing well across related perceptual tasks. Finally, deploying ExpCritic as a reward model for GRPO in CosyVoice 3 yields 59.2\\%--76.5\\% human expressiveness win rates on SeedTTS-Eval while keeping content accuracy and speaker timbre comparable. Our code, checkpoints, and demo are available at https://github.com/QwenAudio/FunResearch/tree/main/ExpCritic",
+  "arxiv_comment": null,
+  "task": [
+    "TTS",
+    "evaluation"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "Human-aligned speech expressiveness judge trained with bidirectional synthetic preference augmentation and used as an RL reward for TTS post-training.",
+  "status": "accepted",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

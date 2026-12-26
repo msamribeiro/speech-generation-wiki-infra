@@ -1,0 +1,44 @@
+{
+  "id": "2612.36535",
+  "source_ids": {
+    "arxiv": "2612.36535"
+  },
+  "title": "RAPM: Retrieval-Augmented Pragmatic Mapper for Speech-to-Speech Translation",
+  "authors": [
+    "Xiaoyang Luo",
+    "Siyuan Jiang",
+    "Shuya Yang",
+    "Dengfeng Ke",
+    "Yanlu Xie",
+    "Jinsong Zhang"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-22",
+  "preprint_date": "2026-12-22",
+  "arxiv_version": 1,
+  "version_date": "2026-12-22",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.36535",
+  "pdf_url": "https://arxiv.org/pdf/2612.36535.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "This paper presents RAPM (Retrieval-Augmented Pragmatic Mapper), a non-parametric system for the Interspeech 2026 TOPI Challenge. We investigate whether retrieving cross-lingual exemplars from a datastore guides Speech-to-Speech Translation (S2ST) prosodic mapping more effectively than parametric models. Our best configuration retrieves neighbors in a 103-dim pragmatically-salient subspace, achieving 0.8331 cosine similarity on the blind test set ($\\pm 0.002$ over 10 runs), below the MLP baseline (0.8574). We report two statistically validated findings. First, retrieval in the full 1024-dim HuBERT space is significantly degraded by speaker identity interference on unseen speakers ($p < 0.05$); projecting queries into a curated subspace mitigates this effect. Second, the parametric fusion component yields negligible gains ($+0.0004 \\pm 0.002$) with only $\\sim 3$k training pairs, revealing a data-efficiency bottleneck in hybrid architectures at this scale.",
+  "arxiv_comment": "5 pages. System report for the Interspeech 2026 TOPI Challenge, English-to-Spanish track",
+  "task": [
+    "SCA"
+  ],
+  "relevance_score": 0.55,
+  "relevance_note": "TOPI Challenge system mapping prosody across languages for S2ST via retrieval in HuBERT space; borderline because evaluation is embedding cosine similarity, with no synthesized speech generated or evaluated in the abstract.",
+  "status": "review",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2612.35814",
+  "source_ids": {
+    "arxiv": "2612.35814"
+  },
+  "title": "Baseline Systems for the Second Low-Resource Audio Codec Challenge (LRAC 2.0)",
+  "authors": [
+    "Yusuf Ziya Isik",
+    "Rafał Łaganowski",
+    "Daniel Arismendi"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-21",
+  "preprint_date": "2026-12-21",
+  "arxiv_version": 1,
+  "version_date": "2026-12-21",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.35814",
+  "pdf_url": "https://arxiv.org/pdf/2612.35814.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "The Low-Resource Audio Codec (LRAC) Challenge studies speech codecs that operate under simultaneous constraints on bitrate, compute, and latency. This paper describes the official baseline systems for the second edition of the challenge, LRAC 2.0. Both tracks address transparent coding at 24 kHz; Track 2 adds a 1.5-million-parameter cap and a memory-bandwidth penalty. The systems adapt and extend VoCodec, one of the strongest entries in the first LRAC Challenge, by using a time-frequency encoder and decoder, bounded causal self-attention with rotary position embeddings, and a 24-layer DAC-style residual vector quantizer. We document the training data, architecture, losses, optimization, bitrate modes, resource accounting, checkpoint selection, and evaluation procedure. Extended analyses examine how the distribution of bitrate modes during training affects the balance between 1-kbps quality and higher-rate performance, how input level affects the codec transfer function and latent representation, and how successive RVQ operating points affect decoded audio. The recipes, analytical model-design sheets, and trained checkpoints are publicly available.",
+  "arxiv_comment": "19 pages, 6 figures, 12 tables. Official baseline systems for the second Low-Resource Audio Codec Challenge (LRAC 2.0). Code, recipes, and checkpoints: https://github.com/cisco-open/espnet/tree/edition/2026/egs2/lrac2 ; Data preparation: https://github.com/cisco-open/lrac_data_generation",
+  "task": [
+    "codec"
+  ],
+  "relevance_score": 0.85,
+  "relevance_note": "Official baseline systems for the LRAC 2.0 low-resource speech codec challenge (24 kHz transparent coding, compute caps); follows the ingested LRAC 2025 baselines 2510.00264.",
+  "status": "accepted",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}
