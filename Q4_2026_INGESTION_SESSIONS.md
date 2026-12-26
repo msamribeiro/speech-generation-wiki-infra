@@ -700,6 +700,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-26: #134-#138 ingested (batch 32)
+
+Corpus 1,621 pages; Q4 172 ingested, 87 accepted; both Q3 late additions of this slice ingested. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals). Weekly limit raised to 95% for this session (user); weekly 80% -> 82% over the batch.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 134 | `2609.26255` SceneTTS-Bench | Q3 late addition. BUPT / DeepLogic / University of California. Main session reworded two Wiki Connections bullets (CosyVoice 3 "competitive... without a pronounced weakness" replaced by its ranks; IndexTTS2 "lowest UAR" now notes it is not distinguishable from CosyVoice 3, p = 0.12). Queued: `emotion-synthesis`. |
+| 135 | `2612.28076` Text Judges Can't Hear | Q3 late addition; NLPCC pending sentence. Independent Researcher (no affiliation, logo or acknowledgement). Queued: `subjective-evaluation` omitted. |
+| 136 | `2610.12474` TTS-Q | Wyze and four universities. One overview figure. Queued: the metadata abstract describes a different method from the v3 PDF (page follows the PDF). |
+| 137 | `2612.31279` G2P frontends and TTS for six languages of Nepal | Ampixa. Main session dropped `evaluation-metrics` (contrast probes never validated against human judgment). Queued: `multilingual-tts` on the language-coverage exception. |
+| 138 | `2611.19832` ProTTS | IIIT Hyderabad. One architecture figure. The page records that the paper's "surpasses all supervised methods" holds on German only (Italian 0.861 vs 0.87 in Table 1; checked in the PDF). |
+
 ### 2026-12-25: verification queue resolved (22 rows, #104-#133)
 
 Decided with the user in seven groups of similar calls. Page edits (all passing the ingest health check): AuEmoChat `2607.15755` gains `spoken-language-model` (now consistent with FacialTalker, Chain-Talker and UniTalker); ESDCodec `2611.14043` drops `gan-vocoder` (inherited DAC adversarial loss); ZONOS3-Mini `2611.16525` gains `GAN` in `architecture`. Metadata: Ruiqi Li added to `2026.findings-aacl.78` (RSE-TTS's list was already complete in `authors_full`). Rule clarified in docs/ingest-protocol.md: the standard cloning test sets count as unseen-speaker evidence for `zero-shot-tts`. BACKLOG additions for the quarter gate: conversational TTS and voice agents, a language-expansion framing for `multilingual-tts`, a `streaming-tts` scope note, speech-LM safety and audio-LLM-as-judge under "Other gaps", and an M5-TTS v2 re-check. All other rows accepted as written.
@@ -1161,6 +1173,10 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2611.19030` | concept scope | Speaker diversity in instruction-guided TTS: bias and fairness audits have no slug, so they were added as a new BACKLOG candidate (with `2610.09831`). Two slugs only (`instruction-conditioned-tts`, `evaluation-metrics`; the latter for the speaker-encoder calibration). The overlapping-author pages `2609.24163` and `2610.09831` are not cited, so not linked. Main session: keep as written. **Resolved 2026-12-25: user accepted as written.** |
 | `2611.19145` | concept scope | Cross-token transfer for non-verbal TTS: the main session removed `flow-matching` from `architecture` (the CosyVoice 2 flow decoder is frozen; frozen-decoder precedent). `emotion-synthesis` stands in for non-verbal vocalization, as on SynParaSpeech and NVSpeech; a non-verbal candidate was added to BACKLOG. NVBench `2604.16211` is linked, though the paper cites it as "NVV-SuperBench" (arXiv ID and authors match). Main session: keep as written. **Resolved 2026-12-25: user accepted as written.** |
 | `2611.19787` | field significance; concept scope | Rethinking post-training: `architectural-novelty` rests on the context-conditioned self-distillation (OPSD) objective; DPO and GSPO are existing methods applied as given, so `engineering-integration` is also defensible. `emotion-synthesis` applied for expressiveness inferred from text (no emotion labels or controls). The overlapping-author pages are not cited, so not linked. Decide: keep the type? **Resolved 2026-12-25: user accepted as written (`architectural-novelty`: a new training objective meets the definition; `engineering-integration` excludes new training methods).** |
+| `2609.26255` | concept scope | SceneTTS-Bench: `emotion-synthesis` tagged because the benchmark's own UAR metric measures emotional expressiveness of TTS output (False Resonance precedent: evaluating how to measure a concept earns it). Main session kept it. |
+| `2612.28076` | concept scope | Text Judges: `subjective-evaluation` omitted; five raters listen to stimuli but judge text responses, and the 86.4% listener check validates stimuli, not system output (F-Actor precedent). Main session agrees. |
+| `2610.12474` | metadata | TTS-Q: the metadata abstract (hard-item calibration plus mixed-precision timestep schedule) does not match the v3 PDF (`arXiv:2610.12474v3`, coverage-guided calibration plus speaker identity distillation); metadata `authors` has 10 names, the PDF 12. Page follows the PDF. Refresh the record from the arXiv API? |
+| `2612.31279` | concept scope | Nepal G2P/TTS: `multilingual-tts` only under the language-coverage exception (separate monolingual VITS voices from one recipe, evaluated in four languages; Dhimal has no checkpoint), a thinner case than MMS. Keep or drop? |
 
 ---
 
