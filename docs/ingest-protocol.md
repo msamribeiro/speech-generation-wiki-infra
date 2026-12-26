@@ -358,6 +358,9 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
 - Quote the `field_significance.type` definitions from the SKILL.md table rather than paraphrasing:
   a new training objective on an unchanged architecture is `architectural-novelty` (user,
   2026-11-13, LLM-Codec `2604.17852`).
+- A `dataset-contribution` whose dataset is only promised (released "upon acceptance", not yet
+  available) rates at most `moderate` until it is released; raise it at a later review once it is
+  (Emilia2 `2611.13614`, user 2026-12-26).
 - Emit `INGEST_RESULT` JSON including `review_flags` only when a precision-gate judgment call
   (claims, `field_significance`, concept scope, vocabulary gap) is genuinely uncertain.
 
@@ -576,6 +579,9 @@ intentional. Checks the health check does not (fully) cover:
     single-dataset auxiliary encoder (DriftTTS `2610.03390` MelMAE drift-loss features) or a
     speaker-verification or ASR model used only as a loss (NeuMark-Native `2610.05215`: WavLM-based
     ECAPA and wav2vec 2.0 CTC losses); a metric used as a loss is still a metric (user, 2026-12-20).
+    Weight initialization from an SSL model alone does not count when the encoder is then retrained
+    and no SSL representation serves as input, target or token space (BiSAT `2611.30723`, user
+    2026-12-26); pretrained SSL content features feeding the generator do (CaDiS `2611.38447`, ContentVec).
   - `zero-shot-tts`: the paper's own system is evaluated on prompt-based cloning of speakers unseen
     in training. Omit it when the evaluated voices are in the training or fine-tuning data, even if
     the paper says "zero-shot" (user, 2026-10-24: Poly-SVC `2605.12310`, F5-TTS-DPS `2605.23859`),
