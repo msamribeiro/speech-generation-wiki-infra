@@ -700,6 +700,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-26: #144-#148 ingested (batch 34)
+
+Corpus 1,631 pages; Q4 182 ingested, 77 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals). Weekly 84% -> 85%.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 144 | `2611.24993` The landscape of AI speech generation and deepfake detection (survey) | University of Edinburgh (single author; independent-opinion statement noted once). Survey template. Main session dropped `subjective-evaluation` (a survey runs no listening test; the MOS-versus-MUSHRA critique moved into the `evaluation-metrics` bullet) and reworded "central current acoustic-model paradigm" (adoption language). |
+| 145 | `2611.25569` UMelCodec (IEEE SPL) | USTC (page-1 footnote). Preprint card with the peer-reviewed link and italic note. Main session recorded the SPL version in metadata; journal_date 2026-11-17 from the Crossref record-creation date, published_date 2026-11-19 -> 2026-11-17 (still Q4; `review | re-dated` logged). |
+| 146 | `2611.27214` EAF-TTS | Country Garden Services Group / Tongji University. Main session dropped `transformer-enc-dec-tts` (frozen FastSpeech-style duration front end reused unchanged; frozen-backbone rule); `architecture` keeps the term. |
+| 147 | `2611.27601` PromptTTSD | BUPT / BIGAI. AAAI template line only, so preprint. Main session dropped `flow-matching` (SoulX-Podcast flow stage frozen and reused; Poly-InstructTTS precedent). VoTSpeech `2610.14694` linked as training on PromptDialog. |
+| 148 | `2611.28290` Preserving prosody in speaker anonymization | University of Washington. Uses the prosody encoder of the same authors' `2606.00407` (cited, linked). Fine-tunes both the CosyVoice 2 LLM and flow model, so both slugs stay. |
+
 ### 2026-12-26: #139-#143 ingested (batch 33)
 
 Corpus 1,626 pages; Q4 177 ingested, 82 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals). Weekly 82% -> 84%.
