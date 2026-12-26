@@ -700,6 +700,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-26: #154-#158 ingested (batch 36)
+
+Corpus 1,641 pages; Q4 192 ingested, 67 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals); no main-session hand fixes. Weekly 87% -> 88%.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 154 | `2611.33937` InstructTTS-OPD | ZJU / SII / SJTU / XMU / Tencent Hunyuan. GROW `2608.03215` and ReStyle-TTS `2601.03632` cited and linked; Route-DMD not cited. `subjective-evaluation` on a blind human A/B test (rater count not reported). Queued: `evaluation-metrics` basis. |
+| 155 | `2611.34241` TigerTTS | Wiz Holdings (single author). FastSpeech-style drafter trained, so `transformer-enc-dec-tts`; `self-supervised-speech` on FSQ tokens over pretrained HuBERT features. NMOS rater type not stated, so no `subjective-evaluation`. Moshi cited as 2406.15731, linked to the corpus page `2410.00037` by title. |
+| 156 | `2611.35127` Spectral boundary failures in voiceless obstruents | Independent Researcher / HHU Düsseldorf / University of Florida. Analysis-only study: `architecture: []`, a single concept (`evaluation-metrics`; no perceptual test, per §4). Analyzed systems linked. |
+| 157 | `2611.36091` TAPD | CASIA / UCAS. `task: [SCA]`; the student's speech input rests on Figure 2 ("Query Speech"). `subjective-evaluation` omitted (humans only spot-checked the Gemini judge). Queued: `instruction-conditioned-tts` on a speech LLM following speaking-style instructions. |
+| 158 | `2611.36094` Codec training with implicit bandwidth extension | Spotify. `task: [TTS, codec]` (trains its own VALL-E-like TTS on each codec). U-Codec cited under a different title, linked to `2510.16718` (author list matches). MUSHRA with 30 listeners. |
+
 ### 2026-12-26: #149-#153 ingested (batch 35)
 
 Corpus 1,636 pages; Q4 187 ingested, 72 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals after one fix). Weekly 85% -> 87%.
@@ -1218,6 +1230,8 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2611.29226` | concept scope | Tenlai-TTS 2.0: `autoregressive-codec-tts` kept on an LLM TTS that predicts continuous latents rather than codec tokens (the slug's closest fit for LLM-based AR TTS; no continuous-AR slug exists). Keep, or drop and record as a vocabulary gap? |
 | `2611.30723` | concept scope | BiSAT: `self-supervised-speech` rests on the tokenizer encoder being initialized from a pretrained SSL model; no SSL representations are used as input or target after that. Keep or drop? |
 | `2611.13614` | field significance; vocabulary | Emilia2: `high` hinges on the full 229K-hour release, promised only upon acceptance (test set and pipeline released now; stated first in Limitations). Emilia2-NAR is a masked generative model with iterative parallel unmasking; no architecture tag fits, so it is untagged and described in prose (candidate for the BACKLOG tag list). `subjective-evaluation` dropped at the cap. |
+| `2611.33937` | concept scope | InstructTTS-OPD: `evaluation-metrics` rests on the paper's reward analysis (UTMOS language bias vs DNSMOS, a Qwen-Omni IF judge validated against Gemini rather than humans, ASR back-end comparison). No metric validated against human judgment. Keep or drop? |
+| `2611.36091` | concept scope | TAPD: `instruction-conditioned-tts` on a speech-LLM student following explicit speaking-style instructions (UltraVoice emotion/speed/volume/composite); the scope note excludes agents following general instructions. Keep or drop? |
 
 ---
 
