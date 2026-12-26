@@ -700,6 +700,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-26: #139-#143 ingested (batch 33)
+
+Corpus 1,626 pages; Q4 177 ingested, 82 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals). Weekly 82% -> 84%.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 139 | `2611.20254` VoxMel | Six institutions (SII, XMU, SJTU, Fudan, ZJU, Kyoto). The agent skipped the parse's figure-1 (a lab logo) and embedded the printed Figure 1 (checked by eye). `multilingual-tts` on one Emilia-trained model evaluated in English and Chinese. |
+| 140 | `2611.22593` BiVoC (binarized vocoder, IEEE TASLP) | IoA CAS / UCAS / Tencent (page-1 footnote). Preprint card, peer-reviewed link and italic note as `2610.20181`. Main session recorded the TASLP version in metadata and re-dated by the Crossref record-creation date (journal_date 2026-11-10; published_date 2026-11-17 -> 2026-11-10, still Q4; `review | re-dated` logged), as for AKDQ and `2610.20181`. |
+| 141 | `2610.36911` Basque speech LM (IberSPEECH 2026) | UPV/EHU. Proceedings parse, IberSPEECH card. The paper links LLaMA-Omni2 as `2505.02625`, which exposed a duplicate page pair: `2505.02625` and `2025.acl-long.912` are both ingested and both in claim YAMLs. New BACKLOG item, needs a user decision. |
+| 142 | `2611.24094` 21Codec | Leiden University. `task: [codec]` on the page (no TTS system trained; metadata `task` stays as fetched). `streaming-tts` follows the streaming-codec precedent (`2509.13670`, `2603.05887`). Queued: `disentanglement` basis. |
+| 143 | `2611.24125` Location Matters | Leiden University (same authors as 21Codec, not cited). `disentanglement` excluded (fixed per-layer gates are a conditioning layout, not a training mechanism). Queued. |
+
 ### 2026-12-26: #134-#138 ingested (batch 32)
 
 Corpus 1,621 pages; Q4 172 ingested, 87 accepted; both Q3 late additions of this slice ingested. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals). Weekly limit raised to 95% for this session (user); weekly 80% -> 82% over the batch.
@@ -1177,6 +1189,8 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2612.28076` | concept scope | Text Judges: `subjective-evaluation` omitted; five raters listen to stimuli but judge text responses, and the 86.4% listener check validates stimuli, not system output (F-Actor precedent). Main session agrees. |
 | `2610.12474` | metadata | TTS-Q: the metadata abstract (hard-item calibration plus mixed-precision timestep schedule) does not match the v3 PDF (`arXiv:2610.12474v3`, coverage-guided calibration plus speaker identity distillation); metadata `authors` has 10 names, the PDF 12. Page follows the PDF. Refresh the record from the arXiv API? |
 | `2612.31279` | concept scope | Nepal G2P/TTS: `multilingual-tts` only under the language-coverage exception (separate monolingual VITS voices from one recipe, evaluated in four languages; Dhimal has no checkpoint), a thinner case than MMS. Keep or drop? |
+| `2611.24094` | concept scope | 21Codec: `disentanglement` rests on the only ablation (21Codec-U), which removes the adversarial speaker classifier, formant-shift augmentation and speaker conditioning together; the speaker-probe drop (7.36% to 5.14%) cannot be attributed to the explicit mechanisms alone. Kept. Also `task: [codec]` (no TTS trained). |
+| `2611.24125` | concept scope | Location Matters: `disentanglement` excluded although the paper is framed as voice-style disentanglement (fixed per-layer gates only, no loss or adversarial objective); `emotion-synthesis` kept on automatic arousal/valence evaluation; `architectural-novelty` for a gated-fusion module with fixed gates. |
 
 ---
 
