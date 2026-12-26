@@ -31,8 +31,8 @@
     "evaluation"
   ],
   "relevance_score": 0.6,
-  "relevance_note": "Evaluation-methodology paper showing text-only LLM judges miss prosody in voice-AI evaluation; borderline because the contrast sets probe prosody understanding in TTS-made inputs and it is unclear whether the judged responses are speech output or text.",
-  "status": "review",
+  "relevance_note": "Evaluation-methodology paper showing text-only LLM judges miss prosody in voice-AI evaluation; borderline because the contrast sets probe prosody understanding in TTS-made inputs and it is unclear whether the judged responses are speech output or text. User 2026-12-26: accepted; text-only LLM judges are widely used for voice-AI evaluation, so evidence that they miss prosody bears on speech evaluation.",
+  "status": "accepted",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,

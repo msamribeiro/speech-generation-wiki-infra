@@ -35,8 +35,8 @@
     "SCA"
   ],
   "relevance_score": 0.55,
-  "relevance_note": "TOPI Challenge system mapping prosody across languages for S2ST via retrieval in HuBERT space; borderline because evaluation is embedding cosine similarity, with no synthesized speech generated or evaluated in the abstract.",
-  "status": "review",
+  "relevance_note": "TOPI Challenge system mapping prosody across languages for S2ST via retrieval in HuBERT space; borderline because evaluation is embedding cosine similarity, with no synthesized speech generated or evaluated in the abstract. User 2026-12-26: rejected; no speech is generated or evaluated (embedding cosine similarity only).",
+  "status": "rejected",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,

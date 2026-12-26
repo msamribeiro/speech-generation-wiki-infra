@@ -1573,7 +1573,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Evaluation-methodology paper on voice AI: Prosodic Contrast Sets (TTS-made lexically matched variants) show text-only LLM judges miss prosody. It evaluates spoken conversational agents and uses TTS stimuli, but its focus is prosody understanding and judge bias; unclear whether the judged responses are speech output (accept as SCA evaluation) or text (curiosity/FAMA shape, reject).
 **Abstract excerpt:** Text-based LLM judges have become a standard evaluation mechanism for voice AI, yet transcript-only evaluation cannot directly verify evidence carried by the waveform. We introduce Prosodic Contrast Sets (PCS), lexically matched audio variants whose pragmatic meaning changes with prosody, together with differentiation and direction-sensitive pragmatic accuracy.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) User 2026-12-26: accepted; text-only LLM judges are widely used for voice-AI evaluation, so evidence that they miss prosody bears on speech evaluation.
 
 ---
 
@@ -1584,7 +1584,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Full-duplex turn-taking LM (Qwen3-4B) on an 80 ms clock, trained on TTS-rendered synthetic conversations. Its input and output are text token streams; no speech is consumed or generated, which matches the text-only speech-LM reject precedent, but turn-taking timing is core SCA behaviour and the model is released as a planned full-duplex S2S backbone (cf. Fish Audio 2612.21664 accept vs Apriel 2610.40738 reject).
 **Abstract excerpt:** Spoken conversation is not a sequence of turns. People start before the other has finished, stop when they are interrupted, say "mm-hmm" without taking the floor, and wait through a pause when a sentence is unfinished.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) User 2026-12-26: accepted as an SCA scope exception (spoken turn-taking core built for a full-duplex speech-to-speech system); no speech is generated or evaluated in the paper (§7: "this report evaluates neither"), which the page must state.
 
 ---
 
@@ -1595,7 +1595,7 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Interspeech 2026 TOPI Challenge system for S2ST prosodic mapping by retrieving cross-lingual exemplars in HuBERT space. Evaluated only by embedding cosine similarity on the blind test set; no synthesized speech appears to be generated or evaluated, so it may be prosody-representation analysis rather than generation.
 **Abstract excerpt:** This paper presents RAPM (Retrieval-Augmented Pragmatic Mapper), a non-parametric system for the Interspeech 2026 TOPI Challenge. We investigate whether retrieving cross-lingual exemplars from a datastore guides Speech-to-Speech Translation (S2ST) prosodic mapping more effectively than parametric models.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [ ] accept  [x] reject  [ ] accept-partial (note: _________) User 2026-12-26: rejected; no speech is generated or evaluated (embedding cosine similarity only).
 
 ---
 
@@ -1606,6 +1606,6 @@ After marking a decision below, update `status` in `raw/metadata/{id}.json`.
 **Reason for review:** Embodied VR full-duplex codec-avatar agent (VAD+ASR+LLM cascade). The streaming TTS model is a genuine contribution (continuous-latent diffusion head, self-training halving RTF), but it is one component among face, body and Gaussian-avatar rendering models, and most evaluation targets lip sync, motion and a VR user study.
 **Abstract excerpt:** Spoken dialogue models now hold fluent real-time conversations, yet remain largely voices or flat-screen portraits that cannot share a user's 3D space or reorient as they move. We present I, ERICA, an end-to-end system for photorealistic, full-body Codec Agents that share a VR user's 3D space, converse live with expression and gesture, respond to user position, and stream 120 Hz stereo views to a standalone headset.
 
-**Decision:** [ ] accept  [ ] reject  [ ] accept-partial (note: _________)
+**Decision:** [x] accept  [ ] reject  [ ] accept-partial (note: _________) User 2026-12-26: accepted; the streaming TTS model is a substantive, evaluated contribution.
 
 ---

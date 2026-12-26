@@ -70,8 +70,8 @@
     "TTS"
   ],
   "relevance_score": 0.66,
-  "relevance_note": "Embodied VR full-duplex codec-avatar agent whose streaming TTS (diffusion head, self-training) is one contribution among face, body and rendering models; borderline because speech generation is one component of a largely avatar/systems paper.",
-  "status": "review",
+  "relevance_note": "Embodied VR full-duplex codec-avatar agent whose streaming TTS (diffusion head, self-training) is one contribution among face, body and rendering models; borderline because speech generation is one component of a largely avatar/systems paper. User 2026-12-26: accepted; the streaming TTS model is a substantive, evaluated contribution.",
+  "status": "accepted",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,

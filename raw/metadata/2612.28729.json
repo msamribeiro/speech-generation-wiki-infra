@@ -30,8 +30,8 @@
     "SCA"
   ],
   "relevance_score": 0.55,
-  "relevance_note": "Full-duplex turn-taking LM on an 80 ms clock trained on TTS-rendered synthetic conversations; borderline because input and output are text token streams (no speech consumed or generated), though it targets SCA timing behaviour and is designed as an S2S backbone.",
-  "status": "review",
+  "relevance_note": "Full-duplex turn-taking LM on an 80 ms clock trained on TTS-rendered synthetic conversations; borderline because input and output are text token streams (no speech consumed or generated), though it targets SCA timing behaviour and is designed as an S2S backbone. User 2026-12-26: accepted as an SCA scope exception (spoken turn-taking core built for a full-duplex speech-to-speech system); no speech is generated or evaluated in the paper (§7: \"this report evaluates neither\"), which the page must state.",
+  "status": "accepted",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,
