@@ -700,6 +700,18 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-26: #149-#153 ingested (batch 35)
+
+Corpus 1,636 pages; Q4 187 ingested, 72 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals after one fix). Weekly 85% -> 87%.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 149 | `2611.29226` Tenlai-TTS 2.0 | Tencent Yuanbao / Tencent Ethereal Audio Lab. Earlier Tenlai-TTS `2606.09234` cited and linked as the discrete-token predecessor. Queued: `autoregressive-codec-tts` on a continuous-latent LLM TTS. |
+| 150 | `2610.01012` Watch Your Speech (BMVC 2026) | Soongsil University / Seoul National University. BMVC card from the proceedings parse. Main session corrected 103.874 to 103.8737 (the value printed in the PDF; the parse had rounded it). |
+| 151 | `2611.29557` S2SCORE | IIT Dharwad / IIT Jammu. SLT 2026 pending sentence only, so preprint. `evaluation-metrics` earned (correlated with human judgments); `subjective-evaluation` on the paper's own listening study. |
+| 152 | `2611.30723` BiSAT | JAIST. Trains its own flow-matching decoder, so the slug stays. Queued: `self-supervised-speech` rests on SSL initialization of the tokenizer encoder. |
+| 153 | `2611.13614` Emilia2 | CUHK-Shenzhen / UIUC (17 authors). Dataset plus test set, validated with two models the authors train (Emilia2-AR, Emilia2-NAR). Emilia `2407.05361` linked as the predecessor (DNSMOS thresholds reused); NV-Bench `2603.15352` linked (its NVASR model produces the NV tags); VoxSafeBench not cited. `multilingual-tts` earned (both models trained on 41 languages, evaluated on 24). `subjective-evaluation` qualifies but was dropped at the six-slug cap. Queued: field significance and the masked-generative vocabulary gap. |
+
 ### 2026-12-26: #144-#148 ingested (batch 34)
 
 Corpus 1,631 pages; Q4 182 ingested, 77 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals). Weekly 84% -> 85%.
@@ -1203,6 +1215,9 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2612.31279` | concept scope | Nepal G2P/TTS: `multilingual-tts` only under the language-coverage exception (separate monolingual VITS voices from one recipe, evaluated in four languages; Dhimal has no checkpoint), a thinner case than MMS. Keep or drop? |
 | `2611.24094` | concept scope | 21Codec: `disentanglement` rests on the only ablation (21Codec-U), which removes the adversarial speaker classifier, formant-shift augmentation and speaker conditioning together; the speaker-probe drop (7.36% to 5.14%) cannot be attributed to the explicit mechanisms alone. Kept. Also `task: [codec]` (no TTS trained). |
 | `2611.24125` | concept scope | Location Matters: `disentanglement` excluded although the paper is framed as voice-style disentanglement (fixed per-layer gates only, no loss or adversarial objective); `emotion-synthesis` kept on automatic arousal/valence evaluation; `architectural-novelty` for a gated-fusion module with fixed gates. |
+| `2611.29226` | concept scope | Tenlai-TTS 2.0: `autoregressive-codec-tts` kept on an LLM TTS that predicts continuous latents rather than codec tokens (the slug's closest fit for LLM-based AR TTS; no continuous-AR slug exists). Keep, or drop and record as a vocabulary gap? |
+| `2611.30723` | concept scope | BiSAT: `self-supervised-speech` rests on the tokenizer encoder being initialized from a pretrained SSL model; no SSL representations are used as input or target after that. Keep or drop? |
+| `2611.13614` | field significance; vocabulary | Emilia2: `high` hinges on the full 229K-hour release, promised only upon acceptance (test set and pipeline released now; stated first in Limitations). Emilia2-NAR is a masked generative model with iterative parallel unmasking; no architecture tag fits, so it is untagged and described in prose (candidate for the BACKLOG tag list). `subjective-evaluation` dropped at the cap. |
 
 ---
 
