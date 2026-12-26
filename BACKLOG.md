@@ -248,9 +248,29 @@ for the next boundary.
         `disentanglement` (79 pages in 2025Q3, 3 in 2026Q4), `speaker-adaptation` (61 to 6), `voice-conversion`
         and task `VC` (77 to 12); vestigial concept slugs `foundation-lm` and `distillation` (2 pre-2025 pages each)
         and the `fine-tuning` stopgap (22); small but stable `singing`, `transformer-enc-dec-tts`; very broad
-        `subjective-evaluation` (717, about 44% of pages; decide whether it stays a concept or becomes a page flag)
+        `subjective-evaluation` (717, about 44% of pages; see the proposal below)
         and `evaluation-metrics` (585); growing `rlhf-speech`, `instruction-conditioned-tts`,
         `autoregressive-codec-tts`.
+  - [ ] **Proposal for `subjective-evaluation`** (user, 2026-12-26; decide at the Q4 gate). Not a deprecation
+        candidate: its share reflects how central listening tests are, and it is undercounted, because the
+        six-slug cap drops it first (2026-12-26: CaDiS `2611.38447`, Emilia2 `2611.13614`). The problem is that
+        `_claims/subjective-evaluation.yaml` (384 papers, 18 clusters) mixes evaluation-methodology findings
+        (automatic metrics diverge from perception, MOS context and population sensitivity, pairwise vs MOS
+        discrimination, confounded speaker similarity, listener bias, LLM judges vs humans, conversational
+        evaluation) with system claims that a listening test happened to confirm (codec/vocoder perceptual
+        ceilings, quality-speed tradeoffs, preference optimization gains). Two changes together:
+    - [ ] **B. Narrow the concept** to papers whose contribution concerns human evaluation itself (protocols,
+          listener effects, reliability, crowdsourcing, bias, human vs automatic or LLM judges). Re-scope the claim
+          YAML: keep the methodology clusters, move system claims to their own concepts. Expected size 50-100 papers.
+    - [ ] **C. Structured listening-test field on every page**, outside the slug cap, e.g.
+          `listening_test: {used, types: [MOS, CMOS, SMOS, MUSHRA, AB, ABX, preference, ranking], raters,
+          rater_type: crowd/expert/native, platform, stimuli, ci_reported, significance_tested}` ("not reported"
+          where absent). Supports corpus counts on how papers collect subjective metrics: share of papers with human
+          tests per quarter, protocol mix over time, how often rater counts, confidence intervals and significance
+          tests are reported. Cost: page-schema change (docs/schemas, ingest skill and standing block, health
+          check); backfill of about 1,650 pages by a scripted first pass over parsed papers (test types, rater
+          counts), with review only where the extraction is uncertain. Also decide where the counts are reported
+          (a recurring evaluation-practices section in quarterly reports, or a standing page).
 
 - [ ] **`turn-taking`** (concept): turn-taking prediction, endpointing and end-of-turn detection, and full-duplex floor
       control for spoken conversational agents. Pages currently tagged by proximity only. Candidates: Triadic VAP
