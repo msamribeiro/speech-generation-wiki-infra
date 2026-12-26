@@ -1,7 +1,8 @@
 {
   "id": "2611.22593",
   "source_ids": {
-    "arxiv": "2611.22593"
+    "arxiv": "2611.22593",
+    "doi": "10.1109/taslpro.2026.3751937"
   },
   "title": "High-Fidelity Binarized Neural Vocoder",
   "authors": [
@@ -22,7 +23,7 @@
   "version_date": "2026-11-17",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-26",
   "url": "https://arxiv.org/abs/2611.22593",
   "pdf_url": "https://arxiv.org/pdf/2611.22593.pdf",
   "pdf_path": "raw/papers/2611.22593.pdf",
@@ -34,9 +35,24 @@
   ],
   "relevance_score": 0.85,
   "relevance_note": "IEEE TASLP accepted; binarized (1-bit) time-frequency neural vocoder for efficient high-fidelity waveform generation.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "9618bed"
+    }
+  ],
+  "peer_reviewed_venue": "IEEE TASLP",
+  "peer_reviewed_venue_type": "journal",
+  "url_peer_reviewed": "https://doi.org/10.1109/TASLPRO.2026.3751937"
 }
