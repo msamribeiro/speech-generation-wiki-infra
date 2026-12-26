@@ -128,6 +128,34 @@ class SnapshotGeneratorTests(unittest.TestCase):
             self.assertEqual(assessment["cutoff_assessment"]["confidence"], "medium")
             self.assertEqual(first["digest"], canonical_digest(first, omit_digest=True))
 
+    def test_merged_preprint_uses_canonical_date_and_counts_once(self) -> None:
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as directory:
+            wiki = self._wiki(directory)
+            metadata = wiki / "raw" / "metadata"
+            metadata.mkdir(parents=True)
+            (metadata / "p0.json").write_text(
+                '{"is_duplicate": true, "canonical_id": "p1", "wiki_page_id": "p1"}'
+            )
+            (wiki / "papers" / "p0.md").unlink()
+            with patch("scripts.freeze_reconciliation_snapshot.ROOT", wiki):
+                result = generate_snapshot(
+                    wiki_dir=wiki, snapshot_id="2025-Q3", period="2025-Q3",
+                    evidence_cutoff="2025-09-30", activity_start="2025-07-01",
+                    activity_end="2025-09-30", baseline_cutoff="2025-06-30",
+                    assessment_as_of="2026-09-12", run_ids=["review"],
+                    infra_commit="abc1234", content_commit="def5678",
+                )
+            self.assertEqual(result["baseline_papers"], [])
+            self.assertEqual(result["activity_papers"], ["p1"])
+            self.assertEqual([p["id"] for p in result["included_papers"]], ["p1"])
+            self.assertEqual(result["concepts"][0]["method_families"][0]["cutoff_papers"], ["p1"])
+            for record in result["concepts"] + result["broader_claims"]:
+                for claim in record.get("claim_clusters", [record]):
+                    self.assertIsNone(claim["baseline_assessment"])
+                    self.assertEqual(claim["cutoff_assessment"]["supporting_papers"], ["p1"])
+
     def test_run_must_be_finalized_human_review(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             wiki = self._wiki(directory)

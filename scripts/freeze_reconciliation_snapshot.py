@@ -83,13 +83,32 @@ def _paper_frontmatter(wiki_dir: Path, paper_id: str) -> dict:
     return data
 
 
-def _paper_catalog(wiki_dir: Path, graphs: dict[str, dict]) -> dict[str, dict]:
+def _snapshot_aliases(wiki_dir: Path, graphs: dict[str, dict]) -> dict[str, str]:
+    """Resolve merged pages without changing the reviewed concept graphs."""
+    aliases = {}
+    for graph in graphs.values():
+        for paper in graph.get("papers") or []:
+            paper_id = paper["id"]
+            if paper_id in aliases or (wiki_dir / "papers" / f"{paper_id}.md").exists():
+                continue
+            metadata = ROOT / "raw" / "metadata" / f"{paper_id}.json"
+            if not metadata.is_file():
+                raise SnapshotError(f"paper page does not exist: {paper_id}")
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            target = record.get("canonical_id")
+            if not record.get("is_duplicate") or not target or target != record.get("wiki_page_id"):
+                raise SnapshotError(f"missing paper has no confirmed canonical page: {paper_id}")
+            aliases[paper_id] = target
+    return aliases
+
+
+def _paper_catalog(wiki_dir: Path, graphs: dict[str, dict], aliases: dict[str, str]) -> dict[str, dict]:
     catalog: dict[str, dict] = {}
     for concept, graph in sorted(graphs.items()):
         for paper in graph.get("papers") or []:
             if not isinstance(paper, dict) or not isinstance(paper.get("id"), str):
                 raise SnapshotError(f"{concept}: every paper requires a string id")
-            paper_id = paper["id"]
+            paper_id = aliases.get(paper["id"], paper["id"])
             published_date = _date_text(
                 paper.get("published_date"), f"{concept}:{paper_id}:published_date"
             )
@@ -97,7 +116,9 @@ def _paper_catalog(wiki_dir: Path, graphs: dict[str, dict]) -> dict[str, dict]:
             canonical_date = _date_text(
                 frontmatter.get("published_date"), f"papers/{paper_id}:published_date"
             )
-            if published_date != canonical_date:
+            if paper["id"] in aliases:
+                published_date = canonical_date
+            elif published_date != canonical_date:
                 raise SnapshotError(
                     f"{concept}:{paper_id}: published_date differs from canonical paper page"
                 )
@@ -228,7 +249,17 @@ def generate_snapshot(
     reconciliation_dir = wiki_dir / "_claims" / "_reconciliation"
     registry = load_yaml(reconciliation_dir / "registry.yaml")
     _validate_runs(reconciliation_dir, run_ids, graphs, registry, dates["evidence_cutoff"])
-    catalog = _paper_catalog(wiki_dir, graphs)
+    aliases = _snapshot_aliases(wiki_dir, graphs)
+    catalog = _paper_catalog(wiki_dir, graphs, aliases)
+
+    def canonical_ids(ids):
+        return {aliases.get(str(item), str(item)) for item in ids}
+
+    def canonical_evidence(claim):
+        return {**claim, **{
+            role: sorted(canonical_ids(claim.get(role) or []))
+            for role in ("supporting_papers", "contradicting_papers", "refining_papers")
+        }}
     included_ids = {
         paper_id
         for paper_id, paper in catalog.items()
@@ -250,13 +281,14 @@ def generate_snapshot(
     concepts: list[dict] = []
     cluster_by_ref: dict[str, dict] = {}
     for concept, graph in sorted(graphs.items()):
-        graph_papers = {str(item["id"]) for item in graph.get("papers") or []}
+        graph_papers = canonical_ids(item["id"] for item in graph.get("papers") or [])
         eligible = graph_papers & included_ids
         baseline = graph_papers & baseline_ids
         clusters = []
         for cluster in sorted(graph.get("claim_clusters") or [], key=lambda item: item["id"]):
             ref = f"{concept}#{cluster['id']}"
             cluster_by_ref[ref] = cluster
+            cluster = canonical_evidence(cluster)
             clusters.append(
                 {
                     "ref": ref,
@@ -268,7 +300,7 @@ def generate_snapshot(
             )
         families = []
         for family in sorted(graph.get("method_families") or [], key=lambda item: item["id"]):
-            family_papers = set(map(str, family.get("papers") or []))
+            family_papers = canonical_ids(family.get("papers") or [])
             if not family_papers.issubset(graph_papers):
                 raise SnapshotError(f"{concept}:{family['id']}: method family contains unknown papers")
             families.append(
@@ -302,7 +334,7 @@ def generate_snapshot(
         for field, papers in derived.items():
             if papers != set(map(str, broader.get(field) or [])):
                 raise SnapshotError(f"{broader['id']}: {field} differs from member-derived evidence")
-        bounded = {**broader, **{field: sorted(papers) for field, papers in derived.items()}}
+        bounded = canonical_evidence(broader)
         broader_claims.append(
             {
                 "id": broader["id"],
