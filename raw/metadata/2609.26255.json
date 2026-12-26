@@ -24,7 +24,7 @@
   "version_date": "2026-08-13",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-26",
   "url": "https://arxiv.org/abs/2609.26255",
   "pdf_url": "https://arxiv.org/pdf/2609.26255.pdf",
   "pdf_path": "raw/papers/2609.26255.pdf",
@@ -37,9 +37,21 @@
   ],
   "relevance_score": 0.92,
   "relevance_note": "Scene-level TTS benchmark for drama dubbing (timbre consistency, emotional expressiveness, long-form rhythm); a core synthetic-speech evaluation resource.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "414f4a0"
+    }
+  ]
 }
