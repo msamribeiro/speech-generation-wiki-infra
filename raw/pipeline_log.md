@@ -1,5 +1,6 @@
 ## 2026-12-26
 
+- review | 2611.25569 (UMelCodec: An Ultra-Low-Bitrate and Lightweight Mel-Domain Neural Speech Codec) | 1 paper | re-dated | IEEE SPL version verified on Crossref (DOI 10.1109/lsp.2026.3754950); record-creation date 2026-11-17 stands in for Early Access (IEEE journal rule), so journal_date 2026-11-17 and published_date 2026-11-19 -> 2026-11-17 (still Q4); page ingested from the preprint with the italic note
 - review | 2611.22593 (High-Fidelity Binarized Neural Vocoder) | 1 paper | re-dated | IEEE TASLP version verified on Crossref (DOI 10.1109/taslpro.2026.3751937); the record-creation date 2026-11-10 stands in for Early Access (IEEE journal rule, 2026-11-24), so journal_date 2026-11-10 and published_date 2026-11-17 -> 2026-11-10 (still Q4); page ingested from the preprint with the italic note
 - download | arXiv top-up 2026-12-26 | 23 accepted papers | 23 downloaded, 0 failed | `download_pdfs.py` now takes the User-Agent contact from `SPEECH_WIKI_CONTACT` (generic client name when unset)
 - parse | arXiv top-up 2026-12-26 | 23 papers (`batch_convert.py --workers 3 --ids`) | 23 done, 0 failed, 53.6 min | Q4 queue now 92 accepted and parsed, including Q3 late addition 2609.26255
