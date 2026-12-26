@@ -219,44 +219,6 @@ vocabulary design decision (docs/schemas/vocabulary.md) before any filter/ingest
 - [ ] Re-review papers previously rejected/flagged under the FAMA/MLC-SLM pattern once the vocabulary exists, to see
       which would now qualify on their own merits (not retroactively, just going forward)
 
-## Research Project: Subjective Evaluation Practices at Scale [P2 · exploratory]
-
-User idea (2026-12-26), still being thought through: an analysis paper on how speech-generation papers run
-subjective evaluations, as a successor to Wester, Valentini-Botinhao and Henter, "Are we using enough listeners? No!
-An empirically-supported critique of Interspeech 2014 TTS evaluations" (Interspeech 2015,
-https://www.isca-archive.org/interspeech_2015/wester15c_interspeech.pdf). That paper surveyed one venue (Interspeech
-2014: 188 papers matched "synthesis", 64 synthesized speech and ran a subjective evaluation), coded listener numbers
-per MOS and preference test (more than 60% of papers drew conclusions from fewer than 20 listeners; about 40% of
-studies used 1-10), listed details papers omit (listener demographics, language, sentence domain, number of test
-samples, question asked, listening conditions), and re-analysed Blizzard 2013 data (stable MOS naturalness needs more
-than 30 listeners; 150 judgements per MOS value as a minimum; volunteers noisier, experts diverge from the general
-population). **The main advantage now is scale:** agent-assisted coding, as in this wiki, can cover thousands of papers
-across venues and years instead of one proceedings volume.
-
-- [ ] Decide the framing: (a) a focused, Wester-style analysis of evaluation practice (counts, reporting gaps,
-      thresholds met), possibly with a like-for-like Interspeech 2014 vs 2025/2026 replication; or (b) a broader,
-      more survey-like "how to evaluate generated speech" paper (subjective and automatic methods, LLM judges,
-      recommendations), with the practice analysis as one part.
-- [ ] Coding scheme from the Wester checklist plus their omitted-details list, extended for current practice:
-      test types (MOS, CMOS, SMOS, MUSHRA, AB/ABX, preference, ranking), listeners per test, judgements per system,
-      test samples, listener type and nativeness, platform (crowdsourcing or lab), listening conditions, question
-      wording, references and anchors, confidence intervals and significance tests, and substitutes for listeners
-      (predicted MOS such as UTMOS, LLM or audio-LLM judges, human checks that only validate an automatic judge).
-      Check how many papers meet the 30-listener and 150-judgement thresholds.
-- [ ] Shares its data layer with the `listening_test` page field (Candidate Concepts and Tags, taxonomy review,
-      `subjective-evaluation` proposal option C): let the coding scheme define that field.
-- [ ] Corpus: the wiki corpus is relevance-filtered, so a replication needs its denominator from the full proceedings
-      index. Select venues from metadata venue fields (`venue`, `peer_reviewed_venue`), not ID prefixes: many
-      Interspeech papers live under arXiv IDs (2026-12-26: 122 `interspeech-2025-*` and 68 `interspeech-2026-*` page
-      IDs). Freeze and document the corpus.
-- [ ] Validity for publication: agent extraction verified by human coding on a stratified sample (report agent-human
-      agreement per variable; full verification of key variables); a written coding manual; release the coded
-      dataset.
-- [ ] Possible pilot: about 30 Interspeech 2026 papers, agent extraction plus the user's hand coding, to measure
-      agreement before scaling.
-- [ ] Optional empirical part (outside the wiki pipeline): re-analyse public listening-test data to update listener
-      and judgement thresholds for crowdsourced MOS (candidate datasets to be checked).
-
 ## Candidate Concepts and Tags [P1 · gate before each quarter's integration manifest freeze]
 
 Register of possible new concept slugs, task terms and scope-note changes surfaced during ingest. **Promotion rule
