@@ -75,6 +75,16 @@ and decide each candidate with the user (promote, keep waiting, or drop). Promot
 computed, so that back-tagged `related_concepts` are part of it; never promote mid-ingestion or mid-cycle
 (user, 2026-12-24).
 
+The same gate reviews the existing taxonomy (user, 2026-12-26): categories evolve with the field, so
+existing concept slugs and task tags can be kept, merged, split, renamed or deprecated, decided together
+with the candidates. Work from a taxonomy report (per slug and task tag: pages per quarter, share of each
+quarter's pages, four-quarter trend, claim-cluster size, co-occurrence with other tags; see "Taxonomy
+Review" in `BACKLOG.md` for the report and review triggers). Triggers flag a tag for discussion, never act
+on their own. A deprecated or merged slug is never erased: existing page tags stay, published snapshots and
+reports are immutable, and the registry records the old slug, its successor and the date so trend reports
+can join the two series. New tags stop at once; any back-tagging or retagging goes through review, as for
+promotion.
+
 Create one authoritative manifest in the active session record before Phase 1. It must state:
 
 - evidence cutoff and inclusive date range;

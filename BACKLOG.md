@@ -231,6 +231,27 @@ for the next boundary.
 
 **Next gate: before freezing the Q4 2026 integration manifest.**
 
+- [ ] **Taxonomy review of existing slugs and task tags** (user, 2026-12-26; runs at the same gate, see
+      `docs/integration-protocol.md` §2). Categories should evolve with the field: under-used or overlapping tags may
+      be merged or deprecated, overgrown ones split.
+  - [ ] Write `scripts/taxonomy_report.py`: for every concept slug and task tag, pages per quarter, share of each
+        quarter's pages (normalizes for quarter size), four-quarter trend, claim-cluster count from `_claims/`, and
+        pairwise co-occurrence; include the candidates above (pages listed) so promotions and deprecations are
+        decided side by side.
+  - [ ] Review triggers (flag for discussion only): under about 2% of a quarter's pages for two quarters running,
+        or under 5 pages a quarter; over about 40% of pages (too broad to discriminate); most pages also carry one
+        other tag (merge candidate). Calibrate the thresholds on the first report.
+  - [ ] Decision options per flagged tag: keep (stable niche), merge, split, rename, deprecate (stop tagging new
+        pages, keep existing tags). Record each with a successor mapping and date in the vocabulary/registry so
+        snapshots stay immutable and trend reports can bridge old and new slugs.
+  - [ ] First-pass signals from a raw count of 1,648 pages (2026-12-26, Q4 2026 partial): fading
+        `disentanglement` (79 pages in 2025Q3, 3 in 2026Q4), `speaker-adaptation` (61 to 6), `voice-conversion`
+        and task `VC` (77 to 12); vestigial concept slugs `foundation-lm` and `distillation` (2 pre-2025 pages each)
+        and the `fine-tuning` stopgap (22); small but stable `singing`, `transformer-enc-dec-tts`; very broad
+        `subjective-evaluation` (717, about 44% of pages; decide whether it stays a concept or becomes a page flag)
+        and `evaluation-metrics` (585); growing `rlhf-speech`, `instruction-conditioned-tts`,
+        `autoregressive-codec-tts`.
+
 - [ ] **`turn-taking`** (concept): turn-taking prediction, endpointing and end-of-turn detection, and full-duplex floor
       control for spoken conversational agents. Pages currently tagged by proximity only. Candidates: Triadic VAP
       `interspeech-2025-2660`, turn-taking survey `2025.iwsds-1.27`, Phoenix-VAD `2509.20410`, prosodic/lexical cues
