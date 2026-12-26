@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-26 (latest, wrap-up): batches 32-37 (31 pre-flighted papers, #134-#164) and #165 CaDiS `2611.38447` (pre-flighted and ingested singly) are ingested; corpus 1,648 pages; Q4 199 ingested, 60 accepted, none pre-flighted. The 15-row verification queue is resolved (four page edits; continuous-latent autoregressive TTS added to BACKLOG "Candidate Concepts and Tags"; two rules added to the protocol and standing block: SSL weight initialization alone does not earn `self-supervised-speech`, and promised-only datasets rate at most `moderate`). Queue: `ingest_queue.py --from 2026-10-01 --to 2026-12-31`. Next: pre-flight the 60 remaining accepted Q4 papers, starting with S3-S2ST `2610.36777`, then ingest one at a time. Weekly usage ended at 91% (limit raised to 95% for this session; resets 2026-12-27 05:00).**
+**2026-12-26 (latest, wrap-up): batches 32-37 (31 pre-flighted papers, #134-#164) and #165 CaDiS `2611.38447` (pre-flighted and ingested singly) are ingested; corpus 1,648 pages; Q4 199 ingested, 60 accepted, none pre-flighted. The 15-row verification queue is resolved (four page edits; continuous-latent autoregressive TTS added to BACKLOG "Candidate Concepts and Tags"; two rules added to the protocol and standing block: SSL weight initialization alone does not earn `self-supervised-speech`, and promised-only datasets rate at most `moderate`). Queue: `ingest_queue.py --from 2026-10-01 --to 2026-12-31`. Later on 2026-12-26: all 60 pre-flighted (batches 38-49, #166-#225; see "Pre-flighted queue: batches 38-49"); SOFT `2612.25816` awaits a user scope decision. Next: ingest from #166 S3-S2ST `2610.36777`, one at a time. Weekly usage ended at 91% (limit raised to 95% for this session; resets 2026-12-27 05:00).**
 
 Earlier 2026-12-26 resume line: batches 32-37 pre-flighted (31 papers, #134-#164; see "Pre-flighted queue: batches 32-37"), including a second Q3 late addition, Text Judges `2612.28076` (arXiv 2026-08-27; NLPCC acceptance unverifiable). Queue: `ingest_queue.py --from 2026-10-01 --to 2026-12-31 --extra 2609.26255 2612.28076`. Next: ingest from #134 SceneTTS-Bench `2609.26255`, one at a time; weekly usage was 80% at pre-flight (stop at 85%, resets 2026-12-27 05:00). After this slice, 62 accepted papers remain un-pre-flighted.
 
@@ -474,6 +474,103 @@ acoustic representations in a real-time dialogue system (speech-side tags only).
 | 19 | 71 | `2026.emnlp-main.995` | Decoupled data for FSM-based full-duplex dialogue | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2609.03321. |
 | 19 | 72 | `2026.findings-emnlp.1120` | Multi-neighbor token prediction for codec LMs | Card `EMNLP 2026 (Findings) · 2026 · Conference`; no arXiv twin. Same group as EmoVoice `2504.12867`, VARSTok `2509.04685` and UniCodec `2025.acl-long.937` (have pages); link them only if cited. |
 | 19 | 73 | `2026.findings-emnlp.1201` | RelayS2S | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2603.23346. |
+
+## Pre-flighted queue: batches 38-49 (2026-12-26)
+
+Queue order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31`, #166-#225 (queue positions 1-60;
+the whole remaining Q4 queue). Same checks as batches 32-37:
+- whole-corpus title dedup (only generic "Technical Report" matches and LRAC 2025 baselines `2510.00264`, all distinct papers);
+- an author screen against ingested records (all overlaps are distinct papers);
+- page 1 of every PDF read with `pypdfium2`;
+- a citing-page grep under each ID (no page cites any of the sixty);
+- an arXiv twin search (no twins);
+- all sixty are parsed;
+- review-queue decisions checked (`2610.04826`, `2612.41148`, `2612.21664`, `2612.28729` accepted in triage).
+
+Venue pass (Crossref title search: none of the acceptance claims below has a record yet):
+- **NeurIPS 2026 (dated 2026-12-07, forum links user-verified 2026-12-19):** GS-Codec `2610.04651`, EchoChat `2610.04826`,
+  VIPBench `2611.05638` and WaveGen `2611.12527` carry the NeurIPS camera-ready footer on page 1: NeurIPS card, no italic
+  note. `2611.18898` is the pre-acceptance arXiv version: preprint card plus the italic note.
+- **Pending acceptances (arXiv date plus "The authors state that the paper is accepted to X; this page summarizes the arXiv
+  preprint."):** IEEE SLT 2026 `2612.05671`, `2612.29967`; AAAI 2027 `2612.06192`, `2612.10275`, `2612.20609`, `2612.21367`,
+  `2612.33294`, `2612.37696`; ICLR 2027 `2612.30247`, `2612.36528`, `2612.38256` (page-1 headers; OpenReview is gated, so
+  unverifiable).
+- **Not acceptances (preprints, no sentence):** "Submitted to" OJSP (`2612.00824`) and ICASSP 2027 (`2610.34653`); "Under
+  review" (`2612.23558`); "Work in progress" (`2612.05670`); IEEE-member template only (`2611.25503`).
+- **Version date:** `2611.25503` is ingested from v2 (2026-12-16).
+- **Scope (the three open checks):** `2612.38256` Agreeing on Allocation is in scope: it changes the reconstruction and is
+  evaluated on speech (PESQ, a listening study), unlike rejected `2610.20471`. `2612.39974` SpeechReader is in scope: its
+  decoder synthesizes speech, and editing and voice cloning are evaluated. `2612.25816` SOFT replies in text only
+  (Limitations: "both replying in text"; raters listen to the user's clip): **user decision pending**; precedent is split
+  between same-group ParaBridge `2606.10581` (text replies, ingested) and EMODE `2610.06956` (rejected).
+- **Scope notes:** RoCS-Turn `2612.10891` generates no speech (turn-taking predictor, Phoenix-VAD precedent) and
+  Duplex-Qwen3-4B `2612.28729` must state that no speech is generated or evaluated.
+
+Author-overlap notes name papers with a page that share several authors. They are not affiliation claims, so verify against
+the PDF, and link them only if the paper cites them.
+
+| Batch | # | ID | Paper | Paper-specific note |
+|---|---|---|---|---|
+| 38 | 166 | `2610.36777` | S3-S2ST (semantically supervised streaming S2ST) | `task: [SCA]`; `speech-to-speech` (S2S translation). Same group as X-Translator `2607.17544` (5 of 10) and #200 `2612.14337`; link if cited. |
+| 38 | 167 | `2612.00824` | UTMOST (multi-task emotional-TTS quality predictor) | Submitted to OJSP (preprint). `task: [TTS, evaluation]`. `evaluation-metrics` precedent (validated against human ratings). Same group as `2610.09448` (5 of 8). |
+| 38 | 168 | `2612.01343` | BA (Egyptian Arabic voice cloning; metrics pick the wrong model) | Single author (Queen's University). Metric-selection finding: `evaluation-metrics` precedent; `subjective-evaluation` only with real listeners. |
+| 38 | 169 | `2612.01849` | Dr.EMO (de-biased reward optimization for emotional TTS) | Same group as `2603.16483` (7 of 10), StyleBench `2603.07599`, SageLM `2508.20916`. |
+| 38 | 170 | `2612.05282` | Reveal time distribution distillation (masked diffusion TTS) | Masked diffusion: `architecture: [diffusion]` (MaskGCT precedent). Same group as #185 `2612.12071`. |
+| 39 | 171 | `2612.05410` | Caesura (conversational speech pretraining for TTS) | Single author (Manifestro). Caesura 0.6B; companion of #224 Caesura 1.3 `2612.38790`. |
+| 39 | 172 | `2612.05670` | Heard but Not Spoken (paralinguistic bottleneck in SLMs) | "Work in progress" (preprint). Generates spoken responses (text and speech tokens). Overlap MP-Bench `2026.findings-emnlp.1437`. |
+| 39 | 173 | `2612.05671` | EmoPilot (label-free emotion cue prediction) | SLT 2026 pending sentence (IEEE copyright line on page 1; not on Crossref). |
+| 39 | 174 | `2612.06192` | Mask-driven multi-token prediction for speech LLMs | AAAI 2027 pending sentence. `task: [SCA, TTS]`. Overlap UNISON `2605.31530`, SemaVoice `2605.16964`. |
+| 39 | 175 | `2612.07608` | Uzbek TTS data requirements (F5-TTS vs VITS) | Same two authors as #213 `2612.34401`. F5-TTS is `2025.acl-long.313`. |
+| 40 | 176 | `2612.07804` | VoXtream3 (streaming multilingual TTS) | Technical report (preprint card). KTH; same three authors as VoXtream `2509.15969` and VoXtream2 `2603.13518`. Apply the `multilingual-tts` rule. |
+| 40 | 177 | `2612.08475` | Spero-1 (open-weight English TTS) | Technical report. Same four authors as Antalia-2 Mini `2611.13811`; organization from page 1. |
+| 40 | 178 | `2612.11830` | SkyAudio-V1 (full-scene audio understanding, generation, editing) | Skywork AI. Unified speech, music and sound model: tag the speech side only. Apply the `multilingual-tts` rule. |
+| 40 | 179 | `2610.04651` | GS-Codec (Gaussian-splatting codec bottleneck) | NeurIPS camera-ready (page-1 footer): card `NeurIPS · 2026 · Conference`, `[→ Paper]` forum (`url_peer_reviewed`), `[→ Preprint]` arXiv; no italic note. `task: [codec]`. |
+| 40 | 180 | `2610.04826` | EchoChat (empathetic spoken dialogue reasoning) | NeurIPS camera-ready (page-1 footer): card `NeurIPS · 2026 · Conference`, `[→ Paper]` forum (`url_peer_reviewed`), `[→ Preprint]` arXiv; no italic note. Accepted in triage (spoken responses generated and rated): do not stop on scope. |
+| 41 | 181 | `2611.05638` | VIPBench (voice identity perception benchmark) | NeurIPS camera-ready (page-1 footer): card `NeurIPS · 2026 · Conference`, `[→ Paper]` forum (`url_peer_reviewed`), `[→ Preprint]` arXiv; no italic note. `subjective-evaluation` only if real listeners judge audio. |
+| 41 | 182 | `2611.12527` | WaveGen (end-to-end waveform generation) | NeurIPS camera-ready (page-1 footer): card `NeurIPS · 2026 · Conference`, `[→ Paper]` forum (`url_peer_reviewed`), `[→ Preprint]` arXiv; no italic note. Same two authors as PeriodWave `iclr-2025-tQ1PmLfPBL` and others. |
+| 41 | 183 | `2611.18898` | Factorized self-supervised speech tokenization | Pre-acceptance arXiv version: preprint card plus the italic note "A [peer-reviewed version](https://openreview.net/forum?id=n0PEFDbLxC) appeared at NeurIPS 2026. This page, including its metrics and claims, summarizes the arXiv preprint." (user-verified 2026-12-19). `task: [codec]`. Ubisoft La Forge; overlap kNN-VC `2305.18975`, LinearVC. |
+| 41 | 184 | `2612.10275` | One Voice, Unlimited Singing (speech-based singing voice cloning) | AAAI 2027 pending sentence. `task: [singing]`. |
+| 41 | 185 | `2612.12071` | Codec latents as flow-matching TTS targets | IIT Madras; same group as #170 `2612.05282`; overlap `2026.multilll-1.6`. |
+| 42 | 186 | `2612.12745` | Continuous TTS interface for dysarthric speech reconstruction | `task: [VC]`; apply the VC rule. |
+| 42 | 187 | `2612.13684` | AmphionLive (open full-duplex voice agent) | Technical report. Amphion; same group as `2611.06982` (7 of 10). |
+| 42 | 188 | `2612.14317` | Easy to Reconstruct, Hard to Generate (target writability) | Analysis of generation targets. `task: [TTS, SCA]`; `evaluation-metrics` only under the precedent. |
+| 42 | 189 | `2612.14602` | Content-stratified evaluation of adapted codec TTS (health communication) | `task: [TTS, evaluation]`. Apply the `multilingual-tts` rule. |
+| 42 | 190 | `2610.34653` | Heard Enough to Act (early tool calling) | Submitted to ICASSP 2027 (preprint). Spoken agent: speech in, tool calls out; TTS only builds the corpus and earns no concepts. |
+| 43 | 191 | `2612.16022` | LongCat-AudioDiT2 (unified post-training, AR and NAR diffusion TTS) | Meituan; same six authors as LongCat-AudioDiT `2603.29339`. Continuous-latent AR branch keeps `autoregressive-codec-tts` (DiTAR precedent). |
+| 43 | 192 | `2612.41148` | I, ERICA (embodied real-time codec agents) | Accepted in triage (streaming TTS model is a substantive, evaluated contribution): do not stop on scope. Tag the speech side only. |
+| 43 | 193 | `2610.25292` | Does expert supervision improve TTS? (preference optimization study) | NUS; same three authors as `2603.05373`. |
+| 43 | 194 | `2612.18324` | WaveRL (RL for expressive speech distillation in LALMs) | Same group as WavAlign `2026.findings-acl.114` and VoxMind `2604.15710`. |
+| 43 | 195 | `2612.10891` | RoCS-Turn (turn-taking prediction on real user conversations) | Turn-taking predictor; generates no speech (stated in the paper): page must say so. Phoenix-VAD `2509.20410` precedent. |
+| 44 | 196 | `2612.20156` | Irodori-TTS v5 technical report | Technical report; independent researcher. |
+| 44 | 197 | `2612.20173` | Orpheus-3B fine-tuned for Tajik | 4 pages; Saidzoda AI Lab. |
+| 44 | 198 | `2612.20609` | LISTEN (listwise speech reward model) | AAAI 2027 pending sentence. `task: [TTS, evaluation]`. Overlap Tenlai-TTS 2.0 `2611.29226` (5 of 10). |
+| 44 | 199 | `2612.20795` | Hojo-TTS-Light V2 technical report | Technical report (HojoAI). Overlap Revise-TTS `2610.19499`. |
+| 44 | 200 | `2612.14337` | Cross-lingual voice-preservation evaluation in S2ST | `task: [SCA, evaluation]`. Same group as #166 S3-S2ST. |
+| 45 | 201 | `2612.21367` | EchoSeal (generative speech watermarking) | AAAI 2027 pending sentence. Watermarking: `task: [TTS]` (GAMW `2610.15082` precedent). |
+| 45 | 202 | `2612.21664` | Fish Audio Realtime1-Mini technical report | Accepted in triage (speech-in, text-out reasoning core of a full-duplex voice agent): do not stop on scope; the page states its own model outputs text. |
+| 45 | 203 | `2612.21839` | AFTER (intrinsic alignment feedback for TTS) | SJTU X-LANCE; overlap dots.tts `2606.07080`, LSCodec. |
+| 45 | 204 | `2612.21896` | BED (boundary and expansion driven acceleration) | Tsinghua; overlap `interspeech-2026-1069`, TC-DBI `interspeech-2026-1242`. |
+| 45 | 205 | `2612.23558` | Bridge-Duplex (full-duplex S2S dialogue) | "Under review" (preprint). `speech-to-speech` (dialogue). |
+| 46 | 206 | `2612.24460` | Small Enough for One Core (4.6M-parameter multilingual streaming TTS) | University of Belgrade. Apply the `multilingual-tts` rule. |
+| 46 | 207 | `2611.25503` | Joint LM for in-the-wild speech-scene generation | v2 source (2026-12-16). IEEE-member template, no acceptance (preprint). SNU. |
+| 46 | 208 | `2612.25816` | SOFT (test-time self-distillation for implicit response control) | **User decision pending (scope):** replies are text only (Limitations: "both replying in text"); human raters listen to the user clip, not to generated speech. |
+| 46 | 209 | `2612.26159` | LIVoice-Simul technical report (simultaneous S2ST) | Technical report. `speech-to-speech` (simultaneous S2S translation). |
+| 46 | 210 | `2612.28729` | Duplex-Qwen3-4B (full-duplex turn-taking LM) | SCA scope exception (user 2026-12-26): the page must state that no speech is generated or evaluated (§7). |
+| 47 | 211 | `2612.29967` | PromptDub (multimodal director prompts for dubbing) | SLT 2026 pending sentence ("Accepted/presented at IEEE SLT 2026"). |
+| 47 | 212 | `2612.33294` | PATHOS-TTS (path-specific causal emotion editing) | AAAI 2027 pending sentence. |
+| 47 | 213 | `2612.34401` | Low-latency Uzbek VITS for telephony | Same two lead authors as #175 `2612.07608`. |
+| 47 | 214 | `2612.35814` | LRAC 2.0 baseline systems | Cisco. `task: [codec]`. Distinct from LRAC 2025 baselines `2510.00264` and description `2510.23312`; link if cited. |
+| 47 | 215 | `2612.30247` | Conversational multi-talker S2ST | ICLR 2027 pending sentence (page-1 header; unverifiable). Amazon. `speech-to-speech` (S2S translation). |
+| 48 | 216 | `2612.36528` | CueDuet (paralinguistic-aware spoken dialogue distillation) | ICLR 2027 pending sentence (page-1 header). If it cites LLaMA-Omni 2, flag it rather than choosing between `2025.acl-long.912` and `2505.02625` (duplicate decision pending). |
+| 48 | 217 | `2612.36760` | FineCtrl-TTS (customer-service TTS evaluation and control) | `task: [TTS, evaluation]`. NTU. |
+| 48 | 218 | `2612.36890` | RAPID (relaxed speculative decoding for TTS) | Same group as DELTA-TTS `2607.04140` (4 of 5). |
+| 48 | 219 | `2612.37696` | LAST (unified VC and speaker anonymization across languages) | AAAI 2027 pending sentence. `task: [VC]`; same six authors as Zero-VC `2606.20218`. Apply the `multilingual-tts` rule only to TTS output. |
+| 48 | 220 | `2612.38256` | Agreeing on Allocation (selective adaptation for frozen codecs) | ICLR 2027 pending sentence. Scope settled at pre-flight: in scope (changes reconstruction, speech PESQ and a listening study), unlike rejected `2610.20471`. `task: [codec]`. |
+| 49 | 221 | `2612.38581` | ExpCritic (expressiveness judge model) | `task: [TTS, evaluation]`; `evaluation-metrics` if validated against humans. Overlap Qwen-Audio-3.0-TTS `2607.23938` (5 of 9). |
+| 49 | 222 | `2612.38633` | VOX (language models speak in waveforms) | Independent researcher and Microsoft. |
+| 49 | 223 | `2612.38755` | LeanTTS (compact streaming zero-shot TTS) | IOA, Chinese Academy of Sciences. |
+| 49 | 224 | `2612.38790` | Caesura 1.3 (Kazakh, Russian, code-switched) | Companion of #171 `2612.05410`. Apply the `multilingual-tts` rule (Kazakh, Russian, code-switched). |
+| 49 | 225 | `2612.39974` | SpeechReader (text LLMs read and write speech via SpectroText) | Scope settled at pre-flight: the decoder synthesizes speech and editing and voice cloning are evaluated (Seed-TTS-eval WER). Overlap VoiceCraft `2403.16973`. |
 
 ## Pre-flighted queue: batches 32-37 (2026-12-26)
 
