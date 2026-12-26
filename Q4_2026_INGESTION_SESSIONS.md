@@ -700,6 +700,14 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-26: #165 pre-flighted and ingested (single paper)
+
+Corpus 1,648 pages; Q4 199 ingested, 60 accepted. Passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals); no hand fixes. Pre-flight: no venue claim, no arXiv twin, Adobe author overlap with EmpDPO, VoiceDesigner and SpeechOp (none cited; the offline teacher is in-house and unnamed).
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 165 | `2611.38447` CaDiS | Adobe Research / University of Rochester. `task: [TTS, VC]` (dedicated VC instance with target-speaker SIM/SMOS and rhythm/expression preservation). `architecture: [diffusion, flow-matching]` (called a diffusion transformer, trained with a flow-matching objective). `self-supervised-speech` on ContentVec content features. Table 4 VC block rebuilt from the PDF. Queued: slug trade at the six-slug cap. |
+
 ### 2026-12-26: #159-#164 ingested (batch 37)
 
 Corpus 1,647 pages; Q4 198 ingested, 61 accepted; the pre-flighted queue (batches 32-37) is used up. All six passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals); no main-session hand fixes. Weekly 88% -> 90%.
@@ -1248,6 +1256,7 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2611.36104` | field significance | Prominence and boundary strength: `moderate` vs `low`; the structural change is two predictors copied from the duration predictor's design, evaluated objectively only on one French dataset, but the significance-tested guidance comparison is careful. Keep `moderate`? |
 | `2611.30927` | concept scope | SpeechSplice: `evaluation-metrics` rests on the PIB phoneme-level metric and the ASR-vs-listener disagreement analysis (Appendix H), secondary to a pronunciation-control method. Only two slugs; pronunciation control has no slug yet (BACKLOG front-end item). Keep? |
 | `2611.29455` | organization; concept scope | PAWP-TTS: "Independent Researcher" although the acknowledgement thanks WiseYak for GPU compute, internal recordings, the teacher TTS and the ASR service (the paper calls the work "independent research by the author"). `evaluation-metrics` rests on the paper's circularity analysis and re-scoring with independent recognizers, not a new metric validated against humans. Keep both? |
+| `2611.38447` | concept scope | CaDiS: six slugs at the cap (`streaming-tts`, `voice-conversion`, `diffusion-tts`, `flow-matching`, `zero-shot-tts`, `self-supervised-speech`); `subjective-evaluation` (Prolific listening tests) also qualifies and was dropped. `multilingual-tts` correctly omitted (Mandarin appendix results, training languages never stated). Keep the trade? |
 
 ---
 
