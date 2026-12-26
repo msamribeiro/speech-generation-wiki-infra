@@ -19,7 +19,7 @@
   "version_date": "2026-11-18",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-26",
   "url": "https://arxiv.org/abs/2611.24993",
   "pdf_url": "https://arxiv.org/pdf/2611.24993.pdf",
   "pdf_path": "raw/papers/2611.24993.pdf",
@@ -32,9 +32,21 @@
   ],
   "relevance_score": 0.62,
   "relevance_note": "80-page general-audience overview of speech generation and deepfake detection; a survey covering synthesis as roughly half its scope, so scope depends on whether a half-detection survey is wanted. User rule 2026-12-17, applied 2026-12-18: accept (pre-flight PDF check: the synthesis half reviews TTS/VC technically (front end, VC encoder, speaker encoder, acoustic modelling, waveform generation, evaluation, use cases); ingest with the survey template).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "98b52ed"
+    }
+  ]
 }
