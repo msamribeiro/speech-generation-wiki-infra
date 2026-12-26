@@ -54,7 +54,9 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-24 (latest): batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). #104-#108 (batch 26) ingested 2026-12-24/25. 2026-12-25: #109-#113 (batch 27) ingested. #114-#118 (batch 28) ingested. #119-#123 (batch 29) ingested. #124-#128 (batch 30) ingested. #129-#133 (batch 31) ingested; the pre-flighted queue is empty. 2026-12-26: arXiv top-up under the new fetch-coverage rules (23 more accepted and parsed). Next: pre-flight the remaining 92 accepted papers (91 Q4 plus Q3 late addition `2609.26255`; all parsed, none pre-flighted), then ingest. At pre-flight, confirm scope for `2612.38256` Agreeing on Allocation (vs rejected `2610.20471`), `2612.25816` SOFT (speech output?) and `2612.39974` SpeechReader (audio evaluated?); the Duplex-Qwen3-4B `2612.28729` page must state that no speech is generated or evaluated (scope exception).**
+**2026-12-26 (latest): batches 32-37 pre-flighted (31 papers, #134-#164; see "Pre-flighted queue: batches 32-37"), including a second Q3 late addition, Text Judges `2612.28076` (arXiv 2026-08-27; NLPCC acceptance unverifiable). Queue: `ingest_queue.py --from 2026-10-01 --to 2026-12-31 --extra 2609.26255 2612.28076`. Next: ingest from #134 SceneTTS-Bench `2609.26255`, one at a time; weekly usage was 80% at pre-flight (stop at 85%, resets 2026-12-27 05:00). After this slice, 62 accepted papers remain un-pre-flighted.**
+
+**2026-12-24: batches 26-31 pre-flighted (30 papers, #104-#133; see "Pre-flighted queue: batches 26-31"). #104-#108 (batch 26) ingested 2026-12-24/25. 2026-12-25: #109-#113 (batch 27) ingested. #114-#118 (batch 28) ingested. #119-#123 (batch 29) ingested. #124-#128 (batch 30) ingested. #129-#133 (batch 31) ingested; the pre-flighted queue is empty. 2026-12-26: arXiv top-up under the new fetch-coverage rules (23 more accepted and parsed). Next: pre-flight the remaining 92 accepted papers (91 Q4 plus Q3 late addition `2609.26255`; all parsed, none pre-flighted), then ingest. At pre-flight, confirm scope for `2612.38256` Agreeing on Allocation (vs rejected `2610.20471`), `2612.25816` SOFT (speech output?) and `2612.39974` SpeechReader (audio evaluated?); the Duplex-Qwen3-4B `2612.28729` page must state that no speech is generated or evaluated (scope exception).**
 
 **2026-12-24 (later): all 40 pre-flighted papers ingested (#64-#103; batches 18-25). Corpus 1,586 pages; Q4 at 139 ingested and 99 accepted. Last ingested: `2611.02602`. No papers are pre-flighted. Next: pre-flight from queue position 1 of `ingest_queue.py --from 2026-10-01 --to 2026-12-31` (currently `2611.04282` TTSonic, then `2611.04511`, accepted at WIFS 2026: check the venue). Verification queue resolved (23 items). New rule (user): ingest never adds a concept slug or task term; candidates go to BACKLOG "Candidate Concepts and Tags" (now `turn-taking`, `speech-editing`, plus older pointers) and are decided at the gate before the Q4 integration manifest freeze (`docs/integration-protocol.md` §2). Cadence: one paper at a time, foreground agent, per-paper cleanup/QC/numchk and commits, batch summaries every 4-5 papers, about 2% of the 5-hour window per paper. Merged to main at this wrap-up.**
 
@@ -470,6 +472,79 @@ acoustic representations in a real-time dialogue system (speech-side tags only).
 | 19 | 71 | `2026.emnlp-main.995` | Decoupled data for FSM-based full-duplex dialogue | Card `EMNLP · 2026 · Conference`, `[→ Preprint]` 2609.03321. |
 | 19 | 72 | `2026.findings-emnlp.1120` | Multi-neighbor token prediction for codec LMs | Card `EMNLP 2026 (Findings) · 2026 · Conference`; no arXiv twin. Same group as EmoVoice `2504.12867`, VARSTok `2509.04685` and UniCodec `2025.acl-long.937` (have pages); link them only if cited. |
 | 19 | 73 | `2026.findings-emnlp.1201` | RelayS2S | Card `EMNLP 2026 (Findings) · 2026 · Conference`, `[→ Preprint]` 2603.23346. |
+
+## Pre-flighted queue: batches 32-37 (2026-12-26)
+
+Queue order from `scripts/ingest/ingest_queue.py --from 2026-10-01 --to 2026-12-31 --extra 2609.26255 2612.28076`, #134-#164
+(queue positions 1-31; the two Q3 late additions sort first by date). Same checks as batches 26-31:
+- whole-corpus title dedup (only generic "Technical Report" and PromptTTS `2211.12171` title matches, all distinct papers);
+- an author screen against ingested records (overlaps compared system by system; all are distinct papers);
+- page 1 of every PDF read with `pypdfium2`;
+- a citing-page grep under each ID and any arXiv twin (no page cites any of the thirty-one);
+- all thirty-one are parsed;
+- review-queue decisions checked (`2611.24993`, `2610.01012`, `2612.28076` accepted in triage).
+
+Venue pass:
+- **Q3 late additions:** SceneTTS-Bench `2609.26255` (arXiv 2026-08-13) and Text Judges `2612.28076` (arXiv 2026-08-27;
+  harvested by the 2026-12-26 cs.CL top-up, which selects by OAI datestamp, so `ingest_queue.py` did not list it in the Q4
+  window). Both keep their Q3 dates on the page and join the later reintegration pass (BACKLOG "Late additions to closed quarters").
+- **IEEE journals (Crossref verified, year only; StellarTTS precedent, as AKDQ `2610.39885`):** TASLP `2611.22593`
+  (`10.1109/taslpro.2026.3751937`) and SPL `2611.25569` (`10.1109/lsp.2026.3754950`). Preprint card, `url_peer_reviewed` set,
+  one italic note after the abstract (wording as `2610.20181`). `published_date` stays on arXiv until the user reads the
+  Early Access dates on IEEE Xplore; either date is in Q4, so this is queued, not blocking.
+- **Switched already (2026-12-18/19):** Basque SLM `2610.36911` (IberSPEECH, card `IberSPEECH · 2026 · Conference`) and
+  Watch Your Speech `2610.01012` (BMVC, card `BMVC · 2026 · Conference`): primary `paper.md` is the proceedings parse,
+  `preprint/` is context only; `[→ Paper]` plus `[→ Preprint]` arXiv; no italic note.
+- **Pending acceptances (arXiv date plus "The authors state that the paper is accepted to X; this page summarizes the arXiv
+  preprint."):** IEEE SLT 2026 `2611.29557`, `2611.36921`, `2611.36104` (page 1: "Author's version of the paper accepted at
+  the 2026 IEEE Spoken Language Technology Workshop (SLT)"; none on Crossref yet); Findings of EACL 2027 `2611.30927`;
+  NLPCC 2026 `2612.28076` (not on Crossref; unverifiable, so it stays on the arXiv date, NCMMSC precedent `2607.17615`).
+- **Not acceptances (preprints, no sentence):** "submitted to the ACM MM 2026 Dataset Track" (`2609.26255`; no Crossref
+  record), "Prepared for IEEE SLT 2026" (`2612.31279`), "Submitted to ICASSP 2027" (`2611.24094`, `2611.24125`,
+  `2611.28290`), "Submitted to Interspeech 2026" (`2611.35127`; absent from the full Interspeech 2026 proceedings index,
+  1,367 papers), "Submitted to Computer Speech & Language" (`2611.36516`), and the AAAI 2027 copyright line on page 1 of
+  `2611.27601` with no acceptance statement (submission template, `2609.14817` precedent).
+- **Version date:** TTS-Q `2610.12474` is ingested from v3 (2026-10-20; v1 2026-08-11), so it is Q4.
+- **Scope:** accepted in triage (tell the agent not to stop on scope): `2611.24993` (survey template; the synthesis half
+  reviews TTS/VC technically), `2610.01012` (lip/video-to-speech standing rule), `2612.28076` (evaluation insight for
+  speech judging). None of the three open scope checks (`2612.38256`, `2612.25816`, `2612.39974`) is in this slice.
+
+Author-overlap notes name papers with a page that share several authors. They are not affiliation claims, so verify against
+the PDF, and link them only if the paper cites them.
+
+| Batch | # | ID | Paper | Paper-specific note |
+|---|---|---|---|---|
+| 32 | 134 | `2609.26255` | SceneTTS-Bench (scene-level TTS benchmark for drama dubbing) | Q3 late addition, dated 2026-08-13. Preprint card (ACM MM submission only). `task: [TTS, evaluation]`. Organization: page-1 footnote names Beijing DeepLogic Intelligence Technology (verify). Author overlap with `2605.27383` (5 of 6) and `interspeech-2026-1227`. |
+| 32 | 135 | `2612.28076` | Text Judges Can't Hear (text-only LLM judges miss prosody) | Q3 late addition, dated 2026-08-27. Accepted in triage: do not stop on scope. NLPCC 2026 pending sentence. TTS used to build the contrast sets and the judged LLMs earn no concepts; `subjective-evaluation` only if real listeners rate audio. |
+| 32 | 136 | `2610.12474` | TTS-Q (speaker-aware post-training quantization of TTS DiTs) | v3 source (2026-10-20). Link the PTQ paper `2609.28974` only if cited. |
+| 32 | 137 | `2612.31279` | G2P frontends and TTS for six languages of Nepal | "Prepared for SLT" is not an acceptance. Apply the `multilingual-tts` rule (one system across languages versus per-language models). |
+| 32 | 138 | `2611.19832` | ProTTS (prominence-aware TTS with word-stress discovery) | none |
+| 33 | 139 | `2611.20254` | VoxMel TTS technical report | Technical report (preprint card). Author overlap with HoliDubber `2606.09098` (6 of 9). |
+| 33 | 140 | `2611.22593` | High-fidelity binarized neural vocoder (IEEE TASLP) | IEEE preprint page: `url_peer_reviewed` `https://doi.org/10.1109/TASLPRO.2026.3751937` and the italic note. Same group as RNDVoC `2507.20731`, BridgeVoC `2511.07116` and `2603.08574`. |
+| 33 | 141 | `2610.36911` | Developing a speech LM for Basque (IberSPEECH 2026) | Switched (see above). Scope settled: generates spoken responses (WER, UTMOS). |
+| 33 | 142 | `2611.24094` | 21Codec (decoder-side speaker control for streaming TTS) | Submitted to ICASSP 2027 (preprint). `task: [codec, TTS]`. Apply the disentanglement rule to the adversarial speaker removal. |
+| 33 | 143 | `2611.24125` | Location Matters (layer-wise prompt conditioning, voice/style disentanglement) | Submitted to ICASSP 2027 (preprint). Apply the disentanglement rule (explicit mechanism plus ablation). |
+| 34 | 144 | `2611.24993` | The landscape of AI speech generation and deepfake detection | Survey template (`## Scope and Coverage`, tag `survey`). Accepted in triage. Single author (Simon King); page 1 gives the University of Edinburgh (CSTR) and calls the report the author's independent opinion. |
+| 34 | 145 | `2611.25569` | UMelCodec (ultra-low-bitrate mel-domain codec, IEEE SPL) | IEEE preprint page: `url_peer_reviewed` `https://doi.org/10.1109/LSP.2026.3754950` and the italic note. `task: [codec]`. Same group as `2605.25669` and `2606.05876`. |
+| 34 | 146 | `2611.27214` | EAF-TTS (codec-latent coordinates for flow TTS) | Organization: AI Lab, Country Garden Services Group, with Tongji University. Page 1 says UTMOS is an automatic proxy, not human evaluation. |
+| 34 | 147 | `2611.27601` | PromptTTSD (controllable text-to-spoken-dialogue synthesis, PromptDialog dataset) | AAAI template line only: preprint, no sentence. A different system from PromptTTS `2211.12171`; link it only if cited. |
+| 34 | 148 | `2611.28290` | Preserving prosody in speaker anonymization | Submitted to ICASSP 2027 (preprint). Apply the VC rule. Same two authors as `2606.00407`. `subjective-evaluation` only if the perception tests use real listeners. |
+| 35 | 149 | `2611.29226` | Tenlai-TTS 2.0 (continuous-latent LLM TTS, end-to-end training) | Six of seven authors shared with `2606.09234` (end-to-end discrete-token LLM TTS), a different system; link it if cited. |
+| 35 | 150 | `2610.01012` | Watch Your Speech (text-aware video-to-speech, BMVC 2026) | Switched (see above). Accepted in triage under the lip/video-to-speech rule; tag `TTS`. |
+| 35 | 151 | `2611.29557` | S2SCORE (textless S2ST evaluation metric) | SLT 2026 pending sentence. `task: [SCA, evaluation]`; `speech-to-speech` (S2S translation). Same three authors as `2601.16023`. |
+| 35 | 152 | `2611.30723` | BiSAT (bidirectionally aligned semantic-acoustic tokenizer) | `task: [codec, TTS]`. |
+| 35 | 153 | `2611.13614` | Emilia2 (controllable long-form speech dataset) | Dataset paper. Apply the `multilingual-tts` rule only to a system the paper trains. Author overlap with NV-Bench `2603.15352` and VoxSafeBench `2604.14548`. |
+| 36 | 154 | `2611.33937` | InstructTTS-OPD (on-policy distillation for instruction-following TTS) | Author overlap with Route-DMD `2611.08011`, GROW `2608.03215` and ReStyle-TTS `2601.03632`. |
+| 36 | 155 | `2611.34241` | TigerTTS (draft-guided multi-frame parallel token LM) | none |
+| 36 | 156 | `2611.35127` | Spectral boundary failures in voiceless obstruents across neural TTS | Preprint (not in Interspeech 2026). `task: [TTS, evaluation]`. |
+| 36 | 157 | `2611.36091` | TAPD (TTS-guided acoustic policy distillation for speech LMs) | SCA. Same three authors as CoSTA `2610.21143`. |
+| 36 | 158 | `2611.36094` | Codec training with implicit bandwidth extension | none |
+| 37 | 159 | `2611.36104` | Prominence and boundary strength modulation in speech synthesis | SLT 2026 pending sentence (IEEE post-print, page 1). Same six authors as `2026.lrec-1.437`; link it if cited. |
+| 37 | 160 | `2611.36516` | Evaluation study of consonants in synthetic speech | Submitted to CSL (preprint). `task: [TTS, evaluation]`. |
+| 37 | 161 | `2611.30927` | SpeechSplice (pronunciation control by encoder hidden-state replacement) | Findings of EACL 2027 pending sentence. |
+| 37 | 162 | `2611.36921` | WaveRVQ (waveform-domain iterative RVQ codec) | SLT 2026 pending sentence. `task: [codec]`. Same six authors as Bagpiper-TTS `2606.22811`. |
+| 37 | 163 | `2611.37197` | Spoken-written vocabulary gap in Japanese TTS (ruby-guided synthesis) | Same three authors as `2609.30773`. |
+| 37 | 164 | `2611.29455` | PAWP-TTS (compact bilingual English-Nepali TTS) | Apply the `multilingual-tts` rule (bilingual and code-mixed output). |
 
 ## Pre-flighted queue: batches 26-31 (2026-12-24)
 
