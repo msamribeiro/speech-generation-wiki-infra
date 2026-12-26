@@ -719,11 +719,16 @@ is empty. Before the quarter is handed to integration (user, 2026-11-22):
    for it. The wiki tracks the field as papers appear, so preprint dates are expected; later venues
    are added by the yearly venue sweep (`BACKLOG.md`) as a link and note, without re-dating frozen
    pages.
-4. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
+4. **arXiv closing re-fetch** (user, 2026-12-26): re-fetch cs.SD/eess.AS and cs.CL from the
+   settled-through date in `STATUS.md` ("arXiv fetch coverage") with an explicit end date, filter
+   and review what it finds, and update both dates. Rules: `docs/fetch.md`, "arXiv fetch coverage".
+   If the check runs within 14 days of the quarter end, the unsettled days are rechecked by the next
+   quarter's first fetch, and any find there is a late addition to this quarter.
+5. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
    Check that every concept or tag candidate raised in the quarter's verification queue is listed in
    BACKLOG "Candidate Concepts and Tags" with its pages, ready for the promotion gate that opens the
    integration cycle (`docs/integration-protocol.md` §2; user, 2026-12-24).
-5. **Archive the quarter's record and bootstrap the next** (user, 2026-12-16), in one commit:
+6. **Archive the quarter's record and bootstrap the next** (user, 2026-12-16), in one commit:
    - `git mv` the root session doc (`Q{n}_{year}_INGESTION_SESSIONS.md`) to
      `docs/records/{date}-q{n}-{year}-ingestion-sessions.md` and give it an archive header
      (document type, archive date and origin, "Superseded by", and a one-paragraph summary of what the

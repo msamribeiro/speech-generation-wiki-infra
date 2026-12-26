@@ -132,6 +132,19 @@ non-authoritative.
 Quarter counts above are by canonical `published_date` as of 2026-11-26 (the 25 citation-discovery pages of 2026-11-24 date from 2014 to 2023 and are not counted in these quarter rows). Per-quarter ingest
 status in `BACKLOG.md` (2026-09-27) predates the paper-date rule and is superseded by these counts.
 
+## arXiv fetch coverage
+
+Two dates per source (rules: `docs/fetch.md`, "arXiv fetch coverage"). The next fetch starts the day
+after settled through.
+
+| Source | Fetched through | Settled through | Unsettled days below settled through |
+|---|---|---|---|
+| cs.SD + eess.AS (`arxiv.py`) | 2026-12-15 (run 2026-12-17) | 2026-12-03 | 2026-08-10 to 2026-08-19 (fetched 2026-08-23 only; Q3 recheck in BACKLOG) |
+| cs.CL (`arxiv_oai.py`) | 2026-12-15 (run 2026-12-17) | 2026-12-03 | 2026-08-10 to 2026-08-19 (same) |
+
+Derivation from `raw/fetch_log.jsonl`: 2026-08-23 run, window May 25 to Aug 23, settled to Aug 9;
+2026-11-07 run, Aug 20 to Sep 30, settled to Sep 30; 2026-12-17 run, Oct 1 to Dec 15, settled to Dec 3.
+
 ## Paper dates
 
 Since 2026-10-04 `published_date` follows one rule: the conference date for peer-reviewed

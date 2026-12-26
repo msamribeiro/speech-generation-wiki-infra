@@ -24,6 +24,38 @@ Each fetcher writes `raw/metadata/{id}.json` with `status: pending` for new pape
 (same arXiv ID or near-identical title) are skipped; check before adding to avoid re-ingesting.
 Run `uv run scripts/discover/citation_index.py` after parse batches to rebuild `citation_index.json`.
 
+### arXiv fetch coverage (user, 2026-12-26)
+
+arXiv windows are dated in UTC (`arxiv.py` queries `submittedDate` in GMT from 00:00:00 to
+23:59:59; `arxiv_oai.py` harvests by UTC record datestamp, both ends inclusive), so contiguous
+windows leave no clock-time gap. The gap is announcement: a paper becomes visible one to three days
+after submission (longer over weekends and arXiv's holiday breaks), a moderation hold can surface it
+weeks later with its original submission date, and a late cross-list adds it to cs.SD/eess.AS after
+the period was fetched. Two dates per arXiv source, kept in `STATUS.md` ("arXiv fetch coverage"),
+cover this:
+
+- **Fetched through**: the end date of the latest fetch window.
+- **Settled through**: the latest date covered by a fetch that ran at least 14 days after that date,
+  that is the earlier of the window end and the run date minus 14 days, taken over all runs. It
+  can be rebuilt from `raw/fetch_log.jsonl` (run timestamp plus window).
+
+Rules:
+
+1. Every arXiv fetch starts the day after **settled through**, not fetched through, and passes an
+   explicit end date (never an open-ended "until today", which also falls back to the machine's
+   local date). The overlap costs nothing: existing IDs, rejected ones included, are skipped.
+2. At quarter close, after the quarter's ingestion, run one closing re-fetch of both sources from
+   settled through (`docs/ingest-protocol.md` section 10). The quarter's arXiv fetch counts as closed
+   once settled through reaches its last day; when the closing check runs within 14 days of the
+   quarter end, the next quarter's first fetch rechecks the unsettled days.
+3. A paper the re-fetch finds after the quarter was integrated is a late addition to a closed
+   quarter (BACKLOG "Late additions to closed quarters"): ingested with its real date, integrated
+   through the corrective queue, published snapshots unchanged.
+4. After every arXiv run, update both dates in `STATUS.md`.
+
+Venue fetchers (ACL Anthology, ISCA, OpenReview) fetch whole events, not date windows; a top-up
+re-fetches the whole event.
+
 ---
 
 ## Filter Workflow
