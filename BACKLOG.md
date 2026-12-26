@@ -53,6 +53,7 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
   decide whether MaskGCT's claims belong under autoregressive-codec-tts (they may
   serve there only as a non-autoregressive contrast) or under diffusion-tts, then align the page's
   `related_concepts`.
+- [ ] **LLaMA-Omni2 has two pages (found 2026-12-26, needs a user decision)** — `2025.acl-long.912` (ACL, ingested 2026-05-29, in 6 claim YAMLs) and `2505.02625` (arXiv, ingested 2026-06-16, in 5 claim YAMLs) are the same paper, both `status: ingested`, neither flagged `is_duplicate`. Found when the Basque speech-LM page `2610.36911` linked the arXiv ID. Both IDs are in claim YAMLs, so the 2026-11-29 merge procedure applies (keep the first-ingested page, `2025.acl-long.912`; delete the other page and index row, keep its record `ingested` with `is_duplicate`/`canonical_id`/`wiki_page_id`; repoint `related_papers`; integration folds the evidence). Not done mid-ingestion; decide with the user.
 - [ ] **Merge the duplicate speech-LM survey evidence (integration; deferred beyond Q2)** — "Recent Advances in Speech
   Language Models: A Survey" (Cui et al.) had two pages; on 2026-11-29 (user) the arXiv page
   `2410.03751` was removed and the ACL page `2025.acl-long.682` kept as canonical. `2410.03751`
