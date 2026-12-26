@@ -702,7 +702,7 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
-**2026-12-26 wrap-up:** 32 pages today (batches 32-37 and #165), Q4 at 199 ingested and 60 accepted, corpus 1,648 pages; verification queue resolved (15 rows in six grouped decisions: `evaluation-metrics` dropped from `2611.33937`, `self-supervised-speech` dropped from `2611.30723`, Emilia2 `2611.13614` architecture +`diffusion` and significance lowered to moderate); two rules added to `docs/ingest-protocol.md` and the standing block; continuous-latent autoregressive TTS candidate added to BACKLOG; STATUS updated; `work/ingest` merged to main in both repos.
+**2026-12-26 wrap-up:** 32 pages today (batches 32-37 and #165), Q4 at 199 ingested and 60 accepted, corpus 1,648 pages; verification queue resolved (15 rows in six grouped decisions: `evaluation-metrics` dropped from `2611.33937`, `self-supervised-speech` dropped from `2611.30723`, Emilia2 `2611.13614` architecture +`diffusion` and significance lowered to moderate); two rules added to `docs/ingest-protocol.md` and the standing block; continuous-latent autoregressive TTS candidate added to BACKLOG; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b8b9dc5` (site `17cfb0d`); Pages deploy succeeded, new pages return 200.
 
 ### 2026-12-26: #165 pre-flighted and ingested (single paper)
 
