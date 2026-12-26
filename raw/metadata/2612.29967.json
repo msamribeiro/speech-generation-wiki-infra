@@ -23,7 +23,7 @@
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2612.29967",
   "pdf_url": "https://arxiv.org/pdf/2612.29967.pdf",
-  "pdf_path": null,
+  "pdf_path": "raw/papers/2612.29967.pdf",
   "pdf_source": "arxiv",
   "abstract": "Expressive dubbing resynthesis requires speech that mirrors the emotional arc and delivery style of the original performance. Many expressive TTS systems use static emotion labels, text-only prompts, or utterance-level style cues that overlook the visual and acoustic context human dubbing artists naturally use. We introduce PromptDub, a multimodal dubbing-director pipeline that converts video, audio, and script into concise, human editable natural language directions for an LLM based TTS model. A vision language model captures scene dynamics and character affect; an audio language model extracts vocal delivery cues; and an LLM fuses both into structured director prompts encoding global affect and within-utterance emotional progression. We also introduce a DTW-based emotion trajectory metric for evaluating frame-level temporal emotional coherence in synthesized speech. On the MELD-ST benchmark, PromptDub improves global emotion similarity to 0.90 (vs. 0.87), reduces emotion-trajectory DTW distance by up to 54%, and is preferred in 91% of human ABX judgments for emotion and prosody alignment over strong expressive TTS baselines, without introducing a new acoustic or vocoder backbone.",
   "arxiv_comment": "Accepted/presented at IEEE SLT 2026",
