@@ -17,7 +17,7 @@
   "venue_type": "preprint",
   "year": 2026,
   "month": 11,
-  "published_date": "2026-11-17",
+  "published_date": "2026-11-10",
   "preprint_date": "2026-11-17",
   "arxiv_version": 1,
   "version_date": "2026-11-17",
@@ -54,5 +54,6 @@
   ],
   "peer_reviewed_venue": "IEEE TASLP",
   "peer_reviewed_venue_type": "journal",
-  "url_peer_reviewed": "https://doi.org/10.1109/TASLPRO.2026.3751937"
+  "url_peer_reviewed": "https://doi.org/10.1109/TASLPRO.2026.3751937",
+  "journal_date": "2026-11-10"
 }

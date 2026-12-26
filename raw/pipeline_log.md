@@ -1,5 +1,6 @@
 ## 2026-12-26
 
+- review | 2611.22593 (High-Fidelity Binarized Neural Vocoder) | 1 paper | re-dated | IEEE TASLP version verified on Crossref (DOI 10.1109/taslpro.2026.3751937); the record-creation date 2026-11-10 stands in for Early Access (IEEE journal rule, 2026-11-24), so journal_date 2026-11-10 and published_date 2026-11-17 -> 2026-11-10 (still Q4); page ingested from the preprint with the italic note
 - download | arXiv top-up 2026-12-26 | 23 accepted papers | 23 downloaded, 0 failed | `download_pdfs.py` now takes the User-Agent contact from `SPEECH_WIKI_CONTACT` (generic client name when unset)
 - parse | arXiv top-up 2026-12-26 | 23 papers (`batch_convert.py --workers 3 --ids`) | 23 done, 0 failed, 53.6 min | Q4 queue now 92 accepted and parsed, including Q3 late addition 2609.26255
 - review | arXiv top-up 2026-12-26 borderline batch | 4 papers | 3 accepted, 1 rejected | 2612.28076 Text Judges Can't Hear accepted [SCA, evaluation]; 2612.28729 Duplex-Qwen3-4B accepted [SCA] as a scope exception (text-level full-duplex turn-taking core, no speech generated or evaluated; Apriel 2610.40738 text-only reject considered, subject-matter test applied); 2612.41148 I, ERICA accepted [SCA, TTS]; 2612.36535 RAPM rejected (no speech generated or evaluated) | review queue cleared | status: review -> accepted/rejected, review_queue.md decisions recorded by user
