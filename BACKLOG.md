@@ -298,6 +298,16 @@ for the next boundary.
       `2509.14946`, NVSpeech `2508.04195`). Surfaced 2026-12-25 by cross-token transfer `2611.19145`. Check related
       pages before the gate (`2508.05385`, NV-Bench `2603.15352`, NVBench `2604.16211`, `2604.17435`, `2610.25942`;
       grep for more).
+- [ ] **Continuous-latent autoregressive TTS** (tag or concept, name open, e.g. `continuous-ar-tts`; user,
+      2026-12-26): autoregressive TTS that predicts continuous latents (VAE latents, mel frames or continuous speech
+      tokens, usually with a diffusion or flow-matching head per step) instead of discrete codec tokens. Currently tagged
+      `autoregressive-codec-tts` by precedent (DiTAR `2502.03930`, VibeVoice `iclr-2026-FihSkzyxdv`), which misstates
+      the token space. Surfaced by Tenlai-TTS 2.0 `2611.29226` (verification queue, 2026-12-26: kept on the precedent).
+      Other candidates: InstructTTS-OPD `2611.33937` (DiTAR-style base) and possibly CaDiS `2611.38447` (block-causal
+      chunk diffusion); grep architecture/related_concepts for continuous-latent autoregressive pages before the gate.
+      Decide: a concept slug (split from `autoregressive-codec-tts`), an architecture tag, or a scope-note widening of
+      `autoregressive-codec-tts`; and whether masked generative models (MaskGCT `2409.00750`, Emilia2-NAR `2611.13614`,
+      currently `architecture: [diffusion]` by the 2026-12-13 precedent) need their own term at the same time.
 
 ## Tag Schema Audit [P2 · deferred]
 
