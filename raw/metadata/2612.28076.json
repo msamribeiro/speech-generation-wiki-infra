@@ -19,7 +19,7 @@
   "version_date": "2026-08-27",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-26",
   "url": "https://arxiv.org/abs/2612.28076",
   "pdf_url": "https://arxiv.org/pdf/2612.28076.pdf",
   "pdf_path": "raw/papers/2612.28076.pdf",
@@ -32,9 +32,21 @@
   ],
   "relevance_score": 0.6,
   "relevance_note": "Evaluation-methodology paper showing text-only LLM judges miss prosody in voice-AI evaluation; borderline because the contrast sets probe prosody understanding in TTS-made inputs and it is unclear whether the judged responses are speech output or text. User 2026-12-26: accepted; text-only LLM judges are widely used for voice-AI evaluation, so evidence that they miss prosody bears on speech evaluation.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "621dddb"
+    }
+  ]
 }
