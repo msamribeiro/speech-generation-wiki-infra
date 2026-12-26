@@ -340,6 +340,9 @@ paper pages mention G2P or grapheme-to-phoneme, mostly in passing; the number ge
 - [ ] Decide whether the concept also covers text-side preparation of TTS input beyond G2P and normalization (spoken-style
       rewriting, prosodic markup). Candidates accepted 2026-12-17 (Q4 2026, not yet ingested): `2026.emnlp-main.381`
       written-to-spoken rewriting with graded orality control (narrow accept: dataset and method aimed at TTS input, not a
-      precedent for general LLM output-style papers); also front-end work in the same queue such as `2611.30927`
-      (pronunciation control) and `2611.37197` (Japanese spoken-written reading gap). Ingested with only incidental
-      slugs: `2611.06403` Ruby-OPD (Japanese Ruby pronunciation control for flow-matching TTS; only `flow-matching`, 2026-12-24)
+      precedent for general LLM output-style papers). Ingested with only incidental slugs: `2611.06403` Ruby-OPD
+      (Japanese Ruby pronunciation control for flow-matching TTS; only `flow-matching`, 2026-12-24); `2611.30927`
+      SpeechSplice (training-free pronunciation control by encoder hidden-state replacement; only
+      `subjective-evaluation`, `evaluation-metrics`, 2026-12-26); `2611.37197` Japanese spoken-written reading gap
+      (HardToRead dataset and SpeechFreq-Yomi benchmark; only `autoregressive-codec-tts`, `evaluation-metrics`,
+      2026-12-26); `2611.29455` PAWP-TTS (rule- and lexicon-based bilingual English-Nepali front end, 2026-12-26)

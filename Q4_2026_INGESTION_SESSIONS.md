@@ -700,6 +700,19 @@ they are not affiliation claims (verify against the PDF), so link them only if t
 
 **2026-12-21 wrap-up:** 35 pages today (batches 6-11, R1-R2, #31-#33), Q4 at 69 ingested and 169 accepted, corpus 1,516 pages; verification queue resolved (10 items); disentanglement rule extended; STATUS updated; `work/ingest` merged to main in both repos. Site bumped to content `b6cde66` (site `7d99ef2`); Pages deploy succeeded, new pages return 200.
 
+### 2026-12-26: #159-#164 ingested (batch 37)
+
+Corpus 1,647 pages; Q4 198 ingested, 61 accepted; the pre-flighted queue (batches 32-37) is used up. All six passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals); no main-session hand fixes. Weekly 88% -> 90%.
+
+| # | ID | Main-session notes |
+|---|---|---|
+| 159 | `2611.36104` Prominence and boundary strength modulation | Voxygen / Univ. Rennes, IRISA / Univ. South Brittany, IRISA / CNRS. SLT 2026 pending sentence. Cites and links the authors' `2026.lrec-1.437` (source of the BIPP predictor). Figure checked by eye (the paper's Fig. 2, adapted FastSpeech2). Two slugs only (`transformer-enc-dec-tts`, `prosody-control`; BigVGAN not trained, UTMOSv2 only). Queued: low vs moderate significance. |
+| 160 | `2611.36516` Consonant evaluation study (fricatives) | Mahindra University / Karya / HHU Düsseldorf / University of Florida. Same group as `2611.35127`, not cited (their earlier SSW 2025 study has no page). Analysis-only: `architecture: []`, `evaluation-metrics` only. |
+| 161 | `2611.30927` SpeechSplice | Matsuo Institute / University of Tokyo. Findings of EACL 2027 pending sentence (source: arXiv comment; the PDF names no venue). Training-free, so `training: []` and no architecture-derived slugs. Pronunciation control has no slug (BACKLOG front-end item updated). |
+| 162 | `2611.36921` WaveRVQ | LY Corporation / CMU. SLT 2026 pending sentence. `task: [codec, TTS]` (trains a 319M SpeechLM TTS on its tokens); 15-listener ACR test. Page states two places where the tables are narrower than the paper's text (EnCodec clean WER 3.7 vs 2.8 in Table II, checked in the PDF). |
+| 163 | `2611.37197` Japanese spoken-written vocabulary gap | University of Tokyo / Sakana AI. Ruby-OPD `2611.06403` cited and linked; `2609.30773` cited for preprocessing. Qwen3-TTS talker fine-tuned, frozen sub-talker earns no `hybrid`. Two slugs only; the front-end vocabulary gap is recorded in BACKLOG. |
+| 164 | `2611.29455` PAWP-TTS | Independent Researcher (acknowledgement: "independent research by the author"; thanks WiseYak for compute and data). FastSpeech 2 family with an adversarially trained Vocos-style decoder. `multilingual-tts` on English, Nepali and code-mixed output. Queued: organization and `evaluation-metrics` basis. |
+
 ### 2026-12-26: #154-#158 ingested (batch 36)
 
 Corpus 1,641 pages; Q4 192 ingested, 67 accepted. All five passed (`qc.py` PASS, `numchk.py` 0 unmatched decimals); no main-session hand fixes. Weekly 87% -> 88%.
@@ -1232,6 +1245,9 @@ after the session batch is complete: check the paper page and resolve each flag 
 | `2611.13614` | field significance; vocabulary | Emilia2: `high` hinges on the full 229K-hour release, promised only upon acceptance (test set and pipeline released now; stated first in Limitations). Emilia2-NAR is a masked generative model with iterative parallel unmasking; no architecture tag fits, so it is untagged and described in prose (candidate for the BACKLOG tag list). `subjective-evaluation` dropped at the cap. |
 | `2611.33937` | concept scope | InstructTTS-OPD: `evaluation-metrics` rests on the paper's reward analysis (UTMOS language bias vs DNSMOS, a Qwen-Omni IF judge validated against Gemini rather than humans, ASR back-end comparison). No metric validated against human judgment. Keep or drop? |
 | `2611.36091` | concept scope | TAPD: `instruction-conditioned-tts` on a speech-LLM student following explicit speaking-style instructions (UltraVoice emotion/speed/volume/composite); the scope note excludes agents following general instructions. Keep or drop? |
+| `2611.36104` | field significance | Prominence and boundary strength: `moderate` vs `low`; the structural change is two predictors copied from the duration predictor's design, evaluated objectively only on one French dataset, but the significance-tested guidance comparison is careful. Keep `moderate`? |
+| `2611.30927` | concept scope | SpeechSplice: `evaluation-metrics` rests on the PIB phoneme-level metric and the ASR-vs-listener disagreement analysis (Appendix H), secondary to a pronunciation-control method. Only two slugs; pronunciation control has no slug yet (BACKLOG front-end item). Keep? |
+| `2611.29455` | organization; concept scope | PAWP-TTS: "Independent Researcher" although the acknowledgement thanks WiseYak for GPU compute, internal recordings, the teacher TTS and the ASR service (the paper calls the work "independent research by the author"). `evaluation-metrics` rests on the paper's circularity analysis and re-scoring with independent recognizers, not a new metric validated against humans. Keep both? |
 
 ---
 
