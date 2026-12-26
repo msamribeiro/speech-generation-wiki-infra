@@ -22,7 +22,7 @@
   "version_date": "2026-10-01",
   "version_estimated": false,
   "conference_date": "2026-11-23",
-  "ingested_date": null,
+  "ingested_date": "2026-12-26",
   "url": "https://bmvc2026.bmva.org/proceedings/papers/paper_00272/",
   "pdf_url": "https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00272.pdf",
   "pdf_path": "raw/papers/2610.01012.peer-reviewed.pdf",
@@ -34,12 +34,24 @@
   ],
   "relevance_score": 0.62,
   "relevance_note": "Text-conditioned video-to-speech with conditional flow matching; lip/video-to-speech precedent is split (SLD-L2S, LightL2S ingested; LTA-L2S, LipSody rejected), and the text conditioning moves it toward visual TTS but not clearly a TTS-quality contribution. User decision 2026-12-17: accept (new text-conditioned video-to-speech synthesis model evaluated on speech quality; standing rule 2026-12-17).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "url_preprint": "https://arxiv.org/abs/2610.01012",
   "pdf_path_preprint": "raw/papers/2610.01012.pdf",
-  "url_peer_reviewed": "https://bmvc2026.bmva.org/proceedings/papers/paper_00272/"
+  "url_peer_reviewed": "https://bmvc2026.bmva.org/proceedings/papers/paper_00272/",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "4037b78"
+    }
+  ]
 }
