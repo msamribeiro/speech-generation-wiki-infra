@@ -58,7 +58,7 @@
   "version_date": "2026-12-10",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-27",
   "url": "https://arxiv.org/abs/2612.41148",
   "pdf_url": "https://arxiv.org/pdf/2612.41148.pdf",
   "pdf_path": "raw/papers/2612.41148.pdf",
@@ -71,9 +71,21 @@
   ],
   "relevance_score": 0.66,
   "relevance_note": "Embodied VR full-duplex codec-avatar agent whose streaming TTS (diffusion head, self-training) is one contribution among face, body and rendering models; borderline because speech generation is one component of a largely avatar/systems paper. User 2026-12-26: accepted; the streaming TTS model is a substantive, evaluated contribution.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-27",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "1b8cbf4"
+    }
+  ]
 }
