@@ -21,7 +21,7 @@
   "version_date": "2026-11-09",
   "version_estimated": false,
   "conference_date": "2026-12-07",
-  "ingested_date": null,
+  "ingested_date": "2026-12-27",
   "url": "https://openreview.net/forum?id=U9I8LBgt7t",
   "pdf_url": "https://arxiv.org/pdf/2611.12527.pdf",
   "pdf_path": "raw/papers/2611.12527.pdf",
@@ -33,11 +33,23 @@
   ],
   "relevance_score": 0.93,
   "relevance_note": "NeurIPS 2026; fully end-to-end diffusion text-to-waveform TTS with internal spectral trajectory learning.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "url_peer_reviewed": "https://openreview.net/forum?id=U9I8LBgt7t",
-  "url_preprint": "https://arxiv.org/abs/2611.12527"
+  "url_preprint": "https://arxiv.org/abs/2611.12527",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-27",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "02e6901"
+    }
+  ]
 }
