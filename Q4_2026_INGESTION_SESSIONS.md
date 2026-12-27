@@ -54,7 +54,7 @@ Papers dated 2026-12-16 to 2026-12-31 are fetched by a final top-up at the quart
 
 ## Next Session — Resume Here
 
-**2026-12-26 (latest, wrap-up): batches 32-37 (31 pre-flighted papers, #134-#164) and #165 CaDiS `2611.38447` (pre-flighted and ingested singly) are ingested; corpus 1,648 pages; Q4 199 ingested, 60 accepted, none pre-flighted. The 15-row verification queue is resolved (four page edits; continuous-latent autoregressive TTS added to BACKLOG "Candidate Concepts and Tags"; two rules added to the protocol and standing block: SSL weight initialization alone does not earn `self-supervised-speech`, and promised-only datasets rate at most `moderate`). Queue: `ingest_queue.py --from 2026-10-01 --to 2026-12-31`. Later on 2026-12-26: all 60 pre-flighted (batches 38-49, #166-#225; see "Pre-flighted queue: batches 38-49"); SOFT `2612.25816` awaits a user scope decision. Next: ingest from #166 S3-S2ST `2610.36777`, one at a time. Weekly usage ended at 91% (limit raised to 95% for this session; resets 2026-12-27 05:00).**
+**2026-12-26 (latest, wrap-up): batches 32-37 (31 pre-flighted papers, #134-#164) and #165 CaDiS `2611.38447` (pre-flighted and ingested singly) are ingested; corpus 1,648 pages; Q4 199 ingested, 60 accepted, none pre-flighted. The 15-row verification queue is resolved (four page edits; continuous-latent autoregressive TTS added to BACKLOG "Candidate Concepts and Tags"; two rules added to the protocol and standing block: SSL weight initialization alone does not earn `self-supervised-speech`, and promised-only datasets rate at most `moderate`). Queue: `ingest_queue.py --from 2026-10-01 --to 2026-12-31`. Later on 2026-12-26: all 60 pre-flighted (batches 38-49, #166-#225; see "Pre-flighted queue: batches 38-49"); SOFT `2612.25816` accepted by the user (text-reply note on the page). Next: ingest from #166 S3-S2ST `2610.36777`, one at a time. Weekly usage ended at 91% (limit raised to 95% for this session; resets 2026-12-27 05:00).**
 
 Earlier 2026-12-26 resume line: batches 32-37 pre-flighted (31 papers, #134-#164; see "Pre-flighted queue: batches 32-37"), including a second Q3 late addition, Text Judges `2612.28076` (arXiv 2026-08-27; NLPCC acceptance unverifiable). Queue: `ingest_queue.py --from 2026-10-01 --to 2026-12-31 --extra 2609.26255 2612.28076`. Next: ingest from #134 SceneTTS-Bench `2609.26255`, one at a time; weekly usage was 80% at pre-flight (stop at 85%, resets 2026-12-27 05:00). After this slice, 62 accepted papers remain un-pre-flighted.
 
@@ -501,8 +501,9 @@ Venue pass (Crossref title search: none of the acceptance claims below has a rec
 - **Scope (the three open checks):** `2612.38256` Agreeing on Allocation is in scope: it changes the reconstruction and is
   evaluated on speech (PESQ, a listening study), unlike rejected `2610.20471`. `2612.39974` SpeechReader is in scope: its
   decoder synthesizes speech, and editing and voice cloning are evaluated. `2612.25816` SOFT replies in text only
-  (Limitations: "both replying in text"; raters listen to the user's clip): **user decision pending**; precedent is split
-  between same-group ParaBridge `2606.10581` (text replies, ingested) and EMODE `2610.06956` (rejected).
+  (Limitations: "both replying in text"; raters listen to the user's clip). Precedent is split between same-group
+  ParaBridge `2606.10581` (text replies, ingested) and EMODE `2610.06956` (rejected). **User 2026-12-27: accept, as for
+  ParaBridge; the page must state that the model replies in text and no speech is generated or evaluated.**
 - **Scope notes:** RoCS-Turn `2612.10891` generates no speech (turn-taking predictor, Phoenix-VAD precedent) and
   Duplex-Qwen3-4B `2612.28729` must state that no speech is generated or evaluated.
 
@@ -553,7 +554,7 @@ the PDF, and link them only if the paper cites them.
 | 45 | 205 | `2612.23558` | Bridge-Duplex (full-duplex S2S dialogue) | "Under review" (preprint). `speech-to-speech` (dialogue). |
 | 46 | 206 | `2612.24460` | Small Enough for One Core (4.6M-parameter multilingual streaming TTS) | University of Belgrade. Apply the `multilingual-tts` rule. |
 | 46 | 207 | `2611.25503` | Joint LM for in-the-wild speech-scene generation | v2 source (2026-12-16). IEEE-member template, no acceptance (preprint). SNU. |
-| 46 | 208 | `2612.25816` | SOFT (test-time self-distillation for implicit response control) | **User decision pending (scope):** replies are text only (Limitations: "both replying in text"); human raters listen to the user clip, not to generated speech. |
+| 46 | 208 | `2612.25816` | SOFT (test-time self-distillation for implicit response control) | Accepted by the user 2026-12-27 (ParaBridge `2606.10581` precedent): do not stop on scope. Replies are text only (Limitations: "both replying in text"; raters listen to the user clip); the page must say no speech is generated or evaluated. Same group as ParaBridge. |
 | 46 | 209 | `2612.26159` | LIVoice-Simul technical report (simultaneous S2ST) | Technical report. `speech-to-speech` (simultaneous S2S translation). |
 | 46 | 210 | `2612.28729` | Duplex-Qwen3-4B (full-duplex turn-taking LM) | SCA scope exception (user 2026-12-26): the page must state that no speech is generated or evaluated (§7). |
 | 47 | 211 | `2612.29967` | PromptDub (multimodal director prompts for dubbing) | SLT 2026 pending sentence ("Accepted/presented at IEEE SLT 2026"). |
