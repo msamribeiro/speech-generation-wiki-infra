@@ -48,7 +48,7 @@
   "version_date": "2026-12-12",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-27",
   "url": "https://arxiv.org/abs/2612.10891",
   "pdf_url": "https://arxiv.org/pdf/2612.10891.pdf",
   "pdf_path": "raw/papers/2612.10891.pdf",
@@ -60,9 +60,21 @@
   ],
   "relevance_score": 0.8,
   "relevance_note": "Context-aware turn-taking prediction for full-duplex speech interaction; matches the TurnBench (2608.25218) turn-taking precedent.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-27",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "14303cf"
+    }
+  ]
 }
