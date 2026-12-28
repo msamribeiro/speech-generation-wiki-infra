@@ -24,7 +24,7 @@
   "version_date": "2026-12-14",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-28",
   "url": "https://arxiv.org/abs/2612.21896",
   "pdf_url": "https://arxiv.org/pdf/2612.21896.pdf",
   "pdf_path": "raw/papers/2612.21896.pdf",
@@ -36,9 +36,21 @@
   ],
   "relevance_score": 0.88,
   "relevance_note": "Boundary and expansion-driven average-velocity training to accelerate flow-matching TTS.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-28",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "43d5e76"
+    }
+  ]
 }
