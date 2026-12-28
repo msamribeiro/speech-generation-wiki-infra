@@ -497,7 +497,7 @@ intentional. Checks the health check does not (fully) cover:
   Gaps are collected in "Candidate Concepts and Tags" in `BACKLOG.md` (with the older detail under
   "Tag Schema Audit"). Ingest never adds a new slug or task term: record the paper as a candidate and
   queue it; promotion happens only at the quarter gate before integration (user, 2026-12-24). `fine-tuning` is a valid slug
-  (vocabulary "Training Paradigm", concept page exists); agents have called it invalid (2026-12-13).
+  (vocabulary "Training Paradigm", concept page exists); agents have called it invalid (2026-12-13) and skipped it because the skills' allowed list omitted it, which was fixed 2026-12-28 (listed in the ingest, lightweight-ingest and review skills, with a usage rule: the paper's contribution is adapting a pretrained model; drop it first under the cap).
 - VITS is tagged `architecture: [VAE, GAN]` with `gan-vocoder` in `related_concepts` when the
   paper trains or fine-tunes it (user, 2026-10-22; older VITS pages are not backfilled).
   Normalizing-flow acoustic models have no architecture term of their own. A duration-based

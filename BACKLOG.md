@@ -276,7 +276,7 @@ for the next boundary.
       SPEARBench `2607.05365`, TurnBench `2608.25218`, Full-Duplex-Bench `2503.04721`, DuplexGen
       `2026.emnlp-main.2618`, FSM full-duplex `2026.emnlp-main.995`, MINT VAP `2026.mint-1.6` and ASR-encoder prosody
       for end-of-turn detection `2611.02602`, and real-time short-response selection `2611.09057` (2026-12-25; the
-      last three carry only `self-supervised-speech`). Word-level full-duplex floor control on a frozen LLM `2611.14774` (accepted 2026-12-26, not yet ingested: text-level full-duplex turn-taking LM Duplex-Qwen3-4B `2612.28729`)
+      last three carry only `self-supervised-speech`). Word-level full-duplex floor control on a frozen LLM `2611.14774` and the text-level full-duplex turn-taking LM Duplex-Qwen3-4B `2612.28729` (ingested 2026-12-28)
       (2026-12-25). Related cleanup,
       held for the same gate: Triadic VAP carries `spoken-language-model` and `speech-to-speech`, which the current
       rules would not allow (no LLM; not dialogue generation, S2ST or a cascade). Overlaps the Spoken Dialog
@@ -304,7 +304,8 @@ for the next boundary.
       `multilingual-tts` does not apply and `speaker-adaptation` does not fit. Surfaced 2026-12-25 by Swarlekha
       `2612.02468` (Chatterbox for Nepali). Check related pages before the gate (Irish `2610.38384`, AmhTTS
       `2026.winlp-main.7`, DRC-TTS `2610.38316`, SEAM `2026.findings-emnlp.254`, Antalia-2 Mini `2611.13811`
-      (Turkish, synthetic-data distillation; 2026-12-25); grep for more) and decide against the
+      (Turkish, synthetic-data distillation; 2026-12-25), Orpheus-Tajik-TTS `2612.20173` (full fine-tuning of
+      Orpheus-3B on 5.79 h of Tajik; tagged `fine-tuning` 2026-12-28), Uzbek VITS telephony `2612.34401` (VITS trained from scratch on one Uzbek speaker; 2026-12-28); grep for more) and decide against the
       `fine-tuning` stopgap.
       Broader framing (user, 2026-12-25): cover any TTS work that extends to new languages, whether or not one
       system is trained across them. Two options for the gate: (a) widen the `multilingual-tts` scope note to
@@ -342,7 +343,7 @@ for the next boundary.
       `autoregressive-codec-tts` by precedent (DiTAR `2502.03930`, VibeVoice `iclr-2026-FihSkzyxdv`), which misstates
       the token space. Surfaced by Tenlai-TTS 2.0 `2611.29226` (verification queue, 2026-12-26: kept on the precedent).
       Other candidates: InstructTTS-OPD `2611.33937` (DiTAR-style base) and possibly CaDiS `2611.38447` (block-causal
-      chunk diffusion); grep architecture/related_concepts for continuous-latent autoregressive pages before the gate.
+      chunk diffusion), Hojo-TTS-Light V2 `2612.20795` and BED `2612.21896` (DiTAR-style model; 2026-12-28); VOX `2612.38633` (raw-waveform patches from a pretrained LLM with chunk-wise flow matching; tagged by precedent 2026-12-28), LeanTTS `2612.38755` (single chunk-causal flow model, left untagged like CaDiS; 2026-12-28); grep architecture/related_concepts for continuous-latent autoregressive pages before the gate.
       Decide: a concept slug (split from `autoregressive-codec-tts`), an architecture tag, or a scope-note widening of
       `autoregressive-codec-tts`; and whether masked generative models (MaskGCT `2409.00750`, Emilia2-NAR `2611.13614`,
       currently `architecture: [diffusion]` by the 2026-12-13 precedent) need their own term at the same time.

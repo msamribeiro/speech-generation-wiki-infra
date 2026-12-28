@@ -532,7 +532,7 @@ Common errors to avoid: do not assign `architectural-novelty` to papers that use
 Write as bracket-unquoted YAML: `related_concepts: [flow-matching, zero-shot-tts]`. Never quote
 the slugs and never use a YAML block list.
 
-`flow-matching` | `diffusion-tts` | `autoregressive-codec-tts` | `transformer-enc-dec-tts` | `gan-vocoder` | `zero-shot-tts` | `voice-conversion` | `multilingual-tts` | `emotion-synthesis` | `prosody-control` | `streaming-tts` | `spoken-language-model` | `speech-to-speech` | `instruction-conditioned-tts` | `neural-codec` | `self-supervised-speech` | `disentanglement` | `speaker-adaptation` | `rlhf-speech` | `evaluation-metrics` | `subjective-evaluation`
+`flow-matching` | `diffusion-tts` | `autoregressive-codec-tts` | `transformer-enc-dec-tts` | `gan-vocoder` | `zero-shot-tts` | `voice-conversion` | `multilingual-tts` | `emotion-synthesis` | `prosody-control` | `streaming-tts` | `spoken-language-model` | `speech-to-speech` | `instruction-conditioned-tts` | `neural-codec` | `self-supervised-speech` | `disentanglement` | `speaker-adaptation` | `rlhf-speech` | `fine-tuning` | `evaluation-metrics` | `subjective-evaluation`
 
 ### Concept title map for wikilinks
 
@@ -559,10 +559,13 @@ Use these display names in `## Wiki Connections`. Do not open concept files to l
 | `disentanglement` | `[[disentanglement|Disentanglement]]` |
 | `speaker-adaptation` | `[[speaker-adaptation|Speaker Adaptation]]` |
 | `rlhf-speech` | `[[rlhf-speech|RLHF Speech]]` |
+| `fine-tuning` | `[[fine-tuning|Fine-Tuning]]` |
 | `evaluation-metrics` | `[[evaluation-metrics|Evaluation Metrics]]` |
 | `subjective-evaluation` | `[[subjective-evaluation|Subjective Evaluation]]` |
 
 **`self-supervised-speech` usage rule:** Only include this slug if the paper's own system uses a self-supervised model (HuBERT, WavLM, wav2vec 2.0, data2vec, or similar) as a core component of its architecture or training. Do NOT include it if the paper uses Whisper (which is fully supervised), merely cites SSL work in related work, or compares against SSL baselines. The test: does this paper's method depend on self-supervised pre-training? The SSL model must be pretrained and general-purpose and supply representations the generator works with (input, target or token space); a self-trained single-dataset auxiliary encoder, or a speaker-verification or ASR model used only as a loss, does not count.
+
+**`fine-tuning` usage rule:** Include this slug when the paper's contribution is adapting a pretrained speech model by fine-tuning (a recipe, data or analysis for adapting it to a new language, domain, speaker set or task). Do NOT include it only because training has a fine-tuning stage; the `training` field records that. When the cap forces a choice, drop it before slugs for the evaluated capability.
 
 **`prosody-control` usage rule:** Only include this slug if the paper introduces an explicit mechanism to control prosody (pitch, duration, speaking rate, stress) independently of content or speaker identity. Do NOT include it because the paper evaluates prosody metrics (F0-RMSE, MCD), includes a duration predictor as a standard pipeline component, or discusses prosody in related work.
 

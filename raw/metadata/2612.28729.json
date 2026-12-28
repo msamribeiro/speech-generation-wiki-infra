@@ -19,7 +19,7 @@
   "version_date": "2026-12-17",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-28",
   "url": "https://arxiv.org/abs/2612.28729",
   "pdf_url": "https://arxiv.org/pdf/2612.28729.pdf",
   "pdf_path": "raw/papers/2612.28729.pdf",
@@ -31,9 +31,21 @@
   ],
   "relevance_score": 0.55,
   "relevance_note": "Full-duplex turn-taking LM on an 80 ms clock trained on TTS-rendered synthetic conversations; borderline because input and output are text token streams (no speech consumed or generated), though it targets SCA timing behaviour and is designed as an S2S backbone. User 2026-12-26: accepted as an SCA scope exception (spoken turn-taking core built for a full-duplex speech-to-speech system); no speech is generated or evaluated in the paper (§7: \"this report evaluates neither\"), which the page must state.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-28",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "2ee921b"
+    }
+  ]
 }

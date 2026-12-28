@@ -23,7 +23,7 @@
   "version_date": "2026-12-23",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-28",
   "url": "https://arxiv.org/abs/2612.38256",
   "pdf_url": "https://arxiv.org/pdf/2612.38256.pdf",
   "pdf_path": "raw/papers/2612.38256.pdf",
@@ -35,9 +35,21 @@
   ],
   "relevance_score": 0.74,
   "relevance_note": "Post-hoc frame-wise code-budget allocation for frozen speech codecs that changes reconstruction quality (PESQ gains, listening study); unlike the rejected 2610.20471 storage-recoding precedent, reconstruction and speech-specific evaluation are the point.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-28",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "2e36b0a"
+    }
+  ]
 }

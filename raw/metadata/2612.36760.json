@@ -27,7 +27,7 @@
   "version_date": "2026-12-22",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-28",
   "url": "https://arxiv.org/abs/2612.36760",
   "pdf_url": "https://arxiv.org/pdf/2612.36760.pdf",
   "pdf_path": "raw/papers/2612.36760.pdf",
@@ -40,9 +40,21 @@
   ],
   "relevance_score": 0.9,
   "relevance_note": "Fine-grained style, pace and non-verbal control for customer-service TTS with a new dataset and an auditable evaluation protocol.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-28",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "b6245f5"
+    }
+  ]
 }
