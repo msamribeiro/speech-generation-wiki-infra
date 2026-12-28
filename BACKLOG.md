@@ -307,7 +307,8 @@ for the next boundary.
       `multilingual-tts` does not apply and `speaker-adaptation` does not fit. Surfaced 2026-12-25 by Swarlekha
       `2612.02468` (Chatterbox for Nepali). Check related pages before the gate (Irish `2610.38384`, AmhTTS
       `2026.winlp-main.7`, DRC-TTS `2610.38316`, SEAM `2026.findings-emnlp.254`, Antalia-2 Mini `2611.13811`
-      (Turkish, synthetic-data distillation; 2026-12-25); grep for more) and decide against the
+      (Turkish, synthetic-data distillation; 2026-12-25), Orpheus-Tajik-TTS `2612.20173` (full fine-tuning of
+      Orpheus-3B on 5.79 h of Tajik; tagged `fine-tuning` 2026-12-28); grep for more) and decide against the
       `fine-tuning` stopgap.
       Broader framing (user, 2026-12-25): cover any TTS work that extends to new languages, whether or not one
       system is trained across them. Two options for the gate: (a) widen the `multilingual-tts` scope note to
@@ -345,7 +346,7 @@ for the next boundary.
       `autoregressive-codec-tts` by precedent (DiTAR `2502.03930`, VibeVoice `iclr-2026-FihSkzyxdv`), which misstates
       the token space. Surfaced by Tenlai-TTS 2.0 `2611.29226` (verification queue, 2026-12-26: kept on the precedent).
       Other candidates: InstructTTS-OPD `2611.33937` (DiTAR-style base) and possibly CaDiS `2611.38447` (block-causal
-      chunk diffusion); grep architecture/related_concepts for continuous-latent autoregressive pages before the gate.
+      chunk diffusion), Hojo-TTS-Light V2 `2612.20795` and BED `2612.21896` (DiTAR-style model; 2026-12-28); grep architecture/related_concepts for continuous-latent autoregressive pages before the gate.
       Decide: a concept slug (split from `autoregressive-codec-tts`), an architecture tag, or a scope-note widening of
       `autoregressive-codec-tts`; and whether masked generative models (MaskGCT `2409.00750`, Emilia2-NAR `2611.13614`,
       currently `architecture: [diffusion]` by the 2026-12-13 precedent) need their own term at the same time.
