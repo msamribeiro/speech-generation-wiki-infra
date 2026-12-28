@@ -47,7 +47,7 @@
   "version_date": "2026-12-14",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-28",
   "url": "https://arxiv.org/abs/2612.21664",
   "pdf_url": "https://arxiv.org/pdf/2612.21664.pdf",
   "pdf_path": "raw/papers/2612.21664.pdf",
@@ -59,9 +59,21 @@
   ],
   "relevance_score": 0.62,
   "relevance_note": "Speech-in, text-out reasoning model behind a full-duplex voice agent; voice-agent precedent conflicts with the FAMA shape, though the full agent is ranked on a speech-to-speech leaderboard. User decision 2026-12-17: accept (speech-in, text-out model, but it is the reasoning core of a full-duplex voice agent ranked on a speech-to-speech leaderboard).",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-28",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "3696737"
+    }
+  ]
 }
