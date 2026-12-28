@@ -22,7 +22,7 @@
   "version_date": "2026-12-15",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-28",
   "url": "https://arxiv.org/abs/2612.24460",
   "pdf_url": "https://arxiv.org/pdf/2612.24460.pdf",
   "pdf_path": "raw/papers/2612.24460.pdf",
@@ -34,9 +34,21 @@
   ],
   "relevance_score": 0.88,
   "relevance_note": "4.6M-parameter multilingual streaming TTS running on one CPU core with cross-lingual voices.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-17",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-28",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "8574659"
+    }
+  ]
 }
