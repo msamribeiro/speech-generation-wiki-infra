@@ -1,0 +1,58 @@
+{
+  "id": "2611.25569",
+  "source_ids": {
+    "arxiv": "2611.25569",
+    "doi": "10.1109/lsp.2026.3754950"
+  },
+  "title": "UMelCodec: An Ultra-Low-Bitrate and Lightweight Mel-Domain Neural Speech Codec",
+  "authors": [
+    "Hui-Peng Du",
+    "Yang Ai",
+    "Zhen-Hua Ling"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-17",
+  "preprint_date": "2026-11-19",
+  "arxiv_version": 1,
+  "version_date": "2026-11-19",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": "2026-12-26",
+  "url": "https://arxiv.org/abs/2611.25569",
+  "pdf_url": "https://arxiv.org/pdf/2611.25569.pdf",
+  "pdf_path": "raw/papers/2611.25569.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Ultra-low-bitrate speech coding is crucial for bandwidth-constrained communication and compact storage, but preserving intelligibility, naturalness, and fine-grained acoustic details at bitrates of only a few hundred bps remains challenging. Existing purely acoustic codecs generally operate at relatively high bitrates, whereas incorporating semantic representations can reduce the bitrate, but at the cost of increased complexity. Therefore, we propose UMelCodec, a purely acoustic neural speech codec operating in the mel domain at an ultra-low bitrate of 325 bps with a lightweight architecture. UMelCodec consists of two stages. In the first mel-domain coding stage, alias-free Snake-ConvNeXt (AF-SC) encoder-decoder backbones model temporal and harmonic structures, a factorized single-codebook vector quantizer (VQ) enables ultra-low-bitrate quantization, and a multi-scale mel-spectrogram discriminator (MSMD) improves mel-spectrogram reconstruction. In the second waveform synthesis stage, a lightweight modified discrete cosine transform (MDCT)-based neural vocoder predicts the MDCT spectrum from the reconstructed mel spectrogram and recovers the waveform through inverse MDCT. Experiments on LibriTTS dataset demonstrate that UMelCodec outperforms strong baselines across most objective reconstruction metrics while maintaining competitive subjective naturalness. In terms of model complexity and inference efficiency, UMelCodec has only 19.67 M parameters, requires 1.93 G MACs, and supports real-time inference on both GPU and CPU platforms.",
+  "arxiv_comment": "Accepted by IEEE SPL",
+  "task": [
+    "codec"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "Ultra-low-bitrate (325 bps) mel-domain neural speech codec; arXiv comment says accepted by IEEE SPL.",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ca6e7f9"
+    }
+  ],
+  "peer_reviewed_venue": "IEEE SPL",
+  "peer_reviewed_venue_type": "journal",
+  "url_peer_reviewed": "https://doi.org/10.1109/LSP.2026.3754950",
+  "journal_date": "2026-11-17"
+}

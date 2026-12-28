@@ -1,0 +1,52 @@
+{
+  "id": "2612.05282",
+  "source_ids": {
+    "arxiv": "2612.05282"
+  },
+  "title": "Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech",
+  "authors": [
+    "Akash Paswan",
+    "Srinivasan Umesh"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-03",
+  "preprint_date": "2026-12-03",
+  "arxiv_version": 1,
+  "version_date": "2026-12-03",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": "2026-12-27",
+  "url": "https://arxiv.org/abs/2612.05282",
+  "pdf_url": "https://arxiv.org/pdf/2612.05282.pdf",
+  "pdf_path": "raw/papers/2612.05282.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Masked discrete diffusion text-to-speech predicts neural codec tokens in parallel, but few-call inference forces irreversible decisions before their context is fully resolved. We develop reveal-time distribution distillation (RTD), which extracts cell-specific targets from a full refinement trajectory for a low-rank few-call adapter. A frozen 32-call teacher and the student share a stage-matched corrupted ground-truth canvas. Each masked cell learns the teacher's soft posterior at its own reveal event. On OmniVoice, RTD reduces LibriSpeech-PC WER from 2.332% to 1.604% at eight calls and from 7.733% to 2.318% at four. It retains 3.360x and 5.819x speedups at eight and four calls with the original sampler. Matched controls support reveal-time posterior supervision and cell-specific reveal times. Paired analysis localizes the correction to difficult decisions, and the English-trained adapters also improve Hindi and Tamil synthesis.",
+  "arxiv_comment": "5 pages, 3 figures, 4 tables",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "Reveal-time distribution distillation to accelerate masked discrete diffusion TTS.",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-27",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "f5b3572"
+    }
+  ]
+}

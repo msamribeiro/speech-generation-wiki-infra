@@ -1,0 +1,57 @@
+{
+  "id": "2611.06010",
+  "source_ids": {
+    "arxiv": "2611.06010"
+  },
+  "title": "Holistic Parallel Supervision for Expressive Speech to Speech Translation",
+  "authors": [
+    "Hao Zhang",
+    "Ismail Rasim Ulgen",
+    "Bismarck Bamfo Odoom",
+    "Rui Liu",
+    "Zihan Zhang",
+    "Berrak Sisman",
+    "Philipp Koehn"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-04",
+  "preprint_date": "2026-11-04",
+  "arxiv_version": 1,
+  "version_date": "2026-11-04",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": "2026-12-24",
+  "url": "https://arxiv.org/abs/2611.06010",
+  "pdf_url": "https://arxiv.org/pdf/2611.06010.pdf",
+  "pdf_path": "raw/papers/2611.06010.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Expressiveness is central to speech-to-speech translation (S2ST), yet existing datasets rarely align source and target speech jointly in content, prosody, timing, and speaker identity. Consequently, current systems often rely on indirect conditioning or transfer mechanisms. To obtain this supervision, we introduce a training-data construction strategy that combines professional dubbing, which provides human-performed correspondence in content, prosody, and timing, with multilingual voice conversion to reduce speaker mismatch. We evaluate this supervision using existing expressive S2ST systems and DirectS2ST, an end-to-end method developed in this work that predicts the complete target-speech representation directly from source speech. Experiments on English-German and English-Spanish show that holistic parallel supervision improves expressive realization across all evaluated systems. DirectS2ST exhibits the largest gains in content, prosody, timing, speaker similarity, and human-rated expressiveness. To our knowledge, this work provides the first systematic investigation of holistic parallel supervision for expressive S2ST.",
+  "arxiv_comment": "5 pages, 1 figure, 5 tables. Submitted to ICASSP 2027",
+  "task": [
+    "SCA"
+  ],
+  "relevance_score": 0.85,
+  "relevance_note": "Dubbing-plus-VC training data construction and an end-to-end expressive S2ST model with improved prosody and timing.",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-24",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "2c488a4"
+    }
+  ]
+}

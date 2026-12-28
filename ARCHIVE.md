@@ -5,6 +5,48 @@ Each entry records the completion date, a prose summary of the outcome, and the 
 
 ---
 
+## Q3 2026 integration [completed: 2026-12-28]
+
+The September review closed with 377 assigned papers and four intentional exclusions from
+concept assignment. Six health modules passed against 1,678 cataloged pages. Content `a797b3c`
+includes the frozen report and preserves Q4 ingestion. The [session record](docs/records/2026-12-16-q3-2026-integration-sessions.md)
+lists the four late discoveries for the corrective pass. Site publication is tracked separately.
+
+- [x] **Q3 2026 integration** — Reviewed all 1,160 memberships across 23 concepts and closed
+  6,223 reconciliation decisions. Published the 1,318-paper snapshot, report, overview and
+  23 concept pairs. Preserved all later ingestion records.
+- [x] Validate the manifest, catalog, snapshot, report and navigation before release.
+
+<details>
+<summary>Original Q3 work item and checkpoint history</summary>
+
+- [x] **Q3 2026 integration** — Dedicated infrastructure and content worktrees were created from
+  released `main`; the full health baseline passes. A deterministic preview identifies 381
+  eligible pages, 377 assigned pages, 4 intentionally unassigned pages, and 1,160 memberships
+  across all 23 concepts. Canonical-date preflight completed with zero errors on 2026-12-16; the
+  historical corrective queue was deferred until after publication, the largest-queue-first order
+  was approved, and the tracked manifest was frozen and verified. `subjective-evaluation`,
+  `flow-matching`, `zero-shot-tts`, `spoken-language-model`, `evaluation-metrics`,
+  `autoregressive-codec-tts`, `self-supervised-speech`, `neural-codec`, `speech-to-speech`,
+  `multilingual-tts`, `emotion-synthesis`, `rlhf-speech`, `prosody-control`, and
+  `instruction-conditioned-tts`, `voice-conversion`, `diffusion-tts`, `gan-vocoder`,
+  `disentanglement`, `streaming-tts`, `fine-tuning`, `speaker-adaptation`,
+  `transformer-enc-dec-tts`, and `singing` are complete through Phase 2. Concept integration is
+  closed across all 23 concepts and the frozen Phase 1 manifest is exact at 1,160/1,160
+  memberships. Transformer encoder-decoder TTS added 14 Q3 entries and singing added the final 12;
+  reviewed cross-concept reconciliation followed. See the
+  [Q3 integration session record](docs/records/2026-12-16-q3-2026-integration-sessions.md).
+
+</details>
+
+## Q2 2026 integration [completed: 2026-12-16]
+
+- [x] **Q2 2026 integration** — Completed all 573 memberships across 23 concepts, finalized all
+  5,629 reconciliation candidates, published the immutable Q2 snapshot, refreshed all concept
+  pages and the field overview, and generated the Q2 quarterly report. See
+  [the Q2 integration session record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
+  *(completed, merged, and deployed 2026-12-16)*
+
 ## Q1 2026 Content Cycle [completed: 2026-11-28]
 
 Integrated 115 Q1 papers across 453 memberships in 22 concepts and released the updated wiki.

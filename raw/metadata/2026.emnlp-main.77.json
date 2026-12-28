@@ -1,0 +1,40 @@
+{
+  "id": "2026.emnlp-main.77",
+  "source_ids": {
+    "acl": "2026.emnlp-main.77",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.77"
+  },
+  "title": "TTSR: Test-Time Self-Evolving via Reflection",
+  "authors": [
+    "Haoyang He",
+    "Zihua Rong",
+    "Yunjia Zhao",
+    "Lan Yang",
+    "Jian Chang",
+    "Honggang Zhang"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.77",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.77.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Test-time training (TTT) adapts large language models (LLMs) during inference using only unlabeled test inputs. Existing methods, however, face two major bottlenecks on hard reasoning tasks: (1) lack of learnable samples, as self-generated pseudo-labels on difficult questions are often noisy and yield unstable rewards; and (2) inefficient exploration, as performance gains depend on repeatedly sampling many rollouts without explicit diagnosis of why previous attempts fail. We propose TTSR (Test-Time Self-Reflection), a self-evolving framework based on a reflect-then-synthesize paradigm. A single pretrained model alternates between a Student role and a Teacher role: the Student solves test questions and updates, while the Teacher analyzes failed trajectories and synthesizes targeted variant questions closer to the Student’s capability frontier. TTSR further maintains a cross-iteration weakness memory and compiles persistent weaknesses into a lightweight strategy note prepended to subsequent Student inputs, so diagnostic knowledge can guide exploration and gradually fade as weaknesses are resolved. Experiments on challenging mathematical reasoning benchmarks show consistent test-time improvements, strong cross-backbone generalization, and transfer to general-domain reasoning tasks.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": "Duplicate: EMNLP 2026 proceedings version (retitled camera-ready) of 2603.03297 (TTSR, status rejected), which stays canonical; found by the 2026-12-17 author screen.",
+  "status": "rejected",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": true,
+  "canonical_id": "2603.03297"
+}

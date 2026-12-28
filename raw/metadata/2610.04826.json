@@ -1,0 +1,62 @@
+{
+  "id": "2610.04826",
+  "source_ids": {
+    "arxiv": "2610.04826",
+    "openreview": "83C9MlXWbY"
+  },
+  "title": "EchoChat: Structured Cognitive Reasoning in Empathetic Spoken Dialogue",
+  "authors": [
+    "Dingdong Wang",
+    "Shujie Liu",
+    "Yayue Deng",
+    "Yuxuan Hu",
+    "Yunrui Cai",
+    "Jincenzi Wu",
+    "Jianwei Yu",
+    "Jinyu Li",
+    "Helen Meng"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "NeurIPS",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-07",
+  "preprint_date": "2026-10-04",
+  "arxiv_version": 1,
+  "version_date": "2026-10-04",
+  "version_estimated": false,
+  "conference_date": "2026-12-07",
+  "ingested_date": "2026-12-27",
+  "url": "https://openreview.net/forum?id=83C9MlXWbY",
+  "pdf_url": "https://arxiv.org/pdf/2610.04826.pdf",
+  "pdf_path": "raw/papers/2610.04826.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Empathetic spoken dialogue is a sophisticated cognitive process that requires not only recognizing emotions but also inferring a user's latent mental states to provide appropriate support. However, current SpeechLLMs often treat empathy as a direct input-to-response mapping, leading to \"superficially warm\" but emotionally hollow interactions. In addition, since empathy relies on a multi-stage process with strong inter-step dependency, errors at any intermediate step can cascade through subsequent steps and lead to inappropriate responses, while existing training paradigms lack mechanisms to precisely localize and improve such errors. In this work, we propose EchoChat, a unified framework that reformulates empathetic spoken dialogue as a structured cognitive reasoning process integrating perception, mental-state reasoning, and response generation. To support this paradigm, we first construct EchoDialogue-400K, an acoustically rich dataset for multi-stage empathetic supervision. During the SFT stage, we strengthen acoustic grounding through proposed Acoustic-Anchored Attention (AAA). During the RL stage, we further introduce a novel stage-aware optimization objective with Step-Decomposed Credit Assignment (SDCA) to localize reasoning errors and mitigate cascaded error propagation. In addition, we introduce EchoEval, an expert-annotated benchmark for multi-dimensional empathy evaluation. Extensive experiments demonstrate that EchoChat achieves state-of-the-art performance in perception, reasoning, and response alignment. Project page: https://github.com/dingdongwang/EchoChat",
+  "arxiv_comment": "NeurIPS 2026; Project page: https://github.com/dingdongwang/EchoChat",
+  "task": [
+    "SCA"
+  ],
+  "relevance_score": 0.5,
+  "relevance_note": "EchoChat empathetic spoken-dialogue framework (EchoDialogue-400K, acoustic-anchored attention, RL credit assignment); the abstract evaluates perception, reasoning and response alignment and never says whether responses are spoken, so it may be the speech-in, text-out FAMA shape. User rule 2026-12-17, applied 2026-12-18: accept (pre-flight PDF check: the model generates spoken responses (joint reward includes emotionally aligned speech generation); human MOS-style rating of the generated speech and the VStyle benchmark).",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "url_preprint": "https://arxiv.org/abs/2610.04826",
+  "url_peer_reviewed": "https://openreview.net/forum?id=83C9MlXWbY",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-27",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "2a60fc1"
+    }
+  ]
+}

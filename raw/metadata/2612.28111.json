@@ -1,0 +1,42 @@
+{
+  "id": "2612.28111",
+  "source_ids": {
+    "arxiv": "2612.28111"
+  },
+  "title": "Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion",
+  "authors": [
+    "Anders R. Bargum",
+    "Simon Lajboschitz",
+    "Stefania Serafin",
+    "Cumhur Erkut"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-17",
+  "preprint_date": "2026-12-17",
+  "arxiv_version": 1,
+  "version_date": "2026-12-17",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.28111",
+  "pdf_url": "https://arxiv.org/pdf/2612.28111.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Real-time voice conversion systems struggle to achieve high speaker similarity in zero-shot scenarios, especially under lightweight computational constraints. This challenge stems from a lack of model expressivity and the difficulty of capturing comprehensive speaker-relevant information within the strict la- tency requirements. We propose a real-time voice conversion framework that addresses this limitation by adding lost prosody explicitly through an excitation signal and by fusing comple- mentary information into the conventional global speaker em- beddings. To ensure robust feature disentanglement, we fur- thermore employ an encoder-specific information perturbation strategy during training. Our approach maintains causal infer- ence requirements and preserves prosodic and linguistic con- tent while operating under low-latency constraints. Experimen- tal evaluations demonstrate improvements in speaker-matching metrics over state-of-the-art real-time baselines.",
+  "arxiv_comment": null,
+  "task": [
+    "VC"
+  ],
+  "relevance_score": 0.9,
+  "relevance_note": "Duplicate: arXiv posting of Interspeech 2026 paper interspeech-2026-0796 (ingested, identical title and authors), which stays canonical and carries the relevance decision.",
+  "status": "rejected",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": true,
+  "canonical_id": "interspeech-2026-0796"
+}

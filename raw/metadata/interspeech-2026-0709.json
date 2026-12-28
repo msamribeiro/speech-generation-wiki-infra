@@ -51,5 +51,7 @@
       "model": "claude-opus-5-5",
       "commit": "d093adb"
     }
-  ]
+  ],
+  "arxiv_version": 1,
+  "version_estimated": false
 }

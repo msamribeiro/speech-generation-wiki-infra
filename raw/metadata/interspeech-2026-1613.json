@@ -52,5 +52,7 @@
       "model": "claude-opus-5-5",
       "commit": "38f08da"
     }
-  ]
+  ],
+  "arxiv_version": 1,
+  "version_estimated": false
 }

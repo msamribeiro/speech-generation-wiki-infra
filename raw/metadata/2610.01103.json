@@ -1,0 +1,42 @@
+{
+  "id": "2610.01103",
+  "source_ids": {
+    "arxiv": "2610.01103"
+  },
+  "title": "ParaCalib: Semantically Calibrated Paralinguistic Modeling for Depression Detection",
+  "authors": [
+    "Yuxin Li",
+    "Yifei Li",
+    "Yi-Wen Chao",
+    "Xiangyu Zhang",
+    "Eng Siong Chng",
+    "Cuntai Guan"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-01",
+  "preprint_date": "2026-10-01",
+  "arxiv_version": 1,
+  "version_date": "2026-10-01",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.01103",
+  "pdf_url": "https://arxiv.org/pdf/2610.01103.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Vocal behavior provides important signals for speech-based depression detection, but its interpretation often depends on what is being said and how it functions in context. However, existing methods typically treat acoustic cues as context-independent markers, making it difficult to distinguish vocal form from its context-dependent communicative function. We propose ParaCalib, a framework that semantically calibrates paralinguistic behavior by interpreting vocal patterns relative to utterance-level semantic context and inferred communicative function and representing them in a comparable state space. Concretely, ParaCalib uses an Audio-Language Model (ALM) to generate contextualized vocal descriptions and an LLM-based Paralinguistic State Extractor (PSE) to map these descriptions into a structured Semantically Calibrated Paralinguistic (SC-Para) representation. ParaCalib achieves the highest mean Macro-F1 among the evaluated methods, reaching 71.9\\% on DAIC-WOZ and 90.5\\% on MODMA. Our controlled analysis provides direct evidence of semantic calibration at the PSE stage: under a fixed caption-level acoustic description, varying the accompanying semantic context changes the inferred depression-related paralinguistic evidence. Our exploratory analysis further identifies recurring configurations of paralinguistic states associated with depression labels rather than a single uniformly dominant state.",
+  "arxiv_comment": null,
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": "Duplicate: arXiv preprint of the EMNLP 2026 ACL Anthology record 2026.findings-emnlp.1284 (exact title, author list checked; status pending), which stays canonical; found by the 2026-12-17 Q4 arXiv top-up screen.",
+  "status": "rejected",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": true,
+  "canonical_id": "2026.findings-emnlp.1284"
+}

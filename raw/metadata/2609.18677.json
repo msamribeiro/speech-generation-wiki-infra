@@ -1,18 +1,19 @@
 {
   "id": "2609.18677",
   "source_ids": {
-    "arxiv": "2609.18677"
+    "arxiv": "2609.18677",
+    "colm": "7984e22a06eb5f0e35d745cb38345983"
   },
   "title": "Voice of Reason: Reinforcement Learning for Spoken Math",
   "authors": [
     "Timothée Weisselberger",
-    "Edouard Graves",
+    "Edouard Grave",
     "Alexandre Défossez"
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "COLM",
+  "venue_type": "conference",
   "year": 2026,
   "month": 10,
   "published_date": "2026-10-06",
@@ -21,10 +22,10 @@
   "version_date": "2026-09-16",
   "version_estimated": false,
   "conference_date": "2026-10-06",
-  "ingested_date": null,
-  "url": "https://arxiv.org/abs/2609.18677",
-  "pdf_url": "https://arxiv.org/pdf/2609.18677.pdf",
-  "pdf_path": "raw/papers/2609.18677.pdf",
+  "ingested_date": "2026-12-20",
+  "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/7984e22a06eb5f0e35d745cb38345983-Abstract-Conference.html",
+  "pdf_url": "https://proceedings.colm.cc/paper_files/paper/2026/file/7984e22a06eb5f0e35d745cb38345983-Paper-Conference.pdf",
+  "pdf_path": "raw/papers/2609.18677.peer-reviewed.pdf",
   "pdf_source": "arxiv",
   "abstract": "Speech language models enable richer spoken interactions between humans and machines than cascaded systems, allowing access to paralinguistic information and lower latency. However, their accuracy on mathematical reasoning benchmarks has lagged behind those of text models. Reinforcement learning (RL) with verifiable rewards has been instrumental in extending text models' capabilities for solving complex problems and limiting hallucinations. In this work, we explore applying RL to the GLM-4-Voice speech model (Zeng et al., 2024) to bridge the gap between textual and spoken mathematical problem solving. We first adapt the model to the domain using supervised fine-tuning on synthesized spoken question-answering data. We then show that, even without extra reasoning tokens, RL improves the accuracy on GSM8K beyond levels previously achieved for speech models only with supplementary reasoning traces. When combined with existing streaming reasoning techniques, we show further gains to 74.8% free-form accuracy. This establishes a new state-of-the-art for mathematical spoken abilities with speech-native models.",
   "arxiv_comment": "Accepted at COLM 2026",
@@ -33,11 +34,26 @@
   ],
   "relevance_score": 0.72,
   "relevance_note": "RL with verifiable rewards on the GLM-4-Voice speech LM for spoken math reasoning; advances speech-LM capability though evaluation centres on answer accuracy rather than output speech.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-11-07",
   "needs_manual_pdf": false,
   "is_duplicate": false,
   "canonical_id": null,
   "peer_reviewed_venue": "COLM",
-  "peer_reviewed_venue_type": "conference"
+  "peer_reviewed_venue_type": "conference",
+  "url_preprint": "https://arxiv.org/abs/2609.18677",
+  "pdf_path_preprint": "raw/papers/2609.18677.pdf",
+  "url_peer_reviewed": "https://proceedings.colm.cc/paper_files/paper/2026/hash/7984e22a06eb5f0e35d745cb38345983-Abstract-Conference.html",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-20",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "f257aee"
+    }
+  ]
 }

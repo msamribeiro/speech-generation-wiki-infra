@@ -1,0 +1,43 @@
+{
+  "id": "2026.emnlp-main.1308",
+  "source_ids": {
+    "acl": "2026.emnlp-main.1308",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-main.1308"
+  },
+  "title": "HoliTok: A Continuous Holistic Tokenization with Robust Dual Capabilities of Speech Generation and Understanding",
+  "authors": [
+    "Bohan Li",
+    "Lianshi",
+    "Hankun Wang",
+    "Yiwei Guo",
+    "Yu Xi",
+    "Zhihan Li",
+    "Da Zheng",
+    "Colin Zhang",
+    "Kai Yu"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": null,
+  "url": "https://aclanthology.org/2026.emnlp-main.1308",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-main.1308.pdf",
+  "pdf_path": null,
+  "pdf_source": "anthology",
+  "abstract": "Unified speech foundation models require a holistic tokenization space that is both learnable by language models and decodable into high-quality waveforms. Existing speech tokenizers, however, often fail to satisfy these requirements simultaneously, leading to increased architectural complexity and more involved training designs. We propose HoliTok, a continuous Holistic speech Tokenization model designed for unified generation-understanding modeling. HoliTok encodes 48kHz speech into a compact 25Hz sequence of 128-dimensional latents. It is trained with a progressive strategy that jointly preserves signal-level fidelity, incorporates semantic information, and maintains strong latent learnability. Based on this tokenization, we build a unified AR+DiT model for speech synthesis and recognition, where the same latent sequence supports both generation-specific and unified generation-understanding tasks. Experiments show that HoliTok achieves competitive reconstruction fidelity, improves generative learnability for high-quality and controllable synthesis, and, among the evaluated representations, is the only one that operates robustly in our unified generation-understanding architecture without additional optimization tricks. These results suggest that HoliTok serves as an effective speech tokenizer and a foundational representation interface for unified spoken language modeling. The code is available at: https://anonymous.4open.science/r/HoliTok-2852.",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": "Duplicate: EMNLP 2026 proceedings version (retitled camera-ready) of 2605.29948 (HoliTok, status ingested), which stays canonical; found by the 2026-12-17 author screen.",
+  "status": "rejected",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": true,
+  "canonical_id": "2605.29948"
+}

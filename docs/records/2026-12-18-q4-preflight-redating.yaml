@@ -1,0 +1,7 @@
+schema_version: 1
+scope: Q4 2026 pre-flight (2026-12-18), accepted not-yet-ingested records from the 2026-12-17 arXiv top-up whose verified venue predates Q4; re-dated under the canonical date rule, ingested in the Q4 sweep, integrated later through the historical corrective queue (user decision 2026-12-18)
+verification_rule: Crossref record matched on exact title and full author list; conference date from the Crossref published-online date of the proceedings (SPECOM precedent 2607.05250) or the ISCA archive DOI
+entries:
+  - {id: "2610.06057", venue: SPECOM, venue_type: conference, conference_date: "2026-09-19", doi: "10.1007/978-3-032-37867-5_31", url: "https://doi.org/10.1007/978-3-032-37867-5_31", verified_by: "Crossref LNCS book-chapter, exact title, 3/3 authors, volume online 2026-09-19 (SPECOM 2026)"}
+  - {id: "2611.32795", venue: Speech Prosody, venue_type: conference, conference_date: "2026-05-26", doi: "10.21437/SpeechProsody.2026-115", url: "https://doi.org/10.21437/SpeechProsody.2026-115", verified_by: "Crossref ISCA Speech Prosody 2026 proceedings, exact title, 4/4 authors, 2026-05-26; arXiv comment gives pages 569-573"}
+  - {id: "2507.02115", venue: SSW, venue_type: workshop, conference_date: "2025-08-24", doi: "10.21437/SSW.2025-36", url: "https://doi.org/10.21437/SSW.2025-36", verified_by: "Crossref ISCA 13th Speech Synthesis Workshop proceedings, exact title, 3/3 authors, 2025-08-24"}

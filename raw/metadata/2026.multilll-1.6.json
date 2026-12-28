@@ -1,0 +1,56 @@
+{
+  "id": "2026.multilll-1.6",
+  "source_ids": {
+    "acl": "2026.multilll-1.6",
+    "arxiv": "2610.14826",
+    "doi": "10.18653/2026.multilll-1.6"
+  },
+  "title": "Cross-Lingual TTS for Indian Languages: A Benchmark and Inference-Time Duration Estimation Strategies",
+  "authors": [
+    "Adarsh Arigala",
+    "Arjun Gangwar",
+    "Srinivasan Umesh"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "workshop",
+  "venue_type": "workshop",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-09",
+  "preprint_date": "2026-10-10",
+  "conference_date": "2026-11-09",
+  "ingested_date": "2026-12-25",
+  "url": "https://aclanthology.org/2026.multilll-1.6",
+  "pdf_url": "https://aclanthology.org/2026.multilll-1.6.pdf",
+  "pdf_path": "raw/papers/2026.multilll-1.6.pdf",
+  "pdf_source": "anthology",
+  "abstract": "Recent alignment-free Text-to-Speech (TTS) models achieve high synthesis quality by removing explicit alignment modules and simplifying training. However, they often struggle in cross-lingual scenarios due to differences in character durations across languages, leading to duration mismatch and degraded speech quality. Existing approaches typically address this issue using explicit duration predictors, increasing model complexity. Systematic evaluation of TTS performance for Indian languages in cross-lingual settings remains under-explored due to the lack of standardized evaluation benchmarks. In this work, we construct a cross-lingual evaluation benchmark covering English and nine Indian languages and propose a language-aware inference-time duration estimation strategy for alignment-free TTS that incorporates language-specific duration-per character statistics without retraining or architectural modifications. We further develop heuristic formulations that refine duration estimation based on language-dependent duration variations. Experiments on bilingual and multilingual A-DMA models demonstrate improved speech naturalness, intelligibility, and speaker similarity while reducing duration mismatch.",
+  "task": [
+    "TTS",
+    "evaluation"
+  ],
+  "relevance_score": 0.88,
+  "relevance_note": "Cross-lingual TTS benchmark for nine Indian languages plus inference-time duration estimation.",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "arxiv_version": 1,
+  "version_date": "2026-10-10",
+  "version_estimated": false,
+  "url_preprint": "https://arxiv.org/abs/2610.14826",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-25",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "79a10bb"
+    }
+  ]
+}

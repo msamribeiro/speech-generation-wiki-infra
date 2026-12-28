@@ -1,0 +1,53 @@
+{
+  "id": "2611.12501",
+  "source_ids": {
+    "arxiv": "2611.12501"
+  },
+  "title": "Text Grouping Changes Completion-Time Comparisons in Long-Form Simultaneous Speech Translation",
+  "authors": [
+    "Hieu Minh Truong",
+    "Dung D. Le"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-09",
+  "preprint_date": "2026-11-09",
+  "arxiv_version": 1,
+  "version_date": "2026-11-09",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": "2026-12-25",
+  "url": "https://arxiv.org/abs/2611.12501",
+  "pdf_url": "https://arxiv.org/pdf/2611.12501.pdf",
+  "pdf_path": "raw/papers/2611.12501.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Does grouping translation updates before speech synthesis change the measured completion gap between two translators? We compare StreamAtt with its fixed-audio-history baseline on ten English-German talks. For each translation, we keep the intended text and its availability times fixed and vary how updates are grouped for synthesis. Four-second grouping increases StreamAtt's mean completion lead from 106.6 to 229.1 seconds with XTTS-v2, but reduces it from 169.5 to 146.5 seconds with Piper. Both produce shorter audio; different changes in playback idle account for the opposite effects. These directions recur on a separately selected twenty-talk panel. In continuing CosyVoice 3 sessions, grouping instead leaves paired audio unchanged and delays completion on nineteen of twenty blocks. A speech-timing comparison therefore needs to specify how text enters synthesis, not just which synthesizer is used. Recognition and automatic word timing describe the outputs, but do not establish translation accuracy or intelligibility.",
+  "arxiv_comment": null,
+  "task": [
+    "TTS",
+    "evaluation"
+  ],
+  "relevance_score": 0.6,
+  "relevance_note": "Measures how grouping text updates before synthesis (XTTS-v2, Piper, CosyVoice 3) changes completion-time comparisons in long-form simultaneous speech translation; makes genuine claims about TTS timing behaviour (2506.04077 shape) but the subject is ST evaluation. User decision 2026-12-17: accept (makes claims about TTS timing behaviour across XTTS-v2, Piper and CosyVoice 3, 2506.04077 shape).",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-25",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "cda8995"
+    }
+  ]
+}

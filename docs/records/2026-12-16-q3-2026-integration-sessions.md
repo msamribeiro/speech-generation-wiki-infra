@@ -1,7 +1,7 @@
 # Q3 2026 Integration Session
 
 - **Opened:** 2026-12-16
-- **Status:** Active. Concept integration is complete: all 23 concepts are through Phase 2 and Phase 1 has exact frozen-manifest closure at 1,160/1,160. Reviewed cross-concept reconciliation is next.
+- **Status:** Archived. Q3 content is on main. Release verification follows the session log.
 - **Evidence window:** July 1 through September 30, 2026, inclusive, by canonical `published_date`.
 - **Snapshot baseline cutoff:** June 30, 2026.
 
@@ -903,3 +903,35 @@ integration is complete across all 23 concepts and all 1,160 frozen-manifest mem
 The corpus-wide suite passes integration and rendering. Reconciliation remains at the expected 28
 `broader_evidence_derived` errors across all 11 broader claims; the reviewed reconciliation stage
 owns those stale derived lists next.
+
+## Final review and publication checkpoint
+
+On December 25 the owner completed the final theme. The review covered all eight themes. Of 6,223 candidates,
+1,434 were accepted and 4,789 rejected. None were pending or deferred. All accepted targets
+resolve to approved records. The registry has 1,007 human-approved direct links, 15 proposed
+links and 11 approved broader claims. The 15 proposals have no publication authority.
+
+The published snapshot `2026-Q3` covers 941 baseline and 377 activity papers (1,318 distinct
+papers, 5,073 memberships, 505 claims and 11 broader conclusions). The finalized run and
+published snapshot validate against the report with all 25 citations accounted for.
+Snapshot digest: `sha256:0a38bd9a89e51add23fa11a4bd9c9be5f922f5959f8346e179a50d0b7f40e293`.
+The merged survey explains the difference of one from Q2. The snapshot resolves the confirmed
+duplicate pointer. Raw graphs still contain 5,078 entries and the source correction stays queued.
+The report commit is `01a6cd2`. The reader log is in content `log.md`.
+
+On December 28 the closeout compared the exact (concept, paper) set with the frozen manifest.
+All 1,160 pairs matched across 23 Phase 2 graphs. No missing or extra entries. The four
+intentionally unassigned papers remain outside the concept evidence. Four later Q3 discoveries
+(`2609.26255`, `2610.00063`, `2610.06057`, `2612.28076`) are separate under the December 18 decision in
+`BACKLOG.md`. The ID-level check matched all 1,678 catalog rows to 1,678 pages without duplicates.
+All three homepage counts agree. The corpus summary found 1,717 parsed active records, including
+30 accepted Q4 papers. Both logs retain later ingestion through #195.
+
+Merged content main `6caab6f` into the integration checkout, preserved both sides of the
+log and used the later paper counts. Content main then advanced to `a797b3c` and was
+pushed. The integration branch stayed local. Infrastructure retained the ingestion changes from
+main and points its wiki submodule at the published content. The explicit health run passed
+all modules with zero errors and 1,930 warnings (1,158 ingestion, 491 integration, 279 metadata
+and two reconciliation). The active ingestion worktrees remain separate.
+
+Runtime: codex | provider: openai | model: gpt-5 | trigger: quarterly-integration

@@ -2,7 +2,7 @@
 
 ## Ingest [P0 · active]
 
-Resume the corpus frontier with Q3 2026 now that the Q2 ingest and Q4 integration cycles are closed.
+Continue Q4 2026 ingestion from #196. The December 27 checkpoint has 30 accepted and parsed records.
 
 Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested; a dedup pointer such as `iclr-2026-kYkfCs4ZAH` is not counted). Accepted / downloaded / parsed / ingested: **Q1** 171 / 171 / 171 / 171 (closed, see below — the 9 stragglers are now ingested); **Q2** 245 / 245 / 245 / 4 (241 awaiting ingest, all downloaded and parsed); **Q3, partial** 114 / 2 / 2 / 0. Across 2026, 355 accepted papers await ingest, 353 of them parsed and ready. Review and pending are 0 everywhere.
 
@@ -15,7 +15,7 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
 - [x] Continue chronological ingest of Q2 2026 (April–June) accepted papers — COMPLETE 2026-10-31: 160 ingested in ten rounds, 62 rejected; two retitled Interspeech 2026 pages (`2603.05373`, `2604.16211`) moved to Q3 on 2026-11-01, leaving 158; 2 accepted papers held for the peer-reviewed-version rule (`2606.12940` ICML 2026, `2606.13006` IJCAI 2026), which moves them to Q3. Corpus at 1,061 pages, 0 errors. Operating record archived at `docs/records/2026-11-01-q2-2026-ingestion-sessions.md` *(completed 2026-10-31)*
 - [x] Q1 2026 stragglers — 9 accepted ACL Anthology workshop papers added by the 2026-08-23 ACL 2026 fetch, after Q1 was closed out on 2026-08-22: 5 IWSDS 2026 (`2026.iwsds-1.3/4/9/10/16`) and 4 March workshop papers (`2026.abjadnlp-1.6`, `2026.africanlp-main.23`, `2026.eacl-short.16`, `2026.loreslm-1.54`). Downloaded, parsed, and ingested 2026-09-27 in three small batches (4/4/1); corpus reached 909 pages, 0 net errors after fixing a couple of bare-wikilink warnings caught by the per-paper health check. One manual field_significance judgment call on `2026.iwsds-1.16` (moderate vs. low) reviewed and downgraded to low. Q1 2026 is now fully closed: 171 accepted, 171 ingested, 0 remaining. *(completed 2026-09-27)*
 - [x] Q3 2026 (July–September) — COMPLETE 2026-12-16: sweep closed 2026-12-14 (395 pages), quarter close 2026-12-16 (venue check moved 14 to Q4; 2026Q3 citation discovery, 7 pages); record archived at `docs/records/2026-12-16-q3-2026-ingestion-sessions.md`. Earlier history: operating record created 2026-11-01. Done: Interspeech 2026 ISCA fetch with dedup (2026-11-01: 203 records, 109 duplicates kept non-canonical, 70 new accepted with PDFs downloaded). Done 2026-11-07: arXiv top-up through 2026-09-30 with dedup (13 arXiv preprints of ISCA records, ISCA canonical), filter and review; all 224 missing PDFs downloaded; parse batches 1-3 of 7. As of 2026-11-07: 34 ingested, 364 accepted (204 parsed, 160 with PDFs awaiting parse incl. the 70 ISCA), 229 rejected. Remaining pre-flight: parse batches 4-7; the peer-reviewed-version rule below. ICASSP, ASRU and SLT still have no fetcher (see Infrastructure)
-- [ ] Bootstrap Q4 2026 (October–December) — operating record `Q4_2026_INGESTION_SESSIONS.md` created 2026-12-16 (24 accepted, 23 parsed; 14 ingested via the Q3 venue check). To do: arXiv top-up from 2026-10-01 (cs.SD/eess.AS and cs.CL) with dedup, filter and review; EMNLP and AACL-IJCNLP 2026 fetch (see the EMNLP item below); re-parse DuraS2ST `2609.33742`; downloads and parse; then the chronological sweep.
+- [ ] Bootstrap Q4 2026 (October–December) — operating record `Q4_2026_INGESTION_SESSIONS.md` created 2026-12-16 (24 accepted, 23 parsed; 14 ingested via the Q3 venue check). Fetch window locked to 2026-12-15 (user, 2026-12-17; the rest of December at the quarter close). EMNLP and IJCNLP-AACL 2026 fetched 2026-12-17 (63 pending filter). To do: filter those; arXiv top-up 2026-10-01 to 2026-12-15 (cs.SD/eess.AS and cs.CL) with dedup, filter and review; re-parse DuraS2ST `2609.33742`; downloads and parse; then the chronological sweep.
 - [ ] **Fetch ISCA workshop proceedings (found 2026-11-01)** — only Interspeech has ever been fetched from the ISCA archive; a 2026-11-01 survey of its event list (keyword title filter, then title-matched against the corpus) found these worth fetching: **SSW 2025** (13th Speech Synthesis Workshop, 24-27 Aug 2025: 39 papers, 27 pass the title filter, 19 not in the corpus, 8 already ingested from arXiv), **Blizzard Challenge 2025** (3 TTS system descriptions), **SPSC 2025** (2 candidates, likely 1 accept: an anti-cloning watermark); and, smaller, **Speech Prosody 2026** (26-29 May 2026, Q2: 28 new title hits but only about 5 likely in scope, e.g. TTS question-prosody evaluation, prosodic segmentation for synthesis, two codec prosody probes; the rest is linguistics, out under the 2026-11-01 curiosity-paper rule), **Odyssey 2026** (June 2026, Q2: 1 likely, VC emotion-preservation metrics), **JEP 2026** (June 2026, Q2: 1, formant indicators for TTS quality), **AVSP 2026** (2 Oct 2026, Q4 2026: 1, color-based emotion synthesis). Not useful: CHiME, WOCHAT, MLC-SLM and the Doctoral Consortium 2026. Work: (1) generalise `scripts/fetch/isca.py` beyond Interspeech: it hardcodes the `interspeech_{year}` URL, the `_interspeech.html` link pattern and the `Interspeech.{year}` DOI pattern; add an event option with per-event conference dates (verify each from the event index page) and non-Interspeech `venue` values (`workshop` or `other`, see docs/schemas/metadata.md); (2) fetch, filter and dedup each event against the whole corpus as for Interspeech 2026 (existing record canonical, `source_ids.isca`/`doi` added); (3) **decide with the user first** how to handle SSW/Blizzard/SPSC 2025: they fall in Q3 2025, which is integrated, snapshotted and reported, so new papers would be late additions needing a bounded corrective integration (the Q4 stragglers precedent) while the frozen snapshot stays as published; Speech Prosody/Odyssey/JEP 2026 land in Q2 2026, which is not integrated, so they can be ingested as Q2 additions. Related: the ingested page `2603.14035` (dated Q1 2026) is a Speech Prosody 2026 paper and moves to Q2 under the peer-reviewed-version rule below; add it to that backfill.
 - [ ] **Peer-reviewed versions after ingest (user decision 2026-10-26)** — claim membership is the sole freeze authority; frozen records retain the summarized-version venue and canonical date while recording the later publication separately. The deterministic migration, schema, health behavior, and Q1 execution batch are implemented on `work/peer-reviewed-versions`; see `docs/records/2026-11-08-peer-reviewed-version-migration.md`. **Q1 batch complete 2026-11-08:** 20 verified records updated; 16 moved Q1→Q2, ASRU moved to Q4 2025, SLT moved to Q4 2024, and two AAAI papers stayed in Q1. `2603.19831` was excluded as explicitly non-archival; `2603.24144` remains deferred pending an authoritative ICME proceedings record. Remaining corpus-wide work: verified Interspeech/ICML/ACL and other venue batches, including frozen historical records. Do not duplicate this work in ingestion or integration branches. **Since 2026-11-11 (user decision)** records not yet ingested are switched to their known peer-reviewed version at ingest time (`docs/schemas/metadata.md`, "Source Version at Ingest"; `scripts/ingest/use_peer_reviewed.py`), so the batches only cover pages already written from a preprint (link and note, no re-ingest) and records whose peer-reviewed version appears later.
 - [ ] **EMNLP 2026 proceedings published: fetch, re-date, onboard (found 2026-12-01; do before the Q2 integration manifest is frozen)** — EMNLP 2026 (Budapest, **October 24–29, 2026**, so Q4 2026) is on the ACL Anthology (main 2,704, Findings 2,478, industry 266, demos 86 papers), and the corpus has no EMNLP 2026 fetch (0 records). The only EMNLP 2026 handling so far is the pending-acceptance sentence on preprint pages. A 2026-12-01 title match of the anthology index against the corpus (exact or ≥0.85 similarity; retitled versions slip past it, so every count below is a minimum: 2 of 8 spot-checked titles were retitles) found:
@@ -25,35 +25,20 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
   - **Accepted, not yet ingested:** `2609.33742` DuraS2ST (`2026.emnlp-main.1525`, 10/10 authors) switched to the ACL version and re-dated Q3 → Q4 at the 2026-12-01 pre-flight; `2608.09930` (`2026.emnlp-main.1857`) is already dated Q4.
   - **Not in the corpus:** about 165 EMNLP 2026 titles with speech/audio keywords; most are ASR, hate-speech or audio-understanding work, roughly 25-30 look in scope (e.g. TTS-Hub, TTS2 test-time scaling, Findings SEAM, BiMTokenizer, LoSATok, StreamAlign, SpeechEditBench, FlexLTS lip-to-speech, the sparse emotion-control circuit in LLM-TTS, multi-neighbor token prediction for codec LMs, S2M-Inject, AP-GRPO, full-duplex interactivity alignment and Model Interruption Bench, MENASpeechBank, Voice of Australian-AI), some of them likely retitled versions of corpus records. They land in Q4 2026.
 
+  **Progress 2026-12-17:** steps (1) to (4) done for EMNLP 2026 and IJCNLP-AACL 2026 (`acl.py --events`, co-located workshops included): 69 new records (39 of them hand-triaged keyword misses), 6 duplicates rejected after the author screen (FlexiSLM, HoliTok, `.1857`, the retitled full-duplex survey `2606.19453`, M3-TTS, TTSR), 14 frozen pages linked with dates unchanged (the four Q2 pages above were frozen by the Q2 integration before this ran, so they keep their Q2 dates). Remaining: step (5), filter the 63 pending records, download and parse. Step (6) is moot (Q2 integration closed).
+
   Work: (1) add `("EMNLP", 2026): {"date": "2026-10-24", "month": 10}` to the hardcoded date table in `scripts/fetch/acl.py` (it stops at 2025; the known fetcher date-table gap) and check how Findings and industry/demo volumes are dated; (2) fetch EMNLP 2026 main, Findings, industry and demos; (3) dedup against the whole corpus with the author screen for retitles (existing arXiv record canonical; the ACL record `is_duplicate`), which also yields the complete list of affected pages; (4) re-date the unfrozen pages (Q2 and Q3 above, plus any found by the author screen) with a reviewed overrides YAML in `docs/records/` through `scripts/migrate_peer_reviewed_versions.py` (dry run, then `--apply`; move its appended log lines into the dated section), update page frontmatter, card, `papers/index.md` rows and the stale pending-acceptance sentences; add links and notes to the frozen pages; (5) filter the new records, download and parse the accepted ones into the Q4 2026 queue; (6) tell the Q2 integration stream to regenerate its manifest after step 4. The lists above came from the anthology event page (`aclanthology.org/events/emnlp-2026/`) and the Findings volume page; step 3 supersedes them.
 - [ ] **Yearly peer-reviewed venue sweep (user decision 2026-12-16)** — the wiki ingests and integrates papers as they appear, so most pages are frozen with their preprint date before the paper reaches a venue; quarter closes no longer wait for unverifiable acceptances (protocol section 10). Once a year: fetch the year's proceedings and journals (Interspeech, ICASSP, ACL family, SLT/ASRU, NeurIPS/ICLR/ICML, TASLP and other main journals), match them against the whole corpus by title words plus author surnames, and run `audit_peer_reviewed_versions.py` / `migrate_peer_reviewed_versions.py` with a reviewed overrides file: frozen pages gain the venue link and italic note with dates unchanged (snapshots and reports stay reproducible); unfrozen pages follow the date rule; stale "the authors state that the paper is accepted to X" sentences are replaced. First candidates: the 19 accepted-unverified Q3 2026 pages in `docs/records/2026-12-16-q3-venue-check.yaml` (SLT, NCMMSC, ISCSLP, APSIPA 2026, ECCV ABAW workshop). Open question for later: whether to drop the conference-date rule for new papers and keep the first public (arXiv) date throughout.
 - [ ] **Citation-discovery 2026Q3 refresh (2026-12-16)** — 7 papers not in the corpus, user approved all with the suggested tiers: Tier 1 Glow-TTS `2005.11129`, InstructTTS `2301.13662`, MMS `2305.13516`, kNN-VC `2305.18975`, StyleTTS 2 `2306.07691`; Tier 2 SUPERB `2105.01051`, DNSMOS P.835 `2110.01763`. Fetched, downloaded and parsed. **Ingested 2026-12-16** (CD-10: 5 Tier 1 pages after the peer-reviewed-version pre-flight, 5 switched to NeurIPS/ISCA/JMLR PDFs, InstructTTS and DNSMOS P.835 kept as arXiv text with venue links; CD-11: 2 Tier 2 stubs). Remaining: all date from 2020-2024, before the integrated Q3 2025 cut-off, so they join the catch-up integration with the 2025Q3–2026Q2 discovery pages. Record: `docs/records/2026-12-16-discovery-quarterly-top100-2026Q3.md`, manifest `docs/records/2026-12-16-discovery-fetch-manifest.md`.
+- [x] **arXiv recheck of 2026-08-10 to 2026-08-19 (found 2026-12-26)** — done 2026-12-26 (both sources): 2 new records, SceneTTS-Bench `2609.26255` (submitted 2026-08-13, announced in September; accepted, a Q3 2026 late addition, entry below) and TTS-Q `2610.12474` (v1 2026-08-11, fetched v3 dated 2026-10-20, so Q4). *(completed 2026-12-26)*
+- [ ] **Late additions to closed quarters from the Q4 2026 fetch (user decision 2026-12-18)** — accepted records whose canonical date falls in an already closed or integrated quarter: they are re-dated under the date rule, ingested in the Q4 sweep as usual (pages carry their real date), and integrated later through the historical corrective queue (the one sequenced after Q3 publication in `docs/records/2026-12-16-q3-2026-integration-sessions.md`); published snapshots and reports stay unchanged. Papers: `2610.00063` (arXiv 2026-09-04, Q3 2026; submitted in September, announced in October), `2609.26255` SceneTTS-Bench (arXiv 2026-08-13, Q3 2026; found by the 2026-12-26 arXiv recheck; Q3 integration was already under way, so it joins a later reintegration pass), `2612.28076` Text Judges Can't Hear (arXiv 2026-08-27, Q3 2026; harvested by the 2026-12-26 cs.CL top-up, which selects by OAI datestamp; its "Accepted at NLPCC 2026" comment is not verifiable on Crossref, so it keeps the arXiv date, NCMMSC precedent; later reintegration pass), `2610.06057` (SPECOM 2026, 2026-09-19, Q3 2026), `2611.32795` (Speech Prosody 2026, 2026-05-26, Q2 2026), `2507.02115` (SSW 13, 2025-08-24, Q3 2025; first posted 2025-07-02). Record: `docs/records/2026-12-18-q4-preflight-redating.yaml`. Two mechanisms produce these every quarter (preprints posted after their venue; fetch dates that differ from the canonical date), so expect a few per quarter and add them here.
 - [ ] **Q4 2025 late additions: catch-up integration (user decision 2026-11-11)** — two ASRU 2025 papers belong in Q4 2025 (conference date 2025-12-06) after Q4 was integrated, snapshotted and reported: `2506.04518` (ingested; moved Q1 2026 → Q4 2025 by the 2026-11-08 Q1 peer-reviewed batch; in no claim YAML) and `2607.19859` StellarTTS (accepted and parsed; fetched with the Q3 2026 arXiv batch, first posted 2026-07-22; verified 2026-11-11 via Crossref, DOI 10.1109/asru65441.2025.11434642, 9/9 authors). StellarTTS was re-dated to ASRU 2025 (2025-12-06) and ingested as a Q4 2025 page on 2026-11-15 (preprint source; IEEE PDF not retrievable by script). Later, run one bounded corrective Q4 integration covering both (the PACC `2605.18001`/`2605.25504` precedent); the published Q4 snapshot and report stay unchanged.
 - [ ] **Citation-discovery catch-up, 2025Q3–2026Q2 refresh (2026-11-22)** — `scripts/discover/citation_quarterly_top.py` found 40 highly cited papers not in the corpus (the June run missed title-only citations); user approved all 40 (24 Tier 1 incl. WavLM, HuBERT, wav2vec 2.0; 16 Tier 2). Metadata written (34 arXiv via `citation_discovery_fetch.py`, 6 hand-built), 36 PDFs downloaded and parsed. Progress 2026-11-24: 25 ingested (15 Tier 1, 10 Tier 2) after applying each paper's peer-reviewed venue and date (protocol section 2). To do: ingest the remaining 8 Tier 1 pages and 3 Tier 2 stubs (venue check first), interleaved with the Q3 sweep by session (the user picks the stream at session start; sessions are not mixed); the new pages date from 2014 to 2023, before the integrated Q3 2025 cut-off, so they need a catch-up integration pass like StellarTTS; get PDFs by hand for `icassp-2001-pesq`, `icassp-2010-stoi` (IEEE), and source text for `cstr-vctk-2019` and `keithito-ljspeech-2017` (dataset pages, no paper); `citation_discovery_fetch.py` generalized 2026-12-16 (quarters from the manifest header, `--tier`/`--role`). Record: `docs/records/2026-11-22-discovery-quarterly-top100-2025Q3-2026Q2.md`; procedure: `docs/citation-discovery.md`, protocol section 10
 
 ## Content Stage Implementation [P0 · in-progress]
 
-- [x] **Q2 2026 integration** — Completed all 573 memberships across 23 concepts, finalized all
-  5,629 reconciliation candidates, published the immutable Q2 snapshot, refreshed all concept
-  pages and the field overview, and generated the Q2 quarterly report. See
-  [the Q2 integration session record](docs/records/2026-11-28-q2-2026-integration-sessions.md).
-  *(completed, merged, and deployed 2026-12-16)*
-- [ ] **Q3 2026 integration** — Dedicated infrastructure and content worktrees were created from
-  released `main`; the full health baseline passes. A deterministic preview identifies 381
-  eligible pages, 377 assigned pages, 4 intentionally unassigned pages, and 1,160 memberships
-  across all 23 concepts. Canonical-date preflight completed with zero errors on 2026-12-16; the
-  historical corrective queue was deferred until after publication, the largest-queue-first order
-  was approved, and the tracked manifest was frozen and verified. `subjective-evaluation`,
-  `flow-matching`, `zero-shot-tts`, `spoken-language-model`, `evaluation-metrics`,
-  `autoregressive-codec-tts`, `self-supervised-speech`, `neural-codec`, `speech-to-speech`,
-  `multilingual-tts`, `emotion-synthesis`, `rlhf-speech`, `prosody-control`, and
-  `instruction-conditioned-tts`, `voice-conversion`, `diffusion-tts`, `gan-vocoder`,
-  `disentanglement`, `streaming-tts`, `fine-tuning`, `speaker-adaptation`,
-  `transformer-enc-dec-tts`, and `singing` are complete through Phase 2. Concept integration is
-  closed across all 23 concepts and the frozen Phase 1 manifest is exact at 1,160/1,160
-  memberships. Transformer encoder-decoder TTS added 14 Q3 entries and singing added the final 12;
-  reviewed cross-concept reconciliation is next. See the
-  [Q3 integration session record](docs/records/2026-12-16-q3-2026-integration-sessions.md).
+Q2 and Q3 2026 integration moved to [the archive](ARCHIVE.md). The corrective work below remains open.
+
 - [ ] **Review MaskGCT's concept membership (integration; found 2026-12-13; deferred beyond Q2)** — MaskGCT
   `2409.00750` is fully non-autoregressive (masked generative transformers), but its page carried
   `architecture: [autoregressive-LM]` and still lists `autoregressive-codec-tts` in
@@ -61,10 +46,11 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
   emotion-synthesis and multilingual-tts). On 2026-12-13 (user) the page architecture and its
   `papers/index.md` row were corrected to `diffusion` (as for ElasticDLM `interspeech-2026-1069`
   and LLaDA-TTS `2603.26364`); the concept tags and claim YAMLs were left alone. This is not part
-  of the closed Q2 snapshot. At the next corrective or Q3 integration pass,
+  of the closed Q2 snapshot. At the next corrective integration pass,
   decide whether MaskGCT's claims belong under autoregressive-codec-tts (they may
   serve there only as a non-autoregressive contrast) or under diffusion-tts, then align the page's
   `related_concepts`.
+- [ ] **LLaMA-Omni2 has two pages (found 2026-12-26, needs a user decision)** — `2025.acl-long.912` (ACL, ingested 2026-05-29, in 6 claim YAMLs) and `2505.02625` (arXiv, ingested 2026-06-16, in 5 claim YAMLs) are the same paper, both `status: ingested`, neither flagged `is_duplicate`. Found when the Basque speech-LM page `2610.36911` linked the arXiv ID. Both IDs are in claim YAMLs, so the 2026-11-29 merge procedure applies (keep the first-ingested page, `2025.acl-long.912`; delete the other page and index row, keep its record `ingested` with `is_duplicate`/`canonical_id`/`wiki_page_id`; repoint `related_papers`; integration folds the evidence). Not done mid-ingestion; decide with the user.
 - [ ] **Merge the duplicate speech-LM survey evidence (integration; deferred beyond Q2)** — "Recent Advances in Speech
   Language Models: A Survey" (Cui et al.) had two pages; on 2026-11-29 (user) the arXiv page
   `2410.03751` was removed and the ACL page `2025.acl-long.682` kept as canonical. `2410.03751`
@@ -76,7 +62,7 @@ Status snapshot 2026-09-27 (by `published_date`; accepted = accepted + ingested;
   `2410.03751` entries into `2025.acl-long.682` (dedupe overlapping claims; note the canonical
   date is 2025-07-27, Q3 2025), leave the immutable snapshots as they are, and decide whether the
   registry needs a note. Ingest side is done; this item is integration-owned but does not reopen
-  the immutable Q2 snapshot or report. Handle it in the next corrective or Q3 integration pass.
+  the immutable Q2 snapshot or report. Handle it in the next corrective integration pass.
 
 Execute the redesigned three-stage pipeline in the wiki content repo. Integration agent spec and schema are complete (2026-06-24); design doc at `docs/design/integration-agent.md`. `_claims/` directory exists; `concepts/_evidence/` removed. YAML validation is covered by the Pipeline Health Suite integrate module (`scripts/checks/integrate.py`, built 2026-07-15).
 
@@ -123,6 +109,7 @@ Execute the redesigned three-stage pipeline in the wiki content repo. Integratio
 - [ ] Vocabulary gap: no `architecture` term for neural controlled/ordinary differential equations (continuous-time dynamics). Page on fallback (user, 2026-11-25): `2609.11725` NCDE acoustic model inside StyleTTS 2, tagged with the host system (`transformer-enc-dec, diffusion, GAN, hybrid`) and the CDE named in prose. Decide alongside the other vocabulary gaps once more pages need it.
 - [ ] Design a mechanism for editing already ingested or integrated papers (a living wiki). Today a correction to a page can ripple into claim YAMLs, the registry, immutable snapshots with input digests, and rendered pages, with no supported path for it. Raised 2026-10-19 while resolving the Q2 verification queue (duplicate pairs, concept-tag removals, task/metadata divergence). Deferred by the user
 - [ ] Decide whether paper-page `task` or metadata `task` is authoritative. As of 2026-10-19, 210 of 935 ingested records have a page `task` that differs from the metadata `task` (e.g. `2604.20842` page `[SCA, evaluation]` vs metadata `[TTS, evaluation]`; `2603.17231` page `[VC]` vs `[TTS]`). Metadata `task` is filter-stage output and the ingest skill never writes it back; `docs/schemas/metadata.md` has no rule. Options: document the page as authoritative and sync metadata with a script (check the metadata invariant first, since `task` is not a pipeline-state field), or leave the filter value alone and document the divergence. Deferred by the user
+- [ ] Re-check M5-TTS `2611.10162` if an arXiv v2 appears (2026-12-25): the metadata abstract reports "a 10-listener evaluation" that v1 (the ingested PDF) does not contain; the page follows v1 (no human MOS, no `subjective-evaluation`). If v2 adds the test, review the page against it (the ingested-version-stays-canonical rule still applies to dates).
 - [ ] Write wiki/about.md: 3-repo structure, project philosophy, ingest pipeline overview, how to contribute or report errors; link from wiki/index.md
 
 ## Infrastructure [P1 · planned]
@@ -130,6 +117,7 @@ Execute the redesigned three-stage pipeline in the wiki content repo. Integratio
 - [x] Ingest 5 accepted papers that sat in already-closed quarters: resolved 2026-10-04 by the version-date rule; 2409.18512, 2502.14145, 2507.13563, 2601.04029 and 2601.11329 now carry v2/v3 dates in Q2 2026 and are picked up by the Q2 sweep.
 - [x] Migrate ingested records to the canonical paper-date rule, scoped to 2026 onward — done 2026-10-16: `apply_date_rule.py --ingested-from 2026-01-01 --apply` migrated 175 ingested records (39 `published_date` changes, 15 moved from 2026-Q1 to Q2) and synced `published_date`/`month` in the 39 affected paper pages; no claim YAML carries 2026 dates. Ingested records from 2025 and earlier are deliberately left on legacy dates (decision 2026-10-16), so the frozen Q3 2025 snapshot and existing claim YAML are unchanged and `health_check.py --module metadata` keeps reporting them as legacy warnings. Four proceedings-venue records without a known conference date (2301.12503, 2510.21209, 2512.14653, 2512.17356) default to the preprint date.
 - [ ] Treat LREC as a main venue in `scripts/fetch/acl.py` — found 2026-10-22: the LREC 2026 main-proceedings XML is fetched as a co-located workshop, so `2026.lrec-1.*` records get `venue: workshop` / `venue_type: workshop`. The 13 existing records were repaired by hand on 2026-10-22 (`raw/pipeline_log.md`); add `lrec` to the main-venue handling (and `_CONF_META` if a day-level date is known) so future fetches write `LREC` / `conference`. Co-located LREC workshops (SIGUL, PoliticalNLP, ...) stay `workshop`.
+- [ ] **Keyword filter misses on general-NLP venues (found 2026-12-17)** — `config/keyword_filter.yaml` (one title term or two abstract terms) is tuned for arXiv's speech categories; on EMNLP/IJCNLP-AACL 2026 it passed 66 of 7,749 papers and dropped 248 speech-word titles, among them clearly in-scope tokenizer, speech-editing, full-duplex and voice-bank papers (39 kept by hand triage). Work: (1) re-check the ACL 2026 and EACL 2026 fetches (2026-08-23) the same way (speech-word titles the filter dropped, hand triage, `acl.py --include-ids`); Q3 records found there join the Q3 stream before Q3 integration freezes its manifest; (2) decide whether to add venue-specific include terms (speech editing, speech tokenization, full-duplex, voice agent, spoken language model) for ACL venues rather than widening the shared arXiv filter.
 - [ ] Extend fetch coverage — add ICASSP, ASRU, and SLT fetchers (listed in AGENTS.md coverage but no scripts exist yet)
 - [ ] Resolve parse quality review: 8 papers flagged for offline PDF spot-check (raw/parsed/parse_quality_review.md); blocked on user results before --force re-runs
 - [ ] Backfill pre-2026 workshop `published_date`/`month` placeholders — found 2026-08-23 while fetching ACL 2026: `scripts/fetch/acl.py` used to hardcode every co-located-workshop paper to `canonical_venue = "workshop"` with no per-workshop date lookup, so any freshly-written workshop record (any year) got a `YYYY-01-01`/`month: None` placeholder unless it happened to already exist as a dated arXiv preprint that got conference-ID-enriched instead. Fixed going forward (2026-08-23: `iter_papers` now falls back to the Anthology XML's own `<meta><month>/<year>`, verified against cached XML), and the 49 newly-fetched 2026 records were backfilled in the same session. Pre-2026 years' workshop records were **not** backfilled — confirmed 24 of 103 corpus-wide `workshop`-venue records still carry the placeholder (month is null) as of 2026-08-23; needs a scoped pass: re-parse each affected record's cached (or re-downloaded) Anthology XML volume with the fixed logic and update `month`/`published_date` in place, nothing else.
@@ -222,11 +210,142 @@ vocabulary design decision (docs/schemas/vocabulary.md) before any filter/ingest
 - [ ] Define the new controlled-vocabulary term(s) for spoken-dialog-understanding tasks (DST, turn-taking, intent
       tracking) distinct from TTS/VC/SCA generation
 - [ ] Decide whether this is a new `task` value, a new `concept`, or both
-- [ ] Consider a turn-taking concept (user, 2026-11-14): first candidates are the ingested turn-taking evaluation
+- [ ] Consider a turn-taking concept (user, 2026-11-14; now tracked in "Candidate Concepts and Tags" above): first candidates are the ingested turn-taking evaluation
       pages TurnNat `2607.01345`, SPEARBench `2607.05365`, `2606.31055` and Phoenix-VAD `2509.20410`, which
       currently carry only `evaluation-metrics` or speech-LM slugs
 - [ ] Re-review papers previously rejected/flagged under the FAMA/MLC-SLM pattern once the vocabulary exists, to see
       which would now qualify on their own merits (not retroactively, just going forward)
+
+## Candidate Concepts and Tags [P1 · gate before each quarter's integration manifest freeze]
+
+Register of possible new concept slugs, task terms and scope-note changes surfaced during ingest. **Promotion rule
+(user, 2026-12-24):** ingest never adds a slug or task term. It tags the closest existing slug, records the paper
+here, and queues the call. Candidates are promoted only at a quarter boundary, as a gate before the next integration
+manifest is frozen (`docs/integration-protocol.md` §2), once enough papers support them. Promotion means adding the slug
+to the vocabulary/registry, `config/health_check.yaml` and the agent skills with a usage rule, back-tagging the
+listed pages through review, and letting integration and render build the concept. Candidates not promoted stay here
+for the next boundary.
+
+**Next gate: before freezing the Q4 2026 integration manifest.**
+
+- [ ] **Taxonomy review of existing slugs and task tags** (user, 2026-12-26; runs at the same gate, see
+      `docs/integration-protocol.md` §2). Categories should evolve with the field: under-used or overlapping tags may
+      be merged or deprecated, overgrown ones split.
+  - [ ] Write `scripts/taxonomy_report.py`: for every concept slug and task tag, pages per quarter, share of each
+        quarter's pages (normalizes for quarter size), four-quarter trend, claim-cluster count from `_claims/`, and
+        pairwise co-occurrence; include the candidates above (pages listed) so promotions and deprecations are
+        decided side by side.
+  - [ ] Review triggers (flag for discussion only): under about 2% of a quarter's pages for two quarters running,
+        or under 5 pages a quarter; over about 40% of pages (too broad to discriminate); most pages also carry one
+        other tag (merge candidate). Calibrate the thresholds on the first report.
+  - [ ] Decision options per flagged tag: keep (stable niche), merge, split, rename, deprecate (stop tagging new
+        pages, keep existing tags). Record each with a successor mapping and date in the vocabulary/registry so
+        snapshots stay immutable and trend reports can bridge old and new slugs.
+  - [ ] First-pass signals from a raw count of 1,648 pages (2026-12-26, Q4 2026 partial): fading
+        `disentanglement` (79 pages in 2025Q3, 3 in 2026Q4), `speaker-adaptation` (61 to 6), `voice-conversion`
+        and task `VC` (77 to 12); vestigial concept slugs `foundation-lm` and `distillation` (2 pre-2025 pages each)
+        and the `fine-tuning` stopgap (22); small but stable `singing`, `transformer-enc-dec-tts`; very broad
+        `subjective-evaluation` (717, about 44% of pages; see the proposal below)
+        and `evaluation-metrics` (585); growing `rlhf-speech`, `instruction-conditioned-tts`,
+        `autoregressive-codec-tts`.
+  - [ ] **Proposal for `subjective-evaluation`** (user, 2026-12-26; decide at the Q4 gate). Not a deprecation
+        candidate: its share reflects how central listening tests are, and it is undercounted, because the
+        six-slug cap drops it first (2026-12-26: CaDiS `2611.38447`, Emilia2 `2611.13614`). The problem is that
+        `_claims/subjective-evaluation.yaml` (384 papers, 18 clusters) mixes evaluation-methodology findings
+        (automatic metrics diverge from perception, MOS context and population sensitivity, pairwise vs MOS
+        discrimination, confounded speaker similarity, listener bias, LLM judges vs humans, conversational
+        evaluation) with system claims that a listening test happened to confirm (codec/vocoder perceptual
+        ceilings, quality-speed tradeoffs, preference optimization gains). Two changes together:
+    - [ ] **B. Narrow the concept** to papers whose contribution concerns human evaluation itself (protocols,
+          listener effects, reliability, crowdsourcing, bias, human vs automatic or LLM judges). Re-scope the claim
+          YAML: keep the methodology clusters, move system claims to their own concepts. Expected size 50-100 papers.
+    - [ ] **C. Structured listening-test field on every page**, outside the slug cap, e.g.
+          `listening_test: {used, types: [MOS, CMOS, SMOS, MUSHRA, AB, ABX, preference, ranking], raters,
+          rater_type: crowd/expert/native, platform, stimuli, ci_reported, significance_tested}` ("not reported"
+          where absent). Supports corpus counts on how papers collect subjective metrics: share of papers with human
+          tests per quarter, protocol mix over time, how often rater counts, confidence intervals and significance
+          tests are reported. Cost: page-schema change (docs/schemas, ingest skill and standing block, health
+          check); backfill of about 1,650 pages by a scripted first pass over parsed papers (test types, rater
+          counts), with review only where the extraction is uncertain. Also decide where the counts are reported
+          (a recurring evaluation-practices section in quarterly reports, or a standing page).
+
+- [ ] **`turn-taking`** (concept): turn-taking prediction, endpointing and end-of-turn detection, and full-duplex floor
+      control for spoken conversational agents. Pages currently tagged by proximity only. Candidates: Triadic VAP
+      `interspeech-2025-2660`, turn-taking survey `2025.iwsds-1.27`, Phoenix-VAD `2509.20410`, prosodic/lexical cues
+      `2601.13835`, DualTurn `2603.08216`, Endpoint Anticipation `2606.13450`, `2606.31055`, TurnNat `2607.01345`,
+      SPEARBench `2607.05365`, TurnBench `2608.25218`, Full-Duplex-Bench `2503.04721`, DuplexGen
+      `2026.emnlp-main.2618`, FSM full-duplex `2026.emnlp-main.995`, MINT VAP `2026.mint-1.6` and ASR-encoder prosody
+      for end-of-turn detection `2611.02602`, and real-time short-response selection `2611.09057` (2026-12-25; the
+      last three carry only `self-supervised-speech`). Word-level full-duplex floor control on a frozen LLM `2611.14774` (accepted 2026-12-26, not yet ingested: text-level full-duplex turn-taking LM Duplex-Qwen3-4B `2612.28729`)
+      (2026-12-25). Related cleanup,
+      held for the same gate: Triadic VAP carries `spoken-language-model` and `speech-to-speech`, which the current
+      rules would not allow (no LLM; not dialogue generation, S2ST or a cascade). Overlaps the Spoken Dialog
+      Understanding item below; decide them together.
+- [ ] **`text-frontend`** (concept): see "Text Front-End Concept" below.
+- [ ] **`V2S`-style task term** (speech from video, lips or brain signals): see the Content Stage item; pages use the
+      `task: [TTS]` fallback and are flagged in each session's verification queue (e.g. FlexLTS `2026.emnlp-main.737`).
+- [ ] **S2ST task rule**: `[TTS]` vs `[SCA]` split; see "Tag Schema Audit" below.
+- [ ] **Other gaps** (watermarking, assistive and pathological speech, efficient synthesis, speaker representations,
+      synthetic-data recipes, dubbing and timing, listener perception, evaluation-only analyses): see "Tag Schema Audit".
+      Added 2026-12-25: speech-LM safety and adversarial robustness (prosody-driven jailbreaks `2607.26541`, tagged
+      `spoken-language-model` only; first page on the topic, and similar safety-internals papers were rejected as out
+      of scope), and audio LLM as judge as an evaluation method (suggested at BAEmpEval `2026.findings-aacl.121`).
+- [ ] **`speech-editing`** (concept): the paper's own system modifies a region or attribute of existing speech (content,
+      emotion, prosody, pauses, paralinguistics) while preserving the rest, and evaluates the edit; a benchmark running
+      editing systems on real audio also qualifies. Not whole-utterance resynthesis or VC, nor infilling used only as
+      pretraining. Briefly promoted on 2026-12-24 and reverted the same day under the rule above. Candidates:
+      dots.tts.edit `2608.02673`, SpeechEdit `2601.12480`, AuK `2609.08936`, Step-Audio-EditX `2511.03601`,
+      SpeechEditBench `2026.emnlp-main.1151`, VoiceCraft `2403.16973`, Route-DMD `2611.08011` (distilled AuK
+      student, MMAE editing scores; 2026-12-25), audio editing survey `2026.findings-aacl.78` (2026-12-25), VoxCanvas-41M `2611.08251`
+      (instruction-based editing dataset; 2026-12-25), DialInstruct-TTS `2611.13875` (span-level revision across turns by
+      masked flow inpainting; 2026-12-25) (grep titles and abstracts for more).
+- [ ] **Low-resource language adaptation** (concept, name open, e.g. `low-resource-tts`): adapting a pretrained TTS
+      model to a new, low-resource language (LoRA or full fine-tuning, data recipes), evaluated in that language only, so
+      `multilingual-tts` does not apply and `speaker-adaptation` does not fit. Surfaced 2026-12-25 by Swarlekha
+      `2612.02468` (Chatterbox for Nepali). Check related pages before the gate (Irish `2610.38384`, AmhTTS
+      `2026.winlp-main.7`, DRC-TTS `2610.38316`, SEAM `2026.findings-emnlp.254`, Antalia-2 Mini `2611.13811`
+      (Turkish, synthetic-data distillation; 2026-12-25); grep for more) and decide against the
+      `fine-tuning` stopgap.
+      Broader framing (user, 2026-12-25): cover any TTS work that extends to new languages, whether or not one
+      system is trained across them. Two options for the gate: (a) widen the `multilingual-tts` scope note to
+      "multilingual and language-expansion TTS" (single-language adaptation, per-language model families such as
+      Ninada `2611.10035`, 12 languages from 24 single-language VITS models behind a router), keeping claims about
+      cross-lingual transfer as their own clusters; or (b) a separate language-expansion concept next to an unchanged
+      `multilingual-tts`. Either way, re-check the pages that the strict rule excluded (2026-10-22 single-language
+      adaptation precedent).
+- [ ] **`streaming-tts` scope note** (2026-12-25): the slug has no written scope note (only the list in
+      `config/health_check.yaml`). Write one at the gate: what counts as streaming (incremental text input,
+      chunked or frame-synchronous output, measured latency) versus fast offline synthesis. Test cases: `2611.12501`
+      (incremental-synthesis timing in simultaneous speech translation), `2611.14774` (frame-synchronous talker),
+      Ninada `2611.10035`.
+- [ ] **TTS bias and fairness audits** (concept, name open, e.g. `tts-fairness`): demographic disparity in synthetic
+      output (speaker diversity, gender or age bias across prompts). Surfaced 2026-12-25 by speaker diversity in
+      instruction-guided TTS `2611.19030` (tagged `instruction-conditioned-tts`, `evaluation-metrics`). Check related
+      pages before the gate (gender bias calibration `2610.09831`; grep for more).
+- [ ] **Conversational TTS** (concept, name open, e.g. `conversational-tts`; user, 2026-12-25): TTS conditioned on
+      multi-turn dialogue history (text, speech, sometimes visual context) so the next turn's emotion and prosody fit the
+      conversation. Currently spread across `autoregressive-codec-tts`, `emotion-synthesis` and, when an LLM reads the
+      history speech, `spoken-language-model`. Candidates: AuEmoChat `2607.15755`, FacialTalker `2607.24430`, Chain-Talker
+      `2025.findings-acl.101`, UniTalker `2508.04585`, conversational TTS with cascaded prompting `2604.08709`,
+      DialInstruct-TTS `2611.13875`; about 35 TTS pages mention conversational speech synthesis (grep before the gate).
+      Decide together with a possible **voice agents** concept (user, same date): a split of the dialogue sub-paradigm of
+      `speech-to-speech` (244 pages) covering cascaded and end-to-end voice agents, which would overlap the `turn-taking`
+      candidate and the `SCA` task tag. Both would be concept slugs, not task tags.
+- [ ] **Non-verbal vocalization generation** (concept, name open, e.g. `nonverbal-vocalization`): laughter, breaths,
+      coughs and similar tokens in TTS output, currently tagged `emotion-synthesis` by proximity (SynParaSpeech
+      `2509.14946`, NVSpeech `2508.04195`). Surfaced 2026-12-25 by cross-token transfer `2611.19145`. Check related
+      pages before the gate (`2508.05385`, NV-Bench `2603.15352`, NVBench `2604.16211`, `2604.17435`, `2610.25942`;
+      grep for more).
+- [ ] **Continuous-latent autoregressive TTS** (tag or concept, name open, e.g. `continuous-ar-tts`; user,
+      2026-12-26): autoregressive TTS that predicts continuous latents (VAE latents, mel frames or continuous speech
+      tokens, usually with a diffusion or flow-matching head per step) instead of discrete codec tokens. Currently tagged
+      `autoregressive-codec-tts` by precedent (DiTAR `2502.03930`, VibeVoice `iclr-2026-FihSkzyxdv`), which misstates
+      the token space. Surfaced by Tenlai-TTS 2.0 `2611.29226` (verification queue, 2026-12-26: kept on the precedent).
+      Other candidates: InstructTTS-OPD `2611.33937` (DiTAR-style base) and possibly CaDiS `2611.38447` (block-causal
+      chunk diffusion); grep architecture/related_concepts for continuous-latent autoregressive pages before the gate.
+      Decide: a concept slug (split from `autoregressive-codec-tts`), an architecture tag, or a scope-note widening of
+      `autoregressive-codec-tts`; and whether masked generative models (MaskGCT `2409.00750`, Emilia2-NAR `2611.13614`,
+      currently `architecture: [diffusion]` by the 2026-12-13 precedent) need their own term at the same time.
 
 ## Tag Schema Audit [P2 · deferred]
 
@@ -266,3 +385,12 @@ paper pages mention G2P or grapheme-to-phoneme, mostly in passing; the number ge
       disambiguation, pronunciation lexicons), starting with `interspeech-2026-0887`
 - [ ] If there are enough, add a slug (e.g. `text-frontend`) to docs/schemas/vocabulary.md with a scope note, seed a
       concept stub, and tag those pages via review
+- [ ] Decide whether the concept also covers text-side preparation of TTS input beyond G2P and normalization (spoken-style
+      rewriting, prosodic markup). Candidates accepted 2026-12-17 (Q4 2026, not yet ingested): `2026.emnlp-main.381`
+      written-to-spoken rewriting with graded orality control (narrow accept: dataset and method aimed at TTS input, not a
+      precedent for general LLM output-style papers). Ingested with only incidental slugs: `2611.06403` Ruby-OPD
+      (Japanese Ruby pronunciation control for flow-matching TTS; only `flow-matching`, 2026-12-24); `2611.30927`
+      SpeechSplice (training-free pronunciation control by encoder hidden-state replacement; only
+      `subjective-evaluation`, `evaluation-metrics`, 2026-12-26); `2611.37197` Japanese spoken-written reading gap
+      (HardToRead dataset and SpeechFreq-Yomi benchmark; only `autoregressive-codec-tts`, `evaluation-metrics`,
+      2026-12-26); `2611.29455` PAWP-TTS (rule- and lexicon-based bilingual English-Nepali front end, 2026-12-26)

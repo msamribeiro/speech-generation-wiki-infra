@@ -1,7 +1,10 @@
 {
   "id": "2606.11420",
   "source_ids": {
-    "arxiv": "2606.11420"
+    "arxiv": "2606.11420",
+    "acl": "2026.salma-1.12",
+    "doi": "10.18653/2026.salma-1.12",
+    "url_acl": "https://aclanthology.org/2026.salma-1.12"
   },
   "title": "Context-Aware Multimodal Claim Verification in Spoken Dialogues",
   "authors": [
@@ -11,16 +14,16 @@
   ],
   "authors_full": null,
   "organization": null,
-  "venue": "arXiv",
-  "venue_type": "preprint",
+  "venue": "workshop",
+  "venue_type": "workshop",
   "year": 2026,
-  "month": 6,
-  "published_date": "2026-06-09",
+  "month": 10,
+  "published_date": "2026-10-01",
   "ingested_date": null,
   "url": "https://arxiv.org/abs/2606.11420",
-  "pdf_url": "https://arxiv.org/pdf/2606.11420.pdf",
+  "pdf_url": "https://aclanthology.org/2026.salma-1.12.pdf",
   "pdf_path": null,
-  "pdf_source": "arxiv",
+  "pdf_source": "anthology",
   "abstract": "Every day, millions absorb claims from podcasts and streams that no fact-checker ever sees. Spoken misinformation is built through conversation, where credibility comes not from facts alone but from how claims are framed, reinforced, or left unchallenged across turns. Yet fact-checking has focused on isolated text, leaving dialogue audio under-studied. We introduce MAD2, a new Multi-turn Audio Dialogues benchmark for spoken claim verification, containing 1,000 two-speaker dialogues with 3,368 check-worthy claims and approximately 10 hours of audio, and propose calibrated multimodal fusion of a context-aware audio encoder and a dialogue-aware text model. Across settings, adding dialogue context improves verification, but the gains depend on scenario type. Using only preceding context often matches offline performance, supporting live-moderation settings, and audio contributes most when transcript-based models are destabilized by additional context. Overall, conversational structure matters more for verification than misinformation framing.",
   "arxiv_comment": null,
   "task": [],
@@ -30,5 +33,7 @@
   "fetched_date": "2026-08-23",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "preprint_date": "2026-06-09",
+  "conference_date": "2026-10-01"
 }

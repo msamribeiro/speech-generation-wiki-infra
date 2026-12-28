@@ -1,0 +1,60 @@
+{
+  "id": "2026.findings-emnlp.1437",
+  "source_ids": {
+    "acl": "2026.findings-emnlp.1437",
+    "arxiv": null,
+    "doi": "10.18653/2026.findings-emnlp.1437"
+  },
+  "title": "MP-Bench: Evaluating Voice Agents as a Multiparty Conversation Participant",
+  "authors": [
+    "Yi-Jen Shih",
+    "Shih-Yun Shan Kuan",
+    "Guan-Ting Lin",
+    "Kai-Wei Chang",
+    "Siddhant Arora",
+    "Shu-wen Yang",
+    "Abdelrahman Mohamed",
+    "Shinji Watanabe",
+    "Hung-yi Lee",
+    "David Harwath"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": "2026-12-24",
+  "url": "https://aclanthology.org/2026.findings-emnlp.1437",
+  "pdf_url": "https://aclanthology.org/2026.findings-emnlp.1437.pdf",
+  "pdf_path": "raw/papers/2026.findings-emnlp.1437.pdf",
+  "pdf_source": "anthology",
+  "abstract": "Conversational voice agents have advanced significantly, offering increasingly natural human-machine interactions through both cascaded and end-to-end architectures. However, while recent benchmarks extensively evaluate dyadic interactions and passive audio comprehension, they largely overlook a prevalent real-world scenario: multi-party conversations. Evaluating agents in these settings is fundamentally more challenging than in dyadic interactions due to the exponentially greater conversational complexity. For voice agents to integrate seamlessly into human group dynamics, they must not only generate contextually appropriate responses but also demonstrate a nuanced understanding of open turn-taking. To address this gap, we introduce Multiparty Bench (MP-Bench), the first benchmark specifically designed to objectively evaluate conversational speech systems as active participants within multi-party contexts. MP-Bench assesses agent behavior along two primary dimensions: turn-taking awareness and response appropriateness. Additionally, we incorporate comprehension-based question-answering tasks as a complementary evaluation. By benchmarking 12 voice agents, we find that real-time voice agents stay at or below 22% on multiparty comprehension and remain near chance on multiparty turn-taking, exposing an open challenge for real-time voice agents under multiparty scenario.",
+  "task": [
+    "SCA",
+    "evaluation"
+  ],
+  "relevance_score": 0.78,
+  "relevance_note": "Benchmark of 12 real-time voice agents on multiparty turn-taking and response appropriateness (TurnBench/VoiceAgentBench precedents).",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "url_preprint": "https://arxiv.org/abs/2609.13076",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-24",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "9a2297b"
+    }
+  ]
+}

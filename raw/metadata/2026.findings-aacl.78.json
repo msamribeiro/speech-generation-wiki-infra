@@ -1,0 +1,76 @@
+{
+  "id": "2026.findings-aacl.78",
+  "source_ids": {
+    "acl": "2026.findings-aacl.78",
+    "arxiv": null,
+    "doi": "10.18653/2026.findings-aacl.78"
+  },
+  "title": "Audio Editing in the Era of Foundation Models: A Survey",
+  "authors": [
+    "Changhao Pan",
+    "YiFei Fan",
+    "Fan Zhuo",
+    "Yifu Chen",
+    "Wenxiang Guo",
+    "Yu Zhang",
+    "Ruiqi Li",
+    "Zhiyuan Zhu",
+    "Rui Yang",
+    "Shengpeng Ji"
+  ],
+  "authors_full": [
+    "Changhao Pan",
+    "YiFei Fan",
+    "Fan Zhuo",
+    "Yifu Chen",
+    "Wenxiang Guo",
+    "Yu Zhang",
+    "Ruiqi Li",
+    "Zhiyuan Zhu",
+    "Rui Yang",
+    "Shengpeng Ji",
+    "Chenyuhao Wen",
+    "Jiayang Xu",
+    "Ke Lei",
+    "Xiaoda Yang",
+    "Jingyu Lu",
+    "Zhou Zhao"
+  ],
+  "organization": null,
+  "venue": "IJCNLP-AACL",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-06",
+  "preprint_date": null,
+  "conference_date": "2026-11-06",
+  "ingested_date": "2026-12-25",
+  "url": "https://aclanthology.org/2026.findings-aacl.78",
+  "pdf_url": "https://aclanthology.org/2026.findings-aacl.78.pdf",
+  "pdf_path": "raw/papers/2026.findings-aacl.78.pdf",
+  "pdf_source": "anthology",
+  "abstract": "Audio editing aims to modify a given synthetic or real-world audio signal to satisfy specific user needs. As a promising yet challenging direction in AIGC, it has attracted increasing attention. Recent advances in audio generation have made powerful generative models central to modern audio editing systems. This rapid progress has created a growing need to organize emerging tasks, methods, and resources into a coherent view. In this survey, we provide a comprehensive review of audio editing in the era of foundation models. We first present a unified taxonomy of existing editing tasks and then summarize the major foundation-model paradigms that support modern audio editing, covering representative approaches from both training-based and training-free perspectives. We further discuss related resources, including datasets, evaluation protocols, and data construction tools. Finally, we identify open challenges in this field and outline promising directions for future research. The accompanying repository is released at https://github.com/MM-Speech/AudioEditSurvey.",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.6,
+  "relevance_note": "Survey of foundation-model audio editing; speech editing likely one major section alongside music and sound. User decision 2026-12-17: accept (survey whose speech-editing coverage is core TTS territory; ingest with the survey template).",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "url_preprint": "https://arxiv.org/abs/2606.23139",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-25",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "b9765db"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "2611.22593",
+  "source_ids": {
+    "arxiv": "2611.22593",
+    "doi": "10.1109/taslpro.2026.3751937"
+  },
+  "title": "High-Fidelity Binarized Neural Vocoder",
+  "authors": [
+    "Andong Li",
+    "Tong Lei",
+    "Xiaodong Li",
+    "Chengshi Zheng"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-10",
+  "preprint_date": "2026-11-17",
+  "arxiv_version": 1,
+  "version_date": "2026-11-17",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": "2026-12-26",
+  "url": "https://arxiv.org/abs/2611.22593",
+  "pdf_url": "https://arxiv.org/pdf/2611.22593.pdf",
+  "pdf_path": "raw/papers/2611.22593.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Neural vocoders have achieved remarkable progress in high-fidelity waveform generation in recent years, but most existing methods still rely on full-precision operators, leading to non-negligible storage and computational costs during inference. Binary neural networks (BNNs) provide an alternative direction by quantizing weights and activations to 1 bit. However, directly applying binarization to neural vocoders is rather challenging as it inherently incurs severe information loss. To this end, we propose BiVoC, a BNN-oriented time-frequency neural vocoder for high-fidelity waveform generation. Building on our previous full-precision RNDVoC framework, BiVoC adapts the inverse-problem formulation, range-null decomposition, and fineto-coarse non-uniform subband modeling to the 1-bit setting. Specifically, we develop a simple binarized convolutional unit to provide stable time-frequency feature modeling under binary representations. Furthermore, we analyze the quality-complexity sensitivity of different modules and propose a mixed-precision design to retain quality-sensitive components in full precision while binarizing computation-dominant parts. Extensive experiments are conducted on LibriTTS and multiple out-of-distribution benchmarks. Both objective and subjective results demonstrate that BiVoC substantially outperforms BNN variants obtained by directly binarizing existing vocoders, while achieving competitive performance against several mainstream full-precision vocoder baselines under much lower theoretical computational cost. These results demonstrate the promising potential of BNNs in the audio generation field. Codes and pre-trained weights are available at https://github.com/Andong-Li-speech/BiVoC.",
+  "arxiv_comment": "Accepted by IEEE Transactions on Audio, Speech and Language Processing 2026, 15 pages, 10 figures, 16 tables",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.85,
+  "relevance_note": "IEEE TASLP accepted; binarized (1-bit) time-frequency neural vocoder for efficient high-fidelity waveform generation.",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "9618bed"
+    }
+  ],
+  "peer_reviewed_venue": "IEEE TASLP",
+  "peer_reviewed_venue_type": "journal",
+  "url_peer_reviewed": "https://doi.org/10.1109/TASLPRO.2026.3751937",
+  "journal_date": "2026-11-10"
+}

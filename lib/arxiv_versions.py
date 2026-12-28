@@ -19,15 +19,54 @@ from lib.paper_dates import apply_date_rule
 OAI_URL = "https://oaipmh.arxiv.org/oai"
 
 
-def fetch_versions(arxiv_id: str, retries: int = 3) -> list[tuple[int, str]]:
-    """Return [(version_number, 'YYYY-MM-DD'), ...] in order, or [] if unavailable."""
+EXPORT_URL = "https://export.arxiv.org/api/query"
+_UA = {"User-Agent": "speech-generation-wiki/1.0 (research corpus tooling)"}
+
+
+def _export_versions(arxiv_id: str) -> list[tuple[int, str]]:
+    """First and latest version from the arXiv export API (Atom): v1 is `published`, the latest
+    version is the `vN` suffix of `id` dated by `updated`. Intermediate versions are not listed,
+    which is enough for pinning the latest version (`as_of=None`) but not for an `as_of` pin."""
+    resp = requests.get(EXPORT_URL, params={"id_list": arxiv_id}, timeout=30, headers=_UA)
+    resp.raise_for_status()
+    entry = re.search(r"<entry>(.*?)</entry>", resp.text, re.S)
+    if not entry:
+        return []
+    body = entry.group(1)
+    vid = re.search(r"<id>[^<]*?v(\d+)</id>", body)
+    pub = re.search(r"<published>(\d{4}-\d{2}-\d{2})", body)
+    upd = re.search(r"<updated>(\d{4}-\d{2}-\d{2})", body)
+    if not (vid and pub and upd):
+        return []
+    n = int(vid.group(1))
+    return [(1, pub.group(1))] + ([(n, upd.group(1))] if n > 1 else [])
+
+
+def fetch_versions(arxiv_id: str, retries: int = 3, oai_timeout: int = 20,
+                   full_history: bool = False) -> list[tuple[int, str]]:
+    """Return [(version_number, 'YYYY-MM-DD'), ...] in order, or [] if unavailable.
+
+    By default uses the export API, which gives v1 and the latest version only (enough to pin the
+    latest version), and falls back to OAI arXivRaw. ``full_history=True`` uses OAI arXivRaw alone,
+    which lists every version, for callers that pin ``as_of`` a date. OAI was taking over two minutes
+    per GetRecord on 2026-12-18.
+    """
+    if not full_history:
+        try:
+            out = _export_versions(arxiv_id)
+            if out:
+                return out
+        except Exception:
+            pass
     url = f"{OAI_URL}?verb=GetRecord&identifier=oai:arXiv.org:{arxiv_id}&metadataPrefix=arXivRaw"
     for attempt in range(retries):
         try:
-            resp = requests.get(url, timeout=90, headers={"User-Agent": "speech-generation-wiki/1.0 (research corpus tooling)"})
+            resp = requests.get(url, timeout=oai_timeout if not full_history else 90, headers=_UA)
             resp.raise_for_status()
             text = resp.text
         except Exception:
+            if not full_history:
+                break
             time.sleep(5 * (attempt + 1))
             continue
         out = []

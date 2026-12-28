@@ -1,0 +1,40 @@
+{
+  "id": "2611.20822",
+  "source_ids": {
+    "arxiv": "2611.20822"
+  },
+  "title": "No-Shot Text-to-Speech: Limitations of Zero-Shot TTS and its Evaluation Methods in Representing Queer and Transgender Voices",
+  "authors": [
+    "Juliana Francis",
+    "Robin Netzorg",
+    "Joakim Gustafson",
+    "Éva Székely"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-16",
+  "preprint_date": "2026-11-16",
+  "arxiv_version": 1,
+  "version_date": "2026-11-16",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2611.20822",
+  "pdf_url": "https://arxiv.org/pdf/2611.20822.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Gender expansive voices remain underrepresented in speech datasets, which could cause challenges with generalizability in zero-shot Text-To-Speech (TTS) systems. We evaluate six zero-shot TTS models on two datasets: one containing non gender expansive voices (N-GE) and one with gender expansive (GE) voices from self-identified speakers. Human ratings found that 2 of the 6 models synthesize less similar GE voices compared to N-GE voices, and 3 have improved performance for GE voices. Automated evaluations yield conflicting results, with speaker similarity and automated mean opinion score predictors rating performance of GE voices inconsistently between models and human ratings. This highlights a potential blind spot in evaluation pipelines, emphasizing a need for more representative data and metrics that better capture human perceptual judgments. Our findings stress the need to include transgender, queer, and minority communities in creation of better datasets and model training.",
+  "arxiv_comment": "Proceedings of Interspeech 2026",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": "Duplicate: arXiv preprint of the ISCA Interspeech 2026 record interspeech-2026-0709 (exact title, author list checked; status ingested), which stays canonical; found by the 2026-12-17 Q4 arXiv top-up screen.",
+  "status": "rejected",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": true,
+  "canonical_id": "interspeech-2026-0709"
+}

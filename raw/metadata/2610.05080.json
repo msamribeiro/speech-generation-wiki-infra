@@ -1,0 +1,40 @@
+{
+  "id": "2610.05080",
+  "source_ids": {
+    "arxiv": "2610.05080"
+  },
+  "title": "Tracing a Sparse Emotion-Control Circuit in LLM-Based Text-to-Speech",
+  "authors": [
+    "Hongfei Du",
+    "Jiacheng Shi",
+    "Yanfu Zhang",
+    "Ye Gao"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-04",
+  "preprint_date": "2026-10-04",
+  "arxiv_version": 1,
+  "version_date": "2026-10-04",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.05080",
+  "pdf_url": "https://arxiv.org/pdf/2610.05080.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "LLM-based text-to-speech (TTS) models can generate emotionally expressive speech, but how reference emotion is routed through the model and realized in decoded speech remains unclear. We introduce two emotion-sensitive metrics for matched neutral and emotional syntheses---a codec trajectory score and a late residual direction score---and use them to score activation-patching interventions. Under controlled matched-reference conditions, this analysis identifies a sparse source-to-readout component-level circuit: 23--27 attention heads and MLPs per emotion, roughly 5% of the components considered, recover or suppress 74--88% of the late emotion-readout shift on held-out cases. The circuit combines a shared component backbone with emotion-specific components; cross-emotion activation swaps reduce the target readout in 47 of 48 cases. In decoded speech, the same intervention produces consistent changes in pitch, energy, and spectral brightness over 24 matched pairs per emotion. A readout-matched residual-direction baseline produces only 17--27% of the intervention's pitch effect, showing that internal readout movement alone does not explain the decoded acoustic changes. These results trace a compact causal route from reference-derived prefix information to emotion-relevant properties of generated speech.",
+  "arxiv_comment": "Accepted to EMNLP 2026 (Main Conference). 15 pages, 4 figures",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": "Duplicate: arXiv preprint of the EMNLP 2026 ACL Anthology record 2026.emnlp-main.378 (exact title, author list checked; status pending), which stays canonical; found by the 2026-12-17 Q4 arXiv top-up screen.",
+  "status": "rejected",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": true,
+  "canonical_id": "2026.emnlp-main.378"
+}

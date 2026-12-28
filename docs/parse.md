@@ -30,6 +30,10 @@ python scripts/parse/make_batch_queue.py --sync --batch-size 40
 python scripts/parse/batch_convert.py
 ```
 
+Run from an agent session, a background task stops after two hours: use `--workers 3 --limit 45`
+per run (about 2 to 2.5 minutes per paper with three workers on a 32 GB machine, 2026-12-18/19) and
+start the next run when one finishes; the run resumes from the queue. In a terminal there is no limit.
+
 `--sync` ensures the queue reflects current metadata status. Use `--batch-size 40` as the
 default; smaller batches (10–20) for spotting Docling errors early.
 

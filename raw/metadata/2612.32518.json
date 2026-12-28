@@ -1,0 +1,43 @@
+{
+  "id": "2612.32518",
+  "source_ids": {
+    "arxiv": "2612.32518"
+  },
+  "title": "Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants",
+  "authors": [
+    "Aref Mousavi",
+    "Raoof Zare Moayedi",
+    "Amirparsa Safari",
+    "Kiarash Kiani Feriz",
+    "Shahab Sherafat",
+    "Mohammad Sabokrou",
+    "Mohammad Hossein Rohban"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 12,
+  "published_date": "2026-12-19",
+  "preprint_date": "2026-12-19",
+  "arxiv_version": 1,
+  "version_date": "2026-12-19",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2612.32518",
+  "pdf_url": "https://arxiv.org/pdf/2612.32518.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Speech foundation models are often specialized into task-specific descendants before adversarial robustness becomes a deployment requirement. We study post-hoc robustness installation: can robustness learned once at a foundation backbone be installed into an already fine-tuned descendant without downstream labels, the original fine-tuning pipeline, per-descendant adversarial training, or additional inference-time computation? From unlabeled source audio, we learn a task-agnostic backbone update $Δ_{\\mathrm{rob}}$. It reduces adversarial representation drift while explicitly minimizing clean-representation changes. For each descendant, we add the same update at a fixed, untuned scale. We then freeze the patched encoder and realign its linear readout on clean unlabeled audio. We evaluate three backbones on five speech tasks, producing 15 descendants through full encoder fine-tuning. With one shared update per backbone, seven-attack robust accuracy improves by 48.7 percentage points on average across the 12 classification descendants. The worst-task clean-accuracy loss is 7.3 percentage points. The method recovers 79.5% of the task-specific classification AT gain. Evaluation attacks the exact installed model, including with adaptive white-box attacks. Our analysis measures transferred representation stability and relates the remaining adversarial drift to downstream decision margins via an attack-relative sufficient criterion.",
+  "arxiv_comment": "Accepted at ICLR 2027",
+  "task": [],
+  "relevance_score": 0.04,
+  "relevance_note": "Post-hoc adversarial robustness for fine-tuned speech foundation model classifiers; speech understanding tasks only, no generation.",
+  "status": "rejected",
+  "fetched_date": "2026-12-26",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null
+}

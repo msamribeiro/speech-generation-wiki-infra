@@ -1,83 +1,31 @@
 # Project Status
 
-Last updated: 2026-12-20
+Last updated: 2026-12-28
 
-The Q3 and Q4 2025, Q1 2026, and Q2 2026 content cycles are complete through quarterly reporting.
-Q2 is released and deployed. Q3 2026 integration is active in dedicated worktrees. Canonical-date
-preflight is complete, the historical corrective queue is deferred until after Q3 publication,
-and the deterministic 381-paper / 1,160-membership manifest is frozen. `subjective-evaluation`,
-`flow-matching`, `zero-shot-tts`, `spoken-language-model`, `evaluation-metrics`,
-`autoregressive-codec-tts`, `self-supervised-speech`, `neural-codec`, `speech-to-speech`,
-`multilingual-tts`, `emotion-synthesis`, `rlhf-speech`, `prosody-control`, and
-`instruction-conditioned-tts`, `voice-conversion`, `diffusion-tts`, `gan-vocoder`,
-`disentanglement`, `streaming-tts`, `fine-tuning`, `speaker-adaptation`,
-`transformer-enc-dec-tts`, and `singing` are complete through Phase 2. All 23 concepts and all
-1,160 frozen-manifest memberships are now integrated. Transformer encoder-decoder TTS closed with
-14 Q3 entries and 61 relevant claims; singing closed with 12 entries and 57 relevant claims. The
-next Q3 stage is reviewed cross-concept reconciliation.
-Q2 2026 ingestion is complete
-(162 ingested, 0 accepted, after the 2026-11-29 quarter-close venue check moved 13 pages to Q3; the two ICML/IJCAI holds moved to Q3 and were ingested on 2026-11-15); the active corpus priority is the Q3 2026
-frontier. The peer-reviewed-version rule and its verified Q1 batch are complete;
-Q3 fetch coverage is complete (Interspeech 2026
-from ISCA on 2026-11-01; arXiv top-up through 2026-09-30 on 2026-11-07), every accepted Q3 record
-has a PDF and is parsed (all 7 parse batches done 2026-11-11; the 65 arXiv-canonical Interspeech
-2026 records were switched to their ISCA proceedings versions and re-parsed on 2026-11-14).
-
----
+Q3 2026 content is published through quarterly reporting. The [archived session](docs/records/2026-12-16-q3-2026-integration-sessions.md)
+records all 1,160 memberships, all 6,223 reviewed pairs and the snapshot checks. Content
+`a797b3c` preserves later ingestion through December 27. The separate historical queue in
+`BACKLOG.md` retains four later Q3 papers. Q4 ingestion continues in its own worktrees.
 
 ## Current priorities
 
-1. Preserve the published Q4 snapshot and report as immutable historical artifacts.
-2. Begin Q3 reviewed cross-concept reconciliation. Concept integration is complete for all 23
-   concepts and all 1,160 frozen-manifest memberships. See
-   the [Q3 integration record](docs/records/2026-12-16-q3-2026-integration-sessions.md).
+1. Preserve the published reports and snapshots through Q3 2026. Use a separate, bounded
+   correction for late evidence. The Q3 report covers the frozen July–September set.
+2. Resume Q4 ingestion at #196 in `Q4_2026_INGESTION_SESSIONS.md`. Batches 42–43 ended at #195.
+   There are 30 accepted and parsed papers left. Keep the ingestion branch separate from integration.
 3. Continue the corpus-wide peer-reviewed-version batches for historical frozen records, without
    duplicating the released migration path (the two Q2-held ICML/IJCAI records were re-dated and
    ingested on 2026-11-15). Since
    2026-11-11 (user decision) a page summarizes the peer-reviewed version when it is known at
    ingest, with the preprint as context (`docs/schemas/metadata.md`, "Source Version at Ingest");
    the batches cover pages already written from a preprint (link and note, no re-ingest).
-4. Ingest Q3 2026. Pre-flight is complete (fetch, filter, review, downloads, parse, and the
-   peer-reviewed-version check on 2026-11-11); the 65 arXiv-canonical Interspeech records were
-   switched to ISCA and re-parsed on 2026-11-14. The chronological sweep is under way (batches 1-14
-   on 2026-11-11 to 2026-11-14, batches A-F on 2026-11-15, batches G-I on 2026-11-21: 15 more
-   pages and 5 pre-flight scope rejections; batches J-M on 2026-11-22: 20 more pages; batches Q3-A to Q3-D on 2026-11-25: 20 more
-   pages; batches Q3-b32 to Q3-b35 on 2026-11-26: 20 more pages, COLM 2026 `2609.18677` re-dated to
-   Q4; batches Q3-b36 to Q3-b39 on 2026-11-29: 20 more pages; batches Q3-b40 to Q3-b45 on 2026-11-30:
-   30 more pages, incl. the first 18 ISCA-version Interspeech 2026 pages; batches Q3-b46 to Q3-b50 on
-   2026-11-30/12-01: 25 more ISCA-version pages; batch Q3-b51 and #186-#189 of Q3-b52 on 2026-12-02:
-   9 more pages; DuraS2ST `2609.33742` re-dated to Q4 (EMNLP 2026); #190 and batches Q3-b53 to
-   Q3-b58 on 2026-12-07/12: 31 more pages, Phonikud `interspeech-2026-0604` recorded as the
-   Interspeech version of `2506.12311`; batches Q3-b59 to Q3-b65 on 2026-12-12/13: 35 more
-   ISCA-version pages; batches Q3-b66 to Q3-b73 on 2026-12-14: 41 more pages (#256-#296), DiaMoE-TTS
-   `interspeech-2026-2447` recorded as the Interspeech version of `2509.22727`. **Q3 ingestion is
-   complete (2026-12-14): 395 ingested, 0 accepted, queue empty.** Quarter-close venue check done
-   2026-12-16 (`docs/records/2026-12-16-q3-venue-check.yaml`): 14 pages moved to Q4 (13 EMNLP, 1 AACL),
-   2 re-dated within Q3, 19 accepted-unverified kept in Q3 (user decision); Q3 now 381 ingested. Citation-discovery refresh for
-   2026Q3 done the same day: 7 papers approved, fetched and parsed (`BACKLOG.md`). **Q3 quarter close
-   complete (2026-12-16); Q3 is ready for integration.** The 7 discovery papers were ingested the same day
-   (CD-10, CD-11; corpus 1,457 pages). Next: the 24 Q4 2026 papers or Q3 integration (user picks);
-   batch labels were `Q3-b{n}`). StellarTTS `2607.19859` was ingested on 2026-11-15 as a Q4 2025 page (ASRU
-   2025) and waits for the catch-up Q4 integration in `BACKLOG.md`; three ACM MM 2026 papers moved
-   to Q4 2026 and `2607.12725` was rejected (no speech). Procedure: `docs/ingest-protocol.md`.
-5. Ingest the 2025Q3–2026Q2 citation-discovery papers, one stream per session alternating with
-   the Q3 sweep (user choice at session start). 2026-11-24: 25 of 40 ingested (15 Tier 1 pages, 10
-   Tier 2 stubs) after applying each paper's peer-reviewed venue and date (7 camera-ready on arXiv,
-   7 switched to free proceedings PDFs and re-parsed, 10 preprints with the peer-reviewed link).
-   2026-11-27: venue pass on the 11 remaining parsed records (DAC camera-ready on arXiv; Voicebox
-   and SyncLLM switched to proceedings PDFs and re-parsed; six preprints with the peer-reviewed
-   link, X-Codec's AAAI PDF behind a bot check; Qwen3-ASR a technical report), then 6 more pages:
-   31 of 40 ingested. 2026-11-28: the last 4 records got sources (VCTK and LJSpeech as Tier 2 stubs
-   from their dataset pages, PESQ and STOI from public PDFs) and X-Codec was switched to its AAAI
-   proceedings PDF; 9 parsed records remain (2 Tier 1, 7 Tier 2), none waiting on the user.
-   **2026-11-29: complete, 40 of 40 ingested** (UTMOSv2 and X-Codec Tier 1; CAM++, Stable Audio
-   Open, Qwen3-ASR, PESQ, STOI, VCTK and LJSpeech Tier 2 stubs). Next citation-discovery refresh:
-   2026Q3, at the end of the Q3 sweep.
+4. Review the historical correction queue after Q3 publication. See the
+   [separate scope decision](docs/records/2026-12-16-q3-2026-integration-sessions.md#separate-corrective-integration-queue).
+   The survey alias now resolves during snapshot generation. The source graphs still need the
+   separately tracked consolidation. Keep the historical snapshots and reports immutable.
 
-The completed Q2 and Q3 ingest records are archived at `docs/records/2026-11-01-q2-2026-ingestion-sessions.md`
-and `docs/records/2026-12-16-q3-2026-ingestion-sessions.md`; the active Q4 operating record is
-`Q4_2026_INGESTION_SESSIONS.md` (bootstrapped 2026-12-16). The completed Q4 integration record is archived at
-`docs/records/2026-11-01-q4-2025-integration-and-synthesis-sessions.md`.
+The Q3 [ingestion record](docs/records/2026-12-16-q3-2026-ingestion-sessions.md) and integration
+record are archived. The live Q4 sweep continues under `docs/ingest-protocol.md`.
 
 ---
 
@@ -85,37 +33,33 @@ and `docs/records/2026-12-16-q3-2026-ingestion-sessions.md`; the active Q4 opera
 
 | Measure | Current value | Notes |
 |---|---:|---|
-| Metadata records | 2,071 | 1,466 ingested, 24 accepted, 581 rejected as of 2026-12-16 (7 citation-discovery records from the 2026Q3 refresh added and ingested 2026-12-16; earlier detail: all 40 citation-discovery records onboarded 2026-11-22 now ingested: 25 on 2026-11-24, 6 on 2026-11-27, 9 on 2026-11-29; 20 Q3 sweep pages on 2026-11-29 and 30 on 2026-11-30; 25 more on 2026-12-01; 9 more on 2026-12-02), 0 review, 579 rejected (incl. five pre-flight scope rejections on 2026-11-21 (`2608.14029`, `2608.15369`, `2608.19141`, `2608.19959`, `2608.26005`), the DAFx no-speech codec `2607.12725` rejected at pre-flight on 2026-11-15, 109 Interspeech 2026 ISCA duplicates, 13 arXiv preprints of ISCA records, the ACL DisCo_Speech duplicate of `2512.13251`, the environmental-sound codec `2607.01865` rejected at ingest on 2026-11-13, and the ICML duplicate `icml-2026-icMRkTnuU7` of MOSS-Audio-Tokenizer on 2026-11-14) |
-| Published paper pages | 1,457 | Unique content pages; canonical-ID pointers explain the difference from metadata marked ingested (2026-11-29: the duplicate survey page `2410.03751` merged into `2025.acl-long.682`, now a pointer; claim-YAML follow-up in `BACKLOG.md`) |
-| Active accepted + ingested corpus | 1,492 | Basis of `scripts/corpus_summary.py` |
-| Parsed active papers | 1,492 | Every accepted and ingested record (the 7 2026Q3 citation-discovery papers parsed 2026-12-16; PESQ and STOI parsed from public PDFs and VCTK and LJSpeech from dataset-page source text on 2026-11-28; the 19 Q4 2026 records were downloaded and parsed on 2026-11-13; 65 Interspeech and 1 DAFx record re-parsed from proceedings PDFs on 2026-11-14; Emo-LiPO `2606.13006` re-parsed from the IJCAI proceedings PDF on 2026-11-15) |
-| Accepted and parsed, ready to ingest | 24 | 0 citation-discovery papers (the 7 of the 2026Q3 refresh ingested 2026-12-16), 0 Q3 2026 (Q3 ingestion complete 2026-12-14) and 24 Q4 2026 (incl. COLM `2609.18677`, re-dated 2026-11-26, and EMNLP `2609.33742`, re-dated 2026-12-01 and awaiting re-parse); the 2025Q3–2026Q2 citation-discovery papers are all ingested (2026-11-29); interleaved with the Q3 sweep by session (user 2026-11-22); (19 parsed 2026-11-13 plus three ACM MM 2026 re-dates) |
+| Metadata records | 2,408 | 1,687 ingested, 30 accepted, 691 rejected as of 2026-12-27 (30 ingested 2026-12-27). Before that: 1,657 ingested, 60 accepted, 691 rejected as of 2026-12-26 (32 ingested 2026-12-26). Before that: 1,625 ingested, 92 accepted, 691 rejected as of 2026-12-26 (arXiv top-up: 30 new records, 23 accepted, 7 rejected). Before that: 2,378 records, 1,625 ingested, 69 accepted, 684 rejected as of 2026-12-25 (30 ingested 2026-12-24/25). Before that: 1,595 ingested, 99 accepted, 684 rejected as of 2026-12-24 (40 ingested 2026-12-24). Before that: 1,555 ingested, 139 accepted, 684 rejected as of 2026-12-23 (30 ingested 2026-12-23). Before that: 1,525 ingested, 169 accepted, 684 rejected as of 2026-12-21 (35 ingested 2026-12-21). Before that: 1,490 ingested, 204 accepted, 684 rejected as of 2026-12-20 (19 ingested and `2607.10162` rejected on scope 2026-12-20). Before that: 1,471 ingested, 224 accepted, 683 rejected as of 2026-12-19 (2026-12-17 Q4 fetch: 69 EMNLP/IJCNLP-AACL + 238 arXiv records; filter and review 2026-12-17/18; 5 ingested 2026-12-19). Before that: 1,466 ingested, 24 accepted, 581 rejected as of 2026-12-16 (7 citation-discovery records from the 2026Q3 refresh added and ingested 2026-12-16; earlier detail: all 40 citation-discovery records onboarded 2026-11-22 now ingested: 25 on 2026-11-24, 6 on 2026-11-27, 9 on 2026-11-29; 20 Q3 sweep pages on 2026-11-29 and 30 on 2026-11-30; 25 more on 2026-12-01; 9 more on 2026-12-02), 0 review, 579 rejected (incl. five pre-flight scope rejections on 2026-11-21 (`2608.14029`, `2608.15369`, `2608.19141`, `2608.19959`, `2608.26005`), the DAFx no-speech codec `2607.12725` rejected at pre-flight on 2026-11-15, 109 Interspeech 2026 ISCA duplicates, 13 arXiv preprints of ISCA records, the ACL DisCo_Speech duplicate of `2512.13251`, the environmental-sound codec `2607.01865` rejected at ingest on 2026-11-13, and the ICML duplicate `icml-2026-icMRkTnuU7` of MOSS-Audio-Tokenizer on 2026-11-14) |
+| Published paper pages | 1,678 | Unique content pages; canonical-ID pointers explain the difference from metadata marked ingested (2026-11-29: the duplicate survey page `2410.03751` merged into `2025.acl-long.682`, now a pointer; claim-YAML follow-up in `BACKLOG.md`) |
+| Active accepted + ingested corpus | 1,717 | Basis of `scripts/corpus_summary.py` |
+| Parsed active papers | 1,717 | Every accepted and ingested record (the 23 papers of the 2026-12-26 arXiv top-up parsed 2026-12-26; the 7 2026Q3 citation-discovery papers parsed 2026-12-16; PESQ and STOI parsed from public PDFs and VCTK and LJSpeech from dataset-page source text on 2026-11-28; the 19 Q4 2026 records were downloaded and parsed on 2026-11-13; 65 Interspeech and 1 DAFx record re-parsed from proceedings PDFs on 2026-11-14; Emo-LiPO `2606.13006` re-parsed from the IJCAI proceedings PDF on 2026-11-15) |
+| Accepted and parsed, ready to ingest | 30 | Q4 2026, following batches 42–43 |
 | Concept claim YAMLs | 23 | All canonical concepts represented |
-| Concept paper entries | 3,918 | 573 Q2 activity memberships across 23 concepts |
-| Claim clusters | 470 | Q2 snapshot total across 23 concepts |
+| Concept paper entries | 5,078 | 5,073 distinct memberships after resolving the duplicate survey across five overlapping graphs |
+| Claim clusters | 505 | 373 strongly supported, 118 emerging, 14 contested |
 | Rendered concept pairs | 23/23 current | Every canonical concept has a current Overview and In Depth page |
-| Current field overview | Complete for Q2 | 23 concepts, 942 unique papers, and 11 approved broader claims |
-| Reconciliation state | 921 direct relationships and 11 broader claims | All 5,629 Q2 candidates decided, 0 pending |
-| Published snapshots | 4 | Retrospective `2025-Q3`, `2025-Q4`, `2026-Q1`, and `2026-Q2` snapshots |
-| Published quarterly reports | 4 | Q2 report generated from the immutable snapshot; merged and deployed 2026-12-16 |
+| Current field overview | Complete for Q3 | 23 concepts, 1,318 distinct papers, 11 approved broader claims |
+| Reconciliation state | 1,007 approved direct links and 11 broader claims | 1,434 accepted, 4,789 rejected, zero deferred or pending. 15 proposals excluded from publication authority. |
+| Published snapshots | 5 | Q3 2025 through Q3 2026 |
+| Published quarterly reports | 5 | Q3 2026 retrospective assessment dated December 25, 2026 |
 
-Live health baseline on 2026-11-01:
+Health check on 2026-12-28 against content `a797b3c` with explicit `--wiki-dir`:
 
 ```text
-agents:    PASS — 0 errors, 0 warnings; 8 workflows checked
-ingest:    PASS — 0 errors, 1,167 accepted warnings; 1,061 paper pages checked
-integrate: PASS — 0 errors, 324 accepted warnings; 2,892 entries, 444 clusters; papers_not_in_any_yaml=335 against the later ingest frontier
-metadata:  PASS — 0 errors, 8 accepted warnings; 1,455 active records checked
-reconcile: PASS — 0 errors, 2 expected warnings; 2 published snapshots and finalized decisions remain intact
-render:    PASS — 0 errors, 0 warnings; all 23 Q4 concept pairs and the field overview current
+[agents    ] PASS  (0 errors, 0 warnings | workflows_checked=8)
+[ingest    ] PASS  (0 errors, 1158 warnings | papers_checked=1678)
+[integrate ] PASS  (0 errors, 491 warnings | concepts_checked=23, concept_files=23, total_paper_entries=5078, total_clusters=505, strongly_supported=373, contested=14, papers_not_in_any_yaml=283)
+[metadata  ] PASS  (0 errors, 279 warnings | records_checked=1717, legacy_ingested_unmigrated=742)
+[reconcile ] PASS  (0 errors, 2 warnings | relationships=1022, broader_claims=11, runs=7, snapshots=5, candidates=23271)
+[render    ] PASS  (0 errors, 0 warnings | concepts_checked=23, overviews_rendered=23, in_depth_rendered=23)
 ```
 
-Integration warnings are non-blocking and primarily reflect accepted method-family outliers. The
-bounded corrective reconciliation added exactly four inherited paper references across the
-automatic-judge, multiattribute-disentanglement, semantic–acoustic-hierarchy, and
-multidimensional-evaluation broader claims. The two remaining warnings reflect one retained
-high-similarity rejection and 15 historical agent-proposed registry records that remain
-non-authoritative.
+All six modules passed. The reconciliation warnings concern a retained rejection and
+15 proposed relationships. All 1,434 acceptances resolve to human-approved targets.
 
 ---
 
@@ -127,10 +71,28 @@ non-authoritative.
 | Q4 2025 | Complete: 173 eligible pages, 2 intentional Tier-2 exclusions; late StellarTTS `2607.19859` (ASRU) ingested 2026-11-15, awaiting catch-up integration | Complete: all affected concepts plus corrective late evidence, 2,892 entries | Complete: 3,946 decisions finalized; bounded corrective evidence refresh passes | Complete: 23/23 concept pairs, field overview, immutable snapshot, and Q4 report |
 | Q1 2026 | Complete: 116 ingested, including one intentional unassigned paper | Complete: 453 memberships across 22 concepts | Finalized: 919 accepted, 4,395 rejected, 0 pending | Published: concept pairs, overview, snapshot, and report |
 | Q2 2026 | Complete: 162 ingested records, including one dedup pointer; 0 accepted (13 moved to Q3 by the 2026-11-29 venue check) | Complete: 573 memberships across 23 concepts | Finalized: 1,266 accepted, 4,363 rejected, 0 pending | Complete: 23 concept pairs, field overview, immutable snapshot, and Q2 report; merged and deployed 2026-12-16 |
-| Q3 2026 | Ingestion complete 2026-12-14; 381 ingested, 0 accepted, 241 rejected after the 2026-12-16 venue check moved 14 pages to Q4; quarter close complete 2026-12-16 | Complete: all 23 concepts through Phase 2; exact frozen-manifest closure at 1,160/1,160 memberships | Not started; reviewed broader-evidence derivations are stale after Q3 Phase 2 synthesis | Not started |
+| Q3 2026 | 381 frozen pages, 377 assigned and four intentionally unassigned. Four later discoveries queued separately. | 1,160 memberships across 23 concepts | 1,434 accepted, 4,789 rejected, zero pending | Published snapshot and report, 23 page pairs and field overview |
+| Q4 2026 | 229 ingested, 30 accepted and parsed, 122 rejected through December 27 | Not started | Not started | Not started |
 
-Quarter counts above are by canonical `published_date` as of 2026-11-26 (the 25 citation-discovery pages of 2026-11-24 date from 2014 to 2023 and are not counted in these quarter rows). Per-quarter ingest
-status in `BACKLOG.md` (2026-09-27) predates the paper-date rule and is superseded by these counts.
+The Q3 row uses the frozen manifest. Q4 reflects the current corpus by canonical publication date.
+
+## arXiv fetch coverage
+
+Two dates per source (rules: `docs/fetch.md`, "arXiv fetch coverage"). The next fetch starts the day
+after settled through.
+
+| Source | Fetched through | Settled through | Unsettled days below settled through |
+|---|---|---|---|
+| cs.SD + eess.AS (`arxiv.py`) | 2026-12-23 (run 2026-12-26) | 2026-12-12 | none |
+| cs.CL (`arxiv_oai.py`) | 2026-12-23 (run 2026-12-26) | 2026-12-12 | none |
+
+Derivation from the runs (local `raw/fetch_log.jsonl`; tracked as `fetch` lines in `raw/pipeline_log.md` from 2026-12-26): 2026-08-23 run, window May 25 to Aug 23, settled to Aug 9;
+2026-11-07 run, Aug 20 to Sep 30, settled to Sep 30; 2026-12-17 run, Oct 1 to Dec 15, settled to Dec 3;
+2026-12-26 runs, Aug 10 to Aug 19 (Q3 recheck) and Dec 4 to Dec 23, settled to Dec 12. The
+2026-12-26 runs found two papers announced after the window covering their submission date had run:
+SceneTTS-Bench `2609.26255` (submitted Aug 13, a Q3 2026 late addition) and I, ERICA `2612.41148`
+(submitted Dec 10, announced after the Dec 17 run). Next fetch: from 2026-12-13 (the Q4 closing
+re-fetch; on or after 2027-01-14 it settles the whole quarter).
 
 ## Paper dates
 
@@ -344,11 +306,11 @@ strongly supported data-curation cluster plus an emerging spontaneous-speech seg
 One preserved pre-Q4 family outlier remains.
 
 Q4 concept integration, reconciliation, rendering, snapshot, and reporting are complete. Active
-work has moved to the Q3 2026 ingestion frontier.
+work subsequently moved to Q3, then Q4 2026 ingestion.
 
 ---
 
-## Q2 2026 ingestion frontier
+## Q2 2026 ingestion history
 
 Fetch and filter are complete for April-June 2026 across arXiv cs.SD/eess.AS/cs.CL and the
 available ACL Anthology 2026 material.
@@ -373,17 +335,16 @@ fetch-coverage gaps; Interspeech 2026 was fetched from ISCA with dedup on 2026-1
 
 ## Repository and setup state
 
-- Infrastructure and content repositories: `main` and `work/ingest` in sync at the 2026-11-26
-  Q3 sweep wrap-up (see `git log`). Content `main` carries Q3 sweep batches 1-14, A-F, G-I, J-M,
-  Q3-A to Q3-D and Q3-b32 to Q3-b35 (159 pages since 2026-11-11, incl. Vagdhenu and StellarTTS) and the 25
-  citation-discovery pages of 2026-11-24.
+- Content `main` includes the Q3 report and later ingestion through #195. See the
+  [Q3 record](docs/records/2026-12-16-q3-2026-integration-sessions.md) for release checks.
+
 - Ingest sessions write to the content-ingest worktree:
 
 ```bash
 export SPEECH_WIKI_CONTENT_DIR=/Users/sribeiro/Documents/Coding/speech-generation-wiki/speech-generation-wiki-content-ingest
 ```
 
-  Integration sessions use the `speech-generation-wiki-content-integrate` worktree instead.
+  Future integration sessions create a fresh pair of worktrees from main under the integration protocol.
 
 Do not write through the infra repository's `wiki/` submodule.
 

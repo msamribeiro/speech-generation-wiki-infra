@@ -14,7 +14,8 @@ Every paper in `raw/metadata/` has a JSON file named `{id}.json`.
 {
   "id": "string",
   "title": "string",
-  "authors": ["list of strings"],
+  "authors": ["list of strings (arXiv fetcher: first 10 only; the full list is in authors_full when longer)"],
+  "authors_full": ["list of strings, or null when authors already holds the full list"],
   "organization": "string or null — primary affiliated org (e.g. Google, Microsoft, CMU)",
   "venue": "one of the venue values listed below",
   "venue_type": "one of: conference | journal | workshop | preprint | technical-report",

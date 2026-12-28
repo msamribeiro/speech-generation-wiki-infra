@@ -1,0 +1,53 @@
+{
+  "id": "2611.24125",
+  "source_ids": {
+    "arxiv": "2611.24125"
+  },
+  "title": "Location Matters: Layer-wise Prompt Conditioning for Voice--Style Disentanglement in Text-to-Speech",
+  "authors": [
+    "David Lindevelt",
+    "Suzan Verberne",
+    "Joost Broekens"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-18",
+  "preprint_date": "2026-11-18",
+  "arxiv_version": 1,
+  "version_date": "2026-11-18",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": "2026-12-26",
+  "url": "https://arxiv.org/abs/2611.24125",
+  "pdf_url": "https://arxiv.org/pdf/2611.24125.pdf",
+  "pdf_path": "raw/papers/2611.24125.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Independent control of voice and emotional style characteristics of speech is a long-standing problem in text-to-speech (TTS) systems. We investigate how the conditioning location of voice and style prompts across TTS decoder layers affects the trade-off between preservation and expressiveness for voice identity and emotional style. We introduce a layer-dependent gated fusion mechanism and systematically study which layers should be influenced by which prompt type. Our findings show an asymmetric relationship. Voice benefits from early conditioning for identity preservation, while style benefits from early conditioning for expressiveness. Our findings provide practical guidance that helps neural network architects make an appropriate trade-off for the architecture of TTS systems according to their use cases.",
+  "arxiv_comment": "Submitted to ICASSP 2027",
+  "task": [
+    "TTS"
+  ],
+  "relevance_score": 0.87,
+  "relevance_note": "Layer-wise gated prompt conditioning for voice/style disentanglement in TTS decoders.",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "5c30b0b"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "2611.29557",
+  "source_ids": {
+    "arxiv": "2611.29557"
+  },
+  "title": "S$2$SCORE: A Textless Unified Evaluation Metric for Speech-to-Speech Translation Systems",
+  "authors": [
+    "Lalaram Arya",
+    "Mrinmoy Bhattacharjee",
+    "S. R. Mahadeva Prasanna"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-24",
+  "preprint_date": "2026-11-22",
+  "arxiv_version": 2,
+  "version_date": "2026-11-24",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": "2026-12-26",
+  "url": "https://arxiv.org/abs/2611.29557",
+  "pdf_url": "https://arxiv.org/pdf/2611.29557.pdf",
+  "pdf_path": "raw/papers/2611.29557.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Evaluating speech-to-speech translation (S$2$ST) systems requires assessing multiple dimensions of translated speech, including semantic adequacy, speaker similarity, and acoustic naturalness. Existing approaches are largely text-based, relying on ASR transcripts and primarily assessing semantic adequacy, while other dimensions require separate metrics. We propose S$2$SCORE, a unified text-free evaluation framework that jointly models these dimensions within a multi-task architecture and produces a human-calibrated overall quality score. S$2$SCORE is trained using supervision derived from established evaluation models, enabling scalable learning without direct human annotations. Evaluated across five language pairs, S$2$SCORE shows strong agreement with human judgments, independent reference metrics, and the training supervision metrics, indicating robust generalization. The reference-free variant, S$2$SCORE-QE, consistently outperforms S$2$SCORE-REF and achieves stronger semantic adequacy prediction than BLASER~$2.0$.",
+  "arxiv_comment": "Accepted for presentation at the IEEE Spoken Language Technology (SLT) 2026, Palermo, Italy",
+  "task": [
+    "SCA",
+    "evaluation"
+  ],
+  "relevance_score": 0.82,
+  "relevance_note": "Textless unified quality metric for speech-to-speech translation output (adequacy, speaker similarity, naturalness); S2ST tagged SCA; arXiv comment says accepted at IEEE SLT 2026.",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "0bb65a8"
+    }
+  ]
+}

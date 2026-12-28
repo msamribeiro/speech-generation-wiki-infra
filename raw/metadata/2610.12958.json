@@ -1,0 +1,42 @@
+{
+  "id": "2610.12958",
+  "source_ids": {
+    "arxiv": "2610.12958"
+  },
+  "title": "Emo-BPO: Emotion Bidirectional Preference Optimization for Diffusion-based Emotional TTS",
+  "authors": [
+    "Jiacheng Shi",
+    "Hongfei Du",
+    "Xinyuan Song",
+    "Y. Alicia Hong",
+    "Yanfu Zhang",
+    "Ye Gao"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-09",
+  "preprint_date": "2026-10-09",
+  "arxiv_version": 1,
+  "version_date": "2026-10-09",
+  "version_estimated": false,
+  "conference_date": null,
+  "ingested_date": null,
+  "url": "https://arxiv.org/abs/2610.12958",
+  "pdf_url": "https://arxiv.org/pdf/2610.12958.pdf",
+  "pdf_path": null,
+  "pdf_source": "arxiv",
+  "abstract": "Diffusion-based TTS has demonstrated strong capability in emotional speech generation. However, existing emotion alignment methods primarily reinforce target emotional expressions while overlooking modeling of competing emotional modes, limiting fine-grained controllability. This issue becomes more pronounced under classifier-free guidance (CFG), which relies on contrasting conditional trajectories to shape generation. We propose Emotion Bidirectional Preference Optimization (Emo-BPO), a simple effective framework that jointly learns emotion-aligned and emotion-contrastive score functions from reordered same-text emotional pairs. Our method requires neither auxiliary reward models nor additional annotations, and can be seamlessly integrated into existing diffusion-based TTS systems to improve emotional controllability and expressiveness.",
+  "arxiv_comment": "Accepted to Interspeech 2026",
+  "task": [],
+  "relevance_score": null,
+  "relevance_note": "Duplicate: arXiv preprint of the ISCA Interspeech 2026 record interspeech-2026-1613 (exact title, author list checked; status ingested), which stays canonical; found by the 2026-12-17 Q4 arXiv top-up screen.",
+  "status": "rejected",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": true,
+  "canonical_id": "interspeech-2026-1613"
+}

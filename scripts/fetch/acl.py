@@ -35,6 +35,8 @@ Usage:
     python scripts/fetch/acl.py --all-workshops      # also fetch all co-located workshops
     python scripts/fetch/acl.py --years 2024 2025
     python scripts/fetch/acl.py --dry-run
+    python scripts/fetch/acl.py --events emnlp-2026 ijcnlp-2026   # one event: its main volumes,
+                                                                    # Findings volume and co-located workshops
     python scripts/fetch/acl.py --no-cache
 """
 
@@ -93,6 +95,8 @@ _CONF_META: Dict[Tuple[str, int], Dict] = {
     ("ACL",   2026): {"date": "2026-07-02", "month": 7},
     ("EMNLP", 2024): {"date": "2024-11-12", "month": 11},
     ("EMNLP", 2025): {"date": "2025-11-05", "month": 11},
+    ("EMNLP", 2026): {"date": "2026-10-24", "month": 10},  # Budapest, October 24-29
+    ("IJCNLP-AACL", 2026): {"date": "2026-11-06", "month": 11},  # Hengqin, November 6-10
     ("NAACL", 2024): {"date": "2024-06-16", "month": 6},
     ("NAACL", 2025): {"date": "2025-04-29", "month": 4},
 }
@@ -199,6 +203,38 @@ def discover_workshop_slugs(
     return sorted(found)
 
 
+# Event collections whose own volumes are main proceedings (anything else an event lists as
+# co-located is a workshop, except the Findings volume).
+_MAIN_COLLECTIONS = {"acl", "emnlp", "naacl", "eacl", "aacl", "ijcnlp", "findings"}
+
+
+def event_volumes(
+    session: requests.Session,
+    event: str,
+    no_cache: bool = False,
+) -> List[str]:
+    """
+    Return the Anthology volume IDs of one event (e.g. 'emnlp-2026'): the volumes of its own
+    collection plus every volume its <event><colocated> block lists (Findings and workshops).
+    Tutorial volumes are dropped (abstracts, not papers).
+    """
+    name, year = event.rsplit("-", 1)
+    xml_text = get_xml(session, f"{year}.{name}", no_cache)
+    if xml_text is None:
+        print(f"  Event {event}: {year}.{name}.xml not found")
+        return []
+    root = ET.fromstring(xml_text)
+    coll = root.get("id", f"{year}.{name}")
+    vols = [f"{coll}-{v.get('id')}" for v in root.findall("volume")]
+    vols += [v.text.strip() for v in root.findall("event/colocated/volume-id") if v.text]
+    out = []
+    for v in vols:
+        if v.endswith("-tutorials") or v in out:
+            continue
+        out.append(v)
+    return out
+
+
 # ---------------------------------------------------------------------------
 # XML parsing
 # ---------------------------------------------------------------------------
@@ -240,12 +276,18 @@ def volume_to_canonical_venue(volume_id: str, collection_id: str) -> str:
     (e.g. 'acl-2025', 'emnlp-2025', 'naacl-2025').
     """
     if "findings" in collection_id:
-        if "naacl" in volume_id:
+        if "naacl" in volume_id:  # before "aacl", which it contains
             return "NAACL"
         if "emnlp" in volume_id:
             return "EMNLP"
+        if "eacl" in volume_id:
+            return "EACL"
+        if "aacl" in volume_id or "ijcnlp" in volume_id:
+            return "IJCNLP-AACL"
         return "ACL"  # ACL findings or unknown
     base = collection_id.split(".")[-1]  # e.g. 'acl', 'emnlp', 'naacl'
+    if base in {"aacl", "ijcnlp"}:
+        return "IJCNLP-AACL"  # the Anthology's name for the joint conference
     return base.upper()
 
 
@@ -453,6 +495,8 @@ def fetch_acl(
     all_workshops: bool = False,
     dry_run: bool = False,
     no_cache: bool = False,
+    events: Optional[List[str]] = None,
+    include_ids: Optional[set] = None,
 ) -> dict:
     RAW_METADATA.mkdir(parents=True, exist_ok=True)
     kf = load_keyword_filter()
@@ -468,11 +512,28 @@ def fetch_acl(
     # Build ordered list of (xml_stem, year, is_workshop)
     # Main venues first in August+ priority order, then workshops
     targets: List[Tuple[str, int, bool]] = []
-    for venue_stem in VENUE_ORDER:
-        for year in years:
-            targets.append((f"{year}.{venue_stem}", year, False))
+    allowed_volumes: Optional[set] = None
+    if events:
+        # Event mode: exactly the volumes the events list, nothing else from those years.
+        allowed_volumes = set()
+        for event in events:
+            vols = event_volumes(session, event, no_cache)
+            print(f"Event {event}: {len(vols)} volumes")
+            allowed_volumes.update(vols)
+            for v in vols:
+                stem = v.split("-", 1)[0]  # '2026.findings-emnlp' -> '2026.findings'
+                coll = stem.split(".", 1)[1]
+                t = (stem, int(stem.split(".")[0]), coll not in _MAIN_COLLECTIONS)
+                if t not in targets:
+                    targets.append(t)
+        years = sorted({t[1] for t in targets})
+        print()
+    else:
+        for venue_stem in VENUE_ORDER:
+            for year in years:
+                targets.append((f"{year}.{venue_stem}", year, False))
 
-    if all_workshops:
+    if all_workshops and not events:
         workshop_stems = discover_workshop_slugs(session, years)
         for stem in workshop_stems:
             year = int(stem.split(".")[0])
@@ -503,10 +564,13 @@ def fetch_acl(
         matched_in_file = 0
 
         for paper in iter_papers(xml_text, xml_stem, year, is_workshop):
+            if allowed_volumes is not None and paper["acl_id"].rsplit(".", 1)[0] not in allowed_volumes:
+                continue
             discovered += 1
             papers_in_file += 1
 
-            if not passes_filter(paper["title"], paper["abstract"] or "", kf):
+            forced = bool(include_ids) and paper["acl_id"] in include_ids
+            if not forced and not passes_filter(paper["title"], paper["abstract"] or "", kf):
                 continue
 
             after_filter += 1
@@ -556,7 +620,8 @@ def fetch_acl(
         "timestamp": datetime.utcnow().isoformat() + "Z",
         "source": "acl",
         "venue": f"ACL Anthology {years}",
-        "query": f"years={years} all_workshops={all_workshops}",
+        "query": f"years={years} all_workshops={all_workshops} events={events}"
+        + (f" include_ids={len(include_ids)}" if include_ids else ""),
         "discovered": discovered,
         "after_keyword_filter": after_filter,
         "written": written,
@@ -611,6 +676,20 @@ def main() -> None:
         action="store_true",
         help="Force re-download of all XML files",
     )
+    p.add_argument(
+        "--events",
+        nargs="+",
+        default=None,
+        help="Fetch only these Anthology events, e.g. emnlp-2026 ijcnlp-2026: their main volumes, "
+        "Findings volume and co-located workshops (overrides --years and --all-workshops)",
+    )
+    p.add_argument(
+        "--include-ids",
+        type=Path,
+        default=None,
+        help="File of Anthology IDs (one per line) written even if they fail the keyword filter: "
+        "the hand-triaged keyword misses of a general-NLP venue; the filter agent still scores them",
+    )
     args = p.parse_args()
 
     fetch_acl(
@@ -618,6 +697,11 @@ def main() -> None:
         all_workshops=args.all_workshops,
         dry_run=args.dry_run,
         no_cache=args.no_cache,
+        events=args.events,
+        include_ids=(
+            {l.strip() for l in args.include_ids.read_text().splitlines() if l.strip()}
+            if args.include_ids else None
+        ),
     )
 
 

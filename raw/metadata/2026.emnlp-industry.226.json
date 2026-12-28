@@ -1,0 +1,52 @@
+{
+  "id": "2026.emnlp-industry.226",
+  "source_ids": {
+    "acl": "2026.emnlp-industry.226",
+    "arxiv": null,
+    "doi": "10.18653/2026.emnlp-industry.226"
+  },
+  "title": "Audio Front-End Decoupling: Why Synthetic-Voice Simulators Fail to Predict Real-World Voice Agent Behavior",
+  "authors": [
+    "Shoutrik Das",
+    "Suraj Agrawal",
+    "Aashraya Sachdeva"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "EMNLP",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 10,
+  "published_date": "2026-10-24",
+  "preprint_date": null,
+  "conference_date": "2026-10-24",
+  "ingested_date": "2026-12-23",
+  "url": "https://aclanthology.org/2026.emnlp-industry.226",
+  "pdf_url": "https://aclanthology.org/2026.emnlp-industry.226.pdf",
+  "pdf_path": "raw/papers/2026.emnlp-industry.226.pdf",
+  "pdf_source": "anthology",
+  "abstract": "LLM-based voice agents are routinely cleared for deployment using synthetic audio regression suites, with engineering teams treating augmented commercial TTS as a safe proxy for real human callers. This paper presents the first systematic approach to quantify the profound behavioral drift that occurs when agents optimized on simulated audio are deployed in the real world. We demonstrate that the assumption of acoustic equivalence fundamentally fails: real production audio triggers 2-13 times more VAD misfires than synthetic data across Silero, WebRTC, and TEN-VAD, while simulated environments cause text-grounded turn detectors to artificially flip decisions 33% of the time, compared to just 3% in reality. A paired four-vendor TTS calibration sweep proves this misranking is structural: on every front-end component, optimizing thresholds for synthetic audio actively degrades real-world performance. To prevent teams from flying blind, we introduce a novel set of signal-layer metrics and an open-source framework to audit any simulator prior to adoption. Rather than testing the agent, our method tests the simulator against real target-domain interactions. By identifying where a simulator’s acoustics deviate from reality, teams can definitively know which front-end tuning decisions are safe to trust.",
+  "task": [
+    "SCA",
+    "evaluation"
+  ],
+  "relevance_score": 0.74,
+  "relevance_note": "Quantifies how commercial-TTS simulated callers diverge from real audio when testing voice agents (four-vendor TTS calibration sweep), an evaluation of synthetic speech fidelity for SCA testing.",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-23",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "3d0724a"
+    }
+  ]
+}

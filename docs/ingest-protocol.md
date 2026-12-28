@@ -44,6 +44,9 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
 ## 2. Candidate selection
 
 - Select by canonical `published_date` in `raw/metadata/{id}.json`, **never by arXiv ID prefix**.
+  `scripts/ingest/ingest_queue.py --from {start} --to {end} [--extra {ids}]` prints the queue in that order
+  with pre-flight flags (unparsed, ACL record without `url_preprint`, venue, peer-reviewed PDF on
+  disk, acceptance comment); `--extra` adds late additions re-dated into closed quarters.
   Mismatches in both directions are common.
 - Only `status: accepted` with a parsed paper (`raw/parsed/{id}/`). Never ingest `pending`,
   `review` or `rejected` without explicit instruction.
@@ -75,7 +78,27 @@ if it conflicts with a schema or SKILL.md, fix whichever is wrong in the same co
     the user to check the venue's accepted-paper list in a browser and give the conference start
     date; on confirmation set `conference_date` and `peer_reviewed_venue`, re-apply the date rule
     (the paper may leave the quarter) and log `review | re-dated` (COLM 2026 `2609.18677`, start
-    2026-10-06, Q3 -> Q4; user, 2026-11-26). Refill the batch from the reserves.
+    2026-10-06, Q3 -> Q4; user, 2026-11-26). Refill the batch from the reserves. Give the user the
+    title, first authors and arXiv link of each paper to look up, and ask for the forum link.
+    Once verified (user, 2026-12-19): a camera-ready arXiv PDF (page-1 footer "40th Conference on
+    Neural Information Processing Systems (NeurIPS 2026)" or "Published as a conference paper at
+    COLM 2026") is presented as the conference version, as for ICML: `venue`/`venue_type` set,
+    `url` and `url_peer_reviewed` the forum, `url_preprint` arXiv, `source_ids.openreview`, conference
+    card, no italic note (GS-Codec `2610.04651`, EchoChat `2610.04826`, VIPBench `2611.05638`,
+    WaveGen `2611.12527`); an arXiv PDF still marked "Preprint." stays a preprint card with
+    `url_peer_reviewed` and the italic note (`2611.18898`). When a free proceedings PDF exists
+    (COLM: `proceedings.colm.cc`), switch with `use_peer_reviewed.py` instead (`2609.18677`).
+    NeurIPS 2026 ran in Sydney, Atlanta and Paris: its conference date is 2026-12-07, the first
+    main-conference day.
+  - **ACL Anthology workshop dates:** the fetcher dates workshop volumes by month (placeholder
+    `YYYY-MM-01`); page 1 of the Anthology PDF carries the workshop day ("October 28, 2026 ©2026
+    Association for Computational Linguistics"). Set `conference_date` from it and re-apply the date
+    rule (six EMNLP/IJCNLP-AACL 2026 workshop papers, 2026-12-19).
+  - **Late additions to closed quarters** (user, 2026-12-18): a record whose verified venue date or
+    corrected arXiv date falls in an already closed or integrated quarter is re-dated, ingested in the
+    current sweep (`ingest_queue.py --extra`), and added to the BACKLOG item "Late additions to closed
+    quarters" for the historical corrective integration; published snapshots and reports stay as
+    they are.
   - A venue copyright line on page 1 with no acceptance statement is the submission template, not
     an acceptance (AAAI 2027 template on `2609.14817`, 2026-11-26). The same holds for a workshop
     running header (DCASE 2026 on `2609.25379`, 2026-11-29); scan the page-1 header lines too, not
@@ -240,7 +263,10 @@ column, not just the count. Repeat the check as a sweep at session close.
 ## 4. Per paper: launch the agent
 
 Spawn `speech-generation-ingest-agent` in the **foreground** (background agents cannot get
-Write/Edit approved). The prompt is `Ingest paper {id}` plus these standing instructions. Keep them
+Write/Edit approved). The prompt is `Ingest paper {id}` plus these standing instructions. The
+verbatim block, with the paper-specific note templates, is tracked in
+[ingest-standing-block.md](ingest-standing-block.md) (since 2026-12-19; earlier sessions rebuilt it
+in a scratch folder and lost it between sessions): change a rule there and here together. Keep them
 as one standing block copied verbatim into every prompt and add only paper-specific notes; rewriting
 the block per paper silently drops rules (2026-11-13: the scope stop rule and the
 `architectural-novelty` definition were lost on two papers):
@@ -276,7 +302,8 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
 - Mitigation B: the agent writes **the paper page only**. Do not update `papers/index.md`,
   `wiki/index.md` counts, `log.md` or metadata; the main session does that (section 5). Paper-page
   assets (0 to 2 architecture figures, only for `architectural-novelty`) are the agent's.
-- Quote every date field, the `id` and every `related_papers` ID as strings in YAML (unquoted
+- Quote every date field (including `generation.date`, unquoted on 3 pages of the Q4 sweep),
+  the `id` and every `related_papers` ID as strings in YAML (unquoted
   numeric IDs parse as floats; GEPARD `2609.04222`, 2026-11-14). Write list fields (`task`,
   `architecture`, `conditioning`, `training`, `field_significance.type`) bracket-unquoted.
 - Use piped `[[id|Name]]` paper links in Wiki Connections (the SKILL.md template still shows the
@@ -309,6 +336,8 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
   reports are `Preprint`; ACL pages read `ACL · 2026 · Conference` (main) and
   `ACL 2026 (Findings) · 2026 · Conference`; a workshop page names the workshop with its year (`SIGUL 2026`,
   `NLPAICS 2026`) when metadata holds the placeholder `workshop`.
+- Card authors are surnames only (`**Surname et al.**`, `**Surname and Surname**`, `**Surname**`):
+  agents wrote first names on 3 of 5 pages without the rule (2026-12-20, Q4 batch 2).
 - Spell out the callout limit in the prompt: two at most, the abstract card included; only
   `[!abstract]`, `[!tip]`, `[!important]`, `[!warning]`, never `[!note]`.
 - Stop and flag, do not write, if the paper is scope-ambiguous. Agents sometimes write the page
@@ -317,6 +346,9 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
 - When Docling garbles a table (split or lost row labels, merged rows, swapped table numbers), read
   the PDF text with `pypdfium2` from `.venv` (`raw/papers/{id}.pdf`) and resolve it; never leave a
   "check against the PDF" note on the page.
+- Never mention the parsing pipeline on the page (Docling, "parsed text", parse table labels); cite
+  tables by the numbers printed in the PDF (`2610.07524`, 2026-12-20: "labelled Table 2 in the
+  parsed text").
 - Take every fact on the page from the paper itself, never from a model card or project page
   (Irodori-TTS architecture taken from its model card, `2609.17234`, 2026-11-29).
 - Never link a corpus page on a guess that a product or API is that model (CN-NewsTTS: the
@@ -326,6 +358,9 @@ the block per paper silently drops rules (2026-11-13: the scope stop rule and th
 - Quote the `field_significance.type` definitions from the SKILL.md table rather than paraphrasing:
   a new training objective on an unchanged architecture is `architectural-novelty` (user,
   2026-11-13, LLM-Codec `2604.17852`).
+- A `dataset-contribution` whose dataset is only promised (released "upon acceptance", not yet
+  available) rates at most `moderate` until it is released; raise it at a later review once it is
+  (Emilia2 `2611.13614`, user 2026-12-26).
 - Emit `INGEST_RESULT` JSON including `review_flags` only when a precision-gate judgment call
   (claims, `field_significance`, concept scope, vocabulary gap) is genuinely uncertain.
 
@@ -374,7 +409,12 @@ worktree's 1,135):
 
 ```bash
 .venv/bin/python scripts/ingest/qc.py {id} --wiki-dir "$WIKI"
+.venv/bin/python scripts/ingest/numchk.py {id} --wiki-dir "$WIKI"
 ```
+
+`numchk.py` lists every decimal on the page that is not in the PDF text (peer-reviewed PDF and
+preprint both searched; paper IDs and DOIs skipped): each hit is a derived number, a rounding, a plot
+reading, or a value quoted from another corpus page, to check by hand.
 
 It prints the health check result, a frontmatter summary to read, and a list per check; an
 empty list means nothing was found. It covers quoting, the concept count, callouts, em dashes,
@@ -454,7 +494,9 @@ intentional. Checks the health check does not (fully) cover:
   a page without a concept. Tag the closest existing slug instead, and say in the Wiki Connections
   bullet what the page contributes to it (`interspeech-2026-1443` +`fine-tuning`, zero-metric process
   paper; `interspeech-2026-1777` +`multilingual-tts`, benchmark of public checkpoints across languages).
-  Gaps are collected in the P2 "Tag Schema Audit" item in `BACKLOG.md`. `fine-tuning` is a valid slug
+  Gaps are collected in "Candidate Concepts and Tags" in `BACKLOG.md` (with the older detail under
+  "Tag Schema Audit"). Ingest never adds a new slug or task term: record the paper as a candidate and
+  queue it; promotion happens only at the quarter gate before integration (user, 2026-12-24). `fine-tuning` is a valid slug
   (vocabulary "Training Paradigm", concept page exists); agents have called it invalid (2026-12-13).
 - VITS is tagged `architecture: [VAE, GAN]` with `gan-vocoder` in `related_concepts` when the
   paper trains or fine-tunes it (user, 2026-10-22; older VITS pages are not backfilled).
@@ -516,22 +558,38 @@ intentional. Checks the health check does not (fully) cover:
   - `disentanglement`: explicit training mechanism with ablation evidence. A separately pre-trained
     quantized stream for one factor, ablated against direct fusion, counts as such a mechanism
     (user, 2026-11-15, MeloCodec `2608.03021`: melody branch plus a timbre-under-pitch-shift test).
+    So does a data-construction mechanism, such as VC-built pseudo targets that re-voice one style
+    in several timbres, when it is ablated against an objective-based alternative (user, 2026-12-21,
+    E3-System `2610.12993`, ablated against gradient reversal).
   - `rlhf-speech`: a paper that runs RL or preference optimization on a speech model; a reward model
     for speech dialogue earns it even without an RL loop on a dialogue policy (WavReward,
     SDiaReward; `2026.acl-long.6`, user 2026-11-12). RL on a text-only LLM does not (Self-EmoQ).
   - `self-supervised-speech`: only when the method itself uses a self-supervised speech model
     (HuBERT, WavLM, wav2vec2, w2v-BERT, data2vec-based models such as emotion2vec; user,
     2026-10-24, AffectCodec `2605.23373`), never Whisper (supervised) and never when SSL appears
-    only in an evaluation metric (WavLM speaker similarity). An SSL model applied only to the
+    only in an evaluation metric (WavLM speaker similarity). A study whose object is SSL representations
+    themselves (layer-wise probes, token leakage) earns it without any generator consuming them
+    (Where Does Timbre Hide `2610.29150`, user 2026-12-24). An SSL model applied only to the
     visual stream (AV-HuBERT as a lip encoder) does not count (HoliDubber `2606.09098`; user,
     2026-10-31). A general-audio SSL encoder alone (AudioMAE, BEATs) is not a speech model and
     does not earn the slug (SemantiCodec `2405.00233`, user 2026-11-27; ALMTokenizer keeps it via
     wav2vec 2.0).
+    The SSL model must be pretrained and general-purpose and supply representations the generator
+    works with (input, target or token space). It does not count when it is a self-trained
+    single-dataset auxiliary encoder (DriftTTS `2610.03390` MelMAE drift-loss features) or a
+    speaker-verification or ASR model used only as a loss (NeuMark-Native `2610.05215`: WavLM-based
+    ECAPA and wav2vec 2.0 CTC losses); a metric used as a loss is still a metric (user, 2026-12-20).
+    Weight initialization from an SSL model alone does not count when the encoder is then retrained
+    and no SSL representation serves as input, target or token space (BiSAT `2611.30723`, user
+    2026-12-26); pretrained SSL content features feeding the generator do (CaDiS `2611.38447`, ContentVec).
   - `zero-shot-tts`: the paper's own system is evaluated on prompt-based cloning of speakers unseen
     in training. Omit it when the evaluated voices are in the training or fine-tuning data, even if
     the paper says "zero-shot" (user, 2026-10-24: Poly-SVC `2605.12310`, F5-TTS-DPS `2605.23859`),
     and when unseen status cannot be established (base model's training data unknown, targets
     from a common public corpus such as ESD; `2606.05367`, user 2026-10-31).
+    The standard cloning test sets built from held-out speakers (Seed-TTS-eval, CV3-eval, MiniMax)
+    count as unseen-speaker evidence unless the paper says otherwise (RSE-TTS `2611.15464` keeps the
+    tag; Ruby-OPD `2611.06403`, prompts from the public JVS corpus, omits it; user, 2026-12-25).
   - `autoregressive-codec-tts`: neural-codec-token autoregression, not mel-frame AR models. For AR
     generation over continuous latents, apply it only when the paper itself trains and evaluates
     that codec or VAE as a codec (Locodec `2607.29363`, dots.tts `2606.07080`); a frozen or
@@ -593,6 +651,13 @@ Scratchpad wipes (2026-12-07 and 2026-12-12, twice in one session): the session 
 be emptied mid-session. Rebuild the standing block, `mk.py` and the per-paper notes from the
 transcript (the tool results and the agent subagent logs hold the full text) before the next
 paper; nothing in the repos is affected.
+
+Dropped connection between tasks (2026-12-24): when a session ends without its wrap-up, recover
+from tracked state first (`git status` and `git log` in both worktrees, ahead/behind against
+`origin/work/ingest` and `origin/main`, the session doc's "Resume Here"), then confirm the last
+step against the previous transcript (`~/.claude/projects/<worktree path>/<session>.jsonl`, last
+assistant messages). Per-paper commits and pushes mean a finished step is already on the remote;
+what is usually missing is only the wrap-up (STATUS, merge, memory).
 
 ## 9. Session close
 
@@ -660,8 +725,16 @@ is empty. Before the quarter is handed to integration (user, 2026-11-22):
    for it. The wiki tracks the field as papers appear, so preprint dates are expected; later venues
    are added by the yearly venue sweep (`BACKLOG.md`) as a link and note, without re-dating frozen
    pages.
-4. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
-5. **Archive the quarter's record and bootstrap the next** (user, 2026-12-16), in one commit:
+4. **arXiv closing re-fetch** (user, 2026-12-26): re-fetch cs.SD/eess.AS and cs.CL from the
+   settled-through date in `STATUS.md` ("arXiv fetch coverage") with an explicit end date, filter
+   and review what it finds, and update both dates. Rules: `docs/fetch.md`, "arXiv fetch coverage".
+   If the check runs within 14 days of the quarter end, the unsettled days are rechecked by the next
+   quarter's first fetch, and any find there is a late addition to this quarter.
+5. Update the quarterly progress table in `STATUS.md` to mark the quarter's ingest complete.
+   Check that every concept or tag candidate raised in the quarter's verification queue is listed in
+   BACKLOG "Candidate Concepts and Tags" with its pages, ready for the promotion gate that opens the
+   integration cycle (`docs/integration-protocol.md` §2; user, 2026-12-24).
+6. **Archive the quarter's record and bootstrap the next** (user, 2026-12-16), in one commit:
    - `git mv` the root session doc (`Q{n}_{year}_INGESTION_SESSIONS.md`) to
      `docs/records/{date}-q{n}-{year}-ingestion-sessions.md` and give it an archive header
      (document type, archive date and origin, "Superseded by", and a one-paragraph summary of what the
@@ -712,7 +785,7 @@ Confirmed repeat offenders; keep this list current (add the date a class was las
 | Non-canonical `venue_type` / card label | Agent writes `technical-report` / "Technical Report" against metadata `preprint` (2026-10-25) | Step 4 prompt, step 6 |
 | Task/architecture tag missing from `related_concepts` | Health check silent for architecture (2026-10-22, 2 of 4 pages; cured by an explicit per-tag coverage line in the prompt) | Step 6 |
 | Concept-tag scope mistag | Tag because the paper discusses it, not performs it | Step 6 |
-| Unquoted date or numeric-looking ID | Parsed as date object or float | Step 4 prompt, step 6 |
+| Unquoted date or numeric-looking ID | Parsed as date object or float; the `generation.date` field is the usual slip (2 of 5 pages, 2026-12-19) | Step 4 prompt, step 6 (`qc.py` lists it under unquoted dates) |
 | False "inconsistency" on page | Agent misreads per-group vs total or different conditions | Step 6 |
 | Agent self-report contradicts file | Narrated decision differs from the written frontmatter; or the summary names an error on the page without fixing it (2026-11-30, `2606.06740`: the summary said a phoneme-purity superlative "needs narrowing" but the page was unchanged; 2026-10-25, UNISON KL ordering; 2026-11-12, VoiceStar MaskGCT bullet) | Whole of step 6; act on every defect the summary mentions |
 | Batch undercount or list drift | 3 agents launched for a batch of 4, or wrong `#` range | Section 3 |

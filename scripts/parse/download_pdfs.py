@@ -17,6 +17,7 @@ Usage:
 
 import argparse
 import json
+import os
 import sys
 import time
 from datetime import datetime
@@ -283,9 +284,11 @@ def main() -> None:
     # Download loop
     # ------------------------------------------------------------------
     session = requests.Session()
+    # Contact address comes from the environment, never from tracked code.
+    contact = os.environ.get("SPEECH_WIKI_CONTACT", "").strip()
     session.headers["User-Agent"] = (
-        "speech-generation-wiki/1.0 "
-        "(academic research; mailto:msam.web@outlook.com)"
+        f"speech-generation-wiki/1.0 (academic research; mailto:{contact})"
+        if contact else "speech-generation-wiki/1.0 (academic research)"
     )
 
     last_request: dict = {}

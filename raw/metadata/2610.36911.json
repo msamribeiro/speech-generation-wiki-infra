@@ -1,0 +1,61 @@
+{
+  "id": "2610.36911",
+  "source_ids": {
+    "arxiv": "2610.36911",
+    "isca": "sudupeodriozola26_iberspeech",
+    "doi": "10.21437/iberspeech.2026-55"
+  },
+  "title": "Developing a Speech Language Model for Basque",
+  "authors": [
+    "Andoni Sudupe",
+    "Inma Hernaez",
+    "Ander Arriandiaga",
+    "Christoforos Souganidis",
+    "Ibon Saratxaga",
+    "Eva Navas"
+  ],
+  "authors_full": null,
+  "organization": null,
+  "venue": "IberSPEECH",
+  "venue_type": "conference",
+  "year": 2026,
+  "month": 11,
+  "published_date": "2026-11-18",
+  "preprint_date": "2026-10-27",
+  "arxiv_version": 1,
+  "version_date": "2026-10-27",
+  "version_estimated": false,
+  "conference_date": "2026-11-18",
+  "ingested_date": "2026-12-26",
+  "url": "https://www.isca-archive.org/iberspeech_2026/sudupeodriozola26_iberspeech.html",
+  "pdf_url": "https://www.isca-archive.org/iberspeech_2026/sudupeodriozola26_iberspeech.pdf",
+  "pdf_path": "raw/papers/2610.36911.peer-reviewed.pdf",
+  "pdf_source": "arxiv",
+  "abstract": "Although the recent development of LLMs has paved the way for multi-modal interaction, minority languages face difficulties keeping pace. This work presents the first open Speech Language Model for Basque, designed for low-latency, end-to-end spoken interaction. Based on the LLaMA-Omni architecture, the system integrates a Latxa model as its backbone, transferring its Basque capabilities to the spoken modality by fine-tuning several modules. To address data scarcity, the English VoiceAssistant-400K corpus was translated into Basque, and the audio was synthesized using a Basque TTS. Evaluation results confirm the system's viability, achieving 3.86/5 in content quality, a 9.94% WER for spoken intelligibility, and a 3.07 UTMOS for audio quality. This work demonstrates that advanced spoken interaction systems can be developed using modular architectures and synthetic data even in low-resource languages.",
+  "arxiv_comment": "IberSPEECH2026 - Jornadas en Tecnologias del Habla and Iberian SLTech Workshop Events",
+  "task": [
+    "SCA"
+  ],
+  "relevance_score": 0.85,
+  "relevance_note": "IberSPEECH 2026; first open Basque speech LM (LLaMA-Omni) with end-to-end spoken responses, trained on TTS-synthesized data, evaluated on content, WER and UTMOS.",
+  "status": "ingested",
+  "fetched_date": "2026-12-17",
+  "needs_manual_pdf": false,
+  "is_duplicate": false,
+  "canonical_id": null,
+  "url_preprint": "https://arxiv.org/abs/2610.36911",
+  "pdf_path_preprint": "raw/papers/2610.36911.pdf",
+  "url_peer_reviewed": "https://www.isca-archive.org/iberspeech_2026/sudupeodriozola26_iberspeech.html",
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-26",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "ff65869"
+    }
+  ]
+}

@@ -54,7 +54,7 @@ def resolve_versions(arxiv_ids: list[str]) -> dict[str, list[tuple[int, str]]]:
     cache: dict[str, list] = json.loads(VERSION_CACHE.read_text()) if VERSION_CACHE.exists() else {}
     todo = [i for i in arxiv_ids if i not in cache]
     for n, aid in enumerate(todo, 1):
-        cache[aid] = fetch_versions(aid)
+        cache[aid] = fetch_versions(aid, full_history=True)  # as_of pins need every version
         if n % 25 == 0:
             VERSION_CACHE.write_text(json.dumps(cache))
             print(f"  fetched versions {n}/{len(todo)}", flush=True)
