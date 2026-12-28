@@ -279,7 +279,7 @@ for the next boundary.
       SPEARBench `2607.05365`, TurnBench `2608.25218`, Full-Duplex-Bench `2503.04721`, DuplexGen
       `2026.emnlp-main.2618`, FSM full-duplex `2026.emnlp-main.995`, MINT VAP `2026.mint-1.6` and ASR-encoder prosody
       for end-of-turn detection `2611.02602`, and real-time short-response selection `2611.09057` (2026-12-25; the
-      last three carry only `self-supervised-speech`). Word-level full-duplex floor control on a frozen LLM `2611.14774` (accepted 2026-12-26, not yet ingested: text-level full-duplex turn-taking LM Duplex-Qwen3-4B `2612.28729`)
+      last three carry only `self-supervised-speech`). Word-level full-duplex floor control on a frozen LLM `2611.14774` and the text-level full-duplex turn-taking LM Duplex-Qwen3-4B `2612.28729` (ingested 2026-12-28)
       (2026-12-25). Related cleanup,
       held for the same gate: Triadic VAP carries `spoken-language-model` and `speech-to-speech`, which the current
       rules would not allow (no LLM; not dialogue generation, S2ST or a cascade). Overlaps the Spoken Dialog
@@ -308,7 +308,7 @@ for the next boundary.
       `2612.02468` (Chatterbox for Nepali). Check related pages before the gate (Irish `2610.38384`, AmhTTS
       `2026.winlp-main.7`, DRC-TTS `2610.38316`, SEAM `2026.findings-emnlp.254`, Antalia-2 Mini `2611.13811`
       (Turkish, synthetic-data distillation; 2026-12-25), Orpheus-Tajik-TTS `2612.20173` (full fine-tuning of
-      Orpheus-3B on 5.79 h of Tajik; tagged `fine-tuning` 2026-12-28); grep for more) and decide against the
+      Orpheus-3B on 5.79 h of Tajik; tagged `fine-tuning` 2026-12-28), Uzbek VITS telephony `2612.34401` (VITS trained from scratch on one Uzbek speaker; 2026-12-28); grep for more) and decide against the
       `fine-tuning` stopgap.
       Broader framing (user, 2026-12-25): cover any TTS work that extends to new languages, whether or not one
       system is trained across them. Two options for the gate: (a) widen the `multilingual-tts` scope note to
