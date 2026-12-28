@@ -346,7 +346,7 @@ for the next boundary.
       `autoregressive-codec-tts` by precedent (DiTAR `2502.03930`, VibeVoice `iclr-2026-FihSkzyxdv`), which misstates
       the token space. Surfaced by Tenlai-TTS 2.0 `2611.29226` (verification queue, 2026-12-26: kept on the precedent).
       Other candidates: InstructTTS-OPD `2611.33937` (DiTAR-style base) and possibly CaDiS `2611.38447` (block-causal
-      chunk diffusion), Hojo-TTS-Light V2 `2612.20795` and BED `2612.21896` (DiTAR-style model; 2026-12-28); grep architecture/related_concepts for continuous-latent autoregressive pages before the gate.
+      chunk diffusion), Hojo-TTS-Light V2 `2612.20795` and BED `2612.21896` (DiTAR-style model; 2026-12-28); VOX `2612.38633` (raw-waveform patches from a pretrained LLM with chunk-wise flow matching; tagged by precedent 2026-12-28), LeanTTS `2612.38755` (single chunk-causal flow model, left untagged like CaDiS; 2026-12-28); grep architecture/related_concepts for continuous-latent autoregressive pages before the gate.
       Decide: a concept slug (split from `autoregressive-codec-tts`), an architecture tag, or a scope-note widening of
       `autoregressive-codec-tts`; and whether masked generative models (MaskGCT `2409.00750`, Emilia2-NAR `2611.13614`,
       currently `architecture: [diffusion]` by the 2026-12-13 precedent) need their own term at the same time.
