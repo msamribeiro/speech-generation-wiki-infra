@@ -23,7 +23,7 @@
   "version_date": "2026-12-23",
   "version_estimated": false,
   "conference_date": null,
-  "ingested_date": null,
+  "ingested_date": "2026-12-28",
   "url": "https://arxiv.org/abs/2612.38755",
   "pdf_url": "https://arxiv.org/pdf/2612.38755.pdf",
   "pdf_path": "raw/papers/2612.38755.pdf",
@@ -35,9 +35,21 @@
   ],
   "relevance_score": 0.9,
   "relevance_note": "Compact 58M streaming zero-shot TTS with chunkwise flow matching for English and Mandarin.",
-  "status": "accepted",
+  "status": "ingested",
   "fetched_date": "2026-12-26",
   "needs_manual_pdf": false,
   "is_duplicate": false,
-  "canonical_id": null
+  "canonical_id": null,
+  "generation_history": [
+    {
+      "schema_version": 2,
+      "date": "2026-12-28",
+      "op": "ingest",
+      "runtime": "claude-code",
+      "provider": "anthropic",
+      "agent": "speech-generation-ingest-agent",
+      "model": "claude-opus-5-5",
+      "commit": "5e77238"
+    }
+  ]
 }
